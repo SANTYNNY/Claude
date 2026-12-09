@@ -189,3 +189,52 @@ Row 2 (mouths for lip-sync, face otherwise identical): closed M/B/P; slightly op
 ```
 - Messi: `[SIGNATURE]` = `shy embarrassed smile, blushing`
 - CR7: `[SIGNATURE]` = `screaming in victory, eyes shut`
+
+---
+
+## Boneco para animar (peças separadas)
+
+Para eu mover braços, pernas, cabeça, olhos e boca, cada jogador precisa vir **em peças**. Anexe a imagem base aprovada do jogador.
+
+**Folha 1: corpo em peças**
+```
+Use the attached image as the character reference. Keep EXACTLY the same character, drawing style, black outline and flat colors. No logos or crests.
+Make a cut-out animation puppet sheet: the character taken apart into separate body parts, laid out on a plain flat white background with a lot of empty space between the parts, nothing touching or overlapping, every part with its own full black outline. Front three-quarter view.
+Parts: torso with shirt (no head, no arms); neck; left upper arm with sleeve; right upper arm with sleeve; left forearm; right forearm; left hand open; right hand open; left fist; right fist; right hand pointing; left thigh with shorts; right thigh with shorts; left shin with sock; right shin with sock; left boot; right boot.
+Draw every part with a rounded extra piece at the joint ends (shoulder, elbow, wrist, hip, knee, ankle) so the parts can rotate without gaps.
+```
+
+**Folha 2: cabeça em peças**
+```
+Use the attached image as the character reference. Keep EXACTLY the same face, hair, beard, drawing style, black outline and flat colors.
+Make a cut-out animation sheet on a plain flat white background, all parts separated with empty space between them, nothing overlapping, all at the same scale:
+Row 1: the head in front three-quarter view with NO eyes, NO eyebrows and NO mouth (blank skin in those places, hair, beard and ears kept); the same blank head in side profile.
+Row 2: eyes open; eyes half closed; eyes closed; eyes looking left; eyes looking right; wide shocked eyes.
+Row 3: eyebrows neutral; eyebrows angry; eyebrows raised; eyebrows sad.
+Row 4: mouths for lip-sync, same size: closed M/B/P; slightly open E; wide open A; round O; small round U; teeth showing S/T; tongue up L; F/V lower lip under teeth; big smile; screaming.
+```
+
+## Cenários (fundo pintado no estilo do episódio)
+
+Anexe `referencia-estilo.jpg`, uma imagem de cenário do episódio (`../../4-cenarios/miniaturas/folha-cenarios.jpg`) e a imagem do Neymar aprovada, para o fundo combinar com o personagem.
+
+**Plano geral (largo, para a câmera passear)**
+```
+Painted 2D cartoon background with NO characters, in the drawing style of the attached reference images: earthy muted colors, soft painted texture, simple shapes, NO black outlines on the background (only characters have outlines). It must match the attached character's style so he can be placed in it.
+Location: [LOCATION]. Ultra-wide 21:9 panoramic view, eye level, camera about 1.6 m high, horizon in the upper third, plenty of empty floor in the foreground where characters will stand. Daylight.
+```
+
+**Mesmo lugar em outros ângulos** (anexe também o plano geral aprovado)
+```
+Same location and same painting style as the attached background, NO characters. New camera angle: [ANGLE]. 16:9.
+```
+- `[ANGLE]`: `reverse angle, looking the opposite way` · `closer view of the area behind a person's head, at head height, for close-ups` · `low angle from the grass looking up` · `high angle from the stands looking down`
+
+**Lugares para o canal de futebol (`[LOCATION]`)**
+- `a small football pitch on a forest island, wooden bleachers, white goal, pine trees, turquoise lake and purple hills behind`
+- `a football stadium seen from the pitch, packed colorful stands, floodlights, green striped grass`
+- `a locker room with wooden benches, lockers with hanging shirts, tiled floor`
+- `a press conference room with a long table, microphones and a plain banner with no logos`
+- `a players' tunnel leading to the pitch`
+- `a team bus interior with seats and windows`
+- `training ground with cones, small goals and a fence`
