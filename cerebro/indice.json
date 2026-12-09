@@ -1180,7 +1180,8 @@
     "4-cenarios/05-cenarios.md#Guerra / Trincheiras (vídeo 02)"
    ],
    "imagens": [
-    "5-referencias/quadros-chave/02-arvore-1guerra/s16_m_f1201.jpg"
+    "5-referencias/quadros-chave/02-arvore-1guerra/s16_m_f1201.jpg",
+    "4-cenarios/miniaturas/CEN-09_terra-de-ninguem.jpg"
    ],
    "referencia": "5-referencias/folhas-de-contato/02-arvore-1guerra/",
    "nota_imagem": "primeira imagem = quadro do vídeo ORIGINAL (referência principal); as outras = nossas peças do motor"
@@ -1208,7 +1209,8 @@
     "4-cenarios/05-cenarios.md#Guerra / Trincheiras (vídeo 02)"
    ],
    "imagens": [
-    "5-referencias/quadros-chave/02-arvore-1guerra/s05_m_f0787.jpg"
+    "5-referencias/quadros-chave/02-arvore-1guerra/s05_m_f0787.jpg",
+    "4-cenarios/miniaturas/CEN-11_trincheira.jpg"
    ],
    "referencia": "5-referencias/folhas-de-contato/02-arvore-1guerra/",
    "nota_imagem": "primeira imagem = quadro do vídeo ORIGINAL (referência principal); as outras = nossas peças do motor"
@@ -1236,7 +1238,9 @@
     "4-cenarios/05-cenarios.md#Guerra / Trincheiras (vídeo 02)"
    ],
    "imagens": [
-    "5-referencias/quadros-chave/02-arvore-1guerra/s11_m_f1112.jpg"
+    "5-referencias/quadros-chave/02-arvore-1guerra/s11_m_f1112.jpg",
+    "4-cenarios/miniaturas/CEN-13_gabinete-dia.jpg",
+    "4-cenarios/miniaturas/CEN-13_gabinete-noite.jpg"
    ],
    "referencia": "5-referencias/folhas-de-contato/02-arvore-1guerra/",
    "nota_imagem": "primeira imagem = quadro do vídeo ORIGINAL (referência principal); as outras = nossas peças do motor"
@@ -1331,7 +1335,9 @@
     "4-cenarios/05-cenarios.md#Cidade / Trânsito (vídeos 03 e 04)"
    ],
    "imagens": [
-    "5-referencias/quadros-chave/03-espinho-volante/s01_m_f0046.jpg"
+    "5-referencias/quadros-chave/03-espinho-volante/s01_m_f0046.jpg",
+    "4-cenarios/miniaturas/CEN-20_taxi-de-dia.jpg",
+    "4-cenarios/miniaturas/CEN-20_taxi-por-dentro.jpg"
    ],
    "referencia": "5-referencias/folhas-de-contato/03-espinho-volante/",
    "nota_imagem": "primeira imagem = quadro do vídeo ORIGINAL (referência principal); as outras = nossas peças do motor"
@@ -1526,7 +1532,9 @@
    "docs": [
     "4-cenarios/05-cenarios.md#Acrescentados para novos projetos (não vistos nas referências; seguem as mesmas regras)"
    ],
-   "imagens": []
+   "imagens": [
+    "4-cenarios/miniaturas/CEN-34_rua-de-paris.jpg"
+   ]
   },
   {
    "codigo": "CEN-35",
@@ -1536,7 +1544,9 @@
    "docs": [
     "4-cenarios/05-cenarios.md#Acrescentados para novos projetos (não vistos nas referências; seguem as mesmas regras)"
    ],
-   "imagens": []
+   "imagens": [
+    "4-cenarios/miniaturas/CEN-35_invalides.jpg"
+   ]
   },
   {
    "codigo": "CEN-36",
@@ -1546,7 +1556,9 @@
    "docs": [
     "4-cenarios/05-cenarios.md#Acrescentados para novos projetos (não vistos nas referências; seguem as mesmas regras)"
    ],
-   "imagens": []
+   "imagens": [
+    "4-cenarios/miniaturas/CEN-36_estrada-a-noite.jpg"
+   ]
   },
   {
    "codigo": "FX01",

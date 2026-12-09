@@ -57,7 +57,7 @@ for k in ('brilho', 'saturacao', 'contraste', 'nitidez'):
 cpm = cen / dur * 60
 # originais: plano mediano de 1,3 a 3,1 s (08-edicao) => cerca de 20 a 45 cortes por minuto
 ok = 20 <= cpm <= 50
-linhas.append(f'cortes/min  originais 20–45  nosso {cpm:.0f}  {"ok" if ok else "FORA"}')
+linhas.append(f'cortes/min  originais 20–45 (tolerância até 50)  nosso {cpm:.0f}  {"ok" if ok else "FORA"}')
 if not ok:
     avisos.append('ritmo de cortes fora do padrão')
 
