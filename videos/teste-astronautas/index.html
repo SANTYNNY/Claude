@@ -731,7 +731,7 @@ function nextShot(){rtI++;if(rtI>=ROTEIRO.length){rtOn=false;$('rot').setAttribu
   if(s.tela){screenState=s.tela;screenT=0}if(s.cristais)burst();if(s.legenda)playCaption(s.legenda,Math.max(250,s.dur*1000/capChunks(s.legenda).length*.92),true);
   if(s.motores!==undefined)motores=s.motores;refresh();mark('cam',camMode)};
  rtT=0;startTrn(s.transicao||'corte',go,rtI%2?1:-1)}
-window.__rt=k=>{rtOn=true;rtI=k-1;nextShot()};window.__ROT=ROTEIRO;
+window.__rt=k=>{rtOn=true;rtI=k-1;nextShot()};window.__ROT=ROTEIRO;window.__kit=()=>({CAST,EXPS,POSES,drawChar,CW,CH});
 function rtStart(){rtOn=true;rtI=-1;$('rot').setAttribute('aria-pressed',true);nextShot()}
 $('rot').onclick=()=>{if(rtOn){rtOn=false;$('rot').setAttribute('aria-pressed',false)}else rtStart()};
 $('clr').onclick=()=>{clearInterval(capTimer);capEl.textContent=''};

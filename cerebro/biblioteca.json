@@ -1,0 +1,528 @@
+{
+ "versao": "1.0",
+ "origem": "Análise de 5 vídeos de referência (9.465 quadros)",
+ "formato": {
+  "proporcao": "9:16",
+  "resolucao": [
+   1080,
+   1920
+  ],
+  "fps": 30,
+  "duracao_s": [
+   60,
+   67
+  ]
+ },
+ "anatomia_base": {
+  "altura_total_em_cabecas": 3.0,
+  "cabeca_frac_altura": [
+   0.33,
+   0.4
+  ],
+  "corpo_largura_frac_cabeca": [
+   0.65,
+   0.8
+  ],
+  "corpo_altura_frac_cabeca": [
+   0.8,
+   1.0
+  ],
+  "perna_comp_frac_cabeca": [
+   1.1,
+   1.4
+  ],
+  "braco_comp_frac_cabeca": [
+   0.8,
+   1.0
+  ],
+  "mao_diametro_frac_cabeca": [
+   0.08,
+   0.1
+  ],
+  "olho_tam_frac_cabeca": [
+   0.06,
+   0.08
+  ],
+  "olhos_altura_frac_cabeca": [
+   0.45,
+   0.5
+  ],
+  "boca_largura_frac_cabeca": [
+   0.15,
+   0.25
+  ],
+  "contorno_espessura_frac_cabeca": [
+   0.025,
+   0.035
+  ],
+  "pescoco": false,
+  "membros": "traço único com mão redonda",
+  "sombreamento": "cel shading de 2 tons + tingimento pela luz do ambiente",
+  "projeta_sombra_no_3d": true
+ },
+ "cores_personagem": {
+  "contorno": "#231819",
+  "cabeca": "#FCFBFE",
+  "cabeca_sombra": "#D9D6E6",
+  "cabeca_noite": "#B4B6D3",
+  "cabeca_rosa": "#F3DCDF",
+  "olho_boca": "#1A1214",
+  "lingua": "#F07A8A",
+  "suor": "#8FD3F4",
+  "bochecha": "#F2A7B5",
+  "cabelo_castanho": "#56362E",
+  "cabelo_castanho_claro": "#8A5A35",
+  "cabelo_ruivo": "#C0562A",
+  "roupa_amarelo": "#E5B714",
+  "roupa_amarelo_sombra": "#9F7B25",
+  "roupa_vermelho": "#C8302C",
+  "roupa_roxo": "#8E5BD0",
+  "roupa_verde_limao": "#C8F03A",
+  "roupa_verde_limao_sombra": "#99BC13",
+  "roupa_caqui": "#B39C4A",
+  "roupa_cinza_azul": "#6F7C8C",
+  "roupa_marinho": "#1F2F55",
+  "roupa_bordo": "#7A2436",
+  "gravata_marrom": "#8A5A2B",
+  "capacete_pickel": "#302A35",
+  "dourado": "#D9A931"
+ },
+ "paletas_clima": {
+  "dia": {
+   "ceu": [
+    "#0E7EE7",
+    "#8FC6F5"
+   ],
+   "sombra": "#8A9DCB"
+  },
+  "por_do_sol": {
+   "ceu": [
+    "#A6ADCE",
+    "#F2C27A"
+   ],
+   "sombra": "#4C3537"
+  },
+  "entardecer": {
+   "ceu": [
+    "#7364E6",
+    "#E79AC9"
+   ],
+   "sombra": "#1B192A",
+   "acento": "#EA0C19"
+  },
+  "noite": {
+   "ceu": "#141B3A",
+   "luz": "#FFC86A"
+  },
+  "espaco": {
+   "fundo": "#000016",
+   "acentos": [
+    "#EC8E2F",
+    "#5FD3E8"
+   ]
+  },
+  "chuva": {
+   "base": "#1C313C"
+  },
+  "interior_rosa": {
+   "parede": [
+    "#F43DA2",
+    "#EC6DA4"
+   ],
+   "sombra": "#D9508E"
+  },
+  "institucional": {
+   "base": [
+    "#6F808C",
+    "#394F66"
+   ],
+   "acento": "#E8C33A"
+  }
+ },
+ "paletas_video": {
+  "01-astronautas": [
+   "#04031B",
+   "#232539",
+   "#505E85",
+   "#E4EAEC",
+   "#3F3E52",
+   "#8B9FB6",
+   "#EC8E2F",
+   "#783B21"
+  ],
+  "02-arvore-1guerra": [
+   "#1E101D",
+   "#EBE3DD",
+   "#4C3537",
+   "#A6ADCE",
+   "#776060",
+   "#C18F6D",
+   "#737EA8",
+   "#1953CF"
+  ],
+  "03-espinho-volante": [
+   "#403848",
+   "#1B192A",
+   "#776169",
+   "#8E8788",
+   "#E8E2DD",
+   "#BDB29A",
+   "#8A9DCB",
+   "#25A881"
+  ],
+  "04-dashcam-motoristas": [
+   "#131121",
+   "#293342",
+   "#9BADBF",
+   "#6A799B",
+   "#D7E3E8",
+   "#76624E",
+   "#238CCE",
+   "#EA0C19"
+  ],
+  "05-cela-rosa": [
+   "#394F66",
+   "#6F808C",
+   "#A4AEBB",
+   "#D9508E",
+   "#E7E4E7",
+   "#F09AB7",
+   "#201B2F",
+   "#BDCF5D"
+  ]
+ },
+ "legenda": {
+  "palavras_por_vez": [
+   1,
+   3
+  ],
+  "troca_s": [
+   0.25,
+   0.5
+  ],
+  "fonte_aparencia": "sans-serif arredondada Black (tipo Poppins/Montserrat ExtraBold)",
+  "cor": "#FFFFFF",
+  "contorno": "#000000",
+  "contorno_frac_altura_letra": [
+   0.08,
+   0.1
+  ],
+  "altura_maiuscula_frac_quadro": [
+   0.035,
+   0.04
+  ],
+  "posicao_y_frac": [
+   0.72,
+   0.76
+  ],
+  "alinhamento": "centro",
+  "animacao": "nenhuma (corte seco)"
+ },
+ "ritmo": {
+  "plano_medio_s": [
+   1.7,
+   2.2
+  ],
+  "camera_parada_frac": [
+   0.018,
+   0.069
+  ],
+  "transicoes": {
+   "corte": 0.55,
+   "fusao": 0.2,
+   "chicote": 0.15,
+   "atraves_objeto": 0.1
+  },
+  "fusao_s": [
+   0.3,
+   0.5
+  ],
+  "estrutura": [
+   "gancho 0-3s",
+   "o que/como 3-12s",
+   "teste 12-25s",
+   "prova 25-40s",
+   "escala 40-50s",
+   "reviravolta 50-60s",
+   "fecho seco"
+  ]
+ },
+ "expressoes": {
+  "E01": "neutro: olhos de ponto, boca traço",
+  "E02": "convencido: 1 olho meio fechado, sobrancelha erguida, sorriso torto",
+  "E03": "feliz: olhos ^^, sorriso pequeno, bochechas rosa",
+  "E04": "choque: olhos círculo, boca O com língua",
+  "E05": "preocupado: sobrancelhas para cima, boca ondulada, gota de suor",
+  "E06": "raiva: sobrancelhas em V, olhos círculo, boca grade de dentes",
+  "E07": "gritando: sobrancelhas V, boca D aberta com dentes",
+  "E08": "dor/esforço: olhos > <, boca aberta",
+  "E09": "inexpressivo: pálpebras caídas, boca traço",
+  "E10": "possuído: olhos vermelhos, sombra na testa, sorriso com dentes, veias vermelhas",
+  "E11": "descolado: óculos escuros, sorriso de dentes",
+  "E12": "fúria: sobrancelhas V fortes, fumaça branca saindo da cabeça",
+  "E13": "aliviado: olhos fechados em traço, boca ~",
+  "E14": "nervoso: piscando, boca grade, suor",
+  "E15": "determinado: sobrancelhas V leves, boca pequena",
+  "E16": "espanto: olhos círculo enormes, boca O pequena",
+  "E17": "dormindo: arcos para baixo",
+  "E18": "desconfiado: um olho estreito, sobrancelhas desencontradas"
+ },
+ "camera": {
+  "C01": "push-in lento",
+  "C02": "recuo revelador",
+  "C03": "órbita",
+  "C04": "sobrevoo/drone",
+  "C05": "travelling acompanhando veículo",
+  "C06": "POV",
+  "C07": "macro de objeto",
+  "C08": "atravessar objeto",
+  "C09": "corte transversal",
+  "C10": "tilt",
+  "C11": "chicote/zoom rápido",
+  "C12": "moldura de dispositivo",
+  "C13": "câmera lenta",
+  "C14": "tremor",
+  "C15": "contra-plongée"
+ },
+ "personagens": [
+  "ver 02-personagens.md"
+ ],
+ "cenarios": "CEN-01..CEN-36 em 4-cenarios/05-cenarios.md",
+ "efeitos": "FX01..FX18 em 06-objetos-e-elementos.md",
+ "motor": {
+  "expressoes": {
+   "E01": "neutro",
+   "E02": "deboche",
+   "E03": "feliz",
+   "E04": "choque",
+   "E05": "preocupado",
+   "E06": "bravo",
+   "E07": "grito",
+   "E08": "esforco",
+   "E09": "tedio",
+   "E10": "possuido",
+   "E11": "descolado",
+   "E12": "furia",
+   "E13": "alivio",
+   "E14": "nervoso",
+   "E15": "determinado",
+   "E16": "espanto",
+   "E17": "sono",
+   "E18": "desconfiado"
+  },
+  "camera": {
+   "C01": "push",
+   "C02": "revela",
+   "C03": "orbita",
+   "C04": "sobe",
+   "C05": "dolly",
+   "C08": "mergulho",
+   "C15": "contra"
+  },
+  "transicoes": {
+   "corte": "corte seco ~55%",
+   "fusao": "crossfade 0,42 s ~20%",
+   "chicote": "whip com borrão ~15%",
+   "flash": "através de objeto ~10%"
+  },
+  "molde_canvas": {
+   "canvas": [
+    512,
+    832
+   ],
+   "cabeca_raio_px": 120,
+   "corpo_feijao_px": [
+    176,
+    216
+   ],
+   "perna_px": 308,
+   "braco_px": 204,
+   "mao_raio_px": 12,
+   "contorno_px": 7.5,
+   "membro_px": 11
+  },
+  "poses_novas": {
+   "M09": "dirigindo",
+   "M02+objeto": "mala",
+   "M10 variação": "contando"
+  }
+ },
+ "curvas": {
+  "doc": "3-movimento/09-curvas-de-movimento.md",
+  "codigo": "7-motor/ferramentas/curvas.js",
+  "lista": {
+   "V01": {
+    "nome": "Pico agudo",
+    "pico": 0.5,
+    "pico_media": 10,
+    "t5": 0.37,
+    "t95": 0.63,
+    "passa_pct": 0
+   },
+   "V02": {
+    "nome": "Pico",
+    "pico": 0.5,
+    "pico_media": 4.1,
+    "t5": 0.28,
+    "t95": 0.72,
+    "passa_pct": 0
+   },
+   "V03": {
+    "nome": "Arranque tardio",
+    "pico": 0.86,
+    "pico_media": 4.7,
+    "t5": 0.47,
+    "t95": 0.9,
+    "passa_pct": 0
+   },
+   "V04": {
+    "nome": "Freio longo",
+    "pico": 0.22,
+    "pico_media": 3.9,
+    "t5": 0.14,
+    "t95": 0.61,
+    "passa_pct": 0
+   },
+   "V05": {
+    "nome": "Sino assimétrico",
+    "pico": 0.33,
+    "pico_media": 1.8,
+    "t5": 0.11,
+    "t95": 0.75,
+    "passa_pct": 0
+   },
+   "V06": {
+    "nome": "Seno",
+    "pico": 0.5,
+    "pico_media": 1.6,
+    "t5": 0.15,
+    "t95": 0.86,
+    "passa_pct": 0
+   },
+   "V07": {
+    "nome": "Chegada macia",
+    "pico": 0.26,
+    "pico_media": 3.6,
+    "t5": 0.16,
+    "t95": 0.65,
+    "passa_pct": 0
+   },
+   "V08": {
+    "nome": "Acelera até o impacto",
+    "pico": 1,
+    "pico_media": 2,
+    "t5": 0.23,
+    "t95": 0.98,
+    "passa_pct": 0
+   },
+   "V09": {
+    "nome": "Sai embalado",
+    "pico": 0,
+    "pico_media": 1.5,
+    "t5": 0.04,
+    "t95": 0.81,
+    "passa_pct": 0
+   },
+   "V10": {
+    "nome": "Estalo",
+    "pico": 0,
+    "pico_media": 6,
+    "t5": 0.01,
+    "t95": 0.49,
+    "passa_pct": 0
+   },
+   "V11": {
+    "nome": "Estalo que passa e volta",
+    "pico": 0,
+    "pico_media": 3.2,
+    "t5": 0.02,
+    "t95": 0.54,
+    "passa_pct": 4.2
+   },
+   "V12": {
+    "nome": "Constante",
+    "pico": 0,
+    "pico_media": 1,
+    "t5": 0.05,
+    "t95": 0.95,
+    "passa_pct": 0
+   },
+   "V13": {
+    "nome": "Avança e respira",
+    "pico": 0.62,
+    "pico_media": 2.3,
+    "t5": 0.17,
+    "t95": 0.72,
+    "passa_pct": 0
+   },
+   "V14": {
+    "nome": "Dois estalos",
+    "pico": 0.72,
+    "pico_media": 5.2,
+    "t5": 0.21,
+    "t95": 0.79,
+    "passa_pct": 0
+   },
+   "V15": {
+    "nome": "Três estalos",
+    "pico": 0.5,
+    "pico_media": 6,
+    "t5": 0.14,
+    "t95": 0.86,
+    "passa_pct": 0
+   },
+   "V16": {
+    "nome": "Dois estalos com pausa longa",
+    "pico": 0.21,
+    "pico_media": 8.2,
+    "t5": 0.17,
+    "t95": 0.84,
+    "passa_pct": 0
+   },
+   "V17": {
+    "nome": "Chega e assenta",
+    "pico": 0.28,
+    "pico_media": 6.8,
+    "t5": 0.17,
+    "t95": 0.72,
+    "passa_pct": 0
+   }
+  },
+  "personagem": {
+   "troca_pose": "V10",
+   "aparece": "V11",
+   "some": "V03",
+   "olhar": "V07",
+   "deslocamento": "V05",
+   "ciclos": "V06",
+   "impacto": [
+    "V08",
+    "V09"
+   ],
+   "olhar_duplo": "V16",
+   "contagem": "V15",
+   "acomoda": "V17"
+  },
+  "camera": {
+   "C01": "V02",
+   "C02": "V04",
+   "C03": "V05",
+   "C04": "V05",
+   "C05": "V17",
+   "C06": "V07",
+   "C07": "V07",
+   "C08": "V03",
+   "C10": "V02",
+   "C11": "V04",
+   "C14": "V08",
+   "C15": "V04",
+   "chicote": "V01",
+   "degraus": [
+    "V14",
+    "V15"
+   ],
+   "dois_tempos": "V13"
+  },
+  "constante_so_para": "rodas, veículos em cruzeiro, fundo que passa, rotação contínua"
+ }
+}

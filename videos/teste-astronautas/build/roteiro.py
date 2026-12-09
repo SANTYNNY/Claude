@@ -1,5 +1,5 @@
 # Roteiro v2 (elenco original Pipo, Dora, Baltazar) no formato do vídeo de referência "Astronautas".
-# Decupagem com os códigos da biblioteca-estilo: expressões E.., movimentos M.., câmera C.., cenários CEN-.., efeitos FX..
+# Decupagem com os códigos da biblioteca (cerebro): expressões E.., movimentos M.., câmera C.., cenários CEN-.., efeitos FX..
 # transicao: corte (padrão) | fusao (passagem de tempo, 0,42 s) | chicote (C11) | flash (C08 através do objeto)
 # kw: a ação acontece na palavra-chave da narração (troca seca de expressão, 03-expressoes regra 1).
 P,D,B='pipo','dora','balta'

@@ -1,0 +1,121 @@
+# 02. Personagens
+
+Veja também: `../5-referencias/detalhes/closes-rostos-1.jpg`, `closes-rostos-2.jpg` e `folha-expressoes.jpg`. Fichas do elenco original desenhadas pelo motor: `fichas/`.
+
+## A. Anatomia base (vale para todos)
+
+```
+        ___________
+      /  (cabelo /  \      ← cabelo ou chapéu: forma chapada por cima da cabeça
+     |    chapéu)    |
+     |   ●       ●   |     ← CABEÇA: círculo levemente ovalado (mais largo em cima)
+     |       ▬       |        branca, contorno grosso escuro
+      \_____________/
+         /‾‾‾‾‾‾‾\         ← sem pescoço: a cabeça sobrepõe o corpo
+     ●──|  CORPO  |──●     ← braços de palito + mão = bolinha escura
+        |  feijão |        ← CORPO: cápsula ou feijão, cor = roupa
+         \_______/
+           |   |           ← pernas de palito longas (sem pé, ou pé = ponta curva)
+           |   |
+```
+
+### Proporções (medidas nos quadros de corpo inteiro)
+| Parte | Medida |
+|---|---|
+| Altura total | ≈ 3 cabeças |
+| Cabeça | ≈ 33–40% da altura total; largura ≈ altura (círculo), às vezes um pouco mais larga que alta |
+| Corpo (tronco) | largura ≈ 65–80% da largura da cabeça; altura ≈ 0,8–1,0 cabeça; formato de feijão ou cápsula, base arredondada |
+| Pernas | ≈ 1,1–1,4 cabeça de comprimento; um traço só (espessura ≈ o contorno ×1,5); ligeiramente curvas |
+| Braços | ≈ 0,8–1,0 cabeça; traço único; mão = círculo escuro de ≈ 8–10% da cabeça |
+| Olhos | pontos ovais pretos de ≈ 6–8% da cabeça, separados por ≈ 30% da largura, na altura de 45–50% da cabeça |
+| Boca | ≈ 15–25% da largura da cabeça, a ≈ 65–70% da altura da cabeça |
+| Variação "grandão" | O preso de 300 lb (cela rosa): corpo **mais largo que a cabeça** (≈ 1,3×), cabeça menor em relação a ele |
+| Variação "baixinho" | Mesmo esqueleto com escala geral menor (crianças na multidão, idosa) |
+
+### Contorno (linha)
+- **Cor:** marrom muito escuro ou quase preto (≈ `#2A1E1E` – `#1E1416`), nunca preto puro.
+- **Espessura:** ≈ 2,5–3,5% da largura da cabeça. Grossa e uniforme, com leve variação de pincel (aspecto desenhado à mão, extremidades arredondadas).
+- Contorna cabeça, corpo, cabelo, chapéu e acessórios. **Braços e pernas são o próprio traço** (sem preenchimento).
+- Detalhes internos (bolsos, botões, gravata, crachás) usam linha mais fina (≈ 50–60% do contorno).
+
+### Cor e sombreamento
+- **Pele/cabeça:** branco quase puro (`#FCFBFE` com luz neutra). Não há tom de pele: todos têm cabeça branca.
+- **Sombreamento:** cel shading de **2 tons**. A parte de baixo ou o lado oposto à luz tem uma sombra suave, lilás ou acinzentada (≈ `#D9D6E6`), às vezes com uma "faixa" de sombra curva marcando a parte de baixo da cabeça.
+- **Tingimento pelo ambiente:** o boneco recebe a cor da luz da cena:
+  - noite ou espaço → cabeça azulada/lavanda (`#B4B6D3`)
+  - cela rosa → cabeça rosada (`#F3DCDF`)
+  - pôr do sol → cabeça creme/dourada
+  - chuva → cabeça acinzentada e fria
+- **Textura leve:** em closes aparece um granulado sutil ("pontinhos" na cabeça careca do preso) e brilho especular suave.
+- **Sombra projetada:** o boneco projeta sombra real no chão 3D (forte ao sol, suave em interiores).
+
+### Elementos opcionais recorrentes
+| Elemento | Forma |
+|---|---|
+| Cabelo | Forma chapada marrom (`#56362E` – `#7A4E2E`) ou preta, com contorno; franja lateral em "onda", tufos espetados, coque ou cacheado (ruivo `#C0562A`) |
+| Gota de suor | Gota azul-clara (`#8FD3F4`) com contorno, na lateral da testa |
+| Óculos escuros | Lentes pretas com reflexo verde e armação fina; ou óculos no topo da cabeça |
+| Bochechas | Elipses rosa (`#F2A7B5`) sem contorno, quando feliz ou fofo |
+| Chapéus | Formas chapadas sobrepostas: quepe, capacete, boné, chapéu de guarda-florestal |
+| Crachá/nome | Retângulo branco no peito com texto ("NEW GUY") e bandeirinha dos EUA |
+| Fones | Arco escuro sobre a cabeça + concha lateral |
+
+---
+
+## B. Catálogo de personagens por vídeo
+
+### 01 · Astronautas
+| Personagem | Cabelo/Chapéu | Corpo (roupa) | Detalhes | Papel e expressões típicas |
+|---|---|---|---|---|
+| **Novato ("NEW GUY")** | Cabelo castanho claro espetado | Amarelo-mostarda (`#E0B12A`, sombra `#9F7B25`) | Crachá "NEW GUY", bandeira dos EUA, botões | Protagonista travesso: sorriso convencido, olhos fechados de alívio, gota de suor, olhar de lado sorrateiro |
+| **Capitão** | Quepe azul-marinho com emblema dourado | Vermelho (`#C8302C`) | Braços cruzados | Bravo, desconfiado, sobrancelha franzida |
+| **Navegadora** | Coque castanho alto + prendedor dourado | Roxo/lilás (`#8E5BD0`) | Distintivo de estrela, sextante de latão | Espanto (olhos enormes, boca em O), depois confiante e convencida |
+| **Diretor de voo** | Cabelo preto curto + fone de ouvido | Camisa/jaleco branco com botões | Mão apontando para cima | Neutro e sério → gritando ("Who flushed?") com dentes |
+| **Operadores (3)** | Chanel preto; ruivo; preto | Verde, azul, cinza | Atrás dos consoles | Olhos arregalados em coro, reações de plateia |
+
+### 02 · Árvore da 1ª Guerra
+| Personagem | Cabelo/Chapéu | Corpo | Detalhes | Papel e expressões |
+|---|---|---|---|---|
+| **Soldado britânico** | Capacete Brodie verde-oliva (`#6B6A3A`) | Cáqui/oliva (`#B39C4A` – `#8F7B33`) | Bolsos, cinto de cartucheiras com fivelas, alça | Herói esperto: esforço (machado), convencido, pintando com pincel, observador de binóculos (suor → sorriso de lado). Às vezes com a cabeça creme. |
+| **Soldados alemães** | Capacete Stahlhelm cinza (`#7C8590`) | Cinza-azulado (`#6F7C8C`) | Cinto, botões | Coro: olhos de lente redonda, preocupados, confusos, de patrulha; carregando escadas e canhões |
+| **General prussiano** | Pickelhaube preto (`#302A35`) com ponta e bordas douradas | Túnica cinza-azulada, gola vermelha, botões dourados | **Bigodão preto** de morsa | Vilão bravo: carranca, fumaça de raiva saindo da cabeça, braços erguidos |
+| **Oficiais alemães** | Boné de oficial com aba e faixa vermelha | Cinza | — | Figurantes no bunker |
+| **Atirador de elite alemão** | Capuz de neve branco cobrindo tudo menos os olhos | Branco | Um olho azul brilhante, rifle | Close extremo, olhar estreito e intenso |
+| **"Cabeça falsa"** | Capacete sobre uma bola no bastão | — | Rosto desenhado tosco, sorriso | Isca que leva o tiro |
+
+### 03 · Espinho no volante
+| Personagem | Cabelo/Chapéu | Corpo | Detalhes | Papel e expressões |
+|---|---|---|---|---|
+| **Chefe de trânsito** | Quepe branco de comandante, aba preta, emblema dourado (às vezes com lanterna) | **Colete refletivo** verde-limão (`#C8F03A`, sombra `#99BC13`) com faixas prata | Gravata preta, caneca | Protagonista: sério e determinado → sorriso convencido, calmo ("Give it a month") |
+| **Motorista nervoso** | Cabelo castanho com franja lateral | Camisa branca, gravata vermelha | — | Suor, olhos de ponto pequenos, boca ondulada |
+| **Motorista de vermelho** | Boné azul-marinho | Vermelho | Cinto de segurança | Mal-humorado |
+| **Repórter de TV** | Boné cinza-escuro, fone com microfone | Jaqueta oliva | Microfone | Gritando com dentes ("Are you insane?") |
+| **Mulher do jornal** | Chanel castanho | Casaco vermelho | — | Cética, olhar de lado |
+| **Motorista conversível** | Castanho, óculos na cabeça | Camisa azul-clara | Airbag | Choque → aliviado → óculos escuros descolado |
+| **Motorista de boina marrom** | Boina marrom | Jaqueta marrom | — | Confiante com suor |
+| **Senhor idoso** | Boina cinza, cabelo grisalho | Cardigã oliva | Copo de café | Nervoso, olhos arregalados |
+| **Idosa** | Coque grisalho | Vestido roxo | Bengala | Atravessando a rua, sorridente |
+| **Adolescente** | Castanho bagunçado | Moletom cinza | Celular | Choque com O → determinado, mãos às 10h e 2h |
+| **Taxista** | Cabelo escuro | Amarelo | — | Sorriso de dentes |
+| **Multidão** | Gorros (amarelo), chapéus, cabelos variados | Cores variadas | Placas "THANK YOU CHIEF" rosas | Plateia comemorando |
+
+### 04 · Dashcam (golpe do seguro)
+| Personagem | Cabelo/Chapéu | Corpo | Detalhes | Papel e expressões |
+|---|---|---|---|---|
+| **Golpista** | Cabelo castanho escuro curto (às vezes óculos escuros na cabeça) | Camiseta amarela (`#E5B714`, sombra `#B38800`) | Segura o pescoço | Vilão cômico: sorriso malandro, dentes cerrados ao frear, dor fingida (olhos ><), surfando no dinheiro, voz fraca falsa na piscina, suor no final |
+| **Vítima do SUV** | Castanho | Camiseta verde | — | Gritando, braços abertos |
+| **Agente de seguros** | Cabelo preto com franja | Terno azul-marinho, gravata vermelha | Pasta, cheque "PAID" | Profissional; depois desconfiado (sobrancelha erguida) no escritório |
+| **Médico** | Grisalho | Jaleco branco | Maca hospitalar | Neutro |
+| **Comparsa** | — | — | Caminhonete preta | Só aparece dirigindo |
+| **Detetive** | Chapéu de guarda-florestal marrom | Uniforme cinza | Bloco de notas | Sério, interrogando |
+| **Rapaz de óculos** | Castanho, óculos redondos | Colete verde | — | Chocado |
+| **Motorista calmo (herói)** | Cabelo preto bagunçado | Jaqueta bordô (`#7A2436`) | Café, dashcam | Inexpressivo, pálpebras caídas, nunca grita, sorriso de lado no final |
+
+### 05 · Cela rosa
+| Personagem | Cabelo/Chapéu | Corpo | Detalhes | Papel e expressões |
+|---|---|---|---|---|
+| **Cientista** | Cabelo castanho curto (franja lateral) | Camisa branca + **gravata marrom listrada** (`#8A5A2B`) | Cronômetro, amostra de cor "P-618" | Protagonista: sobrancelha franzida e analítica, inexpressivo, sorriso convencido |
+| **Guardas** | Boné de policial azul-marinho com estrela dourada | Uniforme azul-marinho (`#1F2F55`), botões e cinto dourados | Pincel com cabo longo (pintando) | Comendo e rindo, céticos, queda de braço (dentes cerrados, perde) |
+| **Preso grandão** | Careca (granulado de barba) | **Regata branca listrada**, cueca azul | Tatuagem de âncora, corpo mais largo que a cabeça | Sorriso ameaçador → olhos vermelhos com veias vermelhas → feliz tricotando, bochechas rosadas → raiva de dentes no final |
+| **Preso ruivo** | Cabelo **ruivo cacheado** | Macacão azul de presidiário com número | — | Calmo → inquieto → furioso arrancando o banco |
+| **Presos pequenos** | Ruivo, castanho | Azul | — | Entrando na cela |

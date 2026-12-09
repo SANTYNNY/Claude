@@ -1,4 +1,4 @@
-# Refino v2 do motor (index.html), seguindo a biblioteca-estilo.
+# Refino v2 do motor (index.html), seguindo a biblioteca (cerebro).
 # Cada troca confere se o trecho original existe uma única vez; roda só uma vez (marca "REFINO-V2").
 import re,sys,os
 W=os.path.dirname(os.path.dirname(os.path.abspath(__file__)));F=f"{W}/index.html"
