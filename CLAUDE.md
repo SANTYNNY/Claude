@@ -9,8 +9,11 @@ Tudo para recriar o estilo com **qualquer tema** (futebol, agricultura, Bíblia,
 - **Para tema novo:** `cerebro/6-temas/temas.md`. **Projeto novo:** `python3 cerebro/7-motor/novo_projeto.py <nome>`.
 - **Depois de acrescentar algo** (personagem, cenário, ficha, miniatura), rode `python3 cerebro/7-motor/ferramentas/gerar_biblioteca_visual.py`.
 
-## Segunda referência (só análise): `cerebro-ilha/`
-Análise quadro a quadro de um episódio de desenho 2D (estilo "Ilha": tudo 2D, fundo pintado, contorno preto, sem sombra). Comece por `cerebro-ilha/LEIA-PRIMEIRO.md`. Os códigos têm sufixo I (PER-I, EI, MI, CI, CEN-I, OBJ-I, FX-I, TR-I). **Ainda não é um estilo de produção:** as regras acima continuam valendo até o usuário decidir como usar essa referência.
+## Segunda referência: `cerebro-ilha/` (estilo "Ilha", usado no nicho de futebol)
+Análise quadro a quadro de um episódio de desenho 2D (tudo 2D, fundo pintado, contorno preto, sem sombra). Comece por `cerebro-ilha/LEIA-PRIMEIRO.md`. Os códigos têm sufixo I (PER-I, JOG-I, EI, MI, CI, CEN-I, OBJ-I, FX-I, TR-I).
+- **O usuário escolheu este estilo para os vídeos de futebol com jogadores caricaturados** (câmera, cenário, ritmo e personagens iguais ao episódio de referência). Nesses vídeos, as regras de estilo do `cerebro-ilha/` substituem as regras de estilo abaixo (fundo 2D pintado, personagem chapado sem sombra). As regras de movimento (curvas V01–V17) continuam valendo.
+- A referência de qualidade desses vídeos é o episódio original analisado, nunca um teste nosso.
+- Para outros temas, continua valendo o estilo do `cerebro/`.
 
 ## Referência principal (obrigatório)
 - O padrão de qualidade são **sempre os vídeos de inspiração originais** (`cerebro/5-referencias/`). **Nunca use um vídeo nosso como referência visual.** Os vídeos já feitos servem só como código reutilizável. Assim a qualidade não cai a cada vídeo.
