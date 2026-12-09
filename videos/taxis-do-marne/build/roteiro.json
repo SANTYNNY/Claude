@@ -2,7 +2,7 @@
 {
 "env": "rua",
 "luz": "noite",
-"cena": "CEN-34 · C01 · E09 · M01 · FX15",
+"cena": "CEN-34 · C01 · E09 · M01 · FX15 · V02",
 "acoes": [
 {
 "p": "lulu",
@@ -29,7 +29,7 @@
 1.65,
 -0.6
 ],
-"c": "pico"
+"c": "V02"
 },
 "dur": 1.78,
 "t0": 0.0,
@@ -43,7 +43,7 @@
 {
 "env": "invalides",
 "luz": "noite",
-"cena": "CEN-35 · C04 · M11",
+"cena": "CEN-35 · C04 · M11 · V05 · grupo V05",
 "g": {
 "soldado": [
 [
@@ -119,7 +119,7 @@
 0,
 -12
 ],
-"c": "pico"
+"c": "V05"
 },
 "dur": 1.38,
 "t0": 1.78,
@@ -142,7 +142,7 @@
 {
 "env": "invalides",
 "luz": "noite",
-"cena": "CEN-35 · C01 · E05 · FX01",
+"cena": "CEN-35 · C01 · E05 · FX01 · V02",
 "acoes": [
 {
 "p": "soldado",
@@ -183,7 +183,7 @@
 1.45,
 0.4
 ],
-"c": "pico_suave"
+"c": "V02"
 },
 "dur": 0.7,
 "t0": 3.16,
@@ -211,7 +211,7 @@ false
 "fx": [
 "taxOn"
 ],
-"cena": "CEN-20 · C07 · E02 · M03",
+"cena": "CEN-20 · C07 · E02 · M03 · V07",
 "acoes": [
 {
 "p": "lulu",
@@ -238,7 +238,7 @@ false
 1.55,
 -0.3
 ],
-"c": "pico_suave",
+"c": "V07",
 "fov": 60
 },
 "dur": 1.58,
@@ -253,7 +253,7 @@ false
 {
 "env": "rua",
 "luz": "noite",
-"cena": "CEN-34 · C04 · FX15",
+"cena": "CEN-34 · C04 · FX15 · V05",
 "cam": {
 "p": [
 2,
@@ -271,7 +271,7 @@ false
 20,
 -150
 ],
-"c": "pico"
+"c": "V05"
 },
 "dur": 1.16,
 "t0": 5.44,
@@ -289,7 +289,7 @@ false
 "fx": [
 "calendario"
 ],
-"cena": "CEN-13 · C07",
+"cena": "CEN-13 · C07 · V07",
 "cam": {
 "p": [
 2.25,
@@ -304,7 +304,7 @@ false
 2.58,
 -3.97
 ],
-"c": "pico_suave"
+"c": "V07"
 },
 "dur": 1.16,
 "t0": 6.6,
@@ -323,7 +323,7 @@ false
 {
 "env": "invalides",
 "luz": "noite",
-"cena": "CEN-35 · C10 · FX15",
+"cena": "CEN-35 · C10 · FX15 · V02",
 "cam": {
 "p": [
 0,
@@ -341,7 +341,7 @@ false
 30,
 -60
 ],
-"c": "pico"
+"c": "V02"
 },
 "dur": 1.08,
 "t0": 7.76,
@@ -356,7 +356,7 @@ false
 {
 "env": "campo",
 "luz": "noite",
-"cena": "CEN-09 · C05 · M02 · M11 · E15",
+"cena": "CEN-09 · C05 · M02 · M11 · E15 · V17 · grupo V05",
 "acoes": [
 {
 "p": "alemao",
@@ -425,7 +425,7 @@ false
 1.3,
 -7
 ],
-"c": "geo"
+"c": "V17"
 },
 "dur": 0.94,
 "t0": 8.84,
@@ -450,7 +450,7 @@ false
 "fx": [
 "seta"
 ],
-"cena": "CEN-13 · C07",
+"cena": "CEN-13 · C07 · V07",
 "cam": {
 "p": [
 0.6,
@@ -465,7 +465,7 @@ false
 1.1,
 -0.2
 ],
-"c": "pico_suave"
+"c": "V07"
 },
 "dur": 2.24,
 "t0": 9.78,
@@ -495,7 +495,7 @@ false
 "obj": {
 "carroMinRua": true
 },
-"cena": "CHI · CEN-34 · C11 · E05 · FX01 · M02",
+"cena": "CHI · CEN-34 · C11 · E05 · FX01 · M02 · V04 · grupo V05",
 "acoes": [
 {
 "p": "ministro",
@@ -542,7 +542,7 @@ false
 1.2,
 4
 ],
-"c": "freio"
+"c": "V04"
 },
 "dur": 0.98,
 "t0": 12.02,
@@ -564,7 +564,7 @@ false
 "fx": [
 "carroEstrada"
 ],
-"cena": "CEN-36 · C05 · FX04",
+"cena": "CEN-36 · C05 · FX04 · V17",
 "cam": {
 "p": [
 33.5,
@@ -582,7 +582,7 @@ false
 1.6,
 6
 ],
-"c": "geo"
+"c": "V17"
 },
 "dur": 0.94,
 "t0": 13.0,
@@ -605,7 +605,7 @@ false
 1,
 0
 ],
-"cena": "CEN-13 · C01 · E15",
+"cena": "CEN-13 · C01 · E15 · V02",
 "acoes": [
 {
 "p": "gallieni",
@@ -637,7 +637,7 @@ false
 1.5,
 -2.4
 ],
-"c": "pico"
+"c": "V02"
 },
 "dur": 0.98,
 "t0": 13.94,
@@ -659,7 +659,7 @@ false
 1,
 0
 ],
-"cena": "CEN-13 · C07 · M03",
+"cena": "CEN-13 · C07 · M03 · V07",
 "acoes": [
 {
 "p": "gallieni",
@@ -684,7 +684,7 @@ false
 1.5,
 -0.6
 ],
-"c": "pico_suave"
+"c": "V07"
 },
 "dur": 1.68,
 "t0": 14.92,
@@ -710,7 +710,7 @@ false
 0,
 0.35
 ],
-"cena": "CEN-13 · C15 · E07 · M03",
+"cena": "CEN-13 · C15 · E07 · M03 · V04",
 "acoes": [
 {
 "p": "gallieni",
@@ -735,7 +735,7 @@ false
 1.75,
 -1.7
 ],
-"c": "freio"
+"c": "V04"
 },
 "dur": 0.88,
 "t0": 16.6,
@@ -755,7 +755,7 @@ false
 "obj": {
 "trem": true
 },
-"cena": "CEN-13 · C05 · FX04",
+"cena": "CEN-13 · C05 · FX04 · V17",
 "cam": {
 "p": [
 0.75,
@@ -770,7 +770,7 @@ false
 1.2,
 0.2
 ],
-"c": "geo"
+"c": "V17"
 },
 "dur": 0.74,
 "t0": 17.48,
@@ -789,7 +789,7 @@ false
 0.1,
 0.4
 ],
-"cena": "CEN-34 · C01 · E04 em coro · M11",
+"cena": "CEN-34 · C01 · E04 em coro · M11 · V02",
 "acoes": [
 {
 "p": "soldado",
@@ -854,7 +854,7 @@ false
 1.45,
 1.5
 ],
-"c": "pico_suave"
+"c": "V02"
 },
 "dur": 1.38,
 "t0": 18.22,
@@ -872,7 +872,7 @@ false
 {
 "env": "gabinete",
 "luz": "interior",
-"cena": "CEN-13 · C02 · E09",
+"cena": "CEN-13 · C02 · E09 · V04",
 "acoes": [
 {
 "p": "gallieni",
@@ -898,7 +898,7 @@ false
 1.95,
 -3.6
 ],
-"c": "pico"
+"c": "V04"
 },
 "dur": 0.88,
 "t0": 19.6,
@@ -916,7 +916,7 @@ false
 {
 "env": "rua",
 "luz": "noite",
-"cena": "CEN-34 · C06 · E02",
+"cena": "CEN-34 · C06 · E02 · V07",
 "cam": {
 "p": [
 -1,
@@ -931,7 +931,7 @@ false
 0,
 -14
 ],
-"c": "pico_suave"
+"c": "V07"
 },
 "dur": 2.0,
 "t0": 20.48,
@@ -956,7 +956,7 @@ false
 "obj": {
 "papel": true
 },
-"cena": "CEN-13 · C07 · C14",
+"cena": "CEN-13 · C07 · C14 · V07",
 "cam": {
 "p": [
 1.25,
@@ -971,7 +971,7 @@ false
 1.12,
 0.5
 ],
-"c": "pico_suave"
+"c": "V07"
 },
 "dur": 1.76,
 "t0": 22.48,
@@ -993,7 +993,7 @@ false
 "fx": [
 "freiam"
 ],
-"cena": "CEN-34 · C05 · FX04 · M11 · E04",
+"cena": "CEN-34 · C05 · FX04 · M11 · E04 · V17",
 "acoes": [
 {
 "p": "lulu",
@@ -1027,7 +1027,7 @@ false
 1.3,
 -6
 ],
-"c": "freio"
+"c": "V17"
 },
 "dur": 1.64,
 "t0": 24.24,
@@ -1052,7 +1052,7 @@ false
 "fx": [
 "placa600"
 ],
-"cena": "CEN-35 · C04 · FX15",
+"cena": "CEN-35 · C04 · FX15 · V05",
 "cam": {
 "p": [
 0,
@@ -1070,7 +1070,7 @@ false
 2.5,
 -8
 ],
-"c": "pico"
+"c": "V05"
 },
 "dur": 1.72,
 "t0": 25.88,
@@ -1089,7 +1089,7 @@ false
 {
 "env": "invalides",
 "luz": "noite",
-"cena": "CEN-35 · C05 · FX15",
+"cena": "CEN-35 · C05 · FX15 · V17",
 "cam": {
 "p": [
 -11,
@@ -1107,7 +1107,7 @@ false
 1.1,
 -5
 ],
-"c": "deriva"
+"c": "V17"
 },
 "dur": 1.58,
 "t0": 27.6,
@@ -1126,7 +1126,7 @@ false
 {
 "env": "invalides",
 "luz": "noite",
-"cena": "CEN-35 · C01 · M11 · E05",
+"cena": "CEN-35 · C01 · M11 · E05 · V02 · grupo V05",
 "acoes": [
 {
 "p": "soldado",
@@ -1179,7 +1179,7 @@ false
 1.3,
 0
 ],
-"c": "pico_suave"
+"c": "V02"
 },
 "dur": 0.94,
 "t0": 29.18,
@@ -1198,7 +1198,7 @@ false
 "env": "taxi",
 "luz": "interior",
 "fundo": "inv",
-"cena": "CEN-20 · C07 · E08 · FX01",
+"cena": "CEN-20 · C07 · E08 · FX01 · V07",
 "acoes": [
 {
 "p": "soldado",
@@ -1253,7 +1253,7 @@ false
 1.55,
 2.2
 ],
-"c": "pico_suave",
+"c": "V07",
 "fov": 50
 },
 "dur": 1.08,
@@ -1279,7 +1279,7 @@ false
 true,
 true
 ],
-"cena": "CEN-20 · C01 · E15 · M09",
+"cena": "CEN-20 · C01 · E15 · M09 · V02",
 "acoes": [
 {
 "p": "lulu",
@@ -1305,7 +1305,7 @@ true
 1.55,
 0.6
 ],
-"c": "pico_suave",
+"c": "V02",
 "fov": 60
 },
 "dur": 0.68,
@@ -1321,7 +1321,7 @@ true
 "env": "estrada",
 "luz": "noite",
 "lead": 0,
-"cena": "CEN-36 · C05 · FX04 · M09",
+"cena": "CEN-36 · C05 · FX04 · M09 · V17",
 "cam": {
 "p": [
 -7.5,
@@ -1339,7 +1339,7 @@ true
 1.1,
 0
 ],
-"c": "geo",
+"c": "V17",
 "rel": "lead"
 },
 "dur": 1.0,
@@ -1360,7 +1360,7 @@ true
 "env": "estrada",
 "luz": "noite",
 "lead": 52,
-"cena": "CEN-36 · C05 · E09",
+"cena": "CEN-36 · C05 · E09 · V17",
 "cam": {
 "p": [
 64.5,
@@ -1375,7 +1375,7 @@ true
 1.6,
 7
 ],
-"c": "geo"
+"c": "V17"
 },
 "dur": 1.56,
 "t0": 32.88,
@@ -1395,7 +1395,7 @@ true
 "env": "estrada",
 "luz": "noite",
 "lead": 30,
-"cena": "CEN-36 · C04 · FX15",
+"cena": "CEN-36 · C04 · FX15 · V05",
 "cam": {
 "p": [
 -8,
@@ -1413,7 +1413,7 @@ true
 0,
 -2
 ],
-"c": "pico",
+"c": "V05",
 "rel": "lead"
 },
 "dur": 1.22,
@@ -1435,7 +1435,7 @@ true
 "luz": "interior",
 "fundo": "est",
 "mov": true,
-"cena": "CEN-20 · C01 · E17 → E04",
+"cena": "CEN-20 · C01 · E17 → E04 · V02",
 "acoes": [
 {
 "p": "soldado",
@@ -1483,7 +1483,7 @@ true
 1.6,
 2.2
 ],
-"c": "pico_suave",
+"c": "V02",
 "fov": 48
 },
 "dur": 0.9,
@@ -1498,7 +1498,7 @@ true
 {
 "env": "campo",
 "luz": "noite",
-"cena": "CEN-09 · C05 · M02 · M11",
+"cena": "CEN-09 · C05 · M02 · M11 · V17 · grupo V05",
 "acoes": [
 {
 "p": "soldado",
@@ -1575,7 +1575,7 @@ true
 1.2,
 -4
 ],
-"c": "geo"
+"c": "V17"
 },
 "dur": 1.04,
 "t0": 36.56,
@@ -1596,7 +1596,7 @@ true
 "fundo": "est",
 "mov": true,
 "trans": "chicote",
-"cena": "CHI · CEN-20 · C11 · E14 · FX01",
+"cena": "CHI · CEN-20 · C11 · E14 · FX01 · V04",
 "acoes": [
 {
 "p": "lulu",
@@ -1623,7 +1623,7 @@ true
 1.55,
 0.6
 ],
-"c": "freio",
+"c": "V04",
 "fov": 60
 },
 "dur": 1.64,
@@ -1643,7 +1643,7 @@ true
 "env": "campo",
 "luz": "alvorada",
 "trans": "fusao",
-"cena": "FUS · CEN-09 · C04 · M11",
+"cena": "FUS · CEN-09 · C04 · M11 · V05 · grupo V05",
 "acoes": [
 {
 "p": "soldado",
@@ -1736,7 +1736,7 @@ true
 0.6,
 -12
 ],
-"c": "pico"
+"c": "V05"
 },
 "dur": 1.3,
 "t0": 39.24,
@@ -1754,7 +1754,7 @@ true
 {
 "env": "campo",
 "luz": "alvorada",
-"cena": "CEN-09 · C01",
+"cena": "CEN-09 · C01 · V02",
 "cam": {
 "p": [
 5.5,
@@ -1769,7 +1769,7 @@ true
 1.8,
 -25.2
 ],
-"c": "pico"
+"c": "V02"
 },
 "dur": 1.14,
 "t0": 40.54,
@@ -1788,7 +1788,7 @@ true
 {
 "env": "campo",
 "luz": "alvorada",
-"cena": "CEN-11 · C15 · E04",
+"cena": "CEN-11 · C15 · E04 · V04",
 "acoes": [
 {
 "p": "alemao",
@@ -1814,7 +1814,7 @@ true
 1.95,
 -44.65
 ],
-"c": "freio"
+"c": "V04"
 },
 "dur": 0.88,
 "t0": 41.68,
@@ -1835,7 +1835,7 @@ true
 "fx": [
 "recua"
 ],
-"cena": "CEN-13 · C07 · M02",
+"cena": "CEN-13 · C07 · M02 · V07",
 "cam": {
 "p": [
 0.5,
@@ -1850,7 +1850,7 @@ true
 1.1,
 -0.2
 ],
-"c": "pico_suave"
+"c": "V07"
 },
 "dur": 1.94,
 "t0": 42.56,
@@ -1877,7 +1877,7 @@ true
 1,
 1
 ],
-"cena": "CEN-13 · C01 · E13 · FX01",
+"cena": "CEN-13 · C01 · E13 · FX01 · V02",
 "acoes": [
 {
 "p": "gallieni",
@@ -1902,7 +1902,7 @@ true
 1.62,
 -1.7
 ],
-"c": "pico"
+"c": "V02"
 },
 "dur": 1.58,
 "t0": 44.5,
@@ -1927,7 +1927,7 @@ true
 true,
 true
 ],
-"cena": "CEN-20 · C07",
+"cena": "CEN-20 · C07 · V07",
 "cam": {
 "p": [
 -0.2,
@@ -1942,7 +1942,7 @@ true
 1.62,
 -0.86
 ],
-"c": "pico_suave"
+"c": "V07"
 },
 "dur": 1.86,
 "t0": 46.08,
@@ -1968,7 +1968,7 @@ true
 true,
 true
 ],
-"cena": "CEN-20 · C01 · E02 · M03",
+"cena": "CEN-20 · C01 · E02 · M03 · V02",
 "acoes": [
 {
 "p": "lulu",
@@ -1995,7 +1995,7 @@ true
 1.55,
 -0.3
 ],
-"c": "pico_suave",
+"c": "V02",
 "fov": 60
 },
 "dur": 2.1,
@@ -2032,7 +2032,7 @@ true
 0,
 1.4
 ],
-"cena": "CEN-20 · C07 · C14 · FX03",
+"cena": "CEN-20 · C07 · C14 · FX03 · V07",
 "cam": {
 "p": [
 -0.28,
@@ -2047,7 +2047,7 @@ true
 1.62,
 -0.86
 ],
-"c": "pico_suave"
+"c": "V07"
 },
 "dur": 1.44,
 "t0": 50.04,
@@ -2071,7 +2071,7 @@ true
 "trem": false,
 "papel": false
 },
-"cena": "FUS · CEN-13 · C01",
+"cena": "FUS · CEN-13 · C01 · V02",
 "acoes": [
 {
 "p": "ministro",
@@ -2096,7 +2096,7 @@ true
 1.4,
 -1.1
 ],
-"c": "pico"
+"c": "V02"
 },
 "dur": 0.96,
 "t0": 51.48,
@@ -2121,7 +2121,7 @@ true
 "trem": false,
 "papel": false
 },
-"cena": "CEN-13 · C07 · FX04 · C14",
+"cena": "CEN-13 · C07 · FX04 · C14 · V07",
 "cam": {
 "p": [
 0.5,
@@ -2136,7 +2136,7 @@ true
 1.2,
 0.3
 ],
-"c": "pico_suave"
+"c": "V07"
 },
 "dur": 1.1,
 "t0": 52.44,
@@ -2158,7 +2158,7 @@ true
 "trem": false,
 "papel": false
 },
-"cena": "CEN-13 · C01 · E04 · C07 · C14",
+"cena": "CEN-13 · C01 · E04 · C07 · C14 · V02",
 "acoes": [
 {
 "p": "ministro",
@@ -2184,7 +2184,7 @@ true
 1.4,
 -0.1
 ],
-"c": "pico_suave"
+"c": "V02"
 },
 "dur": 1.46,
 "t0": 53.54,
@@ -2211,7 +2211,7 @@ true
 "pago": true,
 "pilha": true
 },
-"cena": "gráfico · C01",
+"cena": "gráfico · C01 · V02",
 "cam": {
 "p": [
 0,
@@ -2226,7 +2226,7 @@ true
 2.55,
 -1.6
 ],
-"c": "pico"
+"c": "V02"
 },
 "dur": 1.32,
 "t0": 55.0,
@@ -2244,7 +2244,7 @@ true
 "fx": [
 "dinheiro"
 ],
-"cena": "CEN-34 · C04 · FX10 · E03",
+"cena": "CEN-34 · C04 · FX10 · E03 · V05",
 "acoes": [
 {
 "p": "lulu",
@@ -2272,7 +2272,7 @@ true
 1.5,
 2
 ],
-"c": "pico"
+"c": "V05"
 },
 "dur": 1.48,
 "t0": 56.32,
@@ -2290,7 +2290,7 @@ true
 {
 "env": "invalides",
 "luz": "dia",
-"cena": "CEN-35 · C04",
+"cena": "CEN-35 · C04 · V05",
 "cam": {
 "p": [
 0,
@@ -2308,7 +2308,7 @@ true
 0,
 -10
 ],
-"c": "pico"
+"c": "V05"
 },
 "dur": 1.62,
 "t0": 57.8,
@@ -2334,7 +2334,7 @@ true
 false,
 true
 ],
-"cena": "CEN-20 · C01 · E02",
+"cena": "CEN-20 · C01 · E02 · V02",
 "acoes": [
 {
 "p": "lulu",
@@ -2360,7 +2360,7 @@ true
 1.55,
 0.6
 ],
-"c": "pico_suave",
+"c": "V02",
 "fov": 60
 },
 "dur": 0.6,
@@ -2385,7 +2385,7 @@ true
 "fx": [
 "bandeiraSobe"
 ],
-"cena": "CEN-20 · C01 · E02 → piscada · M03",
+"cena": "CEN-20 · C01 · E02 → piscada · M03 · V02",
 "acoes": [
 {
 "p": "lulu",
@@ -2419,7 +2419,7 @@ true
 1.55,
 -0.3
 ],
-"c": "pico_suave",
+"c": "V02",
 "fov": 60
 },
 "dur": 1.88,

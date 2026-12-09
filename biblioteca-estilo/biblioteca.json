@@ -346,5 +346,183 @@
    "M02+objeto": "mala",
    "M10 variação": "contando"
   }
+ },
+ "curvas": {
+  "doc": "09-curvas-de-movimento.md",
+  "codigo": "ferramentas/curvas.js",
+  "lista": {
+   "V01": {
+    "nome": "Pico agudo",
+    "pico": 0.5,
+    "pico_media": 10,
+    "t5": 0.37,
+    "t95": 0.63,
+    "passa_pct": 0
+   },
+   "V02": {
+    "nome": "Pico",
+    "pico": 0.5,
+    "pico_media": 4.1,
+    "t5": 0.28,
+    "t95": 0.72,
+    "passa_pct": 0
+   },
+   "V03": {
+    "nome": "Arranque tardio",
+    "pico": 0.86,
+    "pico_media": 4.7,
+    "t5": 0.47,
+    "t95": 0.9,
+    "passa_pct": 0
+   },
+   "V04": {
+    "nome": "Freio longo",
+    "pico": 0.22,
+    "pico_media": 3.9,
+    "t5": 0.14,
+    "t95": 0.61,
+    "passa_pct": 0
+   },
+   "V05": {
+    "nome": "Sino assimétrico",
+    "pico": 0.33,
+    "pico_media": 1.8,
+    "t5": 0.11,
+    "t95": 0.75,
+    "passa_pct": 0
+   },
+   "V06": {
+    "nome": "Seno",
+    "pico": 0.5,
+    "pico_media": 1.6,
+    "t5": 0.15,
+    "t95": 0.86,
+    "passa_pct": 0
+   },
+   "V07": {
+    "nome": "Chegada macia",
+    "pico": 0.26,
+    "pico_media": 3.6,
+    "t5": 0.16,
+    "t95": 0.65,
+    "passa_pct": 0
+   },
+   "V08": {
+    "nome": "Acelera até o impacto",
+    "pico": 1,
+    "pico_media": 2,
+    "t5": 0.23,
+    "t95": 0.98,
+    "passa_pct": 0
+   },
+   "V09": {
+    "nome": "Sai embalado",
+    "pico": 0,
+    "pico_media": 1.5,
+    "t5": 0.04,
+    "t95": 0.81,
+    "passa_pct": 0
+   },
+   "V10": {
+    "nome": "Estalo",
+    "pico": 0,
+    "pico_media": 6,
+    "t5": 0.01,
+    "t95": 0.49,
+    "passa_pct": 0
+   },
+   "V11": {
+    "nome": "Estalo que passa e volta",
+    "pico": 0,
+    "pico_media": 3.2,
+    "t5": 0.02,
+    "t95": 0.54,
+    "passa_pct": 4.2
+   },
+   "V12": {
+    "nome": "Constante",
+    "pico": 0,
+    "pico_media": 1,
+    "t5": 0.05,
+    "t95": 0.95,
+    "passa_pct": 0
+   },
+   "V13": {
+    "nome": "Avança e respira",
+    "pico": 0.62,
+    "pico_media": 2.3,
+    "t5": 0.17,
+    "t95": 0.72,
+    "passa_pct": 0
+   },
+   "V14": {
+    "nome": "Dois estalos",
+    "pico": 0.72,
+    "pico_media": 5.2,
+    "t5": 0.21,
+    "t95": 0.79,
+    "passa_pct": 0
+   },
+   "V15": {
+    "nome": "Três estalos",
+    "pico": 0.5,
+    "pico_media": 6,
+    "t5": 0.14,
+    "t95": 0.86,
+    "passa_pct": 0
+   },
+   "V16": {
+    "nome": "Dois estalos com pausa longa",
+    "pico": 0.21,
+    "pico_media": 8.2,
+    "t5": 0.17,
+    "t95": 0.84,
+    "passa_pct": 0
+   },
+   "V17": {
+    "nome": "Chega e assenta",
+    "pico": 0.28,
+    "pico_media": 6.8,
+    "t5": 0.17,
+    "t95": 0.72,
+    "passa_pct": 0
+   }
+  },
+  "personagem": {
+   "troca_pose": "V10",
+   "aparece": "V11",
+   "some": "V03",
+   "olhar": "V07",
+   "deslocamento": "V05",
+   "ciclos": "V06",
+   "impacto": [
+    "V08",
+    "V09"
+   ],
+   "olhar_duplo": "V16",
+   "contagem": "V15",
+   "acomoda": "V17"
+  },
+  "camera": {
+   "C01": "V02",
+   "C02": "V04",
+   "C03": "V05",
+   "C04": "V05",
+   "C05": "V17",
+   "C06": "V07",
+   "C07": "V07",
+   "C08": "V03",
+   "C10": "V02",
+   "C11": "V04",
+   "C14": "V08",
+   "C15": "V04",
+   "chicote": "V01",
+   "degraus": [
+    "V14",
+    "V15"
+   ],
+   "dois_tempos": "V13"
+  },
+  "constante_so_para": "rodas, veículos em cruzeiro, fundo que passa, rotação contínua"
  }
 }

@@ -32,11 +32,11 @@ const FX={
  taxRapido:{s(){ENVS.taxi.rapido=true;taxRun=true;taxBand.rotation.z=-PI/2},e(){ENVS.taxi.rapido=false}},
  bandeiraSobe:{s(){taxRun=false;taxBand.rotation.z=-PI/2},u(t){taxBand.rotation.z=-PI/2*(1-CV.estalo.f(cl01((t-.5)/.2)))}},
  calendario:{s(){calFolha.visible=true;calFolha.rotation.set(0,0,0);calFolha.position.set(2.4,3.1,-3.95)},u(t){const k=cl01((t-.15)/.7);calFolha.rotation.x=-1.4*CV.arranque.f(k);calFolha.rotation.z=.5*k;calFolha.position.y=3.1-2.6*CV.arranque.f(k);calFolha.position.z=-3.95+.8*k;if(k>=1)calFolha.visible=false}},
- seta:{s(){mapaRecua=0},u(t){mapaArrow=CV.suave.f(cl01((t-.1)/1.2));drawMapa()}},
+ seta:{s(){mapaRecua=0},u(t){mapaArrow=CV.V05.f(cl01((t-.1)/1.2));drawMapa()}},
  recua:{s(){mapaArrow=1},u(t){mapaRecua=CV.suave.f(cl01(t/1));drawMapa()}},
- req:{s(){carimbo.visible=true;papelReq.userData.st.visible=false;carimbo.position.set(.6,1.7,.55)},u(t){const k=cl01((t-.15)/.12);carimbo.position.y=lp(1.7,1.12,CV.arranque.f(k))+(t>.45?.5*CV.suave.f(cl01((t-.45)/.3)):0);if(k>=1&&!papelReq.userData.st.visible){papelReq.userData.st.visible=true;tremor=[t,.3]}}},
+ req:{s(){carimbo.visible=true;papelReq.userData.st.visible=false;carimbo.position.set(.6,1.7,.55)},u(t){const k=cl01((t-.15)/.12);carimbo.position.y=lp(1.7,1.12,CV.V08.f(k))+(t>.45?.5*CV.V09.f(cl01((t-.45)/.3)):0);if(k>=1&&!papelReq.userData.st.visible){papelReq.userData.st.visible=true;tremor=[t,.3]}}},
  recibos:{s(){pilha.visible=true},u(t){pilha.position.y=1.11+1.2*(1-CV.quique.f(cl01(t/.7)));if(t>.3&&!tremor)tremor=[.3,.25]}},
- pago:{s(){carimbo.visible=true;carimbo.position.set(-.5,1.9,.3);ENVS.gabinete.pago.visible=false;pilha.visible=true},u(t){const k=cl01((t-.46)/.14);carimbo.position.y=lp(1.9,1.11+.37,CV.arranque.f(k))+(t>.76?.5*CV.suave.f(cl01((t-.76)/.3)):0);if(k>=1&&!ENVS.gabinete.pago.visible){ENVS.gabinete.pago.visible=true;ENVS.gabinete.pago.position.y=1.11+.37+.005;tremor=[t,.35]}}},
+ pago:{s(){carimbo.visible=true;carimbo.position.set(-.5,1.9,.3);ENVS.gabinete.pago.visible=false;pilha.visible=true},u(t){const k=cl01((t-.46)/.14);carimbo.position.y=lp(1.9,1.11+.37,CV.V08.f(k))+(t>.76?.5*CV.V09.f(cl01((t-.76)/.3)):0);if(k>=1&&!ENVS.gabinete.pago.visible){ENVS.gabinete.pago.visible=true;ENVS.gabinete.pago.position.y=1.11+.37+.005;tremor=[t,.35]}}},
  conta:{s(){placaConta.visible=true;pilha.visible=true;ENVS.gabinete.pago.visible=true},u(t){const s=CV.mola.f(cl01(t/.5));placaConta.scale.setScalar(Math.max(.001,s))}},
  placa600:{s(){ENVS.invalides.placa.visible=true},u(t){ENVS.invalides.placa.scale.setScalar(Math.max(.001,CV.mola.f(cl01((t-.25)/.5))))},e(){ENVS.invalides.placa.visible=false}},
  dinheiro:{s(){notas.forEach(n=>n.m.visible=true)},u(t){const c=CB('lulu').mesh.position;notas.forEach((n,i)=>{const y=n.y0-n.v*t*1.4;n.m.position.set(c.x+n.x+Math.sin(t*2+i)*.3,Math.max(.02,y),c.z+n.z);n.m.rotation.set(t*n.r*.6+i,t*n.r*.4,y>.05?Math.sin(t*3+i):0);if(y<=.05)n.m.rotation.x=-PI/2})},e(){notas.forEach(n=>n.m.visible=false)}},
@@ -52,13 +52,15 @@ function showCap(txt){capEl.textContent='';if(!txt)return;const s=document.creat
 /* ================= ROTEIRO ================= */
 let rtOn=false,rtI=-1,rtT=0,pend=[],capQ=[];
 const OBJV=()=>({placaConta:placaConta,pilha:pilha,pago:ENVS.gabinete.pago,trem:trem,papel:papelReq,carroMinRua:ENVS.rua.carroMin,folha:calFolha,carimbo:carimbo});
-function applyA(a){const c=CB(a.p);if(!c)return;if(a.vis!==undefined&&a.vis!==c.vis){c.vis=a.vis;c.vt=0}['exp','pose','look','float','walk','x','y','z','s','vx','vz','prop'].forEach(k=>{if(a[k]!==undefined)c[k]=a[k]})}
+function applyA(a){const c=CB(a.p);if(!c)return;if(a.vis!==undefined&&a.vis!==c.vis){c.vis=a.vis;c.vt=0}['exp','pose','look','float','walk','x','y','z','s','prop'].forEach(k=>{if(a[k]!==undefined)c[k]=a[k]});
+ if(a.vx||a.vz){const t0=a.t||0,d=Math.max(.1,ROTEIRO[rtI].dur-t0);c.mv={x0:c.x,z0:c.z,dx:(a.vx||0)*d,dz:(a.vz||0)*d,t0,d,cv:a.cv||'V05'}}
+ if(a.t>0&&a.vis)c.pop=0}
 function nextShot(){if(rtI>=0){const o=ROTEIRO[rtI];(o.fx||[]).forEach(k=>FX[k]&&FX[k].e&&FX[k].e())}
  rtI++;if(rtI>=ROTEIRO.length){rtOn=false;showCap('');return}
  const s=ROTEIRO[rtI],go=()=>{
   if(s.fundo)ENVS.taxi.fundo=s.fundo;if(s.mov!==undefined)ENVS.taxi.mov=s.mov;
   setEnv(s.env||envKey,s.luz);
-  CAST.forEach(c=>{c.vis=false;c.walk=false;c.float=false;c.vx=0;c.vz=0;c.y=0;c.s=1;c.look=0});pend=[];(s.acoes||[]).forEach(a=>{if(a.t>0)pend.push(a);else applyA(a)});
+  CAST.forEach(c=>{c.vis=false;c.walk=false;c.float=false;c.mv=null;c.pop=null;c.y=0;c.s=1;c.look=0});pend=[];(s.acoes||[]).forEach(a=>{if(a.t>0)pend.push(a);else applyA(a)});
   grupos=s.g||{};gmove=s.gm||{};placeGroups(0);
   const V=OBJV(),sv=s.obj||{};Object.entries(V).forEach(([k,m])=>{if(!m)return;m.visible=sv[k]!==undefined?sv[k]:(k==='trem'||k==='papel')});
   if(s.mapa){mapaArrow=s.mapa[0];mapaRecua=s.mapa[1];drawMapa()}
@@ -67,7 +69,7 @@ function nextShot(){if(rtI>=0){const o=ROTEIRO[rtI];(o.fx||[]).forEach(k=>FX[k]&
   capQ=(s.cap||[]).slice()};
  rtT=0;startTrn(s.trans||'corte',go,rtI%2?1:-1)}
 function placeGroups(dt){const used={};Object.keys(grupos).forEach(id=>used[id]=0);
- EXTRAS.forEach(m=>{const L=grupos[m.userData.id]||[];const k=used[m.userData.id]??0;const q=L[k];if(q){used[m.userData.id]=k+1;const mv=gmove[m.userData.id]||[0,0];m.position.set(q[0]+mv[0]*rtT,q[2]||0,q[1]+mv[1]*rtT);m.scale.setScalar(q[3]||1);m.visible=true;m.rotation.y=Math.atan2(cam.position.x-m.position.x,cam.position.z-m.position.z)}else m.visible=false})}
+ EXTRAS.forEach(m=>{const L=grupos[m.userData.id]||[];const k=used[m.userData.id]??0;const q=L[k];if(q){used[m.userData.id]=k+1;const mv=gmove[m.userData.id]||[0,0],S=ROTEIRO[rtI]||{dur:1},e=S.dur*CV[S.gc||'V05'].f(cl01((rtT-k*.08)/Math.max(.1,S.dur-k*.08)));m.position.set(q[0]+mv[0]*e,q[2]||0,q[1]+mv[1]*e);m.scale.setScalar(q[3]||1);m.visible=true;m.rotation.y=Math.atan2(cam.position.x-m.position.x,cam.position.z-m.position.z)}else m.visible=false})}
 window.__rt=k=>{rtOn=true;rtI=k-1;nextShot()};window.__st=()=>[rtI,rtT];
 
 /* ================= LOOP ================= */
@@ -85,7 +87,7 @@ function loop(){const dt=Math.min(clock.getDelta(),.05),t=clock.elapsedTime;
  ENVS[envKey]&&ENVS[envKey].upd&&envKey!=='estrada'&&ENVS[envKey].upd(t,dt);
  const ext=new Set(EXTRAS.filter(m=>m.visible).map(m=>m.userData.id));
  CAST.forEach(c=>{const m=c.mesh;const use=c.vis||ext.has(c.id);if(use){drawChar(c.g,c,t,dt);c.tex.needsUpdate=true}
-  m.visible=c.vis;if(!c.vis)return;if(c.vx)c.x+=c.vx*dt;if(c.vz)c.z+=c.vz*dt;let x=c.x,z=c.z;const fy=c.float?(pp(t+c.ph,1.8,CV.easy.f)*2-1)*.1:0;m.position.set(x,(c.y||0)+fy,z);m.scale.setScalar(c.s||1);
+  m.visible=c.vis;if(!c.vis)return;if(c.mv){const M=c.mv,e=CV[M.cv].f(cl01((rtT-M.t0)/M.d));c.x=M.x0+M.dx*e;c.z=M.z0+M.dz*e}let x=c.x,z=c.z;const fy=c.float?(pp(t+c.ph,1.8,CV.easy.f)*2-1)*.1:0;m.position.set(x,(c.y||0)+fy,z);let ps=1;if(c.pop!=null){c.pop+=dt;ps=Math.max(.001,CV.V11.f(cl01(c.pop/.33)))}m.scale.setScalar((c.s||1)*ps);
   });
  if(s){const u=rtT/s.dur;camUpdate(t,u)}
  CAST.forEach(c=>{if(c.vis){const m=c.mesh;m.rotation.y=Math.atan2(cam.position.x-m.position.x,cam.position.z-m.position.z)}});

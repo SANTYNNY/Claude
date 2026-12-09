@@ -8,15 +8,22 @@
    - `05-cenarios.md`: cenários CEN-01–CEN-36
    - `07-paleta-luz-texturas.md`: tokens de cor, paletas por clima, luz e texturas
    - `08-edicao-legendas-ritmo.md`: cortes, transições, legenda e ritmo
+   - `09-curvas-de-movimento.md`: curvas de velocidade V01–V17 e onde usar cada uma
    - `biblioteca.json`: os mesmos dados para uso no código
 2. **Siga exatamente** os personagens (molde e proporções), cenários, cores (tokens) e expressões da biblioteca. Não invente fora dela. Se algo faltar, acrescente primeiro à biblioteca e só depois use.
-3. Na decupagem, cite os códigos da biblioteca (E.., M.., C.., CEN-.., FX..) em cada plano.
+3. Na decupagem, cite os códigos da biblioteca (E.., M.., C.., CEN-.., FX.., V..) em cada plano.
 
 ## Estilo (inegociável)
 - **Personagens 2D chapados**, com contorno preto de desenho (`#231819`, quase preto, cerca de 3% da largura da cabeça), cel shading de 2 tons e tingidos pela luz da cena.
 - **Nunca transforme os personagens em 3D.** Eles são sempre recortes 2D (billboard) inseridos no mundo 3D e projetam sombra nele.
 - **O fundo é sempre 3D**, renderizado com luz, sombra e texturas, no padrão dos vídeos de referência. Nunca use fundo 2D, foto ou cor chapada no lugar do cenário.
 - O design dos personagens segue o molde dos vídeos de referência (cabeça branca redonda, corpo de feijão sem pescoço, membros de palito com mão redonda, olhos de ponto oval), com **elenco original**: nunca copiar a identidade de um personagem de outro criador (nome, crachá, figurino idêntico).
+
+## Movimento (inegociável)
+- **Todo movimento de personagem e de câmera usa uma das curvas de velocidade V01–V17** (`09-curvas-de-movimento.md`, código em `biblioteca-estilo/ferramentas/curvas.js`), escolhida pela tabela "Onde usar". Nada se move em velocidade constante.
+- **A curva constante (V12) é proibida em personagens e na câmera.** Ela só serve para rodas, veículos em cruzeiro, fundo que passa e rotação contínua.
+- Padrões: troca de pose V10 (6–8 quadros), personagem aparece V11, olhar V07, deslocamento V05, ciclos V06, push-in V02, close V07, chegada/reação V04, travelling lateral V17, impacto V08 e rebote V09.
+- A troca de expressão continua seca (03-expressoes). A câmera nunca fica parada: depois da curva, segue o balanço de mão.
 
 ## Produção de vídeo
 - Motor: `videos/<projeto>/index.html` (three.js). Render quadro a quadro com `build/render.js` (relógio pausado: `clock.pauseAt` + `runFor`). Avance o relógio em passos inteiros de 33/33/34 ms, nunca `runFor(1000/30)`: ele arredonda para 34 ms e a imagem adianta 2% em relação à narração.

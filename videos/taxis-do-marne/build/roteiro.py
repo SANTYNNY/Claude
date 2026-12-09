@@ -20,6 +20,7 @@ LULU_TR = dict(p='lulu', vis=True, x=.35, y=.2, z=.62)       # visto do banco de
 CAM_FR = lambda a=0: dict(p=[.42 + a, 1.88, -1.85, .42 + a, 1.85, -1.6], l=[.42, 1.55, .6], c='pico_suave', fov=60)
 BANCO = [[-.62, 2.0, .22, .78], [-.2, 2.05, .2, .8], [.2, 2.0, .22, .78], [.62, 2.05, .2, .8]]
 
+CAMV = {'C01': 'V02', 'C02': 'V04', 'C04': 'V05', 'C05': 'V17', 'C06': 'V07', 'C07': 'V07', 'C10': 'V02', 'C11': 'V04', 'C15': 'V04'}
 P = []
 def plano(w0, **k):
     k['w0'] = w0; P.append(k)
@@ -184,6 +185,10 @@ for k, p in enumerate(P):
         if not blk: bs = W[i]['s']
         blk.append(txt)
     if blk: cap.append([round(max(0, bs - t0), 3), ' '.join(blk)])
+    # curva de câmera pela tabela da biblioteca (09-curvas-de-movimento: "Onde usar")
+    cc = next((c for c in p['cena'].replace('·', ' ').split() if c in CAMV), None)
+    if cc: p['cam'] = dict(p['cam'], c=CAMV[cc])
+    p['cena'] = p['cena'] + ' · ' + p['cam']['c'] + (' · grupo ' + p.get('gc', 'V05') if p.get('gm') else '')
     s = {k2: v for k2, v in p.items() if k2 not in ('w0',)}
     s['dur'] = round(t1 - t0, 3); s['t0'] = t0; s['cap'] = cap
     s.setdefault('acoes', [])
