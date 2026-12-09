@@ -94,3 +94,52 @@ LAYOUT: model sheet on a plain light cream background. Left: full body standing,
 - **Olho de bolinha:** `Eyes must be almond shaped with white sclera, small iris, and a heavy straight eyelid line across the top.`
 - **Sombra ou detalhe realista:** `Redo it completely flat: no shading, no nostrils, no wrinkles, thick black outline everywhere.`
 - **Escudo ou marca na camisa:** `Remove every crest and logo, keep only the colors and the number.`
+
+---
+
+## Variações a partir de um personagem aprovado
+
+Imagem base aprovada do Neymar: `neymar-gemini-base.jpg`.
+
+Regras para o personagem não mudar:
+1. **Anexe sempre a imagem base original**, nunca a última variação: copiar da cópia vai deformando o personagem.
+2. Peça **uma variação por mensagem** e comece cada pedido com o bloco-âncora abaixo.
+3. Fundo liso de uma cor só, para recortar o personagem depois.
+4. Ao recortar, cubra ou peça para tirar escudos e marcas, se o vídeo for monetizado.
+
+**Bloco-âncora (sempre no começo):**
+```
+Use the attached image as the character reference. Keep EXACTLY the same character: same face, same hair, same beard, same tattoos, same body proportions, same outfit colors, same drawing style, same black outline and flat colors. Remove all logos, brand marks and crests from the clothes, keep only the colors and the number 10. Full body, whole character visible from head to feet, plain flat white background, no shadow on the floor.
+```
+
+Depois do bloco, acrescente UMA linha destas:
+
+**Ângulos (turnaround)**
+- `View: front view, standing straight, arms relaxed.`
+- `View: three-quarter view facing left.`
+- `View: side profile facing right.`
+- `View: back view, showing the number 10 on the back of the shirt.`
+
+**Poses de jogo**
+- `Pose: running fast to the right, mid-stride, arms swinging.`
+- `Pose: kicking the ball hard, kicking leg high, body leaning back, ball flying.`
+- `Pose: dribbling, ball at his feet, knees bent, arms out for balance.`
+- `Pose: heading the ball, jumping with eyes closed.`
+- `Pose: lying on the grass holding his shin, screaming in exaggerated pain.`
+
+**Comemorações e gestos**
+- `Pose: celebrating with both arms raised, mouth wide open shouting.`
+- `Pose: dancing a samba step, big cheeky grin.`
+- `Pose: making a heart shape with his hands.`
+- `Pose: arms crossed, smug half-lidded look.`
+- `Pose: pointing at the camera and laughing.`
+
+**Expressões (só o rosto)**
+```
+Close-up of the head and shoulders only. Make a grid of 6 expressions of this same character, labeled: neutral, cheeky grin, smug, angry shouting, shocked, crying in pain.
+```
+
+**Bocas para dublagem (lip-sync)**
+```
+Close-up of the head only, same angle in every drawing. Make a grid of 6 mouth positions for lip-sync animation, everything else identical: closed (M/B/P), slightly open (E), wide open (A), round (O), teeth showing (S/T), tongue up (L).
+```
