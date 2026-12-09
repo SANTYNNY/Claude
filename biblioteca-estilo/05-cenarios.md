@@ -1,0 +1,60 @@
+# 05. Cenários e ambientes
+
+Todos são **3D estilizados**: geometria limpa, texturas simples mas com detalhe (tijolo, madeira, asfalto), iluminação global, bloom e reflexos. O "realismo" fica na luz; as formas são de jogo cartunesco.
+
+## Catálogo
+
+### Espaço / Ficção científica (vídeo 01)
+| ID | Cenário | Elementos | Luz/Paleta |
+|---|---|---|---|
+| CEN-01 | **Banheiro da nave** | Piso xadrez preto e branco, paredes de painéis pretos com moldura cinza, escotilha arredondada com a Terra, vaso sanitário branco, porta azul, prateleira com plantinha, quadro de avisos | Fria, contraste alto; brilho azulado da Terra |
+| CEN-02 | **Órbita/espaço** | Terra com nuvens, campo de estrelas denso, Sol como estrela forte com halo, nave "LODESTAR" (preta com faixa laranja e amarela, painéis solares azuis circulares) | Fundo `#000016`, estrelas brancas, chama do motor azul-branca |
+| CEN-03 | **Controle da missão** | Telão com mapa-múndi e órbita senoidal amarela, relógio digital laranja, consoles com botões coloridos, piso azul com textura, telas "GO" verde / "NO GO" vermelho | Azul-marinho e ciano, néon |
+| CEN-04 | **Sala da tripulação** | Bancos, parede acolchoada (losangos), piso cinza, placa "HEAD" de banheiro, pôster/TV na parede | Neutra, clara |
+| CEN-05 | **Dormitório** | Sacos de dormir pendurados (azul, verde), janelas para as estrelas | Noite: azul profundo |
+| CEN-06 | **Cabine de vidro (domo)** | Domo facetado de vidro, cadeiras, painéis laranja, estrelas por fora | Escura com reflexos |
+| CEN-07 | **Túnel do esgoto** | Isolamento amarelo (espuma), mangueira espiral iluminada, placa "WASTE VENT", tubo circular com luz ciano | Amarelo e ciano |
+| CEN-08 | **Casco externo** | Escotilhas com rostos, válvula com faixas zebradas (amarelo e preto), faixa laranja | Sol forte lateral |
+
+### Guerra / Trincheiras (vídeo 02)
+| ID | Cenário | Elementos | Luz/Paleta |
+|---|---|---|---|
+| CEN-09 | **Terra de ninguém** | Lama marrom-alaranjada, crateras com água refletindo o céu, estacas de arame farpado, árvores mortas, horizonte com chaminés e ruínas fumegando | Céu azul com **nuvens brancas grandes em redemoinho, pintadas**; lama `#8A5A35` |
+| CEN-10 | **Trincheira britânica** | Revestimento de vime trançado, sacos de areia beges, caixas de munição, escada de madeira | Pôr do sol dourado |
+| CEN-11 | **Trincheira alemã** | Sacos de areia, tábuas, periscópio de trincheira (caixa metálica azul-cinza com faixas) | Luz dura do meio-dia |
+| CEN-12 | **Noite de lua** | Canhão de campanha com rodas de raio, lampiões em postes, chão molhado refletindo | Azul-acinzentado + pontos de luz quente |
+| CEN-13 | **Bunker subterrâneo** | Paredes de tábua, teto de zinco ondulado, lâmpada pendurada, mesa com mapa e miniaturas, papéis presos | Madeira quente, lâmpada amarela |
+| CEN-14 | **Corte do solo** | Camadas de terra laranja e marrom, pedras, raízes, sala iluminada lá dentro | Laranja e ocre |
+| CEN-15 | **Interior da árvore** | Tubo de aço, assentinho, fenda para binóculo, escada | Metal frio + pôr do sol entrando |
+
+### Cidade / Trânsito (vídeos 03 e 04)
+| ID | Cenário | Elementos | Luz/Paleta |
+|---|---|---|---|
+| CEN-16 | **Cidade vista do alto** | Prédios de tijolo vermelho de 4 andares com telhados brancos e caixas-d'água, arranha-céus de vidro, prédio cívico verde-azulado, estacionamento lotado, outdoor, viaduto | Sol de meio-dia, céu azul limpo |
+| CEN-17 | **Cruzamento** | Faixas de pedestre, semáforos, cones laranja, placas de PARE em excesso, barreiras | Luz forte e sombras nítidas |
+| CEN-18 | **Rua comercial** | Toldos listrados (vermelho/branco, verde/branco), lojas ("PAWN"), táxis amarelos | Dia; à noite postes com luz quente |
+| CEN-19 | **Departamento de Transportes** | Fachada de azulejos verde-azulados, bandeira dos EUA, sacada de ferro, letreiro "DAYS SINCE LAST CRASH" com lâmpadas e números de virar | Verde-azulado + bege |
+| CEN-20 | **Interior de carro** | Volante, painel com mostradores azuis e verdes, bancos, para-brisa mostrando a cidade | Contraluz do para-brisa |
+| CEN-21 | **Escritório** | Paredes verdes, persiana, cadeira vermelha, caixa "STEEL SPIKES QTY 5,000"; escritório do seguro com janela para um arranha-céu tipo Art Déco, mesa verde, quadros | Luz de janela |
+| CEN-22 | **Rodovia** | Asfalto cinza com faixas, muro de concreto, árvores verdes, céu azul com nuvens chatas | Sol forte, saturado |
+| CEN-23 | **Subúrbio** | Casas brancas com varanda, gramado muito verde, entrada de garagem | Dia saturado; noite azul-marinho |
+| CEN-24 | **Quintal com piscina** | Varal de lampadinhas, piscina ciano iluminada, pato de borracha | Noite + ciano |
+| CEN-25 | **Estrada com chuva** | Pista molhada, árvores verde-escuras, gotas e riscos de chuva, para-brisa com limpador | Dessaturada, verde-azulada (`#1C313C`) |
+| CEN-26 | **Estrada ao entardecer** | Trânsito, faróis acesos, casas e árvores | Céu roxo/rosa (`#7364E6`), luz laranja baixa |
+
+### Prisão (vídeo 05)
+| ID | Cenário | Elementos | Luz/Paleta |
+|---|---|---|---|
+| CEN-27 | **Cela original** | Blocos de concreto azul-acinzentados, janela gradeada com feixe de luz volumétrica, luminária tubular | Azul-acinzentado, raio de sol |
+| CEN-28 | **Cela rosa (P-618)** | Mesmos blocos pintados de rosa, banco de metal, janela gradeada, marcas de risquinhos na parede | **Rosa intenso** `#F43DA2` (primeira demão) → rosa chiclete `#EC6DA4`; luz difusa rosada que tinge tudo |
+| CEN-29 | **Oficina de tintas** | Bancada de madeira, prateleiras de latas coloridas, janela, placa "PAINT SHOP", balança, tapete de corte verde | Neutra, clara |
+| CEN-30 | **Pavilhão "POD C"** | Dois andares de celas com grade, mesas de refeitório azuis, luz entrando em faixas | Azul-claro, feixes de luz fortes |
+| CEN-31 | **Corredor de celas** | Portas metálicas azuis, número "C-4", azulejos azuis, faixa amarela no chão | Azul + porta rosa |
+| CEN-32 | **Sala de controle** | Monitores, mesa laranja, cronômetro, janela de vigilância | Noite: azul |
+| CEN-33 | **Vista aérea do campo** | Mosaico de plantações verdes e amarelas, pivôs circulares, rio, nuvens 3D fofas, presídio, caminhão de tinta rosa | Verde saturado |
+
+## Regras comuns dos cenários
+- **Sempre há profundidade:** primeiro plano (objeto desfocado ou parcialmente visível), personagem no meio, fundo detalhado.
+- **Céu cartunesco:** nuvens brancas grandes e estilizadas (pintadas ou volumes 3D fofos), nunca fotográficas.
+- **Placas e textos em inglês** no cenário reforçam a narração ("NO FLUSHING TONIGHT", "WASTE VENT", "DAYS SINCE LAST CRASH", "P-618", "STEEL SPIKES").
+- **Mudança de hora do dia** marca a passagem de tempo: dia → noite (azul) → amanhecer (dourado).

@@ -1,0 +1,76 @@
+# 07. Paleta, iluminação e texturas
+
+## A. Cores fixas dos personagens (tokens)
+
+| Token | Hex | Uso |
+|---|---|---|
+| `contorno` | `#231819` | Linha de todos os personagens (marrom quase preto) |
+| `cabeca` | `#FCFBFE` | Cabeça com luz neutra |
+| `cabeca-sombra` | `#D9D6E6` | Sombra de cel shading da cabeça |
+| `cabeca-noite` | `#B4B6D3` | Cabeça sob luz noturna ou azul |
+| `cabeca-rosa` | `#F3DCDF` | Cabeça sob luz rosa |
+| `olho/boca` | `#1A1214` | Pontos dos olhos e traços |
+| `lingua` | `#F07A8A` | Interior da boca aberta |
+| `suor` | `#8FD3F4` | Gota de suor |
+| `bochecha` | `#F2A7B5` | Rubor |
+| `cabelo-castanho` | `#56362E` (claro `#8A5A35`) | Cabelos |
+| `cabelo-ruivo` | `#C0562A` | Preso ruivo |
+| `roupa-amarelo` | `#E5B714` (sombra `#9F7B25`) | Novato, golpista |
+| `roupa-vermelho` | `#C8302C` | Capitão |
+| `roupa-roxo` | `#8E5BD0` | Navegadora |
+| `roupa-verde-limao` | `#C8F03A` (sombra `#99BC13`) | Colete refletivo |
+| `roupa-caqui` | `#B39C4A` (sombra `#8F7B33`) | Soldado britânico |
+| `roupa-cinza-azul` | `#6F7C8C` | Soldado alemão |
+| `roupa-marinho` | `#1F2F55` | Guardas |
+| `roupa-bordo` | `#7A2436` | Motorista calmo |
+| `gravata-marrom` | `#8A5A2B` | Cientista |
+| `capacete-pickel` | `#302A35` + dourado `#D9A931` | General |
+
+## B. Paletas de ambiente (medidas: k-means ponderado pela duração dos planos)
+
+| Vídeo | Cores dominantes (% do tempo de tela) | Caráter |
+|---|---|---|
+| 01 Astronautas | `#04031B` 46% · `#232539` 22% · `#505E85` 9% · `#E4EAEC` 7% · `#3F3E52` 6% · `#8B9FB6` 5% · `#EC8E2F` 3% · `#783B21` 2% | Escuro (brilho médio 63/255), azul-marinho com acentos laranja e branco |
+| 02 Árvore | `#1E101D` 19% · `#EBE3DD` 19% · `#4C3537` 18% · `#A6ADCE` 16% · `#776060` 13% · `#C18F6D` 7% · `#737EA8` 6% · `#1953CF` 3% | Terroso + céu lavanda; alterna dia dourado e noite azul |
+| 03 Espinho | `#403848` 21% · `#1B192A` 18% · `#776169` 16% · `#8E8788` 12% · `#E8E2DD` 11% · `#BDB29A` 9% · `#8A9DCB` 9% · `#25A881` 4% | Urbano neutro, acentos verde-azulado, amarelo táxi e vermelho |
+| 04 Dashcam | `#131121` 21% · `#293342` 20% · `#9BADBF` 15% · `#6A799B` 14% · `#D7E3E8` 11% · `#76624E` 11% · `#238CCE` 6% · `#EA0C19` 2% | Azul de céu e asfalto, vermelho do carro como acento |
+| 05 Cela rosa | `#394F66` 20% · `#6F808C` 19% · `#A4AEBB` 18% · `#D9508E` 15% · `#E7E4E7` 11% · `#F09AB7` 9% · `#201B2F` 8% | Azul-acinzentado da prisão × rosa, contraste temático |
+
+**Padrão geral:** cenário com base **fria ou neutra** (azuis, cinzas, marrons) + **1 cor de acento saturada** ligada ao tema (laranja da nave, vermelho do carro, rosa da cela, amarelo do táxi, verde do dinheiro). Os personagens brancos se destacam sobre qualquer fundo.
+
+## C. Paletas por "clima" (para reaproveitar)
+
+| Clima | Céu/fundo | Luz principal | Sombra | Acento | Quando usar |
+|---|---|---|---|---|---|
+| **Dia ensolarado** | `#0E7EE7` → `#8FC6F5`, nuvens brancas | Sol branco-quente, sombras nítidas | Azul-claro `#8A9DCB` | Saturados | Exposição, ação |
+| **Pôr do sol** | Lavanda `#A6ADCE` + dourado `#F2C27A` | Dourado baixo, contraluz | Marrom-roxo `#4C3537` | Laranja | Revelação, tom épico |
+| **Entardecer** | Roxo `#7364E6` → rosa `#E79AC9` | Faróis e laranja | Azul-escuro `#1B192A` | Vermelho | Transição, ameaça |
+| **Noite** | Azul-marinho `#141B3A` | Lâmpadas quentes pontuais (`#FFC86A`) | Azul profundo | Amarelo das janelas | Ação secreta |
+| **Espaço** | `#000016` + estrelas | Sol forte com halo, ou luz de painel | Preto-azulado | Laranja e ciano | Ficção científica |
+| **Chuva** | Cinza-azulado `#1C313C` | Difusa e fria | Verde-escuro | Vermelho das lanternas traseiras | Tom sério ou melancólico |
+| **Interior rosa** | Rosa `#EC6DA4` | Difusa rosa + feixe da janela | Rosa-escuro `#D9508E` | Vermelho (raiva) | Tema da cela |
+| **Interior institucional** | Azul-acinzentado `#6F808C` | Feixes de janela fortes, fluorescente | `#394F66` | Amarelo do piso | Prisão e escritório |
+
+## D. Iluminação
+
+1. **Luz global realista no 3D** (sol direcional + céu), com **sombras projetadas** nítidas, inclusive dos personagens 2D.
+2. **Bloom forte** em fontes de luz: Sol, lâmpadas, telas, faróis, chamas do motor.
+3. **Luz volumétrica** (feixes de poeira) em janelas: prisão, trincheira.
+4. **Luz de recorte (rim) e contraluz** frequentes: horizonte claro atrás dos personagens.
+5. **Iluminação motivada pela história:** cada mudança de tempo troca a luz da cena inteira (dia → noite com fusão).
+6. **Personagem tingido pela luz:** a cabeça branca assume a cor dominante da luz (ver seção A).
+7. **Exposição:** escuro no espaço (brilho médio 63/255), claro na prisão rosa (135/255); saturação média de 84 a 135.
+
+## E. Texturas
+
+| Superfície | Tratamento |
+|---|---|
+| Personagens | Chapados com cel shading de 2 tons; granulado sutil em closes; contorno com leve irregularidade de pincel |
+| Madeira (árvore, tábuas) | Fibras esculpidas exageradas, estilo "entalhado", tons bege/marrom com sombras profundas |
+| Tijolo/concreto | Blocos bem definidos, rejunte marcado, pouca sujeira |
+| Lama | Superfície ondulada, poças reflexivas, tons laranja e marrom |
+| Metal | Reflexo especular forte, cromado (espinho), pintura brilhante (carros) |
+| Céu | Nuvens pintadas (vídeo 02) ou volumes 3D fofos (vídeo 05) |
+| Tecido (sacos de areia, assentos) | Textura de trama visível, macia |
+| Vidro | Transparente com reflexos fortes e sujeira leve; gotas de chuva |
+| Asfalto | Cinza granulado com faixas brancas e amarelas nítidas |
