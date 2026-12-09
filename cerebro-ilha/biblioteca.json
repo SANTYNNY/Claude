@@ -1,0 +1,186 @@
+{
+ "estilo": "Ilha — cartoon 2D vetorial de reality show (referência analisada, ainda não recriada)",
+ "fonte": {
+  "duracao_s": 1303.6,
+  "quadros": 39070,
+  "fps": 29.97,
+  "resolucao": "1280x720",
+  "planos_detectados": 495,
+  "planos_reais": 385
+ },
+ "contorno": {
+  "cor": "#000000",
+  "faixa_medida": [
+   "#000000",
+   "#0A0505"
+  ],
+  "espessura_rel_largura_cabeca": [
+   0.025,
+   0.04
+  ],
+  "px_em_720p": {
+   "PP": [
+    12,
+    16
+   ],
+   "PM": [
+    8,
+    10
+   ],
+   "PG": [
+    3,
+    5
+   ]
+  },
+  "linha_interna_rel": [
+   0.5,
+   0.7
+  ],
+  "variacao_de_pincel": false,
+  "cenario_tem_contorno": false
+ },
+ "personagem": {
+  "altura_em_cabecas": [
+   4.5,
+   5.0
+  ],
+  "cabeca_pct_altura": [
+   0.2,
+   0.22
+  ],
+  "pernas_pct_altura": [
+   0.48,
+   0.52
+  ],
+  "sombreamento": "nenhum (cor chapada; 2º tom só em barba, mechas, dobras)",
+  "tingido_pela_luz": false,
+  "sombra_projetada": false,
+  "olho_masculino": "ponto preto oval vertical; pálpebra = linha reta",
+  "olho_feminino": "esclera branca + íris colorida + 2-3 cílios",
+  "peles": {
+   "PELE-CLARA": "#F6C388",
+   "PELE-PALIDA": "#F2E9D9",
+   "PELE-ROSADA": "#F6D2A9",
+   "PELE-MORENA-CLARA": "#D49464",
+   "PELE-MORENA": "#C77D47",
+   "PELE-MARROM": "#AA6745",
+   "PELE-MARROM-ESCURA": "#7B5402"
+  },
+  "boca": {
+   "interior": "#6C0505",
+   "lingua": "#F27EA2",
+   "dentes": "#FAFAFA"
+  }
+ },
+ "cenario": {
+  "tokens": {
+   "CEU-DIA": "#A2DAEE",
+   "CEU-DIA-2": "#92CCE5",
+   "NUVEM": "#B5E5ED",
+   "AGUA": "#42B2AD",
+   "AGUA-SOMBRA": "#35B5A2",
+   "AGUA-REFLEXO": "#77CFCB",
+   "AGUA-SATURADA": "#03C0C2",
+   "MORRO-ROXO": "#6A7B9B",
+   "MORRO-ROXO-SOMBRA": "#4A6082",
+   "PINHEIRO-AZUL": "#45708E",
+   "PINHEIRO-AZUL-ESCURO": "#293C41",
+   "PINHEIRO-OLIVA": "#677F75",
+   "TERRA-OLIVA": "#9B8343",
+   "TERRA-SOMBRA": "#5C4B2C",
+   "MADEIRA-CAIS": "#897D65",
+   "MADEIRA-CAIS-SOMBRA": "#6E6754",
+   "MADEIRA-VEIO": "#393228",
+   "MADEIRA-INTERIOR": "#8D7153",
+   "MADEIRA-INTERIOR-CLARA": "#BD8F49",
+   "AREIA": "#F4E0B9",
+   "ROCHA-ROSADA": "#AA917E",
+   "ROCHA-ROSADA-SOMBRA": "#7E6658",
+   "PAREDE-CHALE": "#9B9C84",
+   "TELHADO": "#634D2A",
+   "CEU-ENTARDECER": "#EFD177",
+   "NOITE": "#4B4B3E",
+   "LUA": "#F3EFB2",
+   "JANELA-AMARELA": "#C5A841"
+  },
+  "paletas_por_cenario": "5-referencias/dados/paletas-cenarios.json"
+ },
+ "cor_global": {
+  "brilho_medio_0_255": 130,
+  "saturacao_media_0_255": 103,
+  "por_bloco": {
+   "abertura_fria": [
+    115,
+    101
+   ],
+   "abertura_musical": [
+    134,
+    112
+   ],
+   "cais": [
+    137,
+    93
+   ],
+   "fogueira": [
+    121,
+    110
+   ],
+   "confessionario": [
+    120,
+    96
+   ],
+   "chales": [
+    113,
+    113
+   ],
+   "refeitorio": [
+    119,
+    136
+   ],
+   "final": [
+    150,
+    106
+   ]
+  }
+ },
+ "animacao": {
+  "tipo": "rig vetorial interpolado a 30 qps, pose a pose",
+  "pausa_entre_gestos_quadros": [
+   10,
+   30
+  ],
+  "gesto_quadros": [
+   6,
+   12
+  ],
+  "fala": "corpo parado, troca de boca + 1 gesto por frase",
+  "acoes_rapidas": "smear + linhas de velocidade"
+ },
+ "camera": {
+  "planos_estaticos_pct": 0.53,
+  "planos_com_pan_maior_120px": 86,
+  "balanço_de_mao": false
+ },
+ "edicao": {
+  "plano_mediana_s": 2.47,
+  "plano_media_s": 3.34,
+  "plano_p25_s": 1.67,
+  "plano_p75_s": 4.3,
+  "plano_max_s": 17.1,
+  "corte_seco_pct": 0.51,
+  "dissolve_curto_pct": 0.33,
+  "dissolve_curto_quadros": [
+   4,
+   10
+  ],
+  "estatica_tv_s": [
+   0.1,
+   0.4
+  ],
+  "flash_branco_quadros": [
+   3,
+   6
+  ]
+ },
+ "indice": "indice.json"
+}

@@ -1,0 +1,275 @@
+# Decupagem plano a plano: episódio de referência "Ilha" (ep. 01)
+
+- **Arquivo analisado:** episódio completo dublado, 1280×720, 29,97 qps, **21 min 43,6 s**, **39.070 quadros**.
+- **Planos detectados por script:** 495 (`../dados/planos.json`). Uns 110 deles têm menos de 0,4 s: são flashes, dissolves e pedaços de whip pan que o detector conta como corte. Planos "reais": **385**.
+- **Imagens:** cada plano P000–P494 aparece com 3 quadros (início, meio e fim) em `../folhas-de-planos/folha_XXX.jpg`. A folha `folha_012.jpg` traz os planos P120–P129.
+- Os personagens estão descritos por **arquétipo** e com o código da biblioteca (`PER-I..`), nunca pelo nome original. Os códigos de expressão (`EI..`), movimento (`MI..`), câmera (`CI..`), transição (`TR-I..`), cenário (`CEN-I..`), objeto (`OBJ-I..`) e efeito (`FX-I..`) estão em `../../LEIA-PRIMEIRO.md`.
+- APR = apresentador (PER-I01). PG = plano geral, PM = plano médio, PP = primeiro plano (close), PPP = close extremo.
+
+## Mapa do episódio
+
+| Bloco | Tempo | Planos | Conteúdo | Cenários |
+|---|---|---|---|---|
+| 1. Abertura fria | 0:00–1:12 | P000–P015 | APR apresenta o programa no cais e na clareira. Mostra o prêmio. | CEN-I01, I23, I03, I04 |
+| 2. Abertura musical | 1:12–2:35 | P016–P088 | Câmera "voa" pela ilha. Uma gag por integrante. Termina na fogueira à noite. | CEN-I19, I05, I07, I06, I20 |
+| 3. Chegada dos competidores | 2:35–13:22 | P089–P311 | Um iate traz cada competidor. Fórmula: chegada, diálogo com o APR, reação da fila, gag. Termina com a foto do grupo e o cais desabando. | CEN-I01, I18, I05, I06 |
+| 4. Fogueira e times | 13:22–16:15 | P312–P363 | Todos sentados nos tocos. Divisão dos times com bandeiras. | CEN-I21, I22, I03 |
+| 5. Confessionário | 16:15–16:50 | P364–P381 | Depoimentos no banheiro externo, separados por estática de TV. | CEN-I08 |
+| 6. Chalés | 16:50–19:10 | P382–P430 | Escolha das camas. Gag da barata. | CEN-I09, I10, I11, I12 |
+| 7. Refeitório | 19:10–20:55 | P431–P471 | Comida nojenta e um cozinheiro ameaçador. | CEN-I13, I14, I15, I24 |
+| 8. Gancho e fim | 20:55–21:43 | P472–P494 | Todos no topo do penhasco (próximo desafio), último confessionário, tubarões, cartela final. | CEN-I17, I16, I08 |
+
+## Plano a plano
+
+### Abertura fria (0–72 s) — apresentador no cais
+- **P000** · 0.0 s · fade-in do preto (1 s) → PM apresentador (APR) no cais, lago turquesa, pinheiros triangulares, nuvens contornadas. Fala sorrindo, sobrancelha erguida. Câmera parada c/ leve push.
+- **P001-002** · 6.1–18 s · PP→PM APR abre os braços (pose "boas-vindas"), boca aberta riso; aponta para si com polegares (pose "eu"). Corte p/ plano + aberto (cais). 
+- **P003** · 18.2 s · dissolve → PG cais de madeira + placa com o nome do acampamento (letras vermelhas em tábua bege; não copiar o nome). APR pequeno no fim do cais, braços abertos. 13.7 s plano longo.
+- **P004** · 31.9 s · dissolve → PP APR dedo indicador erguido ("regra nº1"), depois mão aberta explicando. fundo: estrutura sob o cais desfocada/escura.
+- **P005** · 36.9 s · dissolve → PM APR ao lado de placa pendurada com foto de barco (cartaz), aponta; depois punho erguido.
+- **P006-007** · 45.8 s · transição FLASH BRANCO (fade to white 0,2 s) → PG clareira do acampamento (tocos de árvore em semicírculo + fogueira, placa de madeira, pinheiros azulados).
+- **P008** · 46.1 s · APR entra em quadro em PM (wipe-entra) mãos abertas "ta-dá".
+- **P009** · 51.3 s · detalhe fogueira (pedras/caixote de lenha) → PG clareira com APR ao lado de tambor/lata de lixo.
+- **P010** · 55.2 s · INSERT marshmallows em espetos de galho sobre fundo oliva escuro; uma mão pega.
+- **P011** · 57.1 s · PM APR à noite? não: floresta azul escura (pinheiros azul-índigo), segurando espeto de marshmallow, acena.
+- **P012** · 60.9 s · dissolve → APR mostra revista/folheto (com o rosto dele) e baú de tesouro com moedas (prêmio 100 mil).
+- **P013** · 67.5 s · dissolve → PP APR dedo erguido, sorriso confiante, olhos semicerrados.
+- **P014-015** · 71.8 s · FLASH BRANCO → abertura.
+### Abertura musical (72–~140 s): letterbox em alguns planos
+- **P016-020** · 72.1 s · céu azul claro com nuvens contornadas e moscas; câmera sobe por TRONCO de árvore (marrom, galho com tufo); revela URSO rugindo (boca vermelha, dentes brancos, garras cinza) entre pinheiros azuis.
+- **P021** · 75.2 s · top-shot prato azul-petróleo com larva amarela/verde gigante (olho mal-humorado) sobre vermes, mesa de madeira marrom.
+P022-026 flash branco; APR PP sorriso no cais (inserção); flash.
+- **P027** · 79.8 s · ninho em galho grosso marrom-avermelhado, passarinho azul/branco + filhotes; folhas verdes recortadas; minhoca.
+- **P028-030** · 83 s · TOTEM entalhado (madeira bege) tilt-up até asas abertas; câmera de vídeo presa por fita adesiva cinza no totem (câmera escondida c/ luz vermelha).
+- **P031** · 85.9 s · flash → APR no cais apontando os dois polegares/punhos para a câmera (punhos grandes em primeiro plano, perspectiva forçada).
+- **P032-034** · 91.8 s · PG cais + placa + chalés do acampamento; zoom-out até a ILHA inteira (morro com pinheiros, montanha em forma de barbatana/pedra pontuda à direita, céu amarelo, lago verde-água), fade p/ escuro.
+- **P035-038** · 95.4 s · LETTERBOX: refletores de cinema entre pinheiros cinza-lilás contra céu amarelo-sol; refletor ilumina; esquilo/marmota? porco-espinho rosa em cima de refletor.
+- **P039-041** · 98.1 s · floresta, câmera de vídeo no galho; esquilo azul; CLAQUETE (contador laranja) na mão → praia, cais.
+- **P042-052** · 100.7 s · câmera "voa" rápido (travelling c/ motion blur) pelo acampamento, entre pinheiros (desfocados), por penhasco, até o lago (céu amarelo, morros).
+- **P053-054** · 103.8 s · mergulho no lago: anel de pedras/ conchas, câmera desce em espiral.
+- **P055-057** · 105.2 s · flash branco → bolhas subaquáticas → grandalhão loiro (PER-I07) sob a água → surfista loira + rapaz musculoso numa prancha laranja; peixe salta.
+- **P058-059** · 112.2 s · pan p/ floresta azul → rapaz grande de camisa verde-oliva com "D" (?) com esquilos/coelhos nos ombros (ombro/braços) → punk de moicano verde com camiseta caveira, rindo, mão na testa + garota morena de braços cruzados e olhar de lado (desconfiada).
+- **P060-061** · 117.3 s · câmera passa rápido (whip pan c/ blur) pelos troncos.
+- **P062** · 117.6 s · cachoeira: bote inflável laranja com garota de tranças/bandana + garoto gótico; sol amarelo com anéis concêntricos (brilho), penhasco marrom, água verde-água caindo.
+- **P063** · 119.9 s · tronco quebrado sobre abismo; garoto magro (camisa azul, calça verde) equilibrando; cai; garota ruiva de saia verde agarra-se em cipó e leva ele (balanço).
+- **P064-065** · 122.4 s · travelling lateral rápido seguindo os dois no cipó (fundo borrado de velocidade = smear), passam por banheiro externo de madeira (casinha) e cabana; cabo/cipó.
+- **P065-067** · 123.4 s · dissolve → COZINHEIRO grandão (pele marrom-escura, chapéu de chef, regata/camiseta amarelo-clara, avental), sobrancelhas franzidas, mexendo panela de gororoba verde-amarela.
+- **P068-069** · 126.8 s · cozinha/janela do refeitório (madeira laranja, janela amarela): garoto de gorro azul-petróleo (pompom) e garoto de cabelo castanho com expressão triste, AMARRADOS com corda.
+- **P070-072** · 128.5 s · queda de braço: garota de rabo de cavalo preto (regata azul) vence garoto de faixa vermelha na cabeça (jaqueta vermelha), cara de esforço/dor.
+- **P073-074** · 130.0 s · pan pela parede da cabana (tábuas branco-acinzentadas, janelas com tábuas pregadas, base de blocos de concreto) → duas garotas (uma morena de rabo duplo, uma loira gordinha) sentadas em escada/cais.
+- **P074-077** · 130.3 s · praia: espelho de mão dourado refletindo rapaz moreno sem camisa sorrindo para si (narcisista), cabelo preto espetado, dentes brancos.
+- **P078** · 135.6 s · mar turquesa: gaivota boiando, peixe-espada/tubarão salta e devora → vazio.
+- **P079** · 140.0 s · lago: rapaz de óculos e aparelho nos dentes (camiseta verde) acena entrando pela direita (wipe/entrada).
+- **P080-082** · 140.2 s · garota de óculos grandes + aparelho, rabo-de-cavalo castanho com laço rosa, colete verde-oliva com bottons, calça rosa: acena (PP) → no cais pratica arte marcial/kata c/ bastão; fogo/rastro amarelo.
+- **P083-085** · 145.0 s · sol vira ARO de fogo amarelo com raios (estrela), céu escurece (azul → azul-noite com estrelas) — transição dia→noite por dissolve de cor; nuvem contornada; lua cheia enorme surge.
+- **P086-087** · 148.3 s · NOITE: lua cheia amarelo-clara gigante atrás; fogueira; garota gótica (cabelo preto com mechas verde-azuladas) + rapaz de violão (camisa amarelo-mostarda, cabelo castanho) cantando; ruiva... → PG todo elenco ao redor da fogueira; placa de madeira com título (LOGO — não copiar) → fade preto.
+- **P089** · 155.6 s · fade-in do preto → PG ilha (com créditos em texto branco contornado preto embaixo: fonte condensada bold).
+### Episódio: chegada dos competidores no cais (≈160 s →)
+- **P090-092** · 160.6 s · dissolve → PM APR mãos na cintura (pose de apresentador), PP fala com dedo erguido / mão aberta, boca "o". Fundo: cais, sombra sob o cais, praia bege.
+- **P093-094** · 171.6 s · TRANSIÇÃO "IATE PASSANDO": blur horizontal branco/turquesa (iate cruza a frente da câmera) = wipe. Revela competidora no fim do cais com mala.
+P094-095 garota de óculos corre e abraça APR pelo pescoço (APR com cara de incômodo), depois tagarela e ri (boca aberta).
+- **P096-097** · 185.1 s · mesma transição iate (wipe de blur) → IATE branco grande no cais (espuma); rapaz grandão de bandana branca, camiseta verde-oliva com "D" laranja, com sacolas.
+- **P098-099** · 188.1 s · dissolve → PM: APR (pequeno ao lado) + grandão segurando DUAS sacolas grandes (azul e preta); PP grandão: cara confiante/séria, braços musculosos marrons.
+- **P100-101** · 204.4 s · dissolve → garota GÓTICA (cabelo preto curto c/ mechas azul-petróleo, pele pálida esverdeada, batom azul-escuro, top preto/corset, mangas listradas verde-escuras, saia preta, meia-calça) carrega mala escura + mochila; cara de nojo. PG cais: APR aponta, ela em pé com malas.
+- **P102-103** · 212.6 s · PM APR (mão no quadril) aponta c/ dedo; ela grita/zangada c/ olhos fechados; segura PAPÉIS (contrato) e rasga/joga; papéis voam.
+- **P104-107** · 223.6 s · PP APR riso largo mostrando cópias do contrato (pilha de papéis em leque) — piada; ela de lado olhar de desdém.
+- **P108** · 229.2 s · PG ambos no cais com malas.
+- **P109** · 233.3 s · dissolve → OTS gótica de costas/perfil vendo iate ao longe no lago (morros roxos ao fundo) — PP dela de perfil zangada.
+- **P110** · 237.8 s · contra-plongée: rapaz "caubói surfista" (chapéu de caubói verde-oliva, camisa rosa aberta, colar) em pé na proa do iate, braços erguidos; iate encosta; ele desce com mala marrom com adesivos.
+- **P111-112** · 243.8 s · PG cais APR + caubói c/ mala; PM caubói punho erguido, sorriso largo (galanteador).
+- **P113** · 253.9 s · PM trio na fila: garota de óculos + grandão + gótica (braços cruzados, olhos semicerrados).
+- **P114** · 257 s · PG APR + caubói (cumprimento, aceno), sai de quadro.
+- **P115** · 262.3 s · APRESENTAÇÃO DE CORPO EM TILT-UP: botas de caubói/pernas → saia laranja → rosto: loira de bandana azul, top vermelho, olhar vazio sorridente (avoada).
+- **P116** · 268.6 s · PG APR + loira com mala rosa de rodinhas; plano longo de diálogo (16 s), APR com cara de paciência.
+- **P117** · 284.6 s · tilt-up pernas c/ sandália → morena de óculos escuros (reflexo das pessoas na lente!) tira os óculos → olhar arrogante, lábios cheios, cabelo preto longo liso.
+- **P119** · 290.3 s · PM APR + morena (top vermelho, short cargo).
+- **P120-121** · 293.8 s · PG garota de óculos acena p/ morena; ZOOM/PP extremo garota de óculos: riso enorme boca D aberta (língua vermelha), aparelho metálico, pinta no queixo → sorriso fechado de aparelho.
+- **P122** · 298.1 s · PP morena: olhar de lado → careta de nojo (olhos espremidos, boca torta aberta, mão no peito).
+- **P123** · 299.9 s · APR em primeiro plano à direita (3/4), duas garotas ao fundo — APR faz careta "eita" (dentes cerrados, sobrancelha caída).
+- **P124-125** · 302.2 s · detalhe: caixa de som/alto-falante preto (grade redonda, botões laranja) no iate tocando música punk → punk de moicano verde no iate (contra-plongée, céu azul).
+- **P126** · 304.3 s · iate encosta no cais (pneu preto pendurado no cais), espuma branca.
+- **P127-129** · 305.5 s · PP punk: sobrancelha franzida, olhos semicerrados azuis, piercings (sobrancelha, orelhas com alargadores azul-petróleo), coleira de espinhos, cicatriz; mala verde jogada; ele salta do iate p/ o cais.
+- **P130-131** · 311.3 s · APR sorriso; punk ameaça com o punho (ombro em primeiro plano), boca aberta gritando.
+- **P132** · 315.7 s · OTS: APR (dentro, embaixo) e punk (nuca) — diálogo plano/contraplano.
+- **P133-134** · 323.4 s · PP punk de cara feia → PG punk anda com mala.
+- **P135** · 326.7 s · PM morena braços cruzados em frente aos chalés (fundo de acampamento: cabanas de madeira vermelha/marrom, pinheiros verde-oliva, bétulas brancas).
+- **P136-137** · 331.5 s · PG LINHA DE COMPETIDORES no cais, travelling lateral passando por todos (caubói, loira, punk, morena, gótica, grandão, garota de óculos com malas de oncinha).
+- **P138** · 336.3 s · APR c/ papel na mão (lista).
+- **P139** · 338.6 s · PG lago: iate puxa um esquiador aquático (rapaz de vermelho) — perfil lateral, morros roxos ao fundo.
+- **P140-141** · 341.0 s · esquiador (macacão vermelho, faixa na cabeça) acena exibido, larga a corda → espirro d'água gigante (FX splash formas recortadas verde-água c/ contorno claro); voa até o cais.
+- **P142** · 345.2 s · contra-plongée do grupo olhando p/ cima (céu, SOL com espiral de linhas), todos acompanham com o olhar (olhar sincronizado).
+- **P143** · 346.7 s · PILHA DE MALAS no cais (oncinha, roxas, bege, pretas) — esquiador cai em cima: malas pulam (smear + quadros de impacto).
+- **P144** · 348.0 s · grupo reage: óculos com dentes cerrados de susto, gótica de boca aberta.
+- **P145** · 350.1 s · céu: splash gigante.
+- **P146** · 352.7 s · morena encharcada (poça no cais), furiosa.
+- **P147** · 355.1 s · APR mão na bochecha, sorriso "que fofo"/cínico.
+- **P148-149** · 357.3 s · da pilha de malas sai a MÃO do esquiador (manga vermelha), punho erguido → polegar pra cima "tô bem".
+- **P150** · 359.8 s · grandão faz joinha, gótica revira os olhos, caubói sorri.
+- **P151** · 361.6 s · PG grupo + malas no cais.
+- **P152-155** · 363.4 s · APR sorriso → APR com cara de desânimo; rapaz ruivo de óculos verdes, camiseta azul com nave/patch, TECLADO pendurado no pescoço, fala nerd (boca aberta).
+- **P156** · 369 s · PG APR + nerd do teclado c/ mala.
+- **P157** · 372.8 s · PM fila: morena revira os olhos, óculos fala, gótica cruzada, caubói avoado.
+- **P158** · 374.6 s · PP nerd do teclado: fala → cara de desconfiança/nojo (olhos semicerrados).
+- **P159** · 380.2 s · PG APR + nerd andam.
+- **P160** · 385.5 s · APR careta de dentes cerrados (constrangimento).
+- **P161-162** · 387.3 s · PM grupo (fila); nerd entra na fila → PG chegada do "roqueiro emo": cabelo preto franja longa, jaqueta azul-ardósia c/ capuz, camiseta verde-clara com estampa de MÃO preta, calça camuflada, violão/mochila.
+- **P163** · 393.2 s · dissolve: PM APR + emo (diálogo, emo sorriso de lado/olhar entediado).
+- **P164-167** · 401.1 s · reação em grupo (fila em PM) e "trio-shots" em PP com 3 rostos: gótica olhar de lado com interesse, nerd boca "o", caubói olhar perdido, loira olhar sedutor de lado, punk com olhos fechados irritado.
+- **P168** · 412.3 s · APR + emo; emo fala com tédio.
+- **P169-171** · 414.6 s · morena torce o cabelo molhado (gotas azuis caindo), cara de nojo; grupo ao lado.
+- **P172** · 415.6 s · PG fila reage.
+- **P173** · 417.6 s · PP emo: olhar de lado tímido → boca aberta → olhos semicerrados.
+- **P174-176** · 419.8 s · fila: emo se junta perto da gótica; trio-shot grandão+gótica+emo: gótica sorri tímida (olhos arredondados), emo sorriso de lado = início de romance (troca de olhar).
+- **P177-179** · 428.2 s · iate chega com SURFISTA loira (rabo de cavalo, roupa de mergulho azul/curta, prancha vermelho-laranja-amarela) no topo do iate; PG cais.
+- **P180** · 436.4 s · PM APR + surfista (prancha cobre o rosto dela); fundo lago c/ morros roxos e pinheiros.
+- **P181** · 440.5 s · punk braços cruzados fala de lado, mão aberta "fala sério".
+- **P182-184** · 444.2 s · PP surfista: olhos verdes semicerrados, cara entediada/sonolenta; fala largada. Inserção: praia com lixo (garrafa, pneu, pedaço de pau) + gaivota presa em anel de plástico (piada visual).
+- **P185** · 451.9 s · PG: ela vira com a prancha, APR se abaixa (desvia), prancha passa.
+- **P186-189** · 458.2 s · PRANCHA ATINGE GRUPO: surfista vira, prancha acerta caubói (smear + linhas de movimento), o punk leva a prancha na cara (cai).
+- **P190-194** · 462.2 s · punk caído/derrubado, nerd e emo reagem; "gag" repetida 2× (prancha volta e acerta de novo — repetição de piada).
+- **P195** · 468.6 s · PM morena (agora seca?) + atleta de agasalho vermelho c/ faixa (o esquiador): ela flerta/mexe no cabelo.
+- **P196** · 472.9 s · nerd e punk: punk sorriso malicioso.
+- **P197** · 476.2 s · PP morena sorriso maldoso de lado.
+- **P198-199** · 477.5 s · iate passa (wipe branco) → PG rapaz magro de cabelo castanho, camiseta branca c/ estampa vermelha, colete aberto, com mala verde; PG APR cumprimenta.
+- **P200** · 492.1 s · punk aperta a bochecha do novato (gesto de intimidação), novato fica sério.
+- **P201-202** · 505.4 s · transição iate (blur horizontal) → garota grande e falante (pele marrom, rabo de cavalo preto c/ faixa branca, argolas grandes nas orelhas, pinta, camiseta creme com laranjas/maçãs estampadas, jeans) acena de cima do iate, mala de oncinha.
+- **P203** · 508.8 s · PP nerd do teclado em primeiro plano grita/boca aberta; grupo atrás (gótica, grandão, caubói).
+- **P204-205** · 511 s · PG chega no cais e PP: sorriso confiante, olhos semicerrados, fala muito (tagarela).
+- **P206** · 519.5 s · grandão de costas para câmera; nerd voa? (nerd "se joga"/aparece flutuando no canto, posa de galã).
+- **P207-209** · 526.5 s · PP garota grande: mão na cintura, olhar de desprezo; nerd faz pose (braços erguidos tipo "rock") e é ignorado; PPP rosto dela (olho semicerrado, desdém).
+- **P210** · 532.5 s · gótica + emo: emo olhos arregalados.
+- **P211** · 534.4 s · PG pancadaria cômica: garota grande + grandão + surfista emaranhados, nerd pula.
+- **P212** · 541.5 s · PP grandão + garota grande: troca de olhares hostil.
+- **P213-214** · 542.8 s · APR entra de baixo do quadro, grita zangado (sobrancelhas para baixo, boca aberta) "Chega!"; grupo para.
+- **P215-216** · 545.6 s · garota grande + grandão lado a lado; ela fala com desdém.
+- **P217** · 547.2 s · nerd do teclado sorri sem graça (fundo oliva chapado/vazio).
+- **P218-219** · 548.8 s · iate chega com DUAS garotas gêmeas/amigas (uma magra morena com marias-chiquinhas, uma gordinha loira-escura com marias-chiquinhas, roupas rosa) e malas rosa de bolinhas; APR as recebe.
+- **P220-222** · 556.2 s · WHIP PAN diagonal (borrão de velocidade em listras diagonais) ida e volta: cais → acampamento (chalés) → volta. Gag de olhar ("onde fica o spa?").
+- **P223** · 558.0 s · PM as duas amigas: magra aponta empolgada, gordinha de mãos juntas no peito (fofura), ambas sorriem (boca aberta de alegria) — top listrado preto/branco, shorts rosa.
+- **P224-226** · 564.7 s · amigas abraçam APR / pegam malas; iate passa (wipe) → novo: garoto de GORRO azul-petróleo com pompom, moletom verde-oliva, calça azul; com cara de sono/estranho, mão erguida.
+- **P227** · 574 s · PM gótica+emo+caubói reagem: emo sorri torto, gótica cara de dúvida.
+- **P228** · 575.2 s · APR mão no ombro do garoto de gorro, fala; garoto apático (olhos semicerrados, cara de nada) — plano longo 12 s.
+- **P229** · 587.5 s · trio gótica/emo/caubói: gótica fala de lado.
+- **P230-231** · 590.6 s · iate passa → garoto franzino de cabelo castanho (camiseta clara/ bermuda), braços abertos; APR também abre os braços.
+- **P232** · 594.8 s · high-five entre APR e garoto (mão estalando no alto).
+- **P233-237** · 600 s · garoto (novato de cabelo castanho com dente pra fora) vai até o trio de garotas (garota grande, loira de bandana, surfista) e tenta galantear: sorriso torto, olhos semicerrados "sedutores"; é ignorado/empurrado; garota grande mão na cintura e olhar de desdém.
+- **P238-239** · 612 s · tilt-up de corpo: tênis preto/branco + meia alta → atleta de rabo de cavalo preto (regata azul-marinho, sobrancelhas grossas, olhar determinado).
+- **P240-241** · 615.3 s · PG atleta carrega bolsa roxa grande; APR PP: boca "o" → sorriso.
+- **P242-243** · 619.1 s · PG fila longa: novato de cabelo castanho tenta carregar a bolsa da atleta e não consegue (esforço, dobrado, pernas tortas) → PM esforço, olhos arregalados, língua.
+- **P244-245** · 624.8 s · PP atleta: contra-plongée com céu, olhos semicerrados "fala sério", boca reta → grandão + punk reagem.
+- **P246** · 628.2 s · APR mão no quadril aponta com braço estendido (corpo inclinado) cara de nojo/careta.
+- **P247-248** · 631.1 s · rapaz GRANDALHÃO loiro (cabelo espetado amarelo, camiseta regata branca com folha azul-verde, bermuda cargo), braços erguidos comemorando, boca aberta → PG corre até APR.
+- **P249-252** · 638.3 s · APR braços abertos (cumprimento) → grandalhão ABRAÇA/ergue APR (APR espremido, dentes cerrados, olhos fechados) → PP grandalhão feliz depois cara de "ops" (dentes cerrados).
+- **P253** · 647.8 s · gótica de braços cruzados sorriso irônico.
+- **P254-257** · 648.9 s · PP grandalhão: feliz → olhar de lado culpado; APR olhar aborrecido.
+- **P258** · 659.7 s · PG APR + grandalhão; grandalhão espreguiça (mãos atrás da cabeça), aponta.
+- **P259** · 666.4 s · garota de cabelo castanho chanel (pele morena clara, top cinza c/ gola branca, sardas? ) acena da proa do iate, sorriso amável (olhos grandes).
+- **P260** · 667.8 s · PM APR + garota de chanel (olhos fechados sorriso educado/sapequinha) caminham.
+- **P261** · 670.8 s · PG fila completa (≈14 pessoas) + grandalhão estende a mão p/ cumprimentar a garota (plano longo 11,6 s).
+- **P262-263** · 682.4 s · transição iate (blur) → rapaz moreno bonito (cabelo castanho escuro médio, regata verde-oliva, colar de cordão) no iate, contra-plongée, céu c/ nuvens.
+- **P264-270** · 685.6 s · PANORÂMICA lateral pela fila reagindo: garotas suspiram, grandalhão comemora com punhos (animação "on 1s" rápida, ghosting de interpolação no vídeo), punk, óculos rindo, amigas de marias-chiquinhas boquiabertas.
+- **P271** · 691 s · PP rapaz moreno: sorriso confiante, olhos semicerrados, contra céu.
+- **P272** · 693 s · amigas desmaiando (gordinha desmaia nos braços da magra, olhos fechados, boca aberta), atleta revira os olhos.
+- **P273-274** · 695.8 s · PG APR + moreno (aperto de mão/soco de punho); PM moreno sorriso.
+- **P275** · 708.5 s · PG cais com amigas, gorro, grandalhão, moreno.
+- **P276** · 716.2 s · trio-shot: gordinha desmaiada, moreno sorri, gorro sonolento; atleta e nerd do teclado ao lado.
+- **P277** · 719 s · PM grandalhão gesticula (mão aberta), cara de dúvida.
+- **P278-279** · 723.6 s · iate → RUIVA de cabelo cacheado volumoso laranja, top verde de folha, olhos verdes, acena empolgada da proa.
+- **P280-282** · 727.1 s · ruiva salta do iate em direção ao cais, erra e cai na água/bate no cais; PP ruiva no ar sorriso de dentes (energia maníaca); sai da água sorridente.
+- **P283** · 730.3 s · PP atleta de agasalho vermelho rindo (mão no queixo, olhos fechados de riso).
+- **P284** · 733.9 s · PG cais: garota de chanel caída no chão, ruiva subindo encharcada (poça).
+- **P285** · 739.1 s · PP garota de chanel: olhos fechados "aff" mão no queixo → olhar de lado desconfiado.
+- **P286** · 743.7 s · PM ruiva: fala animada, gesticula (mãos no rosto, dramática).
+- **P287** · 749.7 s · PM grandalhão aponta c/ dedo (piada).
+- **P288** · 751.9 s · PG APR + ruiva; APR se curva e sacode a cabeça (riso).
+- **P289-297** · 758.3 s · PANORÂMICA LATERAL longa pela fila (≈17 competidores, ombro a ombro, alturas variadas). Quadros com ghost/blend (é do upload: interpolação de quadros).
+- **P298-299** · 762.0 s · APR na proa do iate com CÂMERA FOTOGRÁFICA, contra-plongée céu azul; PM fotografa (foto de grupo).
+- **P300-307** · 765.7 s · FOTO DE GRUPO: todos amontoados no fim do cais posando (acenos, braços erguidos); APR fotografa do iate, faz pose; cais DESABA, todos caem na água → flash branco (flash de câmera).
+- **P308-309** · 794.5 s · FOTO revelada: pilha de fotos sobre madeira com poça d'água; na foto, todos na água (freeze-frame ilustrado = piada).
+- **P310-311** · 796.3 s · APR no iate segurando foto, braços erguidos, ri; FADE OUT para preto (fim de bloco/intervalo).
+### Bloco 2: fogueira / ao entardecer (802 s →)
+- **P312-315** · 802.1 s · fade-in do preto: APR de COSTAS em silhueta na clareira (tocos, lenha) — luz baixa amarelada/escura (entardecer, tom âmbar-oliva) → PG todos sentados em tocos em semicírculo (molhados).
+- **P316** · 809 s · PP APR sorrindo, fundo cais/lago de cima.
+- **P317-319** · 811 s · PM grupos sentados: punk, emo, atleta, loira, novato; caubói, chanel, rapaz castanho; nerd do teclado e punk (punk ameaça c/ punho, nerd sorri sem graça) — fundo: rocha/terra rosada.
+- **P320** · 820.1 s · PP APR (fundo: cais visto de cima/lago turquesa, terra oliva) fala longa.
+- **P321** · 827.2 s · PM: garota grande sentada c/ gótica no tronco, morena mãos na cintura, punk em pé.
+- **P322** · 836.7 s · PP APR fala/ri.
+- **P323** · 842.2 s · PM sentados: atleta, loira (acena), novato, ruiva — reações variadas.
+- **P324** · 849.9 s · APR careta (boca torta, "hmm").
+- **P325** · 852.4 s · PM amigas de marias-chiquinhas e garota de óculos sentadas (mãos dadas).
+- **P326-332** · 859.4 s · gótica no meio de grandalhão (abraço sufocante) e atleta vermelho: ela espremida, olhos assustados, careta. Corte (whip-pan c/ blur) p/ gag: PUNK abraçado a um CERVO (alce) em pé, flash-cut e volta → reação.
+- **P333** · 874.4 s · APR lê papel (lista) sorrindo.
+- **P334-339** · 880.7 s · série de PPs/close-ups em sequência rápida (1,7 s cada) = "chamada": gótica entediada, emo convencido, morena sorriso de lado, loira+novato, garota de óculos sem graça, amiga magra (olhos arregalados, boca pequena) — fundo rocha/terra rosada e oliva.
+- **P340** · 893.6 s · PP grandalhão sorriso bobo, olhos de bolinha.
+- **P341-342** · 895.4 s · moreno + garota grande lado a lado (convencidos); rapaz de cabelo castanho (colete) olhar desconfiado de lado.
+- **P343-347** · 901.7 s · APR desenrola BANDEIRA/ESTANDARTE verde-claro com brasão de animal (urso/marmota azul em oval bege) — time 1; grandalhão segura a bandeira e espia por cima: bandeira como "cortina" (wipe vertical) revela o rosto dele; reação "o!".
+- **P348** · 914.6 s · PM garota grande, rapaz castanho, amiga magra (mão no rosto, sonhadora).
+- **P349** · 917.9 s · PM APR mão estendida chamando.
+- **P350-358** · 919.7 s · sequência "chamada de time": caubói+surfista; grandão desanimado; atleta vermelho entediado; amiga gordinha mãos no peito assustada; ruiva sorriso esquisito; chanel + gorro; punk com o chifre do cervo (resto da gag do alce); atleta levantando HALTER (sobrancelha franzida); nerd do teclado... — fundo pedra rosada/oliva.
+- **P359** · 943 s · PG amigas separadas: gordinha (cara de choro) e chanel que a consola; tocos de árvore.
+- **P360** · 951.9 s · amiga magra chora/dramática, braço estendido "não me separe".
+- **P361** · 955.4 s · PG os 2 times em fila diante da placa de madeira (clareira/acampamento à noite-tarde: troncos azuis), grandalhão segura a bandeira; bandeira VERMELHA/rosa c/ peixe? sendo estendida p/ outro time.
+- **P362** · 958.7 s · nerd do teclado segura a bandeira vermelho-rosada (brasão) — cara de desconfiança (plano longo 11,4 s).
+- **P363** · 970.1 s · PP APR explica com dedo erguido (regra).
+### CONFESSIONÁRIO (975 s →): banheirinho externo de madeira
+- **P364-381** · 975.4 s · transição por CHUVISCO DE TV (estática cinza com faixas horizontais, 0,2–0,4 s) entre cada depoimento. Cenário fixo: interior de banheiro externo (tábuas marrons, rede/tela no alto, rolo de papel, garrafa, moscas voando), personagem sentado no vaso em PM frontal, câmera estática (estilo "câmera escondida").
+  - APR explica o confessionário (13,5 s), gesto c/ mão.
+  - gótica braços cruzados, fala entediada.
+  - loira de bandana: só a cintura/costas (enquadramento errado = piada), mãos na cintura.
+  - PÁSSARO (mergulhão preto/branco c/ olho vermelho) no vaso com flor rosa no bico — gag.
+  - grandalhão fala → se aproxima da câmera, ri (rosto enorme, fish-eye leve) — gag de "cheiro".
+- **P382-383** · 1010 s · estática → PG emoldurado ENTRE AS PERNAS de alguém em primeiro plano (pernas da gordinha e do grandalhão, sapatos) — APR ao fundo junto ao lago e caixote de lenha; flash branco.
+- **P384-385** · 1016 s · PG DOIS CHALÉS de madeira (telhado marrom, varanda, escadas, pilotis), pinheiros e montanha roxa; APR entra de costas, aponta para chalés (time 1 / time 2).
+- **P386-387** · 1021 s · WIPE com PORTA verde-oliva (porta passa na frente) → INTERIOR do chalé: beliches de madeira, colchões amarelos, fogão a lenha preto (barrigudo), tapete redondo laranja (sol), cortina amarela, chão de tábua.
+- **P388-389** · 1024.4 s · interior: morena entra pela porta (mochila de vime), gótica chega c/ mala; PP morena careta de nojo; parede de tábuas, janela, cômoda amarela, ganchos.
+- **P390** · 1032.2 s · novato e gótica conversam ao lado do beliche/fogão: gótica mão na cintura.
+- **P391** · 1038.3 s · exterior varanda do chalé: garota grande com mala de oncinha, cara emburrada.
+- **P392** · 1040.8 s · PG clareira: emo com mochila de acampamento grande; novato agachado no chão; APR entra.
+- **P393** · 1044.2 s · gótica + loira frente à varanda (janela de treliça).
+- **P394** · 1046 s · PP APR rindo (fundo: chalé, pinheiros azuis, céu escurecendo).
+- **P395** · 1050.3 s · PG prédio de BANHEIROS/chuveiros comunitário (blocos de cimento cinza, porta laranja, caminho de pedras, bétulas c/ folhas douradas).
+- **P396** · 1053.2 s · APR careta "eita".
+- **P397-399** · 1056.6 s · varanda: gótica + loira; PP loira olha p/ cima → GRITO (cabeça para trás, boca aberta grade de dentes) — gag de susto; gótica tapa os ouvidos (olhos fechados, careta).
+- **P400** · 1062.3 s · PG porta de tela do chalé (porta verde-oliva com tela xadrez): emo sai, grandalhão e rapaz castanho entram/saem (gag de porta, plano estático 17 s).
+- **P401-403** · 1079.4 s · PP APR cara de paciência/suspiro → caubói na varanda galanteando (mão na aba do chapéu), surfista passa c/ bolsa; APR braços abertos encolhendo ombros (15 s fala).
+- **P404** · 1100.7 s · PP caubói risada.
+- **P405** · 1101.8 s · garota grande + morena: olhar de lado, cochicho.
+- **P406** · 1103.3 s · punk e surfista na varanda; grandão de costas em primeiro plano (sobreposição de planos de profundidade).
+- **P407** · 1105.2 s · PORTA ABERTA: cabeças de vários personagens empilhadas espiando pelo vão (gag de "espiar").
+### Gag da BARATA (1108 s)
+- **P408-409** · 1108.9 s · PLONGÉE inclinado (holandês) dentro do chalé: loira de bandana pula em cima do beliche gritando; barata marrom no chão (tapete laranja = sol com raios).
+- **P410-413** · 1112.4 s · garota grande e gótica na porta; grandão pula assustado (dança medrosa); barata passa entre pés (sandálias).
+- **P414** · 1122.5 s · garota de óculos e morena em cima da cama gritando (dentes cerrados).
+- **P415** · 1123.4 s · pés andando (tênis azul do... caubói?) tentando pisar na barata; sandálias.
+- **P416-417** · 1125.4 s · grandão carrega a loira no colo (ela em cima dele) → barata em close no chão (câmera rente ao chão).
+- **P418** · 1127.7 s · tênis vermelho do punk; punk com MACHADO erguido (contra-plongée, Dutch angle), olhar determinado.
+- **P419** · 1129.7 s · barata em close (contra tapete laranja), anda até a câmera.
+- **P420** · 1130.7 s · TELA VERMELHO-ESCURA (golpe do machado fora de quadro = corte p/ escuro, violência implícita) 1,2 s.
+- **P421-422** · 1131.9 s · atleta vermelho + gótica sorriem; detalhe: lâmina do machado cravada no chão, barata partida (vermelha) ao lado.
+- **P423-428** · 1136 s · atleta vermelho se inclina p/ loira sentada no ombro do grandão; PP alternados (plano/contraplano) atleta sorriso galã, olhos semicerrados ↔ loira olhos enormes azuis, sorriso, mão no queixo (flerte). Fundo parede de tábuas.
+- **P429-430** · 1148.9 s · punk c/ machado no ombro, olhar convencido → FLASH BRANCO.
+- **P431-432** · 1151.9 s · flash → PG REFEITÓRIO (prédio de madeira cinza-esverdeada, telhado vermelho-marrom, árvores amarelas outonais, pinheiros azuis, montanha roxa).
+- **P433** · 1154.8 s · INTERIOR refeitório: mesas compridas de madeira (uma laranja), bancos, vigas do telhado, CABEÇA DE ALCE empalhada (chifres) na parede, luminárias pendentes, balcão; fila de competidores; cozinheiro no balcão.
+- **P434-435** · 1161.3 s · PP cozinheiro grita (boca aberta enorme, dentes, sobrancelha franzida, olho saltado) — chapéu de chef branco, camiseta amarelo-clara.
+- **P436** · 1167.2 s · garota de óculos (boca aberta, mão no queixo) + nerd; BANDEJA de comida (carne marrom, purê branco em tigela lilás, copo laranja, pão) deslizando no balcão.
+- **P437-438** · 1170.1 s · balcão vazio → PPP olho do cozinheiro (close extremo, sobrancelha grossa, olhar desconfiado) — "olho no olho".
+- **P439** · 1173.8 s · garota de óculos e nerd com bandejas; cozinheiro se debruça no balcão ameaçando.
+- **P440-446** · 1178.9 s · fila do refeitório: rapaz castanho + grandalhão (sorri → cara de enjoo); cozinheiro serve com CONCHA gororoba vermelha-marrom em tigela azul; grita; bandejas cinza com compartimentos (talheres, pão de hambúrguer, carne com molho, purê, copo laranja/azul); concha despeja gosma na bandeja (close).
+- **P447-449** · 1200.1 s · garota grande + atleta no balcão; PP atleta desdém; PPP garota grande: sorriso irônico → olhos arregalados (bolinhas brancas) de susto → olhar de lado.
+- **P450-453** · 1205.3 s · garota grande encara cozinheiro, punho cerrado; FLASH BRANCO → INSERT da comida (close extremo: hambúrguer com carne em forma de "ensopado vivo", tigela verde com purê) — a carne se mexe (gag).
+- **P454** · 1210.7 s · loira e gótica sentadas na mesa olhando as bandejas: loira olhos arregalados, gótica nojo.
+- **P455** · 1213.1 s · cozinheiro olhar fixo/ameaçador; mosca passa; ergue punho.
+- **P456-458** · 1215.9 s · gótica: revira olhos → olhos fechados de nojo; INSERT bandeja dela (carne gosmenta, purê na tigela lilás, copo laranja); gótica e loira na mesa.
+- **P459** · 1223.6 s · cozinheiro bate com MARTELO DE CARNE na bancada → espirra molho vermelho na própria cara (gag).
+- **P460-462** · 1226.9 s · gótica com molho vermelho espirrado no rosto/cabelo, cara de nojo, levanta com bandeja → FLASH BRANCO.
+- **P463** · 1229.6 s · PG refeitório: duas mesas cheias comendo (lareira de pedra ao fundo, janelas amarelas); APR entra pela porta (contraluz, montanha azul do lado de fora).
+- **P464** · 1237.4 s · punk e caubói à mesa (caubói fala), ruiva, atleta.
+- **P465-466** · 1239.1 s · CUTELO voa e crava na moldura da porta ao lado do APR (gag), APR nem se mexe.
+- **P467** · 1240.7 s · caubói boca aberta reclamando (comida).
+- **P468** · 1242.9 s · cozinheiro com faca grande, braços cruzados, olhar ameaçador ("pode reclamar...").
+- **P469** · 1244.1 s · PM mesa: emo, morena, novato, loira — conversam/riem.
+- **P470-471** · 1245.9 s · APR de COSTAS em primeiro plano (nuca, cabelo espetado) com dedo erguido p/ mesa; amiga magra + grandão (grandão sorri convencido).
+- **P472-473** · 1254.8 s · WHIP PAN horizontal → PG TOPO DO PENHASCO (rocha cinza, grama verde no topo, céu amarelo com nuvens cinza contornadas): todos de ROUPA DE BANHO na beira (cliffhanger do próximo desafio).
+- **P474-476** · 1256.4 s · PG penhasco em forma de "barbatana" (rocha vertical inclinada c/ pinheiros) sobre o lago, árvore escura em silhueta em primeiro plano à direita, céu dourado; fade out p/ preto.
+- **P477-478** · 1262.4 s · fade-in: PG ilha diurna (sol com espiral) → dissolve p/ penhasco ao entardecer.
+- **P479** · 1272.1 s · estática de TV → confessionário final.

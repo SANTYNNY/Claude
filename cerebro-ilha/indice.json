@@ -1,0 +1,1238 @@
+{
+ "gerado_por": "análise do episódio de referência \"Ilha\" (ep. 01)",
+ "total": 154,
+ "itens": [
+  {
+   "codigo": "PER-I01",
+   "tipo": "personagem",
+   "nome": "Apresentador carismático e sádico",
+   "descricao": "Alto, 4,7 cabeças, mandíbula quadrada com barba por fazer. Cabelo preto despenteado #100E0E; camisa de botão cinza-esverdeada #566260 com bolsos; camiseta branca de manga comprida por baixo; calça cáqui #8C8466; tênis brancos; colar de cordão com pingente verde-oliva #8E8F55. Sorriso largo constante, mão na cintura, dedo erguido. Se diverte com o sofrimento alheio.",
+   "documento": "2-personagens/02-personagens.md",
+   "imagem": "2-personagens/closes/PER-I01_apresentador.jpg"
+  },
+  {
+   "codigo": "PER-I02",
+   "tipo": "personagem",
+   "nome": "Gótica sarcástica",
+   "descricao": "Esguia. Pele #F2E9D9; cabelo chanel preto com mechas #42BAAF; batom escuro esverdeado; corpete preto; mangas listradas verde-oliva; saia preta, meia-calça, coturnos. Braços cruzados, olhos semicerrados, desdém. Revira os olhos.",
+   "documento": "2-personagens/02-personagens.md",
+   "imagem": "2-personagens/closes/PER-I02_gotica.jpg"
+  },
+  {
+   "codigo": "PER-I03",
+   "tipo": "personagem",
+   "nome": "Punk encrenqueiro",
+   "descricao": "Ombro largo, queixo quadrado. Moicano verde #49C756 sobre laterais pretas; piercings e alargadores azul-petróleo; coleira de espinhos; camiseta preta com caveira creme; mangas creme #F5E2BE; calça xadrez escura; tênis vermelhos. Sorriso torto, ameaça com o punho, intimida (aperta bochecha).",
+   "documento": "2-personagens/02-personagens.md",
+   "imagem": "2-personagens/closes/PER-I03_punk.jpg"
+  },
+  {
+   "codigo": "PER-I04",
+   "tipo": "personagem",
+   "nome": "Patricinha arrogante",
+   "descricao": "Cintura fina, cabelo longo liso. Cabelo preto longo #2E2822 com reflexo cinza; top bordô; short cargo cáqui; óculos escuros espelhados. Olhar de lado, careta de nojo, mão no cabelo.",
+   "documento": "2-personagens/02-personagens.md",
+   "imagem": "2-personagens/closes/PER-I04_morena-arrogante.jpg"
+  },
+  {
+   "codigo": "PER-I05",
+   "tipo": "personagem",
+   "nome": "Nerd tagarela (óculos e aparelho)",
+   "descricao": "Baixa, rosto redondo. Óculos grandes de lente azul-clara #D1F9FA; aparelho; rabo castanho #703007 com laço rosa; colete verde-oliva com bottons; calça rosa. Riso enorme (boca D), fala sem parar, abraça todo mundo.",
+   "documento": "2-personagens/02-personagens.md",
+   "imagem": "2-personagens/closes/PER-I05_oculos-aparelho.jpg"
+  },
+  {
+   "codigo": "PER-I06",
+   "tipo": "personagem",
+   "nome": "Cozinheiro ameaçador",
+   "descricao": "Grandalhão, cabeça quadrada pequena, sobrancelha única grossa. Pele #7B5402; chapéu de chef branco; camiseta amarelo-clara #D0D177; avental branco. Grita, encara, faca ou cutelo na mão. Olho saltado.",
+   "documento": "2-personagens/02-personagens.md",
+   "imagem": "2-personagens/closes/PER-I06_cozinheiro.jpg"
+  },
+  {
+   "codigo": "PER-I07",
+   "tipo": "personagem",
+   "nome": "Grandalhão bobo e afetuoso",
+   "descricao": "Corpo largo em bloco, cabeça pequena quadrada. Cabelo amarelo #DFBC0D espetado; regata branca com folha verde-azulada #3FA7A0; bermuda cargo oliva. Comemora com os punhos, abraça esmagando, sorriso bobo.",
+   "documento": "2-personagens/02-personagens.md",
+   "imagem": "2-personagens/closes/PER-I07_grandalhao-loiro.jpg"
+  },
+  {
+   "codigo": "PER-I08",
+   "tipo": "personagem",
+   "nome": "Avoada",
+   "descricao": "Esguia, olhos enormes. Cabelo amarelo longo #E2BD09; bandana azul #73A6F9; olhos azuis; top vermelho; saia laranja listrada; botas. Olhar vazio e sorridente, grita de susto, flerta.",
+   "documento": "2-personagens/02-personagens.md",
+   "imagem": "2-personagens/closes/PER-I08_loira-bandana.jpg"
+  },
+  {
+   "codigo": "PER-I09",
+   "tipo": "personagem",
+   "nome": "Atleta competitiva",
+   "descricao": "Ombro forte, sobrancelha grossa. Rabo de cavalo preto com elástico azul; regata azul-marinho #323473; short; meias altas listradas. Determinada, olhar \"fala sério\", levanta halter.",
+   "documento": "2-personagens/02-personagens.md",
+   "imagem": "2-personagens/closes/PER-I09_atleta-rabo.jpg"
+  },
+  {
+   "codigo": "PER-I10",
+   "tipo": "personagem",
+   "nome": "Garota grande e falante",
+   "descricao": "Corpo largo, rosto de queixo pontudo. Pele #AA6745; rabo preto com faixa creme; argolas prateadas; camiseta creme com estampa de laranjas; jeans. Mão na cintura, desdém, encara o cozinheiro.",
+   "documento": "2-personagens/02-personagens.md",
+   "imagem": "2-personagens/closes/PER-I10_garota-grande.jpg"
+  },
+  {
+   "codigo": "PER-I11",
+   "tipo": "personagem",
+   "nome": "Nerd convencido",
+   "descricao": "Magro, pescoço longo. Cabelo ruivo-castanho #A14705; óculos verdes; camiseta azul-petróleo #027B9A com patch; mangas listradas rosa; teclado pendurado. Fala difícil, se acha galã, é ignorado.",
+   "documento": "2-personagens/02-personagens.md",
+   "imagem": "2-personagens/closes/PER-I11_nerd-teclado.jpg"
+  },
+  {
+   "codigo": "PER-I12",
+   "tipo": "personagem",
+   "nome": "Ruiva elétrica",
+   "descricao": "Cabelo volumoso cacheado. Cabelo laranja #EA8A0A; olhos verdes; top e saia de folhas verdes #70A53D. Energia maníaca, salta, cai, sorri de dentes.",
+   "documento": "2-personagens/02-personagens.md",
+   "imagem": "2-personagens/closes/PER-I12_ruiva.jpg"
+  },
+  {
+   "codigo": "PER-I13",
+   "tipo": "personagem",
+   "nome": "Emo tranquilo",
+   "descricao": "Rosto comprido, franja. Cabelo preto com franja; jaqueta e mochila azul-ardósia; camiseta verde-clara com mão preta; calça camuflada. Sorriso de lado, olhos semicerrados, romance com a gótica.",
+   "documento": "2-personagens/02-personagens.md",
+   "imagem": "2-personagens/closes/PER-I13_emo.jpg"
+  },
+  {
+   "codigo": "PER-I14",
+   "tipo": "personagem",
+   "nome": "Caubói galanteador",
+   "descricao": "Alto, queixo comprido. Chapéu de caubói verde-oliva #97975C; cabelo loiro; camisa rosa #F87BD0 aberta; colar de contas; bermuda jeans. Punho erguido, sorriso de propaganda, mão na aba do chapéu.",
+   "documento": "2-personagens/02-personagens.md",
+   "imagem": "2-personagens/closes/PER-I14_cauboi.jpg"
+  },
+  {
+   "codigo": "PER-I15",
+   "tipo": "personagem",
+   "nome": "Surfista sonolenta",
+   "descricao": "Esguia. Cabelo loiro #F2CF6E em rabo; roupa azul-clara #82D3CE; prancha vermelha #9B0101 e laranja #F5A00A. Olhos meio fechados, voz arrastada, prancha que acerta os outros.",
+   "documento": "2-personagens/02-personagens.md",
+   "imagem": "2-personagens/closes/PER-I15_surfista.jpg"
+  },
+  {
+   "codigo": "PER-I16",
+   "tipo": "personagem",
+   "nome": "Atleta exibido",
+   "descricao": "Queixo largo. Faixa vermelha e branca na testa; agasalho vermelho #A60000; cabelo castanho #533108. Exibido, flerta (olhos semicerrados + sorriso).",
+   "documento": "2-personagens/02-personagens.md",
+   "imagem": "2-personagens/closes/PER-I16_atleta-vermelho.jpg"
+  },
+  {
+   "codigo": "PER-I17",
+   "tipo": "personagem",
+   "nome": "Certinha",
+   "descricao": "Rosto oval. Pele #D39567; chanel castanho #664708; blusa cinza com gola branca; calça oliva. Educada, olhar de lado desconfiado.",
+   "documento": "2-personagens/02-personagens.md",
+   "imagem": "2-personagens/closes/PER-I17_chanel.jpg"
+  },
+  {
+   "codigo": "PER-I18",
+   "tipo": "personagem",
+   "nome": "Esquisito do gorro",
+   "descricao": "Curvado, cara de sono. Gorro azul-petróleo #06605E com pompom; moletom verde-oliva; calça azul. Apático, olhar perdido.",
+   "documento": "2-personagens/02-personagens.md",
+   "imagem": "2-personagens/closes/PER-I18_gorro.jpg"
+  },
+  {
+   "codigo": "PER-I19",
+   "tipo": "personagem",
+   "nome": "Galã moreno",
+   "descricao": "Ombro largo, cabelo médio. Pele #C77D47; cabelo castanho-escuro; regata verde-oliva; colar de cordão. Sorriso confiante; as garotas desmaiam.",
+   "documento": "2-personagens/02-personagens.md",
+   "imagem": "2-personagens/closes/PER-I19_moreno-gala.jpg"
+  },
+  {
+   "codigo": "PER-I20",
+   "tipo": "personagem",
+   "nome": "Amiga magra (dupla)",
+   "descricao": "Esguia. Pele #D49464; marias-chiquinhas pretas com elástico rosa; top listrado preto e branco; short rosa. Empolgada, dramática, chora quando separam a dupla.",
+   "documento": "2-personagens/02-personagens.md",
+   "imagem": "2-personagens/closes/PER-I20_amiga-magra.jpg"
+  },
+  {
+   "codigo": "PER-I21",
+   "tipo": "personagem",
+   "nome": "Amiga gordinha (dupla)",
+   "descricao": "Corpo de bola. Pele #F6D2A9; marias-chiquinhas pretas; top listrado; short rosa #F494C4. Fofa (mãos no peito), desmaia pelo galã.",
+   "documento": "2-personagens/02-personagens.md",
+   "imagem": "2-personagens/closes/PER-I21_amiga-gordinha.jpg"
+  },
+  {
+   "codigo": "PER-I22",
+   "tipo": "personagem",
+   "nome": "Grandão sério",
+   "descricao": "Bloco, cabeça quadrada com cavanhaque. Pele marrom; bandana branca; camiseta verde-oliva com letra laranja; calça cinza. Confiante, joinha, troca olhares hostis.",
+   "documento": "2-personagens/02-personagens.md",
+   "imagem": "2-personagens/closes/PER-I22_grandao-bandana.jpg"
+  },
+  {
+   "codigo": "PER-I23",
+   "tipo": "personagem",
+   "nome": "Novato pegador",
+   "descricao": "Magrelo, dente para fora. Cabelo castanho #70440A; camiseta creme; bermuda. Tenta galantear todas e não consegue carregar malas.",
+   "documento": "2-personagens/02-personagens.md",
+   "imagem": "2-personagens/closes/PER-I23_novato-dente.jpg"
+  },
+  {
+   "codigo": "PER-I24",
+   "tipo": "personagem",
+   "nome": "Rapaz comum",
+   "descricao": "Médio, cabelo repartido. Pele #D49464; cabelo castanho-escuro; camiseta branca com estampa vermelha; colete azul-esverdeado. Olhar desconfiado de lado.",
+   "documento": "2-personagens/02-personagens.md",
+   "imagem": "2-personagens/closes/PER-I24_rapaz-colete.jpg"
+  },
+  {
+   "codigo": "PER-IA01",
+   "tipo": "animal",
+   "nome": "Urso",
+   "descricao": "Marrom, boca vermelha com dentes brancos triangulares, garras cinza (../4-cenarios/objetos/individuais/OBJ-I12.jpg)",
+   "documento": "2-personagens/02-personagens.md",
+   "imagem": null
+  },
+  {
+   "codigo": "PER-IA02",
+   "tipo": "animal",
+   "nome": "Cervo",
+   "descricao": "Bege, pernas longas finas, chifres claros (OBJ-I10)",
+   "documento": "2-personagens/02-personagens.md",
+   "imagem": null
+  },
+  {
+   "codigo": "PER-IA03",
+   "tipo": "animal",
+   "nome": "Barata",
+   "descricao": "Marrom em gota, patas de linha, aparece em close (OBJ-I09)",
+   "documento": "2-personagens/02-personagens.md",
+   "imagem": null
+  },
+  {
+   "codigo": "PER-IA04",
+   "tipo": "animal",
+   "nome": "Tubarões",
+   "descricao": "Azul-ardósia, boca rosa enorme com dentes em serra, aos pares (OBJ-I11)",
+   "documento": "2-personagens/02-personagens.md",
+   "imagem": null
+  },
+  {
+   "codigo": "PER-IA05",
+   "tipo": "animal",
+   "nome": "Mergulhão",
+   "descricao": "Preto e branco, olho vermelho, bico verde-azulado (OBJ-I14)",
+   "documento": "2-personagens/02-personagens.md",
+   "imagem": null
+  },
+  {
+   "codigo": "PER-IA06",
+   "tipo": "animal",
+   "nome": "Gaivota",
+   "descricao": "Branca, bico amarelo, cara mal-humorada (OBJ-I15)",
+   "documento": "2-personagens/02-personagens.md",
+   "imagem": null
+  },
+  {
+   "codigo": "PER-IA07",
+   "tipo": "animal",
+   "nome": "Larva gigante",
+   "descricao": "Amarelo-esverdeada em gomos, olho de pálpebra (OBJ-I13)",
+   "documento": "2-personagens/02-personagens.md",
+   "imagem": null
+  },
+  {
+   "codigo": "PER-IA08",
+   "tipo": "animal",
+   "nome": "Esquilo azul, porco-espinho rosa, passarinho azul",
+   "descricao": "Figurantes da abertura",
+   "documento": "2-personagens/02-personagens.md",
+   "imagem": null
+  },
+  {
+   "codigo": "EI01",
+   "tipo": "expressao",
+   "nome": "Neutro / falando",
+   "descricao": "pontos",
+   "documento": "2-personagens/03-expressoes.md",
+   "imagem": "2-personagens/expressoes/individuais/EI01.jpg"
+  },
+  {
+   "codigo": "EI02",
+   "tipo": "expressao",
+   "nome": "Sorriso largo",
+   "descricao": "semicerrados ou pontos",
+   "documento": "2-personagens/03-expressoes.md",
+   "imagem": "2-personagens/expressoes/individuais/EI02.jpg"
+  },
+  {
+   "codigo": "EI03",
+   "tipo": "expressao",
+   "nome": "Riso escancarado",
+   "descricao": "apertados ou arregalados",
+   "documento": "2-personagens/03-expressoes.md",
+   "imagem": "2-personagens/expressoes/individuais/EI03.jpg"
+  },
+  {
+   "codigo": "EI04",
+   "tipo": "expressao",
+   "nome": "Convencido",
+   "descricao": "pálpebra baixa",
+   "documento": "2-personagens/03-expressoes.md",
+   "imagem": "2-personagens/expressoes/individuais/EI04.jpg"
+  },
+  {
+   "codigo": "EI05",
+   "tipo": "expressao",
+   "nome": "Desdém",
+   "descricao": "pálpebra baixa",
+   "documento": "2-personagens/03-expressoes.md",
+   "imagem": "2-personagens/expressoes/individuais/EI05.jpg"
+  },
+  {
+   "codigo": "EI06",
+   "tipo": "expressao",
+   "nome": "Nojo",
+   "descricao": "fechados e franzidos",
+   "documento": "2-personagens/03-expressoes.md",
+   "imagem": "2-personagens/expressoes/individuais/EI06.jpg"
+  },
+  {
+   "codigo": "EI07",
+   "tipo": "expressao",
+   "nome": "Raiva / grito",
+   "descricao": "pontos pequenos",
+   "documento": "2-personagens/03-expressoes.md",
+   "imagem": "2-personagens/expressoes/individuais/EI07.jpg"
+  },
+  {
+   "codigo": "EI08",
+   "tipo": "expressao",
+   "nome": "Constrangido",
+   "descricao": "pontos ou fechados",
+   "documento": "2-personagens/03-expressoes.md",
+   "imagem": "2-personagens/expressoes/individuais/EI08.jpg"
+  },
+  {
+   "codigo": "EI09",
+   "tipo": "expressao",
+   "nome": "Susto",
+   "descricao": "arregalados (esclera branca)",
+   "documento": "2-personagens/03-expressoes.md",
+   "imagem": "2-personagens/expressoes/individuais/EI09.jpg"
+  },
+  {
+   "codigo": "EI10",
+   "tipo": "expressao",
+   "nome": "Flerte",
+   "descricao": "íris de lado, pálpebra",
+   "documento": "2-personagens/03-expressoes.md",
+   "imagem": "2-personagens/expressoes/individuais/EI10.jpg"
+  },
+  {
+   "codigo": "EI11",
+   "tipo": "expressao",
+   "nome": "Entediado / sonolento",
+   "descricao": "meio fechados",
+   "documento": "2-personagens/03-expressoes.md",
+   "imagem": "2-personagens/expressoes/individuais/EI11.jpg"
+  },
+  {
+   "codigo": "EI12",
+   "tipo": "expressao",
+   "nome": "Grito de medo",
+   "descricao": "fechados",
+   "documento": "2-personagens/03-expressoes.md",
+   "imagem": "2-personagens/expressoes/individuais/EI12.jpg"
+  },
+  {
+   "codigo": "EI13",
+   "tipo": "expressao",
+   "nome": "Desmaio / suspiro",
+   "descricao": "fechados",
+   "documento": "2-personagens/03-expressoes.md",
+   "imagem": "2-personagens/expressoes/individuais/EI13.jpg"
+  },
+  {
+   "codigo": "EI14",
+   "tipo": "expressao",
+   "nome": "Choro dramático",
+   "descricao": "fechados, apertados",
+   "documento": "2-personagens/03-expressoes.md",
+   "imagem": "2-personagens/expressoes/individuais/EI14.jpg"
+  },
+  {
+   "codigo": "EI15",
+   "tipo": "expressao",
+   "nome": "Esforço",
+   "descricao": "arregalados",
+   "documento": "2-personagens/03-expressoes.md",
+   "imagem": "2-personagens/expressoes/individuais/EI15.jpg"
+  },
+  {
+   "codigo": "EI16",
+   "tipo": "expressao",
+   "nome": "Fofura / empolgação",
+   "descricao": "arregalados e brilhantes",
+   "documento": "2-personagens/03-expressoes.md",
+   "imagem": "2-personagens/expressoes/individuais/EI16.jpg"
+  },
+  {
+   "codigo": "EI17",
+   "tipo": "expressao",
+   "nome": "Ameaça",
+   "descricao": "pálpebra baixa",
+   "documento": "2-personagens/03-expressoes.md",
+   "imagem": "2-personagens/expressoes/individuais/EI17.jpg"
+  },
+  {
+   "codigo": "EI18",
+   "tipo": "expressao",
+   "nome": "Dúvida / \"hmm\"",
+   "descricao": "pontos",
+   "documento": "2-personagens/03-expressoes.md",
+   "imagem": "2-personagens/expressoes/individuais/EI18.jpg"
+  },
+  {
+   "codigo": "EI19",
+   "tipo": "expressao",
+   "nome": "Desconfiança",
+   "descricao": "íris de lado",
+   "documento": "2-personagens/03-expressoes.md",
+   "imagem": "2-personagens/expressoes/individuais/EI19.jpg"
+  },
+  {
+   "codigo": "EI20",
+   "tipo": "expressao",
+   "nome": "Alegria boba",
+   "descricao": "pontos olhando para cima",
+   "documento": "2-personagens/03-expressoes.md",
+   "imagem": "2-personagens/expressoes/individuais/EI20.jpg"
+  },
+  {
+   "codigo": "MI01",
+   "tipo": "movimento",
+   "nome": "Entrar em quadro",
+   "descricao": "Entra pela lateral ou por baixo, já em pose, e para com uma leve acomodação",
+   "documento": "3-movimento/04-movimentos.md",
+   "imagem": null
+  },
+  {
+   "codigo": "MI02",
+   "tipo": "movimento",
+   "nome": "Chegada com mala",
+   "descricao": "Caminhada em PG pelo cais, mala na mão, para diante do APR",
+   "documento": "3-movimento/04-movimentos.md",
+   "imagem": null
+  },
+  {
+   "codigo": "MI03",
+   "tipo": "movimento",
+   "nome": "Gesto de apresentador",
+   "descricao": "Mão na cintura + dedo erguido, mão aberta \"explicando\" ou polegares para si",
+   "documento": "3-movimento/04-movimentos.md",
+   "imagem": null
+  },
+  {
+   "codigo": "MI04",
+   "tipo": "movimento",
+   "nome": "Braços abertos",
+   "descricao": "Abre os braços: \"bem-vindos\" ou \"ta-dá\"",
+   "documento": "3-movimento/04-movimentos.md",
+   "imagem": null
+  },
+  {
+   "codigo": "MI05",
+   "tipo": "movimento",
+   "nome": "Abraço e agarrão",
+   "descricao": "Pula no pescoço ou levanta o outro no colo, espremendo",
+   "documento": "3-movimento/04-movimentos.md",
+   "imagem": null
+  },
+  {
+   "codigo": "MI06",
+   "tipo": "movimento",
+   "nome": "Queda / impacto",
+   "descricao": "Cai sobre objeto ou na água, com splash ou malas voando. A pose de impacto segura",
+   "documento": "3-movimento/04-movimentos.md",
+   "imagem": null
+  },
+  {
+   "codigo": "MI07",
+   "tipo": "movimento",
+   "nome": "Salto com smear",
+   "descricao": "Pulo longo com o corpo esticado e borrão, aterrissagem errada",
+   "documento": "3-movimento/04-movimentos.md",
+   "imagem": null
+  },
+  {
+   "codigo": "MI08",
+   "tipo": "movimento",
+   "nome": "Giro com objeto (gag repetida)",
+   "descricao": "Vira com prancha ou mala longa e acerta quem está atrás, 2×",
+   "documento": "3-movimento/04-movimentos.md",
+   "imagem": null
+  },
+  {
+   "codigo": "MI09",
+   "tipo": "movimento",
+   "nome": "Pulo de susto",
+   "descricao": "Sobe na cama ou no colo de alguém, encolhe as pernas",
+   "documento": "3-movimento/04-movimentos.md",
+   "imagem": null
+  },
+  {
+   "codigo": "MI10",
+   "tipo": "movimento",
+   "nome": "Fala parada",
+   "descricao": "Corpo fixo; troca boca, sobrancelha e 1 gesto por frase",
+   "documento": "3-movimento/04-movimentos.md",
+   "imagem": null
+  },
+  {
+   "codigo": "MI11",
+   "tipo": "movimento",
+   "nome": "De costas para a câmera",
+   "descricao": "Personagem de costas em primeiro plano, apontando para o fundo",
+   "documento": "3-movimento/04-movimentos.md",
+   "imagem": null
+  },
+  {
+   "codigo": "MI12",
+   "tipo": "movimento",
+   "nome": "Arremesso / golpe",
+   "descricao": "Machado erguido e golpe fora de quadro; cutelo voando e cravando",
+   "documento": "3-movimento/04-movimentos.md",
+   "imagem": null
+  },
+  {
+   "codigo": "MI13",
+   "tipo": "movimento",
+   "nome": "Desmaio",
+   "descricao": "Amolece e cai de lado nos braços de alguém",
+   "documento": "3-movimento/04-movimentos.md",
+   "imagem": null
+  },
+  {
+   "codigo": "MI14",
+   "tipo": "movimento",
+   "nome": "Comemoração",
+   "descricao": "Punhos erguidos, pulinhos",
+   "documento": "3-movimento/04-movimentos.md",
+   "imagem": null
+  },
+  {
+   "codigo": "MI15",
+   "tipo": "movimento",
+   "nome": "Espiar",
+   "descricao": "Cabeças empilhadas no vão da porta",
+   "documento": "3-movimento/04-movimentos.md",
+   "imagem": null
+  },
+  {
+   "codigo": "MI16",
+   "tipo": "movimento",
+   "nome": "Interação de intimidação",
+   "descricao": "Aperta bochecha, punho na cara, encara de perto",
+   "documento": "3-movimento/04-movimentos.md",
+   "imagem": null
+  },
+  {
+   "codigo": "MI17",
+   "tipo": "movimento",
+   "nome": "Exibição",
+   "descricao": "Pose de \"fisiculturista\" ou de modelo, mão no cabelo",
+   "documento": "3-movimento/04-movimentos.md",
+   "imagem": null
+  },
+  {
+   "codigo": "CI01",
+   "tipo": "camera",
+   "nome": "Plano fixo",
+   "descricao": "Câmera parada, a cena acontece dentro do quadro. Padrão dos diálogos",
+   "documento": "3-movimento/04-movimentos.md",
+   "imagem": null
+  },
+  {
+   "codigo": "CI02",
+   "tipo": "camera",
+   "nome": "Pan pela fila",
+   "descricao": "Travelling lateral lento por uma fila de personagens (cenário largo)",
+   "documento": "3-movimento/04-movimentos.md",
+   "imagem": null
+  },
+  {
+   "codigo": "CI03",
+   "tipo": "camera",
+   "nome": "Tilt-up de apresentação",
+   "descricao": "Começa nos pés (sapato, botas) e sobe até o rosto. É assim que entra um personagem \"especial\"",
+   "documento": "3-movimento/04-movimentos.md",
+   "imagem": null
+  },
+  {
+   "codigo": "CI04",
+   "tipo": "camera",
+   "nome": "Zoom-out de revelação",
+   "descricao": "Do personagem no cais até a ilha inteira",
+   "documento": "3-movimento/04-movimentos.md",
+   "imagem": null
+  },
+  {
+   "codigo": "CI05",
+   "tipo": "camera",
+   "nome": "Whip pan",
+   "descricao": "Giro rápido com borrão horizontal ou diagonal; serve de corte de gag (\"enquanto isso...\")",
+   "documento": "3-movimento/04-movimentos.md",
+   "imagem": null
+  },
+  {
+   "codigo": "CI06",
+   "tipo": "camera",
+   "nome": "Voo de câmera",
+   "descricao": "Movimento rápido pelo cenário (troncos, pinheiros, lago) com borrão e parallax",
+   "documento": "3-movimento/04-movimentos.md",
+   "imagem": null
+  },
+  {
+   "codigo": "CI07",
+   "tipo": "camera",
+   "nome": "Contra-plongée com céu",
+   "descricao": "Câmera baixa, personagem contra o céu azul: chegada heroica, foto",
+   "documento": "3-movimento/04-movimentos.md",
+   "imagem": null
+  },
+  {
+   "codigo": "CI08",
+   "tipo": "camera",
+   "nome": "Plongée / holandês",
+   "descricao": "Câmera alta ou inclinada: caos, perigo (barata, machado)",
+   "documento": "3-movimento/04-movimentos.md",
+   "imagem": null
+  },
+  {
+   "codigo": "CI09",
+   "tipo": "camera",
+   "nome": "Sobre o ombro / de costas",
+   "descricao": "Nuca ou ombro em primeiro plano, interlocutor ao fundo",
+   "documento": "3-movimento/04-movimentos.md",
+   "imagem": null
+  },
+  {
+   "codigo": "CI10",
+   "tipo": "camera",
+   "nome": "Close extremo",
+   "descricao": "Olho ou boca enchendo a tela: ameaça, ênfase",
+   "documento": "3-movimento/04-movimentos.md",
+   "imagem": null
+  },
+  {
+   "codigo": "CI11",
+   "tipo": "camera",
+   "nome": "Moldura em primeiro plano",
+   "descricao": "Pernas, porta ou bandeira enquadrando a cena",
+   "documento": "3-movimento/04-movimentos.md",
+   "imagem": null
+  },
+  {
+   "codigo": "CI12",
+   "tipo": "camera",
+   "nome": "Câmera escondida",
+   "descricao": "Fixa, frontal, PM, personagem sentado (confessionário)",
+   "documento": "3-movimento/04-movimentos.md",
+   "imagem": null
+  },
+  {
+   "codigo": "CI13",
+   "tipo": "camera",
+   "nome": "Trio de reação",
+   "descricao": "2–4 rostos em PP, lado a lado, reagindo juntos",
+   "documento": "3-movimento/04-movimentos.md",
+   "imagem": null
+  },
+  {
+   "codigo": "CI14",
+   "tipo": "camera",
+   "nome": "Tilt por objeto alto",
+   "descricao": "Sobe por tronco ou totem até revelar algo",
+   "documento": "3-movimento/04-movimentos.md",
+   "imagem": null
+  },
+  {
+   "codigo": "CI15",
+   "tipo": "camera",
+   "nome": "Push-in leve",
+   "descricao": "Aproximação lenta durante a fala do apresentador",
+   "documento": "3-movimento/04-movimentos.md",
+   "imagem": null
+  },
+  {
+   "codigo": "CI16",
+   "tipo": "camera",
+   "nome": "Plano e contraplano",
+   "descricao": "Alterna PP de dois personagens (flerte, discussão)",
+   "documento": "3-movimento/04-movimentos.md",
+   "imagem": null
+  },
+  {
+   "codigo": "CEN-I01",
+   "tipo": "cenario",
+   "nome": "Cais e placa",
+   "descricao": "Cais de tábuas cinza-oliva em diagonal; pilares; pneu preto pendurado; placa de madeira bege com letras vermelhas; praia bege; lago turquesa; escada e estrutura do cais ao fundo",
+   "documento": "4-cenarios/05-cenarios.md",
+   "imagem": "4-cenarios/miniaturas/individuais/CEN-I01.jpg"
+  },
+  {
+   "codigo": "CEN-I02",
+   "tipo": "cenario",
+   "nome": "Ilha, vista geral",
+   "descricao": "Ilha arborizada, chalés pequenos, cais, rocha-barbatana à direita, sol com espiral, água turquesa",
+   "documento": "4-cenarios/05-cenarios.md",
+   "imagem": "4-cenarios/miniaturas/individuais/CEN-I02.jpg"
+  },
+  {
+   "codigo": "CEN-I03",
+   "tipo": "cenario",
+   "nome": "Clareira da fogueira",
+   "descricao": "Tocos de árvore em semicírculo, fogueira de pedras e lenha, tambor de lata, placa de madeira em arco, pinheiros azulados",
+   "documento": "4-cenarios/05-cenarios.md",
+   "imagem": "4-cenarios/miniaturas/individuais/CEN-I03.jpg"
+  },
+  {
+   "codigo": "CEN-I04",
+   "tipo": "cenario",
+   "nome": "Floresta azul",
+   "descricao": "Pinheiros azul-índigo e azul-petróleo em camadas, troncos marrons, chão oliva",
+   "documento": "4-cenarios/05-cenarios.md",
+   "imagem": "4-cenarios/miniaturas/individuais/CEN-I04.jpg"
+  },
+  {
+   "codigo": "CEN-I05",
+   "tipo": "cenario",
+   "nome": "Lago e morros roxos",
+   "descricao": "Água turquesa chapada com reflexos em linha clara; morros cinza-violeta com pinheirinhos; céu azul-claro",
+   "documento": "4-cenarios/05-cenarios.md",
+   "imagem": "4-cenarios/miniaturas/individuais/CEN-I05.jpg"
+  },
+  {
+   "codigo": "CEN-I06",
+   "tipo": "cenario",
+   "nome": "Praia",
+   "descricao": "Areia bege-clara, pedras cinza, mar turquesa, pinheiro solitário",
+   "documento": "4-cenarios/05-cenarios.md",
+   "imagem": "4-cenarios/miniaturas/individuais/CEN-I06.jpg"
+  },
+  {
+   "codigo": "CEN-I07",
+   "tipo": "cenario",
+   "nome": "Cachoeira",
+   "descricao": "Penhasco marrom recortado; queda d'água verde-água; sol branco com anéis",
+   "documento": "4-cenarios/05-cenarios.md",
+   "imagem": "4-cenarios/miniaturas/individuais/CEN-I07.jpg"
+  },
+  {
+   "codigo": "CEN-I08",
+   "tipo": "cenario",
+   "nome": "Confessionário (banheiro externo)",
+   "descricao": "Tábuas marrons verticais; tela xadrez no alto; prateleira com rolo de papel e garrafa; vaso; moscas",
+   "documento": "4-cenarios/05-cenarios.md",
+   "imagem": "4-cenarios/miniaturas/individuais/CEN-I08.jpg"
+  },
+  {
+   "codigo": "CEN-I09",
+   "tipo": "cenario",
+   "nome": "Chalés, exterior",
+   "descricao": "2 chalés de madeira com telhado marrom, varanda, escadas e pilotis; pinheiros azuis; montanha roxa; bétulas brancas",
+   "documento": "4-cenarios/05-cenarios.md",
+   "imagem": "4-cenarios/miniaturas/individuais/CEN-I09.jpg"
+  },
+  {
+   "codigo": "CEN-I10",
+   "tipo": "cenario",
+   "nome": "Chalé, interior",
+   "descricao": "Beliches de madeira com colchão amarelo; fogão a lenha preto; tapete redondo laranja (sol); cortina amarela; janela",
+   "documento": "4-cenarios/05-cenarios.md",
+   "imagem": "4-cenarios/miniaturas/individuais/CEN-I10.jpg"
+  },
+  {
+   "codigo": "CEN-I11",
+   "tipo": "cenario",
+   "nome": "Varanda do chalé",
+   "descricao": "Parede de tábuas cinza-esverdeadas; porta com tela; janela de treliça; corrimão",
+   "documento": "4-cenarios/05-cenarios.md",
+   "imagem": "4-cenarios/miniaturas/individuais/CEN-I11.jpg"
+  },
+  {
+   "codigo": "CEN-I12",
+   "tipo": "cenario",
+   "nome": "Banheiros comunitários",
+   "descricao": "Bloco de cimento cinza, porta laranja, caminho de pedras, bétulas com folhas douradas",
+   "documento": "4-cenarios/05-cenarios.md",
+   "imagem": "4-cenarios/miniaturas/individuais/CEN-I12.jpg"
+  },
+  {
+   "codigo": "CEN-I13",
+   "tipo": "cenario",
+   "nome": "Refeitório, exterior",
+   "descricao": "Galpão de madeira cinza-esverdeada, telhado vermelho-marrom, árvores outonais amarelas, pinheiros azuis",
+   "documento": "4-cenarios/05-cenarios.md",
+   "imagem": "4-cenarios/miniaturas/individuais/CEN-I13.jpg"
+  },
+  {
+   "codigo": "CEN-I14",
+   "tipo": "cenario",
+   "nome": "Refeitório, interior",
+   "descricao": "Mesas compridas e bancos; vigas; cabeça de alce na parede; luminárias pendentes; lareira de pedra; janelas amarelas",
+   "documento": "4-cenarios/05-cenarios.md",
+   "imagem": "4-cenarios/miniaturas/individuais/CEN-I14.jpg"
+  },
+  {
+   "codigo": "CEN-I15",
+   "tipo": "cenario",
+   "nome": "Balcão da cozinha",
+   "descricao": "Balcão bege; bandejas cinza com compartimentos; janela de serviço; parede oliva",
+   "documento": "4-cenarios/05-cenarios.md",
+   "imagem": "4-cenarios/miniaturas/individuais/CEN-I15.jpg"
+  },
+  {
+   "codigo": "CEN-I16",
+   "tipo": "cenario",
+   "nome": "Penhasco-barbatana",
+   "descricao": "Rocha vertical inclinada com pinheiros no topo; lago; árvore escura em silhueta à frente; céu dourado",
+   "documento": "4-cenarios/05-cenarios.md",
+   "imagem": "4-cenarios/miniaturas/individuais/CEN-I16.jpg"
+  },
+  {
+   "codigo": "CEN-I17",
+   "tipo": "cenario",
+   "nome": "Topo do penhasco",
+   "descricao": "Borda de rocha cinza com grama no topo; céu amarelo com nuvens cinza contornadas",
+   "documento": "4-cenarios/05-cenarios.md",
+   "imagem": "4-cenarios/miniaturas/individuais/CEN-I17.jpg"
+  },
+  {
+   "codigo": "CEN-I18",
+   "tipo": "cenario",
+   "nome": "Iate no lago",
+   "descricao": "Iate branco com faixa dourada e escotilhas; espuma; morros roxos",
+   "documento": "4-cenarios/05-cenarios.md",
+   "imagem": "4-cenarios/miniaturas/individuais/CEN-I18.jpg"
+  },
+  {
+   "codigo": "CEN-I19",
+   "tipo": "cenario",
+   "nome": "Céu com sol em espiral",
+   "descricao": "Céu azul-claro chapado; sol creme com espiral de linhas; nuvens em recorte ondulado",
+   "documento": "4-cenarios/05-cenarios.md",
+   "imagem": "4-cenarios/miniaturas/individuais/CEN-I19.jpg"
+  },
+  {
+   "codigo": "CEN-I20",
+   "tipo": "cenario",
+   "nome": "Noite: fogueira e lua",
+   "descricao": "Lua cheia gigante amarelo-pálida; céu verde-acinzentado escuro; fogueira laranja",
+   "documento": "4-cenarios/05-cenarios.md",
+   "imagem": "4-cenarios/miniaturas/individuais/CEN-I20.jpg"
+  },
+  {
+   "codigo": "CEN-I21",
+   "tipo": "cenario",
+   "nome": "Clareira ao entardecer",
+   "descricao": "Rocha e terra rosadas; grama oliva; tocos; luz baixa",
+   "documento": "4-cenarios/05-cenarios.md",
+   "imagem": "4-cenarios/miniaturas/individuais/CEN-I21.jpg"
+  },
+  {
+   "codigo": "CEN-I22",
+   "tipo": "cenario",
+   "nome": "Cais visto do alto",
+   "descricao": "Tábuas do cais em diagonal; faixa de lago turquesa saturado no topo; terra oliva",
+   "documento": "4-cenarios/05-cenarios.md",
+   "imagem": "4-cenarios/miniaturas/individuais/CEN-I22.jpg"
+  },
+  {
+   "codigo": "CEN-I23",
+   "tipo": "cenario",
+   "nome": "Sob o cais",
+   "descricao": "Pilares e escada escuros, praia bege, lago",
+   "documento": "4-cenarios/05-cenarios.md",
+   "imagem": "4-cenarios/miniaturas/individuais/CEN-I23.jpg"
+  },
+  {
+   "codigo": "CEN-I24",
+   "tipo": "cenario",
+   "nome": "Refeitório com mesas cheias",
+   "descricao": "Duas mesas, lareira, janelas amarelas",
+   "documento": "4-cenarios/05-cenarios.md",
+   "imagem": "4-cenarios/miniaturas/individuais/CEN-I24.jpg"
+  },
+  {
+   "codigo": "OBJ-I01",
+   "tipo": "objeto",
+   "nome": "Iate branco",
+   "descricao": "Casco branco com faixa e corrimão dourados, janelas escuras, escotilhas redondas, espuma branca",
+   "documento": "4-cenarios/06-objetos-e-fx.md",
+   "imagem": "4-cenarios/objetos/individuais/OBJ-I01.jpg"
+  },
+  {
+   "codigo": "OBJ-I02",
+   "tipo": "objeto",
+   "nome": "Pilha de malas",
+   "descricao": "Malas de oncinha, roxas, pretas e bege, mochila, caixas",
+   "documento": "4-cenarios/06-objetos-e-fx.md",
+   "imagem": "4-cenarios/objetos/individuais/OBJ-I02.jpg"
+  },
+  {
+   "codigo": "OBJ-I03",
+   "tipo": "objeto",
+   "nome": "Bandeira do time",
+   "descricao": "Pano verde-claro (ou vermelho-rosado) com brasão oval bege e animal estilizado",
+   "documento": "4-cenarios/06-objetos-e-fx.md",
+   "imagem": "4-cenarios/objetos/individuais/OBJ-I03.jpg"
+  },
+  {
+   "codigo": "OBJ-I04",
+   "tipo": "objeto",
+   "nome": "Câmera escondida",
+   "descricao": "Câmera de vídeo presa com fita adesiva cinza num totem; luz vermelha",
+   "documento": "4-cenarios/06-objetos-e-fx.md",
+   "imagem": "4-cenarios/objetos/individuais/OBJ-I04.jpg"
+  },
+  {
+   "codigo": "OBJ-I05",
+   "tipo": "objeto",
+   "nome": "Claquete",
+   "descricao": "Listras preto e branco, visor laranja com contagem",
+   "documento": "4-cenarios/06-objetos-e-fx.md",
+   "imagem": "4-cenarios/objetos/individuais/OBJ-I05.jpg"
+  },
+  {
+   "codigo": "OBJ-I06",
+   "tipo": "objeto",
+   "nome": "Refletor de cinema",
+   "descricao": "Refletor preto com aletas e feixe de luz",
+   "documento": "4-cenarios/06-objetos-e-fx.md",
+   "imagem": "4-cenarios/objetos/individuais/OBJ-I06.jpg"
+  },
+  {
+   "codigo": "OBJ-I07",
+   "tipo": "objeto",
+   "nome": "Bandeja de comida",
+   "descricao": "Bandeja cinza com compartimentos; carne gosmenta com molho vermelho; purê em tigela lilás; copo laranja e azul; pão",
+   "documento": "4-cenarios/06-objetos-e-fx.md",
+   "imagem": "4-cenarios/objetos/individuais/OBJ-I07.jpg"
+  },
+  {
+   "codigo": "OBJ-I08",
+   "tipo": "objeto",
+   "nome": "Machado e cutelo",
+   "descricao": "Lâmina cinza-azulada, cabo de madeira",
+   "documento": "4-cenarios/06-objetos-e-fx.md",
+   "imagem": "4-cenarios/objetos/individuais/OBJ-I08.jpg"
+  },
+  {
+   "codigo": "OBJ-I09",
+   "tipo": "objeto",
+   "nome": "Barata",
+   "descricao": "Marrom, oval, patas de linha",
+   "documento": "4-cenarios/06-objetos-e-fx.md",
+   "imagem": "4-cenarios/objetos/individuais/OBJ-I09.jpg"
+  },
+  {
+   "codigo": "OBJ-I10",
+   "tipo": "objeto",
+   "nome": "Cervo",
+   "descricao": "Corpo bege, chifres claros",
+   "documento": "4-cenarios/06-objetos-e-fx.md",
+   "imagem": "4-cenarios/objetos/individuais/OBJ-I10.jpg"
+  },
+  {
+   "codigo": "OBJ-I11",
+   "tipo": "objeto",
+   "nome": "Tubarões",
+   "descricao": "Par de tubarões azuis com bocarra rosa",
+   "documento": "4-cenarios/06-objetos-e-fx.md",
+   "imagem": "4-cenarios/objetos/individuais/OBJ-I11.jpg"
+  },
+  {
+   "codigo": "OBJ-I12",
+   "tipo": "objeto",
+   "nome": "Urso",
+   "descricao": "Marrom, rugindo entre pinheiros",
+   "documento": "4-cenarios/06-objetos-e-fx.md",
+   "imagem": "4-cenarios/objetos/individuais/OBJ-I12.jpg"
+  },
+  {
+   "codigo": "OBJ-I13",
+   "tipo": "objeto",
+   "nome": "Larva no prato",
+   "descricao": "Larva gigante sobre vermes, prato azul-petróleo",
+   "documento": "4-cenarios/06-objetos-e-fx.md",
+   "imagem": "4-cenarios/objetos/individuais/OBJ-I13.jpg"
+  },
+  {
+   "codigo": "OBJ-I14",
+   "tipo": "objeto",
+   "nome": "Mergulhão no vaso",
+   "descricao": "Ave preta e branca com flor no bico",
+   "documento": "4-cenarios/06-objetos-e-fx.md",
+   "imagem": "4-cenarios/objetos/individuais/OBJ-I14.jpg"
+  },
+  {
+   "codigo": "OBJ-I15",
+   "tipo": "objeto",
+   "nome": "Gaivota presa",
+   "descricao": "Gaivota com anel de plástico, lixo na areia",
+   "documento": "4-cenarios/06-objetos-e-fx.md",
+   "imagem": "4-cenarios/objetos/individuais/OBJ-I15.jpg"
+  },
+  {
+   "codigo": "OBJ-I16",
+   "tipo": "objeto",
+   "nome": "Foto revelada",
+   "descricao": "Pilha de fotos sobre madeira molhada, imagem do grupo na água",
+   "documento": "4-cenarios/06-objetos-e-fx.md",
+   "imagem": "4-cenarios/objetos/individuais/OBJ-I16.jpg"
+  },
+  {
+   "codigo": "OBJ-I17",
+   "tipo": "objeto",
+   "nome": "Alto-falante",
+   "descricao": "Caixa preta com grade redonda e botões laranja",
+   "documento": "4-cenarios/06-objetos-e-fx.md",
+   "imagem": "4-cenarios/objetos/individuais/OBJ-I17.jpg"
+  },
+  {
+   "codigo": "OBJ-I18",
+   "tipo": "objeto",
+   "nome": "Prancha de surfe",
+   "descricao": "Vermelha, laranja e branca, longa",
+   "documento": "4-cenarios/06-objetos-e-fx.md",
+   "imagem": "4-cenarios/objetos/individuais/OBJ-I18.jpg"
+  },
+  {
+   "codigo": "OBJ-I19",
+   "tipo": "objeto",
+   "nome": "Baú de tesouro",
+   "descricao": "Madeira, ouro, joias",
+   "documento": "4-cenarios/06-objetos-e-fx.md",
+   "imagem": "4-cenarios/objetos/individuais/OBJ-I19.jpg"
+  },
+  {
+   "codigo": "OBJ-I20",
+   "tipo": "objeto",
+   "nome": "Marshmallow no espeto",
+   "descricao": "Cilindros brancos em galhos",
+   "documento": "4-cenarios/06-objetos-e-fx.md",
+   "imagem": "4-cenarios/objetos/individuais/OBJ-I20.jpg"
+  },
+  {
+   "codigo": "FX-I01",
+   "tipo": "efeito",
+   "nome": "Splash gigante",
+   "descricao": "Formas recortadas verde-água com borda clara, gotas soltas",
+   "documento": "4-cenarios/06-objetos-e-fx.md",
+   "imagem": "4-cenarios/fx/individuais/FX-I01.jpg"
+  },
+  {
+   "codigo": "FX-I02",
+   "tipo": "efeito",
+   "nome": "Borrão de whip pan",
+   "descricao": "Listras horizontais ou diagonais das cores do cenário",
+   "documento": "4-cenarios/06-objetos-e-fx.md",
+   "imagem": "4-cenarios/fx/individuais/FX-I02.jpg"
+  },
+  {
+   "codigo": "FX-I03",
+   "tipo": "efeito",
+   "nome": "Wipe do iate",
+   "descricao": "O iate cruza perto da câmera, borrado, cobrindo a tela",
+   "documento": "4-cenarios/06-objetos-e-fx.md",
+   "imagem": "4-cenarios/fx/individuais/FX-I03.jpg"
+  },
+  {
+   "codigo": "FX-I04",
+   "tipo": "efeito",
+   "nome": "Estática de TV",
+   "descricao": "Chuvisco cinza com faixas horizontais claras e escuras e vinheta escura",
+   "documento": "4-cenarios/06-objetos-e-fx.md",
+   "imagem": "4-cenarios/fx/individuais/FX-I04.jpg"
+  },
+  {
+   "codigo": "FX-I05",
+   "tipo": "efeito",
+   "nome": "Flash branco",
+   "descricao": "Fade rápido para branco e de volta",
+   "documento": "4-cenarios/06-objetos-e-fx.md",
+   "imagem": "4-cenarios/fx/individuais/FX-I05.jpg"
+  },
+  {
+   "codigo": "FX-I06",
+   "tipo": "efeito",
+   "nome": "Dissolve",
+   "descricao": "Fusão entre planos",
+   "documento": "4-cenarios/06-objetos-e-fx.md",
+   "imagem": "4-cenarios/fx/individuais/FX-I06.jpg"
+  },
+  {
+   "codigo": "FX-I07",
+   "tipo": "efeito",
+   "nome": "Aro de fogo",
+   "descricao": "Anel amarelo-laranja flamejante com raios (abertura)",
+   "documento": "4-cenarios/06-objetos-e-fx.md",
+   "imagem": "4-cenarios/fx/individuais/FX-I07.jpg"
+  },
+  {
+   "codigo": "FX-I08",
+   "tipo": "efeito",
+   "nome": "Smear",
+   "descricao": "Objeto ou corpo esticado e borrado na direção do movimento",
+   "documento": "4-cenarios/06-objetos-e-fx.md",
+   "imagem": "4-cenarios/fx/individuais/FX-I08.jpg"
+  },
+  {
+   "codigo": "FX-I09",
+   "tipo": "efeito",
+   "nome": "Gotas pingando",
+   "descricao": "Gotas azul-petróleo caindo do cabelo torcido",
+   "documento": "4-cenarios/06-objetos-e-fx.md",
+   "imagem": "4-cenarios/fx/individuais/FX-I09.jpg"
+  },
+  {
+   "codigo": "FX-I10",
+   "tipo": "efeito",
+   "nome": "Tela vermelho-escura",
+   "descricao": "Quadro vermelho quase preto #200008: golpe fora de quadro",
+   "documento": "4-cenarios/06-objetos-e-fx.md",
+   "imagem": "4-cenarios/fx/individuais/FX-I10.jpg"
+  },
+  {
+   "codigo": "FX-I11",
+   "tipo": "efeito",
+   "nome": "Molho espirrado",
+   "descricao": "Manchas vermelho-marrons coladas no rosto",
+   "documento": "4-cenarios/06-objetos-e-fx.md",
+   "imagem": "4-cenarios/fx/individuais/FX-I11.jpg"
+  },
+  {
+   "codigo": "FX-I12",
+   "tipo": "efeito",
+   "nome": "Fade para preto",
+   "descricao": "Escurece até preto no fim de bloco (antes do intervalo)",
+   "documento": "4-cenarios/06-objetos-e-fx.md",
+   "imagem": "4-cenarios/fx/individuais/FX-I12.jpg"
+  },
+  {
+   "codigo": "FX-I13",
+   "tipo": "efeito",
+   "nome": "Letterbox",
+   "descricao": "Faixas pretas em cima e embaixo, \"clima de cinema\" (só na abertura)",
+   "documento": "4-cenarios/06-objetos-e-fx.md",
+   "imagem": "4-cenarios/fx/individuais/FX-I13.jpg"
+  },
+  {
+   "codigo": "FX-I14",
+   "tipo": "efeito",
+   "nome": "Poça d'água",
+   "descricao": "Mancha turquesa no chão sob o personagem molhado",
+   "documento": "4-cenarios/06-objetos-e-fx.md",
+   "imagem": "4-cenarios/fx/individuais/FX-I14.jpg"
+  },
+  {
+   "codigo": "FX-I15",
+   "tipo": "efeito",
+   "nome": "Salto com smear",
+   "descricao": "Corpo esticado no ar",
+   "documento": "4-cenarios/06-objetos-e-fx.md",
+   "imagem": "4-cenarios/fx/individuais/FX-I15.jpg"
+  },
+  {
+   "codigo": "FX-I16",
+   "tipo": "efeito",
+   "nome": "Cortina de objeto",
+   "descricao": "Bandeira ou pano passa diante da câmera e revela o próximo quadro",
+   "documento": "4-cenarios/06-objetos-e-fx.md",
+   "imagem": "4-cenarios/fx/individuais/FX-I16.jpg"
+  },
+  {
+   "codigo": "TR-I01",
+   "tipo": "transicao",
+   "nome": "Corte seco (0–1 quadro misturado)",
+   "descricao": "≈ 51% dos cortes",
+   "documento": "4-cenarios/06-objetos-e-fx.md",
+   "imagem": null
+  },
+  {
+   "codigo": "TR-I02",
+   "tipo": "transicao",
+   "nome": "Dissolve curto (4–10 quadros = 0,13–0,33 s)",
+   "descricao": "≈ 33%",
+   "documento": "4-cenarios/06-objetos-e-fx.md",
+   "imagem": null
+  },
+  {
+   "codigo": "TR-I03",
+   "tipo": "transicao",
+   "nome": "Flash branco",
+   "descricao": "~10 vezes",
+   "documento": "4-cenarios/06-objetos-e-fx.md",
+   "imagem": null
+  },
+  {
+   "codigo": "TR-I04",
+   "tipo": "transicao",
+   "nome": "Wipe com objeto (iate, porta, bandeira)",
+   "descricao": "~12 vezes",
+   "documento": "4-cenarios/06-objetos-e-fx.md",
+   "imagem": null
+  },
+  {
+   "codigo": "TR-I05",
+   "tipo": "transicao",
+   "nome": "Whip pan",
+   "descricao": "~6 vezes",
+   "documento": "4-cenarios/06-objetos-e-fx.md",
+   "imagem": null
+  },
+  {
+   "codigo": "TR-I06",
+   "tipo": "transicao",
+   "nome": "Estática de TV",
+   "descricao": "1 em cada entrada e saída do confessionário",
+   "documento": "4-cenarios/06-objetos-e-fx.md",
+   "imagem": null
+  },
+  {
+   "codigo": "TR-I07",
+   "tipo": "transicao",
+   "nome": "Fade para preto / do preto",
+   "descricao": "3 vezes",
+   "documento": "4-cenarios/06-objetos-e-fx.md",
+   "imagem": null
+  },
+  {
+   "codigo": "TR-I08",
+   "tipo": "transicao",
+   "nome": "Corte para tela escura",
+   "descricao": "1 vez",
+   "documento": "4-cenarios/06-objetos-e-fx.md",
+   "imagem": null
+  },
+  {
+   "codigo": "TR-I09",
+   "tipo": "transicao",
+   "nome": "Dissolve de cor (dia → noite)",
+   "descricao": "1 vez",
+   "documento": "4-cenarios/06-objetos-e-fx.md",
+   "imagem": null
+  }
+ ]
+}

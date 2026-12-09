@@ -9,6 +9,9 @@ Tudo para recriar o estilo com **qualquer tema** (futebol, agricultura, Bíblia,
 - **Para tema novo:** `cerebro/6-temas/temas.md`. **Projeto novo:** `python3 cerebro/7-motor/novo_projeto.py <nome>`.
 - **Depois de acrescentar algo** (personagem, cenário, ficha, miniatura), rode `python3 cerebro/7-motor/ferramentas/gerar_biblioteca_visual.py`.
 
+## Segunda referência (só análise): `cerebro-ilha/`
+Análise quadro a quadro de um episódio de desenho 2D (estilo "Ilha": tudo 2D, fundo pintado, contorno preto, sem sombra). Comece por `cerebro-ilha/LEIA-PRIMEIRO.md`. Os códigos têm sufixo I (PER-I, EI, MI, CI, CEN-I, OBJ-I, FX-I, TR-I). **Ainda não é um estilo de produção:** as regras acima continuam valendo até o usuário decidir como usar essa referência.
+
 ## Referência principal (obrigatório)
 - O padrão de qualidade são **sempre os vídeos de inspiração originais** (`cerebro/5-referencias/`). **Nunca use um vídeo nosso como referência visual.** Os vídeos já feitos servem só como código reutilizável. Assim a qualidade não cai a cada vídeo.
 - O processo completo está na skill `video-cartoon-2d-3d` (`.claude/skills/video-cartoon-2d-3d/SKILL.md`). Use-a para todo vídeo novo ou refino.
