@@ -65,3 +65,5 @@ Todos são **3D estilizados**: geometria limpa, texturas simples mas com detalhe
 - **Céu cartunesco:** nuvens brancas grandes e estilizadas (pintadas ou volumes 3D fofos), nunca fotográficas.
 - **Placas e textos em inglês** no cenário reforçam a narração ("NO FLUSHING TONIGHT", "WASTE VENT", "DAYS SINCE LAST CRASH", "P-618", "STEEL SPIKES").
 - **Mudança de hora do dia** marca a passagem de tempo: dia → noite (azul) → amanhecer (dourado).
+
+> Nota de motor: CEN de interior com janela (gabinete) renderizam a rua 3D lá fora; CEN de interior de veículo (táxi) aparecem hospedados no exterior onde o carro está. Detalhes em 07, “Acabamento no motor”.

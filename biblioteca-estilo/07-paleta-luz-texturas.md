@@ -78,3 +78,13 @@
 | Tecido (sacos de areia, assentos) | Textura de trama visível, macia |
 | Vidro | Transparente com reflexos fortes e sujeira leve; gotas de chuva |
 | Asfalto | Cinza granulado com faixas brancas e amarelas nítidas |
+
+## Acabamento no motor (técnicas aprovadas, vídeo Táxis do Marne)
+- **Brilho (bloom) só nas luzes quentes:** cópia reduzida (1/6) do quadro, limiar 170 só onde vermelho > azul (faróis, lampiões, janelas acesas). Duas camadas de desfoque (0,55 vh e 2,2 vh) somadas em modo *screen*. Nunca acende cabeças brancas nem papel.
+- **Granulação:** sobreposição em *overlay* a 5,5%, nova a cada quadro.
+- **Feixes volumétricos:** cone aditivo com textura de degradê para lampião e janela (FX de luz). De dia é quente e com opacidade 0,16. À noite é frio e com 0,07.
+- **Céu pintado:** nuvens fbm em faixas, iluminadas por cima (dia) ou por baixo (alvorada), com borda macia de 0,24. À noite, estrelas.
+- **Texturas com relevo (bump):** pedra 0,06, tábua 0,035, cascalho e terra 0,04, grama 0,03, fachada 0,02. As texturas de 1024 px são: tábua com fibras e nós, lama com rachaduras e poças, sacos de areia trançados.
+- **Sombras nítidas:** PCF (não Soft), mapa de 4096 na luz principal e de 2048 no sol da janela.
+- **Janela 3D:** interiores com janela mostram um exterior 3D real (rua, fachadas, carros) atrás do vidro, nunca uma imagem chapada.
+- **Hospedagem:** um interior de veículo é colocado dentro do cenário exterior em que o veículo está (estrada, Invalides, rua), alinhado ao carro-âncora.

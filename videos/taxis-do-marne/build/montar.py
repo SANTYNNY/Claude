@@ -19,6 +19,9 @@ def troca(s, a, b, n=1):
     assert s.count(a) == n, (a[:60], s.count(a))
     return s.replace(a, b)
 
+setup = troca(setup, 'new T.PerspectiveCamera(40,9/16,0.05,300)', 'new T.PerspectiveCamera(40,9/16,0.05,700)')   # o céu (raio 400) precisa caber
+setup = troca(setup, 'R.shadowMap.type=T.PCFSoftShadowMap;', 'R.shadowMap.type=T.PCFShadowMap;')               # sombra nítida (07-paleta D1)
+
 # o CAST e o hair() vêm de src/personagens.js
 chars = re.sub(r'/\* elenco original.*?\n', '', chars)
 chars = re.sub(r'const CAST=\[.*?\];\n', '', chars, flags=re.S)
@@ -55,23 +58,24 @@ rot = json.loads((AQUI / 'roteiro.json').read_text())
 HTML = '''<!DOCTYPE html>
 <html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Os Táxis do Marne</title>
-<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Archivo:wght@400;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Archivo:wght@400;600;700&family=Montserrat:wght@900&display=swap" rel="stylesheet">
 <style>
 body{margin:0;background:#000;overflow:hidden}
 .app{display:grid;place-items:center;min-height:100vh}
 .mon{position:relative;height:100vh;aspect-ratio:9/16;background:#000;overflow:hidden}
 .mon canvas{position:absolute;inset:0;width:100%!important;height:100%!important;display:block}
-.cap{position:absolute;left:0;right:0;top:74%;transform:translateY(-50%);text-align:center;font-family:"Archivo Black","Arial Black",sans-serif;color:#fff;font-size:clamp(22px,4.8vh,60px);-webkit-text-stroke:.17em #000;paint-order:stroke fill;text-shadow:0 .06em .1em #0009;pointer-events:none;padding:0 5%;letter-spacing:-.01em;white-space:nowrap}
+.cap{position:absolute;left:0;right:0;top:74%;transform:translateY(-50%);text-align:center;font-family:Montserrat,"Archivo Black",sans-serif;font-weight:900;color:#fff;font-size:5vh;-webkit-text-stroke:.17em #000;paint-order:stroke fill;text-shadow:0 .06em .1em #0009;pointer-events:none;padding:0 5%;letter-spacing:-.01em;white-space:nowrap}
 .cap span{display:inline-block}
 .fade{opacity:0;pointer-events:none}
+.pos{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;mix-blend-mode:screen}
 .flash{position:absolute;inset:0;background:#fff;opacity:0;pointer-events:none}
 </style></head><body>
-<div class="app"><div class="mon" id="mon"><canvas class="fade" id="fade"></canvas><div class="cap" id="cap"></div><svg width="0" height="0" style="position:absolute"><filter id="mb" x="-10%" y="0" width="120%" height="100%"><feGaussianBlur id="mbg" stdDeviation="0 0"/></filter></svg><div class="flash" id="flash"></div></div></div>
+<div class="app"><div class="mon" id="mon"><canvas class="fade" id="fade"></canvas><canvas class="pos" id="bloomA" style="filter:blur(.55vh);opacity:.7"></canvas><canvas class="pos" id="bloomB" style="filter:blur(2.2vh);opacity:.75"></canvas><canvas class="pos" id="grao" style="opacity:.055;mix-blend-mode:overlay"></canvas><div class="cap" id="cap"></div><svg width="0" height="0" style="position:absolute"><filter id="mb" x="-10%" y="0" width="120%" height="100%"><feGaussianBlur id="mbg" stdDeviation="0 0"/></filter></svg><div class="flash" id="flash"></div></div></div>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
 <script>
 {
 const mon=document.getElementById('mon'),capEl=document.getElementById('cap'),flashEl=document.getElementById('flash');
-''' + setup + (PROJ.parent.parent / 'biblioteca-estilo' / 'ferramentas' / 'curvas.js').read_text().replace("if(typeof module!=='undefined')module.exports=globalThis.VEL_CURVAS;",'') + '\naplicaCurvas(CV);\n' + ruido + chars + '\n' + pers + '\n' + src('cenarios.js') + '\n' + trans + '\n' + src('motor.js') + '''
+''' + setup + (PROJ.parent.parent / 'biblioteca-estilo' / 'ferramentas' / 'curvas.js').read_text().replace("if(typeof module!=='undefined')module.exports=globalThis.VEL_CURVAS;",'') + '\naplicaCurvas(CV);\n' + ruido + chars + '\n' + pers + '\n' + src('cenarios.js') + '\n' + trans + '\n' + src('acabamento.js') + '\n' + src('motor.js') + '''
 const ROTEIRO=''' + json.dumps(rot, ensure_ascii=False) + ''';
 window.__ROT=ROTEIRO;
 setEnv('rua','noite');CAMS={p:[0,2,8],l:[0,1.5,0],c:'pico'};loop();

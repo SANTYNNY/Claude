@@ -618,9 +618,9 @@ false
 },
 {
 "p": "gallieni",
-"t": 0.35,
 "exp": "determinado",
-"look": 0
+"look": 0,
+"t": 0.5
 }
 ],
 "cam": {
@@ -789,15 +789,20 @@ false
 0.1,
 0.4
 ],
-"cena": "CEN-34 · C01 · E04 em coro · M11 · V02",
+"cena": "CEN-34 · C01 · E05 → E16 em coro · M11 · V02",
 "acoes": [
 {
 "p": "soldado",
 "vis": true,
 "x": 0,
 "z": 2.2,
-"exp": "choque",
+"exp": "preocupado",
 "pose": "encolhido"
+},
+{
+"p": "soldado",
+"exp": "espanto",
+"t": 0.58
 }
 ],
 "g": {
@@ -1007,10 +1012,10 @@ false
 },
 {
 "p": "lulu",
-"t": 0.9,
 "exp": "choque",
 "pose": "segurando",
-"prop": "papel"
+"prop": "papel",
+"t": 1.14
 }
 ],
 "cam": {
@@ -1324,18 +1329,18 @@ true
 "cena": "CEN-36 · C05 · FX04 · M09 · V17",
 "cam": {
 "p": [
--7.5,
-1.8,
-2.7,
--2.5,
-1.8,
-2.7
+-10,
+2.5,
+3.1,
+-5,
+2.4,
+3.1
 ],
 "l": [
--3,
+-1,
 1.1,
 0,
-0.5,
+2,
 1.1,
 0
 ],
@@ -1449,7 +1454,7 @@ true
 },
 {
 "p": "soldado",
-"t": 0.45,
+"t": 0.55,
 "exp": "choque"
 }
 ],
@@ -1877,15 +1882,27 @@ true
 1,
 1
 ],
-"cena": "CEN-13 · C01 · E13 · FX01 · V02",
+"cena": "CEN-13 · C01 · E05 → E13 → E02 · FX01 · V02",
 "acoes": [
 {
 "p": "gallieni",
 "vis": true,
 "x": 0,
 "z": -1.7,
+"exp": "preocupado",
+"pose": "cruzados"
+},
+{
+"p": "gallieni",
 "exp": "alivio",
-"pose": "parado"
+"pose": "parado",
+"t": 0.36
+},
+{
+"p": "gallieni",
+"t": 1.25,
+"exp": "deboche",
+"pose": "cintura"
 }
 ],
 "cam": {
@@ -1968,7 +1985,7 @@ true
 true,
 true
 ],
-"cena": "CEN-20 · C01 · E02 · M03 · V02",
+"cena": "CEN-20 · C01 · E18 → E02 · M03 · V02",
 "acoes": [
 {
 "p": "lulu",
@@ -1976,9 +1993,15 @@ true
 "x": 0.35,
 "y": 0.2,
 "z": 0.62,
-"exp": "deboche",
+"exp": "desconfiado",
 "pose": "apontando",
 "look": -1
+},
+{
+"p": "lulu",
+"exp": "deboche",
+"look": 0,
+"t": 1.14
 }
 ],
 "cam": {
@@ -2158,16 +2181,21 @@ true
 "trem": false,
 "papel": false
 },
-"cena": "CEN-13 · C01 · E04 · C07 · C14 · V02",
+"cena": "CEN-13 · C01 · E01 → E04 · C07 · C14 · V02",
 "acoes": [
 {
 "p": "ministro",
 "vis": true,
 "x": -1.55,
 "z": -0.75,
-"exp": "choque",
+"exp": "neutro",
 "pose": "segurando",
 "prop": "papel"
+},
+{
+"p": "ministro",
+"exp": "choque",
+"t": 0.62
 }
 ],
 "cam": {
@@ -2244,15 +2272,21 @@ true
 "fx": [
 "dinheiro"
 ],
-"cena": "CEN-34 · C04 · FX10 · E03 · V05",
+"cena": "CEN-34 · C04 · FX10 · E16 → E03 · V05",
 "acoes": [
 {
 "p": "lulu",
 "vis": true,
 "x": 0,
 "z": 2,
+"exp": "espanto",
+"pose": "parado"
+},
+{
+"p": "lulu",
 "exp": "feliz",
-"pose": "comemora"
+"pose": "comemora",
+"t": 0.52
 }
 ],
 "cam": {
@@ -2399,10 +2433,10 @@ true
 },
 {
 "p": "lulu",
-"t": 0.9,
 "exp": "piscada",
 "look": 0,
-"pose": "parado"
+"pose": "parado",
+"t": 0.98
 }
 ],
 "cam": {

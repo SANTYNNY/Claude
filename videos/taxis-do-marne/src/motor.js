@@ -1,7 +1,7 @@
 /* ================= CARTÕES 2D NO MUNDO 3D (nunca 3D: recortes que projetam sombra) ================= */
 const depthM=(tex)=>new T.MeshDepthMaterial({depthPacking:T.RGBADepthPacking,map:tex,alphaTest:.5});
 const cardGeo=new T.PlaneGeometry(2.1*CW/CH,2.1);cardGeo.translate(0,1.05-(CH-GY)/CH*2.1,0);
-CAST.forEach((c,i)=>{const cn=document.createElement('canvas');cn.width=CW;cn.height=CH;c.g=cn.getContext('2d');c.tex=new T.CanvasTexture(cn);c.tex.encoding=T.sRGBEncoding;c.tex.anisotropy=8;c.ph=i*1.3;
+CAST.forEach((c,i)=>{const cn=document.createElement('canvas');cn.width=CW*2;cn.height=CH*2;c.g=cn.getContext('2d');c.g.scale(2,2);c.tex=new T.CanvasTexture(cn);c.tex.encoding=T.sRGBEncoding;c.tex.anisotropy=8;c.ph=i*1.3;
  const m=new T.Mesh(cardGeo,new T.MeshBasicMaterial({map:c.tex,transparent:true,alphaTest:.5,side:T.DoubleSide,toneMapped:false}));m.castShadow=true;m.customDepthMaterial=depthM(c.tex);
  c.mesh=m;c.vis=false;c.float=false;c.walk=false;c.look=0;c.lookV=0;c.x=0;c.y=0;c.z=0;c.s=1;m.visible=false;S.add(m)});
 const CB=id=>CAST.find(c=>c.id===id);
@@ -82,9 +82,9 @@ function loop(){const dt=Math.min(clock.getDelta(),.05),t=clock.elapsedTime;
   Object.keys(fxOn).forEach(k=>FX[k]&&FX[k].u&&FX[k].u(rtT));
   if(rtT>=ROTEIRO[rtI].dur){const ex=rtT-ROTEIRO[rtI].dur;nextShot();rtT+=ex}}
  const s=rtI>=0&&ROTEIRO[rtI]?ROTEIRO[rtI]:null;
- if(envKey==='estrada'){const l0=s&&s.lead||0;leadS=l0+4*rtT;comboio.forEach((c,i)=>{const q=leadS-i*8,p=PATH(q),g=PTAN(q);c.position.copy(p);c.rotation.y=Math.atan2(-g.x,-g.z);c.userData.rodas.forEach(w=>w.rotation.x-=.16)});
+ if(envKey==='estrada'||hostK==='estrada'){const tx=envKey==='taxi',l0=s&&s.lead!=null?s.lead:(tx?40:0);leadS=l0+(tx&&!ENVS.taxi.mov?0:4)*rtT;comboio.forEach((c,i)=>{const q=leadS-i*8,p=PATH(q),g=PTAN(q);c.position.copy(p);c.rotation.y=Math.atan2(-g.x,-g.z);c.userData.rodas.forEach(w=>w.rotation.x-=.16)});
   const lp0=comboio[0].position;ENVS.estrada.fl.position.set(lp0.x+3,2,lp0.z)}
- ENVS[envKey]&&ENVS[envKey].upd&&envKey!=='estrada'&&ENVS[envKey].upd(t,dt);
+ ENVS[envKey]&&ENVS[envKey].upd&&envKey!=='estrada'&&ENVS[envKey].upd(t,dt);hostUpd();
  const ext=new Set(EXTRAS.filter(m=>m.visible).map(m=>m.userData.id));
  CAST.forEach(c=>{const m=c.mesh;const use=c.vis||ext.has(c.id);if(use){drawChar(c.g,c,t,dt);c.tex.needsUpdate=true}
   m.visible=c.vis;if(!c.vis)return;if(c.mv){const M=c.mv,e=CV[M.cv].f(cl01((rtT-M.t0)/M.d));c.x=M.x0+M.dx*e;c.z=M.z0+M.dz*e}let x=c.x,z=c.z;const fy=c.float?(pp(t+c.ph,1.8,CV.easy.f)*2-1)*.1:0;m.position.set(x,(c.y||0)+fy,z);let ps=1;if(c.pop!=null){c.pop+=dt;ps=Math.max(.001,CV.V11.f(cl01(c.pop/.33)))}m.scale.setScalar((c.s||1)*ps);
@@ -92,4 +92,4 @@ function loop(){const dt=Math.min(clock.getDelta(),.05),t=clock.elapsedTime;
  if(s){const u=rtT/s.dur;camUpdate(t,u)}
  CAST.forEach(c=>{if(c.vis){const m=c.mesh;m.rotation.y=Math.atan2(cam.position.x-m.position.x,cam.position.z-m.position.z)}});
  placeGroups(dt);
- trnUpdate(dt);R.render(S,cam);requestAnimationFrame(loop)}
+ trnUpdate(dt);R.render(S,cam);posFx();requestAnimationFrame(loop)}
