@@ -1,6 +1,6 @@
 {
  "gerado_por": "análise do episódio de referência \"Ilha\" (ep. 01)",
- "total": 154,
+ "total": 174,
  "itens": [
   {
    "codigo": "PER-I01",
@@ -1233,6 +1233,166 @@
    "descricao": "1 vez",
    "documento": "4-cenarios/06-objetos-e-fx.md",
    "imagem": null
+  },
+  {
+   "codigo": "JOG-I01",
+   "tipo": "jogador",
+   "nome": "Messi",
+   "descricao": "Baixinho, barba cheia castanha, cabelo jogado de lado, braço tatuado. Tímido, fala pouco. Camisa 10 (ARG). Gesto: aponta os dois indicadores para o céu ao comemorar. Futebol, caricatura.",
+   "documento": "2-personagens/04-jogadores.md",
+   "imagem": "2-personagens/jogadores/fichas/JOG-I01_messi.png"
+  },
+  {
+   "codigo": "JOG-I02",
+   "tipo": "jogador",
+   "nome": "Cristiano Ronaldo",
+   "descricao": "Alto e musculoso, cabelo curto com gel e topete, rosto liso de queixo quadrado. Confiante. Camisa 7 (POR). Gesto: salta, gira no ar e cai de braços abertos para baixo (comemoração do pulo). Futebol, caricatura.",
+   "documento": "2-personagens/04-jogadores.md",
+   "imagem": "2-personagens/jogadores/fichas/JOG-I02_cristiano-ronaldo.png"
+  },
+  {
+   "codigo": "JOG-I03",
+   "tipo": "jogador",
+   "nome": "Neymar",
+   "descricao": "Magro, laterais raspadas e topete descolorido, barbicha rala. Brincalhão, cai fácil (gag de rolar no chão). Camisa 10 (BRA). Gesto: rola no chão segurando a perna; dança e faz coração com as mãos. Futebol, caricatura.",
+   "documento": "2-personagens/04-jogadores.md",
+   "imagem": "2-personagens/jogadores/fichas/JOG-I03_neymar.png"
+  },
+  {
+   "codigo": "JOG-I04",
+   "tipo": "jogador",
+   "nome": "Mbappé",
+   "descricao": "Cabeça raspada, orelhas marcadas, sorriso largo. Velocista. Camisa 10 (FRA). Gesto: para de braços cruzados e cara séria depois do gol. Futebol, caricatura.",
+   "documento": "2-personagens/04-jogadores.md",
+   "imagem": "2-personagens/jogadores/fichas/JOG-I04_mbappe.png"
+  },
+  {
+   "codigo": "JOG-I05",
+   "tipo": "jogador",
+   "nome": "Haaland",
+   "descricao": "Gigante, loiro de cabelo puxado para trás em coque, queixo quadrado. Grita ao marcar. Camisa 9 (NOR). Gesto: senta de pernas cruzadas e medita (pose zen) depois do gol. Futebol, caricatura.",
+   "documento": "2-personagens/04-jogadores.md",
+   "imagem": "2-personagens/jogadores/fichas/JOG-I05_haaland.png"
+  },
+  {
+   "codigo": "JOG-I06",
+   "tipo": "jogador",
+   "nome": "Vini Jr.",
+   "descricao": "Esguio, cabelo curto de twists, sorriso aberto. Dribla e dança. Camisa 7 (BRA). Gesto: dança na bandeira de escanteio. Futebol, caricatura.",
+   "documento": "2-personagens/04-jogadores.md",
+   "imagem": "2-personagens/jogadores/fichas/JOG-I06_vini-jr.png"
+  },
+  {
+   "codigo": "JOG-I07",
+   "tipo": "jogador",
+   "nome": "Lamine Yamal",
+   "descricao": "Garoto magrelo, laterais raspadas e cachos no alto. Jovem prodígio, ar debochado. Camisa 19 (ESP). Gesto: corre com o dedo nos lábios e sorriso de lado. Futebol, caricatura.",
+   "documento": "2-personagens/04-jogadores.md",
+   "imagem": "2-personagens/jogadores/fichas/JOG-I07_lamine-yamal.png"
+  },
+  {
+   "codigo": "JOG-I08",
+   "tipo": "jogador",
+   "nome": "Bellingham",
+   "descricao": "Ombros largos, cabelo curto de linha reta, barba fina. Líder confiante. Camisa 10 (ENG). Gesto: abre os braços parado, peito estufado. Futebol, caricatura.",
+   "documento": "2-personagens/04-jogadores.md",
+   "imagem": "2-personagens/jogadores/fichas/JOG-I08_bellingham.png"
+  },
+  {
+   "codigo": "JOG-I09",
+   "tipo": "jogador",
+   "nome": "Salah",
+   "descricao": "Black power cacheado e barba cheia escura. Sorriso calmo. Camisa 10 (EGY). Gesto: ergue um braço apontando para a torcida. Futebol, caricatura.",
+   "documento": "2-personagens/04-jogadores.md",
+   "imagem": "2-personagens/jogadores/fichas/JOG-I09_salah.png"
+  },
+  {
+   "codigo": "JOG-I10",
+   "tipo": "jogador",
+   "nome": "Kane",
+   "descricao": "Cabelo castanho curto repartido, rosto liso, cara séria. Artilheiro sem taça (gag). Camisa 9 (ENG). Gesto: corre com o punho fechado, sem sorrir. Futebol, caricatura.",
+   "documento": "2-personagens/04-jogadores.md",
+   "imagem": "2-personagens/jogadores/fichas/JOG-I10_kane.png"
+  },
+  {
+   "codigo": "JOG-I11",
+   "tipo": "jogador",
+   "nome": "Lewandowski",
+   "descricao": "Alto, cabelo curto castanho com franja de lado, barba por fazer, nariz longo. Frio e preciso. Camisa 9 (POL). Gesto: faz um coração com as mãos ou aponta para o número. Futebol, caricatura.",
+   "documento": "2-personagens/04-jogadores.md",
+   "imagem": "2-personagens/jogadores/fichas/JOG-I11_lewandowski.png"
+  },
+  {
+   "codigo": "JOG-I12",
+   "tipo": "jogador",
+   "nome": "Modric",
+   "descricao": "Franzino, cabelo liso comprido até o queixo, repartido ao meio. Veterano calmo, maestro. Camisa 10 (CRO). Gesto: passe de trivela com a parte de fora do pé. Futebol, caricatura.",
+   "documento": "2-personagens/04-jogadores.md",
+   "imagem": "2-personagens/jogadores/fichas/JOG-I12_modric.png"
+  },
+  {
+   "codigo": "JOG-I13",
+   "tipo": "jogador",
+   "nome": "De Bruyne",
+   "descricao": "Ruivo de cabelo curto, sardas, barba ruiva por fazer. Reclama com os braços abertos. Camisa 7 (BEL). Gesto: abre os braços reclamando do passe que ninguém entendeu. Futebol, caricatura.",
+   "documento": "2-personagens/04-jogadores.md",
+   "imagem": "2-personagens/jogadores/fichas/JOG-I13_de-bruyne.png"
+  },
+  {
+   "codigo": "JOG-I14",
+   "tipo": "jogador",
+   "nome": "Pelé",
+   "descricao": "Lenda de 1970: cabelo preto bem curto, sorriso enorme. Soco no ar. Camisa 10 (BRA). Gesto: salta e dá um soco no ar. Futebol, caricatura.",
+   "documento": "2-personagens/04-jogadores.md",
+   "imagem": "2-personagens/jogadores/fichas/JOG-I14_pele.png"
+  },
+  {
+   "codigo": "JOG-I15",
+   "tipo": "jogador",
+   "nome": "Maradona",
+   "descricao": "Lenda de 1986: baixinho e troncudo, cabelo preto encaracolado volumoso. Malandro. Camisa 10 (ARG). Gesto: levanta a mão aberta com cara de inocente (gag da mão). Futebol, caricatura.",
+   "documento": "2-personagens/04-jogadores.md",
+   "imagem": "2-personagens/jogadores/fichas/JOG-I15_maradona.png"
+  },
+  {
+   "codigo": "JOG-I16",
+   "tipo": "jogador",
+   "nome": "Ronaldinho",
+   "descricao": "Cabelo comprido cacheado com faixa, sorrisão de dentes grandes. Alegria e drible. Camisa 10 (BRA). Gesto: faz o 'hang loose' (polegar e mindinho) sorrindo. Futebol, caricatura.",
+   "documento": "2-personagens/04-jogadores.md",
+   "imagem": "2-personagens/jogadores/fichas/JOG-I16_ronaldinho.png"
+  },
+  {
+   "codigo": "JOG-I17",
+   "tipo": "jogador",
+   "nome": "Ronaldo Fenômeno",
+   "descricao": "Lenda de 2002: cabeça raspada com o tufo triangular na frente, sorriso de dentes separados. Camisa 9 (BRA). Gesto: corre de braços abertos balançando o dedo. Futebol, caricatura.",
+   "documento": "2-personagens/04-jogadores.md",
+   "imagem": "2-personagens/jogadores/fichas/JOG-I17_ronaldo-fenomeno.png"
+  },
+  {
+   "codigo": "JOG-I18",
+   "tipo": "jogador",
+   "nome": "Zidane",
+   "descricao": "Lenda de 1998: careca no alto, laterais escuras curtas, nariz comprido. Elegante e sério. Camisa 10 (FRA98). Gesto: giro com a bola (roleta) e voleio. Futebol, caricatura.",
+   "documento": "2-personagens/04-jogadores.md",
+   "imagem": "2-personagens/jogadores/fichas/JOG-I18_zidane.png"
+  },
+  {
+   "codigo": "JOG-I19",
+   "tipo": "jogador",
+   "nome": "Kaká",
+   "descricao": "Cabelo castanho curto arrumado, sorriso de bom moço. Arrancada em velocidade. Camisa 8 (BRA). Gesto: aponta os dois braços para o céu. Futebol, caricatura.",
+   "documento": "2-personagens/04-jogadores.md",
+   "imagem": "2-personagens/jogadores/fichas/JOG-I19_kaka.png"
+  },
+  {
+   "codigo": "JOG-I20",
+   "tipo": "jogador",
+   "nome": "Romário",
+   "descricao": "Lenda de 1994: baixinho, cabelo preto curto encaracolado, ar de deboche. Mata no peito e finaliza de bico. Camisa 11 (BRA). Gesto: embala um bebê imaginário nos braços. Futebol, caricatura.",
+   "documento": "2-personagens/04-jogadores.md",
+   "imagem": "2-personagens/jogadores/fichas/JOG-I20_romario.png"
   }
  ]
 }

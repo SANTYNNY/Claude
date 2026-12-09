@@ -2,7 +2,9 @@
 
 Esta pasta guarda a **análise completa** do episódio que você mandou como referência (desenho 2D de reality show numa ilha, ep. 01, dublado). A ideia é reaproveitar personagens-molde, expressões, movimentos, cenários, paleta e montagem nas próximas animações, em vez de criar do zero.
 
-**Status:** só análise, como você pediu ("não copie o estilo ainda"). Nada aqui foi recriado. O `cerebro/` (estilo 2D em cenário 3D) e o `CLAUDE.md` continuam valendo até você decidir como usar este estilo (ver `1-estilo/01-estilo-geral.md`, "Decisão em aberto").
+**Nicho:** futebol. O elenco da referência é trocado por caricaturas de jogadores famosos: [2-personagens/04-jogadores.md](2-personagens/04-jogadores.md) (JOG-I01–I20).
+
+**Status:** análise completa e elenco de jogadores desenhado no traço Ilha. Ainda não há vídeo nem cenário neste estilo. O `cerebro/` (estilo 2D em cenário 3D) e o `CLAUDE.md` continuam valendo até você decidir como usar este estilo (ver `1-estilo/01-estilo-geral.md`, "Decisão em aberto").
 
 ## Comece por aqui
 
@@ -28,6 +30,8 @@ cerebro-ilha/
 ├─ 2-personagens/
 │    02-personagens.md         anatomia, proporções, contorno, peles, catálogo PER-I01–I24 e animais
 │    03-expressoes.md          kit do rosto, EI01–EI20 e como as expressões mudam
+│    04-jogadores.md           elenco de futebol: JOG-I01–I20 (caricaturas), uniformes, papéis
+│    jogadores/                jogadores.json, fichas/, svg/, elenco-jogadores.png
 │    closes/                   1 quadro de cada personagem
 │    expressoes/               folha-expressoes.jpg + individuais/EIxx.jpg
 ├─ 3-movimento/
@@ -44,7 +48,8 @@ cerebro-ilha/
 │    dados/                        métricas de TODOS os 39.070 quadros (CSV), planos.json,
 │                                  transicoes.json, medidas-personagens.json, paletas-cenarios.json
 └─ ferramentas/                analisar_episodio.py, medir_transicoes.py, medir_personagens.py,
-                               folhas_de_catalogo.py, gerar_biblioteca_visual.py
+                               folhas_de_catalogo.py, gerar_biblioteca_visual.py,
+                               jogadores.js (desenha os jogadores)
 ```
 
 ## Códigos (use na decupagem)
@@ -52,6 +57,7 @@ cerebro-ilha/
 | Prefixo | O quê | Onde |
 |---|---|---|
 | `PER-I01–I24`, `PER-IA01–08` | Personagens-molde e animais | 2-personagens/02-personagens.md |
+| `JOG-I01–I20` | Jogadores (caricaturas) | 2-personagens/04-jogadores.md |
 | `EI01–EI20` | Expressões | 2-personagens/03-expressoes.md |
 | `MI01–MI17` | Movimentos de personagem | 3-movimento/04-movimentos.md |
 | `CI01–CI16` | Câmera | 3-movimento/04-movimentos.md |

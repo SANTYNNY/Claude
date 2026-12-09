@@ -1,0 +1,2162 @@
+{
+ "sobre": "Caricaturas de jogadores famosos no traço Ilha. Uniformes de seleção só com cores e número: sem escudo de federação, sem marca de fornecedor e sem patrocínio. Coordenadas do cabelo em unidades da caixa do rosto (u: 0 = lado esquerdo, 1 = direito; v: 0 = topo da testa, 1 = queixo). Desenho: ferramentas/jogadores.js",
+ "uniformes": {
+  "ARG": {
+   "camisa": "#FFFFFF",
+   "padrao": "listras",
+   "cor2": "#75AADB",
+   "gola": "#1D2A55",
+   "calcao": "#1D2A55",
+   "meiao": "#FFFFFF",
+   "meiaoFaixa": "#75AADB",
+   "chuteira": "#1D1D1D",
+   "numero": "#1D1D1D"
+  },
+  "POR": {
+   "camisa": "#C8102E",
+   "gola": "#0B6B3A",
+   "punho": "#0B6B3A",
+   "calcao": "#0B6B3A",
+   "meiao": "#C8102E",
+   "chuteira": "#FFFFFF",
+   "chuteiraRisco": "#C8102E",
+   "numero": "#F2C230"
+  },
+  "BRA": {
+   "camisa": "#FFD400",
+   "gola": "#009B3A",
+   "punho": "#009B3A",
+   "calcao": "#1F3E99",
+   "meiao": "#FFFFFF",
+   "meiaoFaixa": "#009B3A",
+   "chuteira": "#1D1D1D",
+   "numero": "#009B3A"
+  },
+  "FRA": {
+   "camisa": "#1B2A4A",
+   "gola": "#FFFFFF",
+   "punho": "#D62828",
+   "calcao": "#FFFFFF",
+   "meiao": "#D62828",
+   "chuteira": "#FFFFFF",
+   "chuteiraRisco": "#1B2A4A",
+   "numero": "#FFFFFF"
+  },
+  "FRA98": {
+   "camisa": "#1E3FA0",
+   "gola": "#FFFFFF",
+   "punho": "#D62828",
+   "calcao": "#FFFFFF",
+   "meiao": "#D62828",
+   "chuteira": "#1D1D1D",
+   "numero": "#FFFFFF"
+  },
+  "NOR": {
+   "camisa": "#BA0C2F",
+   "gola": "#FFFFFF",
+   "punho": "#002868",
+   "calcao": "#FFFFFF",
+   "meiao": "#002868",
+   "chuteira": "#E8E8E8",
+   "chuteiraRisco": "#BA0C2F",
+   "numero": "#FFFFFF"
+  },
+  "ESP": {
+   "camisa": "#C60B1E",
+   "gola": "#F2C230",
+   "punho": "#F2C230",
+   "calcao": "#1D2E55",
+   "meiao": "#1D2E55",
+   "chuteira": "#FFFFFF",
+   "chuteiraRisco": "#C60B1E",
+   "numero": "#F2C230"
+  },
+  "ENG": {
+   "camisa": "#F4F4F4",
+   "gola": "#1D2A55",
+   "punho": "#1D2A55",
+   "calcao": "#1D2A55",
+   "meiao": "#F4F4F4",
+   "chuteira": "#1D1D1D",
+   "chuteiraRisco": "#F2C230",
+   "numero": "#1D2A55"
+  },
+  "EGY": {
+   "camisa": "#C8102E",
+   "gola": "#FFFFFF",
+   "punho": "#1D1D1D",
+   "calcao": "#FFFFFF",
+   "meiao": "#C8102E",
+   "chuteira": "#F2C230",
+   "numero": "#FFFFFF"
+  },
+  "POL": {
+   "camisa": "#FFFFFF",
+   "gola": "#DC143C",
+   "punho": "#DC143C",
+   "calcao": "#DC143C",
+   "meiao": "#FFFFFF",
+   "meiaoFaixa": "#DC143C",
+   "chuteira": "#1D1D1D",
+   "numero": "#DC143C"
+  },
+  "CRO": {
+   "camisa": "#FFFFFF",
+   "padrao": "xadrez",
+   "cor2": "#E2231A",
+   "gola": "#1E3A8A",
+   "calcao": "#FFFFFF",
+   "meiao": "#1E3A8A",
+   "chuteira": "#FFFFFF",
+   "chuteiraRisco": "#1E3A8A",
+   "numero": "#1E3A8A"
+  },
+  "BEL": {
+   "camisa": "#E30613",
+   "gola": "#F2C230",
+   "punho": "#1D1D1D",
+   "calcao": "#E30613",
+   "meiao": "#E30613",
+   "meiaoFaixa": "#1D1D1D",
+   "chuteira": "#FFFFFF",
+   "numero": "#F2C230"
+  }
+ },
+ "jogadores": [
+  {
+   "codigo": "JOG-I01",
+   "slug": "messi",
+   "nome": "Messi",
+   "numero": 10,
+   "uniforme": "ARG",
+   "pele": "PELE-CLARA",
+   "queixo": "pontudo",
+   "altura": 0.9,
+   "ombro": 1.62,
+   "assinatura": "EI01",
+   "resumo": "Baixinho, barba cheia castanha, cabelo jogado de lado, braço tatuado. Tímido, fala pouco.",
+   "cabelo": {
+    "cor": "#5A3A1E",
+    "frente": [
+     {
+      "pts": [
+       [
+        -0.06,
+        0.5
+       ],
+       [
+        -0.1,
+        0.1
+       ],
+       [
+        0.0,
+        -0.18
+       ],
+       [
+        0.25,
+        -0.33
+       ],
+       [
+        0.6,
+        -0.34
+       ],
+       [
+        0.95,
+        -0.24
+       ],
+       [
+        1.1,
+        0.0
+       ],
+       [
+        1.1,
+        0.3
+       ],
+       [
+        1.02,
+        0.18
+       ],
+       [
+        0.92,
+        0.22
+       ],
+       [
+        0.82,
+        0.12
+       ],
+       [
+        0.7,
+        0.2
+       ],
+       [
+        0.58,
+        0.1
+       ],
+       [
+        0.44,
+        0.18
+       ],
+       [
+        0.3,
+        0.1
+       ],
+       [
+        0.16,
+        0.2
+       ],
+       [
+        0.06,
+        0.16
+       ],
+       [
+        0.03,
+        0.5
+       ]
+      ]
+     }
+    ]
+   },
+   "barba": {
+    "tipo": "cheia",
+    "cor": "#5A3A1E",
+    "bigode": true
+   },
+   "tatuagem": "braco-esq",
+   "corTatuagem": "#6F6A78",
+   "gesto": "aponta os dois indicadores para o céu ao comemorar",
+   "expressoes": [
+    "EI01",
+    "EI02"
+   ]
+  },
+  {
+   "codigo": "JOG-I02",
+   "slug": "cristiano-ronaldo",
+   "nome": "Cristiano Ronaldo",
+   "numero": 7,
+   "uniforme": "POR",
+   "pele": "PELE-MORENA-CLARA",
+   "queixo": "quadrado",
+   "altura": 1.07,
+   "ombro": 2.0,
+   "braco": 1.2,
+   "cintura": 0.95,
+   "assinatura": "EI04",
+   "resumo": "Alto e musculoso, cabelo curto com gel e topete, rosto liso de queixo quadrado. Confiante.",
+   "cabelo": {
+    "cor": "#1C1410",
+    "frente": [
+     {
+      "pts": [
+       [
+        -0.05,
+        0.42
+       ],
+       [
+        -0.08,
+        0.08
+       ],
+       [
+        0.02,
+        -0.16
+       ],
+       [
+        0.22,
+        -0.34
+       ],
+       [
+        0.58,
+        -0.42
+       ],
+       [
+        0.92,
+        -0.34
+       ],
+       [
+        1.08,
+        -0.08
+       ],
+       [
+        1.09,
+        0.22
+       ],
+       [
+        1.02,
+        0.1
+       ],
+       [
+        0.7,
+        0.04
+       ],
+       [
+        0.4,
+        0.06
+       ],
+       [
+        0.15,
+        0.12
+       ],
+       [
+        0.04,
+        0.42
+       ]
+      ]
+     }
+    ],
+    "linhas": [
+     [
+      [
+       0.2,
+       -0.18
+      ],
+      [
+       0.55,
+       -0.3
+      ],
+      [
+       0.9,
+       -0.2
+      ]
+     ]
+    ]
+   },
+   "gesto": "salta, gira no ar e cai de braços abertos para baixo (comemoração do pulo)",
+   "expressoes": [
+    "EI04",
+    "EI02"
+   ]
+  },
+  {
+   "codigo": "JOG-I03",
+   "slug": "neymar",
+   "nome": "Neymar",
+   "numero": 10,
+   "uniforme": "BRA",
+   "pele": "PELE-MORENA-CLARA",
+   "queixo": "pontudo",
+   "altura": 1.0,
+   "ombro": 1.6,
+   "braco": 0.9,
+   "assinatura": "EI02",
+   "resumo": "Magro, laterais raspadas e topete descolorido, barbicha rala. Brincalhão, cai fácil (gag de rolar no chão).",
+   "cabelo": {
+    "cor": "#2B1D14",
+    "frente": [
+     {
+      "pts": [
+       [
+        -0.05,
+        0.45
+       ],
+       [
+        -0.08,
+        0.1
+       ],
+       [
+        0.0,
+        -0.1
+       ],
+       [
+        0.2,
+        -0.18
+       ],
+       [
+        0.85,
+        -0.18
+       ],
+       [
+        1.06,
+        -0.05
+       ],
+       [
+        1.08,
+        0.28
+       ],
+       [
+        1.02,
+        0.16
+       ],
+       [
+        0.6,
+        0.1
+       ],
+       [
+        0.3,
+        0.12
+       ],
+       [
+        0.08,
+        0.18
+       ],
+       [
+        0.04,
+        0.45
+       ]
+      ]
+     },
+     {
+      "cor": "#E8C770",
+      "pts": [
+       [
+        0.12,
+        -0.1
+       ],
+       [
+        0.08,
+        -0.3
+       ],
+       [
+        0.22,
+        -0.36
+       ],
+       [
+        0.3,
+        -0.46
+       ],
+       [
+        0.46,
+        -0.4
+       ],
+       [
+        0.58,
+        -0.5
+       ],
+       [
+        0.7,
+        -0.4
+       ],
+       [
+        0.86,
+        -0.42
+       ],
+       [
+        0.96,
+        -0.26
+       ],
+       [
+        0.96,
+        -0.12
+       ],
+       [
+        0.6,
+        -0.08
+       ]
+      ]
+     }
+    ]
+   },
+   "barba": {
+    "tipo": "rala",
+    "cor": "#3A2A1E"
+   },
+   "chuteiraCor": "#F25CA2",
+   "gesto": "rola no chão segurando a perna; dança e faz coração com as mãos",
+   "expressoes": [
+    "EI02",
+    "EI12"
+   ]
+  },
+  {
+   "codigo": "JOG-I04",
+   "slug": "mbappe",
+   "nome": "Mbappé",
+   "numero": 10,
+   "uniforme": "FRA",
+   "pele": "PELE-MARROM",
+   "queixo": "medio",
+   "orelha": 1.2,
+   "altura": 1.02,
+   "ombro": 1.75,
+   "assinatura": "EI02",
+   "resumo": "Cabeça raspada, orelhas marcadas, sorriso largo. Velocista.",
+   "cabelo": {},
+   "gesto": "para de braços cruzados e cara séria depois do gol",
+   "expressoes": [
+    "EI02",
+    "EI05"
+   ]
+  },
+  {
+   "codigo": "JOG-I05",
+   "slug": "haaland",
+   "nome": "Haaland",
+   "numero": 9,
+   "uniforme": "NOR",
+   "pele": "PELE-ROSADA",
+   "queixo": "quadrado",
+   "nariz": 1.1,
+   "altura": 1.12,
+   "ombro": 1.95,
+   "braco": 1.15,
+   "assinatura": "EI07",
+   "sobrancelha": "#9C7424",
+   "resumo": "Gigante, loiro de cabelo puxado para trás em coque, queixo quadrado. Grita ao marcar.",
+   "cabelo": {
+    "cor": "#E6C46A",
+    "tras": [
+     {
+      "circ": [
+       -0.14,
+       -0.12,
+       0.17
+      ]
+     }
+    ],
+    "frente": [
+     {
+      "pts": [
+       [
+        -0.05,
+        0.4
+       ],
+       [
+        -0.09,
+        0.05
+       ],
+       [
+        0.02,
+        -0.2
+       ],
+       [
+        0.3,
+        -0.34
+       ],
+       [
+        0.7,
+        -0.34
+       ],
+       [
+        1.0,
+        -0.22
+       ],
+       [
+        1.1,
+        0.02
+       ],
+       [
+        1.08,
+        0.2
+       ],
+       [
+        0.8,
+        0.04
+       ],
+       [
+        0.5,
+        0.0
+       ],
+       [
+        0.2,
+        0.06
+       ],
+       [
+        0.04,
+        0.4
+       ]
+      ]
+     }
+    ],
+    "linhas": [
+     [
+      [
+       0.3,
+       0.02
+      ],
+      [
+       0.1,
+       -0.16
+      ]
+     ],
+     [
+      [
+       0.6,
+       0.0
+      ],
+      [
+       0.42,
+       -0.26
+      ]
+     ],
+     [
+      [
+       0.86,
+       0.05
+      ],
+      [
+       0.76,
+       -0.24
+      ]
+     ]
+    ]
+   },
+   "gesto": "senta de pernas cruzadas e medita (pose zen) depois do gol",
+   "expressoes": [
+    "EI07",
+    "EI01"
+   ]
+  },
+  {
+   "codigo": "JOG-I06",
+   "slug": "vini-jr",
+   "nome": "Vini Jr.",
+   "numero": 7,
+   "uniforme": "BRA",
+   "pele": "PELE-MARROM-ESCURA-QUENTE",
+   "queixo": "pontudo",
+   "altura": 1.0,
+   "ombro": 1.65,
+   "assinatura": "EI20",
+   "resumo": "Esguio, cabelo curto de twists, sorriso aberto. Dribla e dança.",
+   "cabelo": {
+    "cor": "#1A120E",
+    "frente": [
+     {
+      "bolhas": [
+       [
+        -0.06,
+        0.4
+       ],
+       [
+        -0.1,
+        0.1
+       ],
+       [
+        -0.04,
+        -0.12
+       ],
+       [
+        0.12,
+        -0.3
+       ],
+       [
+        0.32,
+        -0.4
+       ],
+       [
+        0.55,
+        -0.42
+       ],
+       [
+        0.78,
+        -0.36
+       ],
+       [
+        0.98,
+        -0.22
+       ],
+       [
+        1.1,
+        0.0
+       ],
+       [
+        1.08,
+        0.24
+       ],
+       [
+        0.94,
+        0.16
+       ],
+       [
+        0.7,
+        0.18
+       ],
+       [
+        0.48,
+        0.14
+       ],
+       [
+        0.26,
+        0.18
+       ],
+       [
+        0.04,
+        0.16
+       ],
+       [
+        0.04,
+        0.4
+       ]
+      ],
+      "onda": 0.6
+     }
+    ]
+   },
+   "gesto": "dança na bandeira de escanteio",
+   "expressoes": [
+    "EI20",
+    "EI02"
+   ]
+  },
+  {
+   "codigo": "JOG-I07",
+   "slug": "lamine-yamal",
+   "nome": "Lamine Yamal",
+   "numero": 19,
+   "uniforme": "ESP",
+   "pele": "PELE-MORENA-CLARA",
+   "queixo": "pontudo",
+   "altura": 0.98,
+   "ombro": 1.5,
+   "braco": 0.85,
+   "assinatura": "EI04",
+   "resumo": "Garoto magrelo, laterais raspadas e cachos no alto. Jovem prodígio, ar debochado.",
+   "cabelo": {
+    "cor": "#1E1612",
+    "frente": [
+     {
+      "pts": [
+       [
+        -0.05,
+        0.42
+       ],
+       [
+        -0.07,
+        0.12
+       ],
+       [
+        0.0,
+        -0.06
+       ],
+       [
+        0.95,
+        -0.06
+       ],
+       [
+        1.07,
+        0.1
+       ],
+       [
+        1.07,
+        0.26
+       ],
+       [
+        1.0,
+        0.14
+       ],
+       [
+        0.05,
+        0.16
+       ],
+       [
+        0.03,
+        0.42
+       ]
+      ]
+     },
+     {
+      "bolhas": [
+       [
+        0.08,
+        0.1
+       ],
+       [
+        0.0,
+        -0.18
+       ],
+       [
+        0.15,
+        -0.36
+       ],
+       [
+        0.4,
+        -0.44
+       ],
+       [
+        0.65,
+        -0.42
+       ],
+       [
+        0.88,
+        -0.3
+       ],
+       [
+        1.02,
+        -0.08
+       ],
+       [
+        0.98,
+        0.12
+       ],
+       [
+        0.75,
+        0.2
+       ],
+       [
+        0.5,
+        0.12
+       ],
+       [
+        0.28,
+        0.2
+       ]
+      ],
+      "onda": 0.62
+     }
+    ]
+   },
+   "gesto": "corre com o dedo nos lábios e sorriso de lado",
+   "expressoes": [
+    "EI04",
+    "EI02"
+   ]
+  },
+  {
+   "codigo": "JOG-I08",
+   "slug": "bellingham",
+   "nome": "Bellingham",
+   "numero": 10,
+   "uniforme": "ENG",
+   "pele": "PELE-MORENA",
+   "queixo": "quadrado",
+   "altura": 1.04,
+   "ombro": 1.85,
+   "assinatura": "EI04",
+   "resumo": "Ombros largos, cabelo curto de linha reta, barba fina. Líder confiante.",
+   "cabelo": {
+    "cor": "#1C1410",
+    "frente": [
+     {
+      "pts": [
+       [
+        -0.05,
+        0.42
+       ],
+       [
+        -0.08,
+        0.08
+       ],
+       [
+        0.02,
+        -0.14
+       ],
+       [
+        0.25,
+        -0.3
+       ],
+       [
+        0.62,
+        -0.32
+       ],
+       [
+        0.95,
+        -0.22
+       ],
+       [
+        1.08,
+        0.0
+       ],
+       [
+        1.08,
+        0.22
+       ],
+       [
+        1.0,
+        0.12
+       ],
+       [
+        0.06,
+        0.12
+       ],
+       [
+        0.03,
+        0.42
+       ]
+      ]
+     }
+    ]
+   },
+   "barba": {
+    "tipo": "rala",
+    "cor": "#2A1C14"
+   },
+   "gesto": "abre os braços parado, peito estufado",
+   "expressoes": [
+    "EI04",
+    "EI02"
+   ]
+  },
+  {
+   "codigo": "JOG-I09",
+   "slug": "salah",
+   "nome": "Salah",
+   "numero": 10,
+   "uniforme": "EGY",
+   "pele": "PELE-MORENA",
+   "queixo": "medio",
+   "altura": 0.98,
+   "ombro": 1.7,
+   "assinatura": "EI02",
+   "resumo": "Black power cacheado e barba cheia escura. Sorriso calmo.",
+   "cabelo": {
+    "cor": "#24160E",
+    "tras": [
+     {
+      "bolhas": [
+       [
+        -0.16,
+        0.7
+       ],
+       [
+        -0.3,
+        0.4
+       ],
+       [
+        -0.34,
+        0.05
+       ],
+       [
+        -0.22,
+        -0.3
+       ],
+       [
+        0.05,
+        -0.55
+       ],
+       [
+        0.4,
+        -0.66
+       ],
+       [
+        0.78,
+        -0.62
+       ],
+       [
+        1.08,
+        -0.42
+       ],
+       [
+        1.24,
+        -0.1
+       ],
+       [
+        1.24,
+        0.25
+       ],
+       [
+        1.12,
+        0.45
+       ],
+       [
+        0.5,
+        0.3
+       ]
+      ],
+      "onda": 0.6
+     }
+    ],
+    "frente": [
+     {
+      "bolhas": [
+       [
+        -0.08,
+        0.4
+       ],
+       [
+        -0.12,
+        0.05
+       ],
+       [
+        0.05,
+        -0.25
+       ],
+       [
+        0.35,
+        -0.4
+       ],
+       [
+        0.7,
+        -0.4
+       ],
+       [
+        1.0,
+        -0.25
+       ],
+       [
+        1.14,
+        0.05
+       ],
+       [
+        1.1,
+        0.26
+       ],
+       [
+        0.9,
+        0.18
+       ],
+       [
+        0.65,
+        0.22
+       ],
+       [
+        0.4,
+        0.16
+       ],
+       [
+        0.15,
+        0.22
+       ],
+       [
+        0.03,
+        0.4
+       ]
+      ],
+      "onda": 0.6
+     }
+    ]
+   },
+   "barba": {
+    "tipo": "cheia",
+    "cor": "#24160E",
+    "bigode": true
+   },
+   "gesto": "ergue um braço apontando para a torcida",
+   "expressoes": [
+    "EI02",
+    "EI01"
+   ]
+  },
+  {
+   "codigo": "JOG-I10",
+   "slug": "kane",
+   "nome": "Kane",
+   "numero": 9,
+   "uniforme": "ENG",
+   "pele": "PELE-ROSADA",
+   "queixo": "quadrado",
+   "altura": 1.03,
+   "ombro": 1.8,
+   "assinatura": "EI01",
+   "resumo": "Cabelo castanho curto repartido, rosto liso, cara séria. Artilheiro sem taça (gag).",
+   "cabelo": {
+    "cor": "#6B4A2E",
+    "frente": [
+     {
+      "pts": [
+       [
+        -0.05,
+        0.42
+       ],
+       [
+        -0.08,
+        0.06
+       ],
+       [
+        0.04,
+        -0.16
+       ],
+       [
+        0.28,
+        -0.32
+       ],
+       [
+        0.64,
+        -0.33
+       ],
+       [
+        0.96,
+        -0.22
+       ],
+       [
+        1.08,
+        0.02
+       ],
+       [
+        1.08,
+        0.24
+       ],
+       [
+        0.98,
+        0.1
+       ],
+       [
+        0.78,
+        0.04
+       ],
+       [
+        0.55,
+        0.08
+       ],
+       [
+        0.3,
+        0.06
+       ],
+       [
+        0.1,
+        0.14
+       ],
+       [
+        0.03,
+        0.42
+       ]
+      ]
+     }
+    ],
+    "linhas": [
+     [
+      [
+       0.3,
+       0.06
+      ],
+      [
+       0.22,
+       -0.26
+      ]
+     ]
+    ]
+   },
+   "gesto": "corre com o punho fechado, sem sorrir",
+   "expressoes": [
+    "EI01",
+    "EI08"
+   ]
+  },
+  {
+   "codigo": "JOG-I11",
+   "slug": "lewandowski",
+   "nome": "Lewandowski",
+   "numero": 9,
+   "uniforme": "POL",
+   "pele": "PELE-CLARA",
+   "queixo": "quadrado",
+   "nariz": 1.15,
+   "altura": 1.06,
+   "ombro": 1.85,
+   "assinatura": "EI01",
+   "resumo": "Alto, cabelo curto castanho com franja de lado, barba por fazer, nariz longo. Frio e preciso.",
+   "cabelo": {
+    "cor": "#4E3626",
+    "frente": [
+     {
+      "pts": [
+       [
+        -0.05,
+        0.42
+       ],
+       [
+        -0.08,
+        0.06
+       ],
+       [
+        0.04,
+        -0.16
+       ],
+       [
+        0.28,
+        -0.32
+       ],
+       [
+        0.64,
+        -0.34
+       ],
+       [
+        0.96,
+        -0.22
+       ],
+       [
+        1.08,
+        0.02
+       ],
+       [
+        1.08,
+        0.24
+       ],
+       [
+        0.96,
+        0.14
+       ],
+       [
+        0.85,
+        0.2
+       ],
+       [
+        0.72,
+        0.1
+       ],
+       [
+        0.5,
+        0.12
+       ],
+       [
+        0.25,
+        0.06
+       ],
+       [
+        0.1,
+        0.14
+       ],
+       [
+        0.03,
+        0.42
+       ]
+      ]
+     }
+    ]
+   },
+   "barba": {
+    "tipo": "por-fazer",
+    "cor": "#CE9A68"
+   },
+   "gesto": "faz um coração com as mãos ou aponta para o número",
+   "expressoes": [
+    "EI01",
+    "EI02"
+   ]
+  },
+  {
+   "codigo": "JOG-I12",
+   "slug": "modric",
+   "nome": "Modric",
+   "numero": 10,
+   "uniforme": "CRO",
+   "pele": "PELE-ROSADA",
+   "queixo": "pontudo",
+   "altura": 0.9,
+   "ombro": 1.5,
+   "braco": 0.85,
+   "assinatura": "EI01",
+   "resumo": "Franzino, cabelo liso comprido até o queixo, repartido ao meio. Veterano calmo, maestro.",
+   "cabelo": {
+    "cor": "#B08850",
+    "tras": [
+     {
+      "pts": [
+       [
+        -0.12,
+        0.95
+       ],
+       [
+        -0.18,
+        0.3
+       ],
+       [
+        -0.1,
+        -0.15
+       ],
+       [
+        0.2,
+        -0.34
+       ],
+       [
+        0.7,
+        -0.34
+       ],
+       [
+        1.02,
+        -0.18
+       ],
+       [
+        1.14,
+        0.3
+       ],
+       [
+        1.12,
+        0.8
+       ],
+       [
+        0.98,
+        0.7
+       ],
+       [
+        0.5,
+        0.5
+       ],
+       [
+        0.0,
+        0.9
+       ]
+      ]
+     }
+    ],
+    "frente": [
+     {
+      "pts": [
+       [
+        0.47,
+        -0.3
+       ],
+       [
+        0.1,
+        -0.24
+       ],
+       [
+        -0.08,
+        0.04
+       ],
+       [
+        -0.12,
+        0.55
+       ],
+       [
+        -0.04,
+        0.86
+       ],
+       [
+        0.02,
+        0.5
+       ],
+       [
+        0.1,
+        0.2
+       ],
+       [
+        0.3,
+        0.0
+       ],
+       [
+        0.5,
+        -0.08
+       ]
+      ]
+     },
+     {
+      "pts": [
+       [
+        0.47,
+        -0.3
+       ],
+       [
+        0.85,
+        -0.27
+       ],
+       [
+        1.08,
+        -0.02
+       ],
+       [
+        1.14,
+        0.5
+       ],
+       [
+        1.08,
+        0.78
+       ],
+       [
+        1.02,
+        0.4
+       ],
+       [
+        0.92,
+        0.14
+       ],
+       [
+        0.7,
+        0.0
+       ],
+       [
+        0.5,
+        -0.08
+       ]
+      ]
+     }
+    ],
+    "linhas": [
+     [
+      [
+       0.12,
+       -0.1
+      ],
+      [
+       0.0,
+       0.4
+      ]
+     ],
+     [
+      [
+       0.95,
+       -0.04
+      ],
+      [
+       1.06,
+       0.4
+      ]
+     ]
+    ]
+   },
+   "gesto": "passe de trivela com a parte de fora do pé",
+   "expressoes": [
+    "EI01",
+    "EI02"
+   ]
+  },
+  {
+   "codigo": "JOG-I13",
+   "slug": "de-bruyne",
+   "nome": "De Bruyne",
+   "numero": 7,
+   "uniforme": "BEL",
+   "pele": "PELE-ROSADA",
+   "queixo": "medio",
+   "altura": 1.0,
+   "ombro": 1.75,
+   "assinatura": "EI18",
+   "sobrancelha": "#B5652A",
+   "sardas": true,
+   "resumo": "Ruivo de cabelo curto, sardas, barba ruiva por fazer. Reclama com os braços abertos.",
+   "cabelo": {
+    "cor": "#D98A3E",
+    "frente": [
+     {
+      "pts": [
+       [
+        -0.05,
+        0.4
+       ],
+       [
+        -0.08,
+        0.06
+       ],
+       [
+        0.04,
+        -0.16
+       ],
+       [
+        0.3,
+        -0.3
+       ],
+       [
+        0.65,
+        -0.31
+       ],
+       [
+        0.96,
+        -0.2
+       ],
+       [
+        1.08,
+        0.02
+       ],
+       [
+        1.08,
+        0.22
+       ],
+       [
+        0.96,
+        0.1
+       ],
+       [
+        0.8,
+        0.14
+       ],
+       [
+        0.62,
+        0.06
+       ],
+       [
+        0.42,
+        0.12
+       ],
+       [
+        0.22,
+        0.06
+       ],
+       [
+        0.08,
+        0.14
+       ],
+       [
+        0.03,
+        0.4
+       ]
+      ]
+     }
+    ]
+   },
+   "barba": {
+    "tipo": "por-fazer",
+    "cor": "#E09A5A"
+   },
+   "gesto": "abre os braços reclamando do passe que ninguém entendeu",
+   "expressoes": [
+    "EI18",
+    "EI07"
+   ]
+  },
+  {
+   "codigo": "JOG-I14",
+   "slug": "pele",
+   "nome": "Pelé",
+   "numero": 10,
+   "uniforme": "BRA",
+   "pele": "PELE-MARROM-ESCURA-QUENTE",
+   "queixo": "medio",
+   "altura": 0.98,
+   "ombro": 1.75,
+   "assinatura": "EI20",
+   "resumo": "Lenda de 1970: cabelo preto bem curto, sorriso enorme. Soco no ar.",
+   "cabelo": {
+    "cor": "#141010",
+    "frente": [
+     {
+      "bolhas": [
+       [
+        -0.04,
+        0.38
+       ],
+       [
+        -0.07,
+        0.06
+       ],
+       [
+        0.03,
+        -0.17
+       ],
+       [
+        0.28,
+        -0.3
+       ],
+       [
+        0.64,
+        -0.31
+       ],
+       [
+        0.96,
+        -0.21
+       ],
+       [
+        1.07,
+        0.0
+       ],
+       [
+        1.07,
+        0.18
+       ],
+       [
+        0.98,
+        0.08
+       ],
+       [
+        0.52,
+        0.08
+       ],
+       [
+        0.06,
+        0.08
+       ],
+       [
+        0.03,
+        0.38
+       ]
+      ],
+      "onda": 0.9
+     }
+    ]
+   },
+   "gesto": "salta e dá um soco no ar",
+   "expressoes": [
+    "EI20",
+    "EI02"
+   ]
+  },
+  {
+   "codigo": "JOG-I15",
+   "slug": "maradona",
+   "nome": "Maradona",
+   "numero": 10,
+   "uniforme": "ARG",
+   "pele": "PELE-MORENA-CLARA",
+   "queixo": "largo",
+   "altura": 0.86,
+   "ombro": 1.85,
+   "braco": 1.1,
+   "cintura": 1.1,
+   "assinatura": "EI04",
+   "resumo": "Lenda de 1986: baixinho e troncudo, cabelo preto encaracolado volumoso. Malandro.",
+   "cabelo": {
+    "cor": "#18120E",
+    "tras": [
+     {
+      "bolhas": [
+       [
+        -0.16,
+        0.9
+       ],
+       [
+        -0.26,
+        0.4
+       ],
+       [
+        -0.18,
+        0.0
+       ],
+       [
+        0.2,
+        -0.2
+       ],
+       [
+        0.55,
+        0.4
+       ],
+       [
+        0.3,
+        0.95
+       ]
+      ],
+      "onda": 0.6
+     }
+    ],
+    "frente": [
+     {
+      "bolhas": [
+       [
+        -0.1,
+        0.5
+       ],
+       [
+        -0.16,
+        0.15
+       ],
+       [
+        -0.08,
+        -0.22
+       ],
+       [
+        0.15,
+        -0.42
+       ],
+       [
+        0.45,
+        -0.48
+       ],
+       [
+        0.75,
+        -0.44
+       ],
+       [
+        1.0,
+        -0.3
+       ],
+       [
+        1.14,
+        -0.02
+       ],
+       [
+        1.12,
+        0.24
+       ],
+       [
+        0.96,
+        0.16
+       ],
+       [
+        0.7,
+        0.18
+       ],
+       [
+        0.45,
+        0.14
+       ],
+       [
+        0.2,
+        0.2
+       ],
+       [
+        0.04,
+        0.24
+       ],
+       [
+        0.02,
+        0.5
+       ]
+      ],
+      "onda": 0.6
+     }
+    ]
+   },
+   "gesto": "levanta a mão aberta com cara de inocente (gag da mão)",
+   "expressoes": [
+    "EI04",
+    "EI20"
+   ]
+  },
+  {
+   "codigo": "JOG-I16",
+   "slug": "ronaldinho",
+   "nome": "Ronaldinho",
+   "numero": 10,
+   "uniforme": "BRA",
+   "pele": "PELE-MARROM",
+   "queixo": "largo",
+   "dentes": "grandes",
+   "altura": 1.0,
+   "ombro": 1.7,
+   "assinatura": "EI02",
+   "resumo": "Cabelo comprido cacheado com faixa, sorrisão de dentes grandes. Alegria e drible.",
+   "cabelo": {
+    "cor": "#18120E",
+    "tras": [
+     {
+      "bolhas": [
+       [
+        -0.25,
+        1.15
+       ],
+       [
+        -0.36,
+        0.7
+       ],
+       [
+        -0.34,
+        0.2
+       ],
+       [
+        -0.18,
+        -0.25
+       ],
+       [
+        0.15,
+        -0.5
+       ],
+       [
+        0.55,
+        -0.55
+       ],
+       [
+        0.9,
+        -0.42
+       ],
+       [
+        1.14,
+        -0.15
+       ],
+       [
+        1.24,
+        0.25
+       ],
+       [
+        1.22,
+        0.7
+       ],
+       [
+        1.1,
+        1.1
+       ],
+       [
+        0.5,
+        0.6
+       ]
+      ],
+      "onda": 0.6
+     }
+    ],
+    "frente": [
+     {
+      "bolhas": [
+       [
+        -0.08,
+        0.5
+       ],
+       [
+        -0.12,
+        0.1
+       ],
+       [
+        0.02,
+        -0.22
+       ],
+       [
+        0.3,
+        -0.38
+       ],
+       [
+        0.65,
+        -0.4
+       ],
+       [
+        0.95,
+        -0.28
+       ],
+       [
+        1.12,
+        0.0
+       ],
+       [
+        1.12,
+        0.3
+       ],
+       [
+        1.0,
+        0.14
+       ],
+       [
+        0.75,
+        0.0
+       ],
+       [
+        0.45,
+        -0.04
+       ],
+       [
+        0.18,
+        0.04
+       ],
+       [
+        0.04,
+        0.5
+       ]
+      ],
+      "onda": 0.6
+     }
+    ]
+   },
+   "faixa": {
+    "cor": "#FFFFFF",
+    "pts": [
+     [
+      -0.1,
+      0.02
+     ],
+     [
+      0.1,
+      -0.18
+     ],
+     [
+      0.55,
+      -0.26
+     ],
+     [
+      1.0,
+      -0.16
+     ],
+     [
+      1.13,
+      0.02
+     ],
+     [
+      1.11,
+      0.1
+     ],
+     [
+      0.98,
+      -0.06
+     ],
+     [
+      0.55,
+      -0.16
+     ],
+     [
+      0.12,
+      -0.08
+     ],
+     [
+      -0.08,
+      0.12
+     ]
+    ]
+   },
+   "gesto": "faz o 'hang loose' (polegar e mindinho) sorrindo",
+   "expressoes": [
+    "EI02",
+    "EI20"
+   ]
+  },
+  {
+   "codigo": "JOG-I17",
+   "slug": "ronaldo-fenomeno",
+   "nome": "Ronaldo Fenômeno",
+   "numero": 9,
+   "uniforme": "BRA",
+   "pele": "PELE-MORENA",
+   "queixo": "largo",
+   "dentes": "separados",
+   "altura": 1.02,
+   "ombro": 1.85,
+   "braco": 1.05,
+   "cintura": 1.05,
+   "assinatura": "EI02",
+   "resumo": "Lenda de 2002: cabeça raspada com o tufo triangular na frente, sorriso de dentes separados.",
+   "cabelo": {
+    "cor": "#1A120E",
+    "frente": [
+     {
+      "pts": [
+       [
+        0.3,
+        -0.2
+       ],
+       [
+        0.22,
+        0.02
+       ],
+       [
+        0.4,
+        0.1
+       ],
+       [
+        0.62,
+        0.1
+       ],
+       [
+        0.8,
+        0.02
+       ],
+       [
+        0.72,
+        -0.2
+       ],
+       [
+        0.52,
+        -0.26
+       ]
+      ]
+     }
+    ]
+   },
+   "gesto": "corre de braços abertos balançando o dedo",
+   "expressoes": [
+    "EI02",
+    "EI20"
+   ]
+  },
+  {
+   "codigo": "JOG-I18",
+   "slug": "zidane",
+   "nome": "Zidane",
+   "numero": 10,
+   "uniforme": "FRA98",
+   "pele": "PELE-CLARA",
+   "queixo": "quadrado",
+   "nariz": 1.3,
+   "altura": 1.08,
+   "ombro": 1.85,
+   "assinatura": "EI05",
+   "resumo": "Lenda de 1998: careca no alto, laterais escuras curtas, nariz comprido. Elegante e sério.",
+   "cabelo": {
+    "cor": "#3A2A22",
+    "frente": [
+     {
+      "pts": [
+       [
+        -0.06,
+        0.44
+       ],
+       [
+        -0.1,
+        0.12
+       ],
+       [
+        -0.06,
+        -0.08
+       ],
+       [
+        0.04,
+        -0.1
+       ],
+       [
+        0.06,
+        0.2
+       ],
+       [
+        0.03,
+        0.44
+       ]
+      ]
+     },
+     {
+      "pts": [
+       [
+        1.04,
+        0.05
+       ],
+       [
+        1.07,
+        -0.04
+       ],
+       [
+        1.1,
+        0.12
+       ],
+       [
+        1.08,
+        0.3
+       ],
+       [
+        1.04,
+        0.28
+       ]
+      ]
+     }
+    ]
+   },
+   "barba": {
+    "tipo": "por-fazer",
+    "cor": "#CE9A68"
+   },
+   "gesto": "giro com a bola (roleta) e voleio",
+   "expressoes": [
+    "EI05",
+    "EI01"
+   ]
+  },
+  {
+   "codigo": "JOG-I19",
+   "slug": "kaka",
+   "nome": "Kaká",
+   "numero": 8,
+   "uniforme": "BRA",
+   "pele": "PELE-CLARA",
+   "queixo": "pontudo",
+   "altura": 1.04,
+   "ombro": 1.7,
+   "assinatura": "EI02",
+   "resumo": "Cabelo castanho curto arrumado, sorriso de bom moço. Arrancada em velocidade.",
+   "cabelo": {
+    "cor": "#4A3020",
+    "frente": [
+     {
+      "pts": [
+       [
+        -0.05,
+        0.4
+       ],
+       [
+        -0.08,
+        0.06
+       ],
+       [
+        0.04,
+        -0.16
+       ],
+       [
+        0.3,
+        -0.31
+       ],
+       [
+        0.66,
+        -0.32
+       ],
+       [
+        0.97,
+        -0.21
+       ],
+       [
+        1.08,
+        0.02
+       ],
+       [
+        1.08,
+        0.22
+       ],
+       [
+        0.98,
+        0.14
+       ],
+       [
+        0.86,
+        0.18
+       ],
+       [
+        0.74,
+        0.08
+       ],
+       [
+        0.58,
+        0.14
+       ],
+       [
+        0.42,
+        0.06
+       ],
+       [
+        0.24,
+        0.12
+       ],
+       [
+        0.08,
+        0.1
+       ],
+       [
+        0.03,
+        0.4
+       ]
+      ]
+     }
+    ]
+   },
+   "gesto": "aponta os dois braços para o céu",
+   "expressoes": [
+    "EI02",
+    "EI01"
+   ]
+  },
+  {
+   "codigo": "JOG-I20",
+   "slug": "romario",
+   "nome": "Romário",
+   "numero": 11,
+   "uniforme": "BRA",
+   "pele": "PELE-MORENA-CLARA",
+   "queixo": "medio",
+   "altura": 0.86,
+   "ombro": 1.6,
+   "assinatura": "EI04",
+   "resumo": "Lenda de 1994: baixinho, cabelo preto curto encaracolado, ar de deboche. Mata no peito e finaliza de bico.",
+   "cabelo": {
+    "cor": "#1A120E",
+    "frente": [
+     {
+      "bolhas": [
+       [
+        -0.05,
+        0.4
+       ],
+       [
+        -0.09,
+        0.05
+       ],
+       [
+        0.0,
+        -0.2
+       ],
+       [
+        0.28,
+        -0.34
+       ],
+       [
+        0.62,
+        -0.35
+       ],
+       [
+        0.94,
+        -0.24
+       ],
+       [
+        1.08,
+        0.0
+       ],
+       [
+        1.08,
+        0.22
+       ],
+       [
+        0.92,
+        0.12
+       ],
+       [
+        0.6,
+        0.14
+       ],
+       [
+        0.3,
+        0.12
+       ],
+       [
+        0.04,
+        0.18
+       ],
+       [
+        0.03,
+        0.4
+       ]
+      ],
+      "onda": 0.75
+     }
+    ]
+   },
+   "gesto": "embala um bebê imaginário nos braços",
+   "expressoes": [
+    "EI04",
+    "EI02"
+   ]
+  }
+ ]
+}

@@ -79,6 +79,7 @@ Medidas de contorno e paleta de cada close: `../5-referencias/dados/medidas-pers
 | `PELE-MORENA` | `#C77D47` | Galã moreno |
 | `PELE-MARROM` | `#AA6745` | Garota grande |
 | `PELE-MARROM-ESCURA` | `#7B5402` | Cozinheiro, grandão de bandana |
+| `PELE-MARROM-ESCURA-QUENTE` | `#74472B` | Acrescentado para o elenco de jogadores (ver 04-jogadores.md): versão menos esverdeada do token acima |
 
 ### Rosto: as peças
 
