@@ -64,3 +64,13 @@ Medição automática em todos os quadros: a câmera fica praticamente parada em
 | C15 | `contra` | câmera baixa; curva Freio longo |
 | — | `close` | close médio (cabeça inteira + tronco), como os closes da referência |
 | — | `plonge`, `geral`, `janela` | câmera alta, plano geral, vista pela janela |
+
+## Poses no motor (campo `pose`)
+
+Poses acrescentadas para "Os Táxis do Marne". Elas seguem o molde: braços de palito com mão redonda, e os objetos são desenhados em linha fina.
+
+| Movimento | `pose` | Como fica |
+|---|---|---|
+| M09 Sentar/dirigir | `dirigindo` | As duas mãos à frente do peito, na altura do volante, com balanço leve |
+| M02 com objeto | `mala` | Braço direito para baixo segurando uma mala de couro que balança |
+| M10 variação | `contando` | As duas mãos à frente segurando um leque de notas de 100 F |

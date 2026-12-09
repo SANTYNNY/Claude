@@ -25,6 +25,10 @@
 | `roupa-bordo` | `#7A2436` | Motorista calmo |
 | `gravata-marrom` | `#8A5A2B` | Cientista |
 | `capacete-pickel` | `#302A35` + dourado `#D9A931` | General |
+| `roupa-azul-1914` | `#3F4E7E` (sombra `#2A3558`) + quepe/calça vermelho `#C8302C` | Soldado francês de 1914 (acrescentado para "Táxis do Marne") |
+| `roupa-preta` | `#2A2630` (sombra `#17141B`) | Ministro de cartola (acrescentado) |
+| `bone-chofer` | `#1A1A20` com aba brilhante | Taxista de 1914 (acrescentado) |
+| `taxi-1914` | vermelho `#9E2A23` + preto `#16151A` + latão `#B08D3C` | Táxi Renault de 1914 (acrescentado) |
 
 ## B. Paletas de ambiente (medidas: k-means ponderado pela duração dos planos)
 

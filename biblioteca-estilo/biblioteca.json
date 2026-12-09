@@ -340,6 +340,11 @@
    "mao_raio_px": 12,
    "contorno_px": 7.5,
    "membro_px": 11
+  },
+  "poses_novas": {
+   "M09": "dirigindo",
+   "M02+objeto": "mala",
+   "M10 variação": "contando"
   }
  }
 }
