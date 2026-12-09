@@ -4,6 +4,8 @@ Tudo o que é preciso para recriar este estilo **fielmente**, com **qualquer tem
 
 **Regra de ouro:** o tema muda, o estilo nunca muda.
 
+**Referência principal:** sempre os vídeos de inspiração **originais** (`5-referencias/`), nunca os vídeos que já fizemos. Os nossos servem só como código. O processo completo, passo a passo, está na skill `.claude/skills/video-cartoon-2d-3d/SKILL.md`.
+
 ## Comece por aqui
 
 | Preciso de... | Abra |
@@ -37,7 +39,9 @@ cerebro/
 ├─ 6-temas/                  como traduzir qualquer tema para o estilo
 │    temas.md
 └─ 7-motor/                  o motor e as ferramentas
-     LEIAME.md · novo_projeto.py · ferramentas/ (curvas.js, fichas.js, gerar_biblioteca_visual.py, análise)
+     LEIAME.md · novo_projeto.py · ferramentas/ (curvas.js, fichas.js, comparar_referencia.py, gerar_biblioteca_visual.py, análise)
+
+.claude/skills/video-cartoon-2d-3d/SKILL.md   o processo completo, passo a passo (fora desta pasta, na raiz do projeto)
 ```
 
 ## Códigos (use sempre na decupagem)
@@ -62,5 +66,5 @@ cerebro/
 4. **Decupagem:** monte plano a plano, com os códigos CEN · C · V · E · M · FX em cada plano.
 5. **Motor:** `python3 cerebro/7-motor/novo_projeto.py <nome>` cria `videos/<nome>/`. Troque elenco, cenários e roteiro.
 6. **Fichas:** gere as fichas do elenco novo com `fichas.js` e confira o desenho, expressão por expressão.
-7. **Render e conferência:** quadro a quadro (33/33/34 ms). Depois faça a folha de contato e compare com `5-referencias/folhas-de-contato/`.
+7. **Render e conferência:** quadro a quadro (33/33/34 ms). Depois rode `7-motor/ferramentas/comparar_referencia.py` (originais × novo) e compare a folha de contato com `5-referencias/folhas-de-contato/`.
 8. **Atualize o cérebro:** copie as fichas novas para `2-personagens/fichas/` e as miniaturas novas para `4-cenarios/miniaturas/`. Depois rode o gerador de novo.

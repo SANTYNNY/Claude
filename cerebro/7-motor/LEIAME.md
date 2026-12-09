@@ -52,7 +52,7 @@ cd videos/meu-video/build
    ```bash
    ffmpeg -framerate 30 -i ... -i trilha.wav -c:v libx264 -crf 18 -pix_fmt yuv420p -c:a aac ../meu-video.mp4
    ```
-7. **Conferência:** faça a folha de contato e compare com `cerebro/5-referencias/folhas-de-contato/`.
+7. **Conferência contra os originais:** `python3 cerebro/7-motor/ferramentas/comparar_referencia.py ../meu-video.mp4 ../comparativo-referencia.jpg`. Uma medida “FORA” bloqueia a entrega.
 
 ## Ferramentas (`ferramentas/`)
 
@@ -61,10 +61,11 @@ cd videos/meu-video/build
 | `curvas.js` | As 17 curvas de velocidade (V01–V17) integradas em tabelas. Fornece `aplicaCurvas(CV)` |
 | `folha_curvas.py` | Redesenha `3-movimento/curvas-implementadas.png` para conferir cada curva |
 | `fichas.js` | Desenha a ficha de cada personagem (todas as expressões e poses) e a foto do elenco, com o próprio motor. Uso: `node fichas.js <index.html> <pasta> <prefixo->` (a página precisa expor `window.__kit`, o que `montar.py` já faz) |
+| `comparar_referencia.py` | Folha lado a lado (originais em cima, vídeo novo embaixo) e medidas de brilho, saturação, contraste, nitidez e cortes por minuto contra a faixa dos originais |
 | `gerar_biblioteca_visual.py` | Lê todos os documentos e imagens do cérebro e gera `indice.json` e `biblioteca-visual.html` |
 | `analyze.py`, `sample.py`, `grab.py`, `exprsheet.py` | Análise de vídeos de referência novos: métricas por quadro, folhas de contato, quadros-chave, folha de expressões (ver `LEIAME.md` dessa pasta) |
 
-## Projetos existentes (para copiar soluções)
+## Projetos existentes (só para copiar código, nunca como referência visual)
 
 | Projeto | O que tem de útil |
 |---|---|

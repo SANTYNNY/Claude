@@ -118,8 +118,8 @@ for cod, it in itens.items():
                 it['referencia'] = f'5-referencias/folhas-de-contato/{v}/'
                 qs = sorted((CER / '5-referencias' / 'quadros-chave' / v).glob('*.jpg'))
                 if cod in REFQ and REFQ[cod] < len(qs):
-                    it['imagens'].append(rel(qs[REFQ[cod]]))
-                    it['nota_imagem'] = 'imagens do motor primeiro; depois o quadro do vídeo de referência (estilo, não copiar)'
+                    it['imagens'].insert(0, rel(qs[REFQ[cod]]))
+                    it['nota_imagem'] = 'primeira imagem = quadro do vídeo ORIGINAL (referência principal); as outras = nossas peças do motor'
 
 # ---------- 5. elenco ----------
 elenco = []
@@ -197,7 +197,7 @@ function draw(){const k=norm(q.value.trim());g.innerHTML='';
   else if(i.hexes)im=`<div class="sw">${i.hexes.map(h=>`<span style="background:${h}" title="${h}"></span>`).join('')}</div>`;
   else if(i.imagens&&i.imagens.length)im=`<img loading="lazy" src="${esc(i.imagens[0])}" alt="${esc(i.codigo)}">`;
   c.innerHTML=`<div class="im">${im}</div><div class="t"><span class="cod">${esc(i.codigo)}</span><span class="tp">${esc(i.tipo)}</span>
-   <div class="n">${esc(i.nome)}</div>${i.motor?`<div class="mo">motor → ${esc(i.motor)}</div>`:''}<div class="d">${esc(i.descricao)}</div>
+   <div class="n">${esc(i.nome)}</div>${i.motor?`<div class="mo">motor → ${esc(i.motor)}</div>`:''}<div class="d">${esc(i.descricao)}</div>${i.nota_imagem?`<div class="mo" style="color:#6b6470">${esc(i.nota_imagem)}</div>`:''}
    <div class="dc">${(i.docs||[]).map(d=>`<a href="${esc(d.split('#')[0])}">${esc(d)}</a>`).join('<br>')}${i.referencia?`<br><a href="${esc(i.referencia)}">referência: ${esc(i.referencia)}</a>`:''}</div></div>`;
   if(i.imagens&&i.imagens.length>1){const x=document.createElement('div');x.className='mais';x.innerHTML=i.imagens.slice(1).map(s=>`<img loading="lazy" src="${esc(s)}">`).join('');c.querySelector('.t').appendChild(x)}
   c.querySelectorAll('img').forEach(m=>m.onclick=()=>{const z=document.getElementById('zoom');z.querySelector('img').src=m.src;z.style.display='flex'});

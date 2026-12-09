@@ -2,6 +2,11 @@
 
 Vale para todo vídeo, de qualquer tema. O `CLAUDE.md` do projeto resume estas regras e aponta para cá.
 
+## 0. Referência principal: os vídeos ORIGINAIS
+- O padrão de qualidade são **sempre os vídeos de inspiração originais** (`5-referencias/`: quadros-chave, folhas de contato, decupagem, medidas).
+- **Nunca use um vídeo nosso como alvo.** Copiar a nossa cópia faz a qualidade cair a cada vídeo. Os vídeos já feitos servem só como **código reutilizável** (motor, peças, soluções técnicas).
+- Toda entrega passa por `7-motor/ferramentas/comparar_referencia.py`. Uma medida “FORA” bloqueia a entrega.
+
 ## 1. Antes de criar qualquer cena
 - **Consulte a biblioteca** (este cérebro) antes de escrever o roteiro, a decupagem ou o código de uma cena. Para achar rápido, use `biblioteca-visual.html` ou `indice.json`.
 - **Siga exatamente** os personagens (molde e proporções), os cenários, as cores (tokens) e as expressões da biblioteca. Não invente nada fora dela.
@@ -68,4 +73,4 @@ Vale para todo vídeo, de qualquer tema. O `CLAUDE.md` do projeto resume estas r
 ## 6. Produção
 - Formato 9:16, 1080×1920, 30 fps.
 - Motor: `videos/<projeto>/index.html` (three.js). Render quadro a quadro com o relógio pausado, em passos inteiros de **33/33/34 ms** (nunca `runFor(1000/30)`).
-- **Antes de entregar:** folha de contato do vídeo pronto comparada com `5-referencias/folhas-de-contato/`.
+- **Antes de entregar:** `comparar_referencia.py` (originais × vídeo novo) e a folha de contato comparada com `5-referencias/folhas-de-contato/`.

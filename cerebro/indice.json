@@ -1064,11 +1064,11 @@
     "4-cenarios/05-cenarios.md#Espaço / Ficção científica (vídeo 01)"
    ],
    "imagens": [
-    "4-cenarios/miniaturas/CEN-01_banheiro-da-nave.jpg",
-    "5-referencias/quadros-chave/01-astronautas/s00_m_f0016.jpg"
+    "5-referencias/quadros-chave/01-astronautas/s00_m_f0016.jpg",
+    "4-cenarios/miniaturas/CEN-01_banheiro-da-nave.jpg"
    ],
    "referencia": "5-referencias/folhas-de-contato/01-astronautas/",
-   "nota_imagem": "imagens do motor primeiro; depois o quadro do vídeo de referência (estilo, não copiar)"
+   "nota_imagem": "primeira imagem = quadro do vídeo ORIGINAL (referência principal); as outras = nossas peças do motor"
   },
   {
    "codigo": "CEN-02",
@@ -1079,11 +1079,11 @@
     "4-cenarios/05-cenarios.md#Espaço / Ficção científica (vídeo 01)"
    ],
    "imagens": [
-    "4-cenarios/miniaturas/CEN-02_orbita-espaco.jpg",
-    "5-referencias/quadros-chave/01-astronautas/s02_m_f0087.jpg"
+    "5-referencias/quadros-chave/01-astronautas/s02_m_f0087.jpg",
+    "4-cenarios/miniaturas/CEN-02_orbita-espaco.jpg"
    ],
    "referencia": "5-referencias/folhas-de-contato/01-astronautas/",
-   "nota_imagem": "imagens do motor primeiro; depois o quadro do vídeo de referência (estilo, não copiar)"
+   "nota_imagem": "primeira imagem = quadro do vídeo ORIGINAL (referência principal); as outras = nossas peças do motor"
   },
   {
    "codigo": "CEN-03",
@@ -1094,11 +1094,11 @@
     "4-cenarios/05-cenarios.md#Espaço / Ficção científica (vídeo 01)"
    ],
    "imagens": [
-    "4-cenarios/miniaturas/CEN-03_controle-da-missao.jpg",
-    "5-referencias/quadros-chave/01-astronautas/s04_m_f0279.jpg"
+    "5-referencias/quadros-chave/01-astronautas/s04_m_f0279.jpg",
+    "4-cenarios/miniaturas/CEN-03_controle-da-missao.jpg"
    ],
    "referencia": "5-referencias/folhas-de-contato/01-astronautas/",
-   "nota_imagem": "imagens do motor primeiro; depois o quadro do vídeo de referência (estilo, não copiar)"
+   "nota_imagem": "primeira imagem = quadro do vídeo ORIGINAL (referência principal); as outras = nossas peças do motor"
   },
   {
    "codigo": "CEN-04",
@@ -1109,11 +1109,11 @@
     "4-cenarios/05-cenarios.md#Espaço / Ficção científica (vídeo 01)"
    ],
    "imagens": [
-    "4-cenarios/miniaturas/CEN-04_sala-da-tripulacao.jpg",
-    "5-referencias/quadros-chave/01-astronautas/s07_m_f0301.jpg"
+    "5-referencias/quadros-chave/01-astronautas/s07_m_f0301.jpg",
+    "4-cenarios/miniaturas/CEN-04_sala-da-tripulacao.jpg"
    ],
    "referencia": "5-referencias/folhas-de-contato/01-astronautas/",
-   "nota_imagem": "imagens do motor primeiro; depois o quadro do vídeo de referência (estilo, não copiar)"
+   "nota_imagem": "primeira imagem = quadro do vídeo ORIGINAL (referência principal); as outras = nossas peças do motor"
   },
   {
    "codigo": "CEN-05",
@@ -1137,11 +1137,11 @@
     "4-cenarios/05-cenarios.md#Espaço / Ficção científica (vídeo 01)"
    ],
    "imagens": [
-    "4-cenarios/miniaturas/CEN-06_cupula-de-vidro.jpg",
-    "5-referencias/quadros-chave/01-astronautas/s22_m_f1616.jpg"
+    "5-referencias/quadros-chave/01-astronautas/s22_m_f1616.jpg",
+    "4-cenarios/miniaturas/CEN-06_cupula-de-vidro.jpg"
    ],
    "referencia": "5-referencias/folhas-de-contato/01-astronautas/",
-   "nota_imagem": "imagens do motor primeiro; depois o quadro do vídeo de referência (estilo, não copiar)"
+   "nota_imagem": "primeira imagem = quadro do vídeo ORIGINAL (referência principal); as outras = nossas peças do motor"
   },
   {
    "codigo": "CEN-07",
@@ -1155,7 +1155,7 @@
     "5-referencias/quadros-chave/01-astronautas/s19_m_f1138.jpg"
    ],
    "referencia": "5-referencias/folhas-de-contato/01-astronautas/",
-   "nota_imagem": "imagens do motor primeiro; depois o quadro do vídeo de referência (estilo, não copiar)"
+   "nota_imagem": "primeira imagem = quadro do vídeo ORIGINAL (referência principal); as outras = nossas peças do motor"
   },
   {
    "codigo": "CEN-08",
@@ -1169,7 +1169,7 @@
     "5-referencias/quadros-chave/01-astronautas/s12_m_f0992.jpg"
    ],
    "referencia": "5-referencias/folhas-de-contato/01-astronautas/",
-   "nota_imagem": "imagens do motor primeiro; depois o quadro do vídeo de referência (estilo, não copiar)"
+   "nota_imagem": "primeira imagem = quadro do vídeo ORIGINAL (referência principal); as outras = nossas peças do motor"
   },
   {
    "codigo": "CEN-09",
@@ -1183,7 +1183,7 @@
     "5-referencias/quadros-chave/02-arvore-1guerra/s16_m_f1201.jpg"
    ],
    "referencia": "5-referencias/folhas-de-contato/02-arvore-1guerra/",
-   "nota_imagem": "imagens do motor primeiro; depois o quadro do vídeo de referência (estilo, não copiar)"
+   "nota_imagem": "primeira imagem = quadro do vídeo ORIGINAL (referência principal); as outras = nossas peças do motor"
   },
   {
    "codigo": "CEN-10",
@@ -1197,7 +1197,7 @@
     "5-referencias/quadros-chave/02-arvore-1guerra/s10_m_f0964.jpg"
    ],
    "referencia": "5-referencias/folhas-de-contato/02-arvore-1guerra/",
-   "nota_imagem": "imagens do motor primeiro; depois o quadro do vídeo de referência (estilo, não copiar)"
+   "nota_imagem": "primeira imagem = quadro do vídeo ORIGINAL (referência principal); as outras = nossas peças do motor"
   },
   {
    "codigo": "CEN-11",
@@ -1211,7 +1211,7 @@
     "5-referencias/quadros-chave/02-arvore-1guerra/s05_m_f0787.jpg"
    ],
    "referencia": "5-referencias/folhas-de-contato/02-arvore-1guerra/",
-   "nota_imagem": "imagens do motor primeiro; depois o quadro do vídeo de referência (estilo, não copiar)"
+   "nota_imagem": "primeira imagem = quadro do vídeo ORIGINAL (referência principal); as outras = nossas peças do motor"
   },
   {
    "codigo": "CEN-12",
@@ -1225,7 +1225,7 @@
     "5-referencias/quadros-chave/02-arvore-1guerra/s01_m_f0404.jpg"
    ],
    "referencia": "5-referencias/folhas-de-contato/02-arvore-1guerra/",
-   "nota_imagem": "imagens do motor primeiro; depois o quadro do vídeo de referência (estilo, não copiar)"
+   "nota_imagem": "primeira imagem = quadro do vídeo ORIGINAL (referência principal); as outras = nossas peças do motor"
   },
   {
    "codigo": "CEN-13",
@@ -1239,7 +1239,7 @@
     "5-referencias/quadros-chave/02-arvore-1guerra/s11_m_f1112.jpg"
    ],
    "referencia": "5-referencias/folhas-de-contato/02-arvore-1guerra/",
-   "nota_imagem": "imagens do motor primeiro; depois o quadro do vídeo de referência (estilo, não copiar)"
+   "nota_imagem": "primeira imagem = quadro do vídeo ORIGINAL (referência principal); as outras = nossas peças do motor"
   },
   {
    "codigo": "CEN-14",
@@ -1264,7 +1264,7 @@
     "5-referencias/quadros-chave/02-arvore-1guerra/s29_m_f1729.jpg"
    ],
    "referencia": "5-referencias/folhas-de-contato/02-arvore-1guerra/",
-   "nota_imagem": "imagens do motor primeiro; depois o quadro do vídeo de referência (estilo, não copiar)"
+   "nota_imagem": "primeira imagem = quadro do vídeo ORIGINAL (referência principal); as outras = nossas peças do motor"
   },
   {
    "codigo": "CEN-16",
@@ -1278,7 +1278,7 @@
     "5-referencias/quadros-chave/03-espinho-volante/s02_m_f0099.jpg"
    ],
    "referencia": "5-referencias/folhas-de-contato/03-espinho-volante/",
-   "nota_imagem": "imagens do motor primeiro; depois o quadro do vídeo de referência (estilo, não copiar)"
+   "nota_imagem": "primeira imagem = quadro do vídeo ORIGINAL (referência principal); as outras = nossas peças do motor"
   },
   {
    "codigo": "CEN-17",
@@ -1292,7 +1292,7 @@
     "5-referencias/quadros-chave/03-espinho-volante/s03_m_f0207.jpg"
    ],
    "referencia": "5-referencias/folhas-de-contato/03-espinho-volante/",
-   "nota_imagem": "imagens do motor primeiro; depois o quadro do vídeo de referência (estilo, não copiar)"
+   "nota_imagem": "primeira imagem = quadro do vídeo ORIGINAL (referência principal); as outras = nossas peças do motor"
   },
   {
    "codigo": "CEN-18",
@@ -1306,7 +1306,7 @@
     "5-referencias/quadros-chave/03-espinho-volante/s06_m_f0605.jpg"
    ],
    "referencia": "5-referencias/folhas-de-contato/03-espinho-volante/",
-   "nota_imagem": "imagens do motor primeiro; depois o quadro do vídeo de referência (estilo, não copiar)"
+   "nota_imagem": "primeira imagem = quadro do vídeo ORIGINAL (referência principal); as outras = nossas peças do motor"
   },
   {
    "codigo": "CEN-19",
@@ -1320,7 +1320,7 @@
     "5-referencias/quadros-chave/03-espinho-volante/s14_m_f0952.jpg"
    ],
    "referencia": "5-referencias/folhas-de-contato/03-espinho-volante/",
-   "nota_imagem": "imagens do motor primeiro; depois o quadro do vídeo de referência (estilo, não copiar)"
+   "nota_imagem": "primeira imagem = quadro do vídeo ORIGINAL (referência principal); as outras = nossas peças do motor"
   },
   {
    "codigo": "CEN-20",
@@ -1334,7 +1334,7 @@
     "5-referencias/quadros-chave/03-espinho-volante/s01_m_f0046.jpg"
    ],
    "referencia": "5-referencias/folhas-de-contato/03-espinho-volante/",
-   "nota_imagem": "imagens do motor primeiro; depois o quadro do vídeo de referência (estilo, não copiar)"
+   "nota_imagem": "primeira imagem = quadro do vídeo ORIGINAL (referência principal); as outras = nossas peças do motor"
   },
   {
    "codigo": "CEN-21",
@@ -1348,7 +1348,7 @@
     "5-referencias/quadros-chave/03-espinho-volante/s07_m_f0792.jpg"
    ],
    "referencia": "5-referencias/folhas-de-contato/03-espinho-volante/",
-   "nota_imagem": "imagens do motor primeiro; depois o quadro do vídeo de referência (estilo, não copiar)"
+   "nota_imagem": "primeira imagem = quadro do vídeo ORIGINAL (referência principal); as outras = nossas peças do motor"
   },
   {
    "codigo": "CEN-22",
@@ -1362,7 +1362,7 @@
     "5-referencias/quadros-chave/04-dashcam-motoristas/s01_m_f0067.jpg"
    ],
    "referencia": "5-referencias/folhas-de-contato/04-dashcam-motoristas/",
-   "nota_imagem": "imagens do motor primeiro; depois o quadro do vídeo de referência (estilo, não copiar)"
+   "nota_imagem": "primeira imagem = quadro do vídeo ORIGINAL (referência principal); as outras = nossas peças do motor"
   },
   {
    "codigo": "CEN-23",
@@ -1376,7 +1376,7 @@
     "5-referencias/quadros-chave/04-dashcam-motoristas/s04_m_f0423.jpg"
    ],
    "referencia": "5-referencias/folhas-de-contato/04-dashcam-motoristas/",
-   "nota_imagem": "imagens do motor primeiro; depois o quadro do vídeo de referência (estilo, não copiar)"
+   "nota_imagem": "primeira imagem = quadro do vídeo ORIGINAL (referência principal); as outras = nossas peças do motor"
   },
   {
    "codigo": "CEN-24",
@@ -1390,7 +1390,7 @@
     "5-referencias/quadros-chave/04-dashcam-motoristas/s14_m_f1131.jpg"
    ],
    "referencia": "5-referencias/folhas-de-contato/04-dashcam-motoristas/",
-   "nota_imagem": "imagens do motor primeiro; depois o quadro do vídeo de referência (estilo, não copiar)"
+   "nota_imagem": "primeira imagem = quadro do vídeo ORIGINAL (referência principal); as outras = nossas peças do motor"
   },
   {
    "codigo": "CEN-25",
@@ -1404,7 +1404,7 @@
     "5-referencias/quadros-chave/04-dashcam-motoristas/s15_m_f1409.jpg"
    ],
    "referencia": "5-referencias/folhas-de-contato/04-dashcam-motoristas/",
-   "nota_imagem": "imagens do motor primeiro; depois o quadro do vídeo de referência (estilo, não copiar)"
+   "nota_imagem": "primeira imagem = quadro do vídeo ORIGINAL (referência principal); as outras = nossas peças do motor"
   },
   {
    "codigo": "CEN-26",
@@ -1418,7 +1418,7 @@
     "5-referencias/quadros-chave/04-dashcam-motoristas/s11_m_f0722.jpg"
    ],
    "referencia": "5-referencias/folhas-de-contato/04-dashcam-motoristas/",
-   "nota_imagem": "imagens do motor primeiro; depois o quadro do vídeo de referência (estilo, não copiar)"
+   "nota_imagem": "primeira imagem = quadro do vídeo ORIGINAL (referência principal); as outras = nossas peças do motor"
   },
   {
    "codigo": "CEN-27",
@@ -1432,7 +1432,7 @@
     "5-referencias/quadros-chave/05-cela-rosa/s00_m_f0053.jpg"
    ],
    "referencia": "5-referencias/folhas-de-contato/05-cela-rosa/",
-   "nota_imagem": "imagens do motor primeiro; depois o quadro do vídeo de referência (estilo, não copiar)"
+   "nota_imagem": "primeira imagem = quadro do vídeo ORIGINAL (referência principal); as outras = nossas peças do motor"
   },
   {
    "codigo": "CEN-28",
@@ -1446,7 +1446,7 @@
     "5-referencias/quadros-chave/05-cela-rosa/s05_m_f0292.jpg"
    ],
    "referencia": "5-referencias/folhas-de-contato/05-cela-rosa/",
-   "nota_imagem": "imagens do motor primeiro; depois o quadro do vídeo de referência (estilo, não copiar)"
+   "nota_imagem": "primeira imagem = quadro do vídeo ORIGINAL (referência principal); as outras = nossas peças do motor"
   },
   {
    "codigo": "CEN-29",
@@ -1460,7 +1460,7 @@
     "5-referencias/quadros-chave/05-cela-rosa/s02_m_f0150.jpg"
    ],
    "referencia": "5-referencias/folhas-de-contato/05-cela-rosa/",
-   "nota_imagem": "imagens do motor primeiro; depois o quadro do vídeo de referência (estilo, não copiar)"
+   "nota_imagem": "primeira imagem = quadro do vídeo ORIGINAL (referência principal); as outras = nossas peças do motor"
   },
   {
    "codigo": "CEN-30",
@@ -1474,7 +1474,7 @@
     "5-referencias/quadros-chave/05-cela-rosa/s13_m_f1013.jpg"
    ],
    "referencia": "5-referencias/folhas-de-contato/05-cela-rosa/",
-   "nota_imagem": "imagens do motor primeiro; depois o quadro do vídeo de referência (estilo, não copiar)"
+   "nota_imagem": "primeira imagem = quadro do vídeo ORIGINAL (referência principal); as outras = nossas peças do motor"
   },
   {
    "codigo": "CEN-31",
@@ -1488,7 +1488,7 @@
     "5-referencias/quadros-chave/05-cela-rosa/s08_m_f0462.jpg"
    ],
    "referencia": "5-referencias/folhas-de-contato/05-cela-rosa/",
-   "nota_imagem": "imagens do motor primeiro; depois o quadro do vídeo de referência (estilo, não copiar)"
+   "nota_imagem": "primeira imagem = quadro do vídeo ORIGINAL (referência principal); as outras = nossas peças do motor"
   },
   {
    "codigo": "CEN-32",
@@ -1502,7 +1502,7 @@
     "5-referencias/quadros-chave/05-cela-rosa/s20_m_f1341.jpg"
    ],
    "referencia": "5-referencias/folhas-de-contato/05-cela-rosa/",
-   "nota_imagem": "imagens do motor primeiro; depois o quadro do vídeo de referência (estilo, não copiar)"
+   "nota_imagem": "primeira imagem = quadro do vídeo ORIGINAL (referência principal); as outras = nossas peças do motor"
   },
   {
    "codigo": "CEN-33",
@@ -1516,7 +1516,7 @@
     "5-referencias/quadros-chave/05-cela-rosa/s16_m_f1202.jpg"
    ],
    "referencia": "5-referencias/folhas-de-contato/05-cela-rosa/",
-   "nota_imagem": "imagens do motor primeiro; depois o quadro do vídeo de referência (estilo, não copiar)"
+   "nota_imagem": "primeira imagem = quadro do vídeo ORIGINAL (referência principal); as outras = nossas peças do motor"
   },
   {
    "codigo": "CEN-34",

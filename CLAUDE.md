@@ -9,6 +9,11 @@ Tudo para recriar o estilo com **qualquer tema** (futebol, agricultura, Bíblia,
 - **Para tema novo:** `cerebro/6-temas/temas.md`. **Projeto novo:** `python3 cerebro/7-motor/novo_projeto.py <nome>`.
 - **Depois de acrescentar algo** (personagem, cenário, ficha, miniatura), rode `python3 cerebro/7-motor/ferramentas/gerar_biblioteca_visual.py`.
 
+## Referência principal (obrigatório)
+- O padrão de qualidade são **sempre os vídeos de inspiração originais** (`cerebro/5-referencias/`). **Nunca use um vídeo nosso como referência visual.** Os vídeos já feitos servem só como código reutilizável. Assim a qualidade não cai a cada vídeo.
+- O processo completo está na skill `video-cartoon-2d-3d` (`.claude/skills/video-cartoon-2d-3d/SKILL.md`). Use-a para todo vídeo novo ou refino.
+- Antes de entregar, rode `python3 cerebro/7-motor/ferramentas/comparar_referencia.py <video.mp4> <saida.jpg>`. Uma medida "FORA" bloqueia a entrega.
+
 ## Antes de criar qualquer cena (obrigatório)
 1. **Consulte sempre a biblioteca** em `cerebro/` antes de escrever roteiro, decupagem ou código de cena:
    - `2-personagens/02-personagens.md`: anatomia, proporções, contorno, cores
@@ -39,4 +44,4 @@ Tudo para recriar o estilo com **qualquer tema** (futebol, agricultura, Bíblia,
 
 ## Produção de vídeo
 - Motor: `videos/<projeto>/index.html` (three.js). Render quadro a quadro com `build/render.js` (relógio pausado: `clock.pauseAt` + `runFor`). Avance o relógio em passos inteiros de 33/33/34 ms, nunca `runFor(1000/30)`: ele arredonda para 34 ms e a imagem adianta 2% em relação à narração.
-- Antes de entregar, confira o vídeo pronto com uma folha de contato e compare com a referência.
+- Antes de entregar, confira o vídeo pronto com uma folha de contato e com `comparar_referencia.py`, sempre contra os vídeos originais.
