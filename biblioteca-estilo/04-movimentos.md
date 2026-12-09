@@ -49,3 +49,18 @@ Medição automática em todos os quadros: a câmera fica praticamente parada em
 - **Explicação de mecanismo:** C07 macro → C08 atravessar → C09 corte transversal.
 - **Clímax/reviravolta:** C08 ou C11 rápido + close de reação.
 - **Final:** C01 lento em close do protagonista com E02 (convencido), ou C05 com o veículo saindo de cena.
+
+## Nomes no motor (campo `cam`)
+
+| Código | `cam` | Observação |
+|---|---|---|
+| C01 | `push` | padrão; curva Pico |
+| C02 | `revela` | parte do rosto do personagem e abre para o cenário; curva Freio longo |
+| C03 | `orbita` | curva Avança e respira |
+| C04 | `sobe` | sobe e se afasta; curva Geo |
+| C05 | `dolly` | travelling lateral; curva Freia e deriva |
+| C08 | `mergulho` / transição `flash` | entra na tela, janela ou vaso e sai em outro cenário |
+| C11 | transição `chicote` | giro rápido de 0,23 s com borrão horizontal |
+| C15 | `contra` | câmera baixa; curva Freio longo |
+| — | `close` | close médio (cabeça inteira + tronco), como os closes da referência |
+| — | `plonge`, `geral`, `janela` | câmera alta, plano geral, vista pela janela |

@@ -40,7 +40,9 @@ W1,W2=whoosh(.4,500,2600),whoosh(.6,350,1800)
 for k,s in enumerate(P['plan']):
     t=s['start']
     if s['flash']:put(fx,riser(),max(0,t-0.3),db(-14));put(fx,W2,t-0.05,db(-13))
-    elif k:put(fx,W1,t-0.12,db(-15))
+    elif s.get('trans')=='chicote':put(fx,whoosh(.22,900,4200),t-0.1,db(-12))
+    elif s.get('trans')=='fusao':put(fx,whoosh(.7,250,900),t-0.25,db(-20))
+    elif k:put(fx,W1,t-0.12,db(-18))
     if s['exp_changes']:
         for j in range(min(2,s['exp_changes'])):put(fx,pop(800+250*j),t+0.15+0.12*j,db(-19))
     if s['cristais']:put(fx,sparkle(2.2),t+0.3,db(-17))

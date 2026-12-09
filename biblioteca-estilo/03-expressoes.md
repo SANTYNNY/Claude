@@ -57,3 +57,17 @@ Referência visual: `referencias/detalhes/folha-expressoes.jpg` (16 rostos numer
 4. **Boca fala:** em closes, a boca alterna aberta e fechada no ritmo da narração quando o personagem "diz" a frase.
 5. **Reação em coro:** grupos (operadores, soldados, guardas) mudam juntos e arregalam os olhos (E16) ao mesmo tempo.
 6. **Efeito no ambiente acompanha a emoção:** raiva extrema traz veias e rachaduras vermelhas que se espalham pela parede e pelo chão, mais tinta vermelha na luz. Fúria traz fumaça branca. Alegria traz bochechas rosadas.
+
+## Nomes no motor (`videos/*/index.html`, campo `exp`)
+
+| Código | `exp` | Código | `exp` | Código | `exp` |
+|---|---|---|---|---|---|
+| E01 | `neutro` | E07 | `grito` | E13 | `alivio` |
+| E02 | `deboche` | E08 | `esforco` | E14 | `nervoso` |
+| E03 | `feliz` | E09 | `tedio` | E15 | `determinado` |
+| E04 | `choque` | E10 | `possuido` | E16 | `espanto` |
+| E05 | `preocupado` (ou `flagrado`) | E11 | `descolado` | E17 | `sono` |
+| E06 | `bravo` | E12 | `furia` | E18 | `desconfiado` |
+
+Variações extras do motor: `revira` (revirar os olhos, "rolls his eyes"), `malicia` (E02 com olhar de lado e dentes), `piscada`.
+No roteiro, `kw` faz a troca cair na palavra-chave da narração (regra 1), sem animação de "pop" na cabeça.

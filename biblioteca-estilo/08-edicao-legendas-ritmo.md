@@ -50,3 +50,15 @@ A detecção automática junta planos ligados por movimento contínuo ou fusão.
 3. **Números viram objeto gráfico** (contagem 3-2-1, placar de dias, cronômetro, 5:47 no celular).
 4. **Reações de plateia** pontuam a história (operadores, soldados, multidão, guardas).
 5. **Final seco:** o vídeo termina na última palavra, sem tela final nem logo. Isso favorece o loop do Shorts.
+
+## F. Nomes no motor (campo `transicao`)
+
+| Transição | `transicao` | Como o motor faz |
+|---|---|---|
+| Corte seco | `corte` (padrão) | troca no mesmo quadro |
+| Fusão | `fusao` | guarda o último quadro e dissolve em 0,42 s (Easy Ease) |
+| Chicote | `chicote` | 0,1 s girando + borrão horizontal, corta, 0,13 s assentando |
+| Através de objeto | `flash` | clarão curto (0,1 s sobe, 0,28 s desce) |
+
+Meta de uso por vídeo: corte ~55%, fusão ~20% (passagem de tempo), chicote ~15%, através de objeto ~10%.
+A legenda mostra blocos de 1 a 3 palavras (até ~13 caracteres), branca com contorno preto, sem animação de entrada.

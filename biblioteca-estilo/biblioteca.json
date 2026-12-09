@@ -288,5 +288,58 @@
   "ver 02-personagens.md"
  ],
  "cenarios": "CEN-01..CEN-33 em 05-cenarios.md",
- "efeitos": "FX01..FX18 em 06-objetos-e-elementos.md"
+ "efeitos": "FX01..FX18 em 06-objetos-e-elementos.md",
+ "motor": {
+  "expressoes": {
+   "E01": "neutro",
+   "E02": "deboche",
+   "E03": "feliz",
+   "E04": "choque",
+   "E05": "preocupado",
+   "E06": "bravo",
+   "E07": "grito",
+   "E08": "esforco",
+   "E09": "tedio",
+   "E10": "possuido",
+   "E11": "descolado",
+   "E12": "furia",
+   "E13": "alivio",
+   "E14": "nervoso",
+   "E15": "determinado",
+   "E16": "espanto",
+   "E17": "sono",
+   "E18": "desconfiado"
+  },
+  "camera": {
+   "C01": "push",
+   "C02": "revela",
+   "C03": "orbita",
+   "C04": "sobe",
+   "C05": "dolly",
+   "C08": "mergulho",
+   "C15": "contra"
+  },
+  "transicoes": {
+   "corte": "corte seco ~55%",
+   "fusao": "crossfade 0,42 s ~20%",
+   "chicote": "whip com borrão ~15%",
+   "flash": "através de objeto ~10%"
+  },
+  "molde_canvas": {
+   "canvas": [
+    512,
+    832
+   ],
+   "cabeca_raio_px": 120,
+   "corpo_feijao_px": [
+    176,
+    216
+   ],
+   "perna_px": 308,
+   "braco_px": 204,
+   "mao_raio_px": 12,
+   "contorno_px": 7.5,
+   "membro_px": 11
+  }
+ }
 }

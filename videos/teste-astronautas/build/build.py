@@ -10,8 +10,12 @@ for i,s in enumerate(ROT):
         subprocess.run([sys.executable,"-m","piper","-m",MODEL,"--length-scale","0.86","-f",f],input=s['txt'].encode(),check=True,capture_output=True)
     with wave.open(f) as w: d=w.getnframes()/w.getframerate()
     dur=max(round(d+PAD,2),s.get('min',1.2))
+    # kw -> tempo da palavra-chave na narração (proporção do texto sobre a duração da fala)
+    for ac in s.get('acoes',[]):
+        if 'kw' in ac:
+            k=ac.pop('kw');ac['t']=round(0.08+d*s['txt'].lower().index(k.lower())/len(s['txt']),2)
     sh={k:v for k,v in s.items() if k not in('txt','min')}; sh['dur']=dur; sh['legenda']=s['txt']
-    plan.append(dict(i=i,start=round(t,3),dur=dur,voz=f,txt=s['txt'],cristais=s.get('cristais',False),flash=s.get('transicao')=='flash',
+    plan.append(dict(i=i,start=round(t,3),dur=dur,voz=f,txt=s['txt'],cristais=s.get('cristais',False),flash=s.get('transicao')=='flash',trans=s.get('transicao','corte'),
         exp_changes=len(s.get('acoes',[]))))
     s['_js']=sh; t+=dur
 json.dump(dict(total=round(t,3),plan=plan),open(f"{W}/build/plano.json","w"),ensure_ascii=False,indent=1)
