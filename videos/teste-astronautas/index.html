@@ -324,7 +324,7 @@ const beam=(a,b,r,m,par)=>{const d=b.clone().sub(a),len=d.length(),c=new T.Mesh(
  const hullM=std({map:rep(TX.grafite,4,1),metalness:.4,roughness:.5});
  const base=new T.Mesh(new T.CylinderGeometry(rB+.15,rB+.6,1.4,6,1,false,PI/6),hullM);base.position.y=-.7;base.receiveShadow=true;gp.add(base);
  box(12,2.4,9,hullM,0,-1.6,-7.5,gp);
- const fl=new T.Mesh(new T.CylinderGeometry(rB,rB,.04,6,1,false,PI/6),std({color:'#23253B',roughness:.55}));fl.position.y=-.02;fl.receiveShadow=true;gp.add(fl);
+ const fl=new T.Mesh(new T.CylinderGeometry(rB,rB,.04,6,1,false,PI/6),std({color:'#23253B',roughness:.55}));fl.position.y=.012;fl.receiveShadow=true;gp.add(fl);
  const glassM=new T.MeshPhysicalMaterial({color:'#bcd6ff',transparent:true,opacity:.13,roughness:.04,metalness:.1,clearcoat:1,side:T.DoubleSide,depthWrite:false});
  const dome=new T.Mesh(new T.CylinderGeometry(rT,rB,hD,6,1,true,PI/6),glassM);dome.position.y=hD/2;gp.add(dome);
  const cap=new T.Mesh(new T.CylinderGeometry(rT,rT,.02,6,1,false,PI/6),glassM);cap.position.y=hD;gp.add(cap);
@@ -370,7 +370,7 @@ const EARTH0=earth.position.clone();
 function exShot(mode){const C=SHIP,w=winChars[CAST.indexOf(sel)]||winChars[0],wx=w?w.pl.getWorldPosition(v3()):v3(0,2.6,-4.9),L=(a,b,e)=>a.clone().lerp(b,e);
  switch(mode){
   case 'push':return e=>[v3(7-2.5*e,5.2-1.2*e,C.z+17-5*e),v3(-.6,2.4,C.z)];
-  case 'dolly':return e=>[v3(-7+9*e,4.4,C.z+11),v3(-5+8*e,2.4,C.z)];
+  case 'dolly':return e=>[v3(-7+9*e,3.3,C.z+11),v3(-5+8*e,2.6,C.z)];
   case 'orbita':return e=>{const a=-1+1.6*e;return[v3(Math.sin(a)*15,5.5,C.z+Math.cos(a)*15),v3(0,2.4,C.z)]};
   case 'contra':return e=>[v3(-2+4*e,-2.8,C.z+8.5),v3(0,3,C.z)];
   case 'plonge':return e=>[v3(2-4*e,14,C.z+7),v3(0,0,C.z-2)];
@@ -717,7 +717,7 @@ const ROTEIRO=[
  {"cam": "janela", "dur": 3.26, "legenda": "E cada cristal reflete o sol, igualzinho a uma estrela."},
  {"env": "controle", "cam": "geral", "transicao": "chicote", "tela": "contagem", "luz": "dia", "acoes": [{"exp": "neutro", "pose": "botao", "look": 1, "p": "dora"}, {"exp": "neutro", "pose": "parado", "p": "balta"}, {"exp": "tedio", "pose": "parado", "p": "pipo"}], "dur": 2.3, "legenda": "Por isso, a descarga só é liberada"},
  {"cam": "close", "sel": "dora", "acoes": [{"exp": "deboche", "pose": "apontando", "look": 0, "p": "dora"}], "dur": 2.83, "legenda": "quando ninguém está usando as estrelas para navegar."},
- {"env": "cupula", "cam": "push", "sel": "pipo", "transicao": "fusao", "acoes": [{"exp": "tedio", "pose": "parado", "look": 0, "vis": true, "p": "pipo"}, {"vis": false, "p": "dora"}, {"vis": false, "p": "balta"}], "dur": 1.67, "legenda": "E o castigo do Pipo?"},
+ {"env": "cupula", "cam": "push", "sel": "pipo", "transicao": "fusao", "acoes": [{"exp": "tedio", "pose": "parado", "look": 0, "vis": true, "x": 0, "p": "pipo"}, {"vis": false, "p": "dora"}, {"vis": false, "p": "balta"}], "dur": 1.67, "legenda": "E o castigo do Pipo?"},
  {"cam": "close", "sel": "pipo", "acoes": [{"exp": "preocupado", "pose": "apontando", "look": 1, "p": "pipo"}, {"exp": "nervoso", "p": "pipo", "t": 2.57}], "dur": 3.17, "legenda": "Contar, uma por uma, quais estrelas são de verdade."},
  {"env": "exterior", "cam": "dolly", "motores": true, "dur": 2.12, "legenda": "Até agora, ele contou três."}
 ];

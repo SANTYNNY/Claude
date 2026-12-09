@@ -52,7 +52,7 @@ ROT=[
  # 23 close · Dora E02 aponta
  dict(txt="quando ninguém está usando as estrelas para navegar.",cam='close',sel=D,acoes=[a(D,exp='deboche',pose='apontando',look=0)]),
  # 24 FUSÃO · cúpula · Pipo sozinho E09
- dict(txt="E o castigo do Pipo?",env='cupula',cam='push',sel=P,transicao='fusao',acoes=[a(P,exp='tedio',pose='parado',look=0,vis=True),a(D,vis=False),a(B,vis=False)]),
+ dict(txt="E o castigo do Pipo?",env='cupula',cam='push',sel=P,transicao='fusao',acoes=[a(P,exp='tedio',pose='parado',look=0,vis=True,x=0),a(D,vis=False),a(B,vis=False)]),
  # 25 close · Pipo conta as estrelas E05 (suor) → E14 nervoso em "verdade"
  dict(txt="Contar, uma por uma, quais estrelas são de verdade.",cam='close',sel=P,acoes=[a(P,exp='preocupado',pose='apontando',look=1),a(P,exp='nervoso',kw='verdade')]),
  # 26 final seco · exterior · C05 travelling com a nave
