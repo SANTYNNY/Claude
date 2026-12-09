@@ -17,7 +17,7 @@ Medidas de contorno e paleta de cada close: `../5-referencias/dados/medidas-pers
         ____________
        /  cabelo     \      ← cabelo = bloco chapado de 1–2 cores, mechas em "dentes de serra"
       |  ▬▬     ▬▬    |     ← sobrancelha = traço grosso, muito expressivo
-      |  ●       ●    |     ← olhos: homens = ponto preto vertical; mulheres = esclera branca + íris colorida + cílios
+      |  ●       ●    |     ← olhos: maioria = amendoado com esclera, íris e pálpebra reta pesada (alguns homens = ponto preto); mulheres = esclera branca + íris colorida + cílios
       |      \_       |     ← nariz = ângulo em "L" ou "V" (só o traço)
       |    ‾‾‾‾‾‾     |     ← boca larga; sorriso = faixa branca de dentes
        \_____  _____/       ← queixo pontudo ou mandíbula quadrada (rosto GEOMÉTRICO, de quinas)
@@ -85,7 +85,7 @@ Medidas de contorno e paleta de cada close: `../5-referencias/dados/medidas-pers
 
 | Peça | Como é |
 |---|---|
-| Olho masculino | Ponto preto oval vertical pequeno (≈ 4% do rosto), sem esclera. Às vezes tem pálpebra (linha reta por cima) = olhar semicerrado (marca do estilo). |
+| Olho masculino | **Na maioria dos rapazes:** olho amendoado com esclera branca, íris pequena colorida e pupila, cortado em cima por uma pálpebra reta e pesada (olhar semicerrado: a marca do estilo). **Só em alguns** (apresentador, cozinheiro, figurantes em plano aberto): ponto preto oval vertical sem esclera. Revisado ao comparar com uma geração errada no Gemini. |
 | Olho feminino | Esclera branca amendoada grande, íris colorida (azul, verde, castanho, âmbar), pupila preta, 2–3 cílios em ponta no canto externo. |
 | Sobrancelha | Traço grosso e curto. Carrega a maior parte da expressão. |
 | Nariz | Ângulo em "L" ou "V", ou só uma linha curta. Nunca tem preenchimento. |
