@@ -9,6 +9,7 @@
    "txt": "Na nave Aurora, até a descarga tem horário.",
    "cristais": false,
    "flash": false,
+   "trans": "corte",
    "exp_changes": 3
   },
   {
@@ -19,6 +20,7 @@
    "txt": "Porque tudo que desce pelo vaso vai parar lá fora.",
    "cristais": false,
    "flash": true,
+   "trans": "flash",
    "exp_changes": 0
   },
   {
@@ -29,6 +31,7 @@
    "txt": "E quem decide a hora é a sala de controle.",
    "cristais": false,
    "flash": false,
+   "trans": "chicote",
    "exp_changes": 3
   },
   {
@@ -39,6 +42,7 @@
    "txt": "Todo dia, a contagem termina em liberado.",
    "cristais": false,
    "flash": false,
+   "trans": "corte",
    "exp_changes": 2
   },
   {
@@ -49,7 +53,8 @@
    "txt": "Mas hoje, a ordem foi clara: proibido!",
    "cristais": false,
    "flash": false,
-   "exp_changes": 3
+   "trans": "corte",
+   "exp_changes": 4
   },
   {
    "i": 5,
@@ -58,8 +63,9 @@
    "voz": "/home/user/Claude/videos/teste-astronautas/build/audio/v05.wav",
    "txt": "O recruta Pipo revirou os olhos.",
    "cristais": false,
-   "flash": true,
-   "exp_changes": 3
+   "flash": false,
+   "trans": "corte",
+   "exp_changes": 4
   },
   {
    "i": 6,
@@ -69,6 +75,7 @@
    "txt": "Para ele, era só uma descarguinha.",
    "cristais": false,
    "flash": false,
+   "trans": "corte",
    "exp_changes": 1
   },
   {
@@ -79,7 +86,8 @@
    "txt": "Então ele esperou todo mundo dormir.",
    "cristais": false,
    "flash": false,
-   "exp_changes": 3
+   "trans": "fusao",
+   "exp_changes": 4
   },
   {
    "i": 8,
@@ -89,6 +97,7 @@
    "txt": "Saiu flutuando bem devagar…",
    "cristais": false,
    "flash": false,
+   "trans": "corte",
    "exp_changes": 1
   },
   {
@@ -98,7 +107,8 @@
    "voz": "/home/user/Claude/videos/teste-astronautas/build/audio/v09.wav",
    "txt": "e deu descarga.",
    "cristais": false,
-   "flash": true,
+   "flash": false,
+   "trans": "corte",
    "exp_changes": 3
   },
   {
@@ -109,6 +119,7 @@
    "txt": "Ufa.",
    "cristais": false,
    "flash": false,
+   "trans": "corte",
    "exp_changes": 1
   },
   {
@@ -119,6 +130,7 @@
    "txt": "Lá fora, a água congelou na mesma hora,",
    "cristais": true,
    "flash": true,
+   "trans": "flash",
    "exp_changes": 0
   },
   {
@@ -129,6 +141,7 @@
    "txt": "e virou milhares de cristais brilhando ao lado da nave.",
    "cristais": false,
    "flash": false,
+   "trans": "corte",
    "exp_changes": 0
   },
   {
@@ -138,7 +151,8 @@
    "voz": "/home/user/Claude/videos/teste-astronautas/build/audio/v13.wav",
    "txt": "Na manhã seguinte, a comandante olhou pela janela,",
    "cristais": false,
-   "flash": true,
+   "flash": false,
+   "trans": "fusao",
    "exp_changes": 3
   },
   {
@@ -149,6 +163,7 @@
    "txt": "e viu estrelas novas por toda parte.",
    "cristais": false,
    "flash": false,
+   "trans": "corte",
    "exp_changes": 3
   },
   {
@@ -158,7 +173,8 @@
    "voz": "/home/user/Claude/videos/teste-astronautas/build/audio/v15.wav",
    "txt": "O problema? A nave navega pelas estrelas.",
    "cristais": false,
-   "flash": true,
+   "flash": false,
+   "trans": "chicote",
    "exp_changes": 3
   },
   {
@@ -169,7 +185,8 @@
    "txt": "E o computador não sabia mais quais eram de verdade.",
    "cristais": false,
    "flash": false,
-   "exp_changes": 1
+   "trans": "corte",
+   "exp_changes": 2
   },
   {
    "i": 17,
@@ -179,7 +196,8 @@
    "txt": "A Aurora estava saindo da rota!",
    "cristais": false,
    "flash": false,
-   "exp_changes": 1
+   "trans": "corte",
+   "exp_changes": 2
   },
   {
    "i": 18,
@@ -189,6 +207,7 @@
    "txt": "Todo mundo olhou para o recruta.",
    "cristais": false,
    "flash": false,
+   "trans": "chicote",
    "exp_changes": 3
   },
   {
@@ -198,7 +217,8 @@
    "voz": "/home/user/Claude/videos/teste-astronautas/build/audio/v19.wav",
    "txt": "No vácuo, a água ferve e congela ao mesmo tempo.",
    "cristais": true,
-   "flash": true,
+   "flash": false,
+   "trans": "fusao",
    "exp_changes": 0
   },
   {
@@ -209,6 +229,7 @@
    "txt": "E cada cristal reflete o sol, igualzinho a uma estrela.",
    "cristais": false,
    "flash": false,
+   "trans": "corte",
    "exp_changes": 0
   },
   {
@@ -218,7 +239,8 @@
    "voz": "/home/user/Claude/videos/teste-astronautas/build/audio/v21.wav",
    "txt": "Por isso, a descarga só é liberada",
    "cristais": false,
-   "flash": true,
+   "flash": false,
+   "trans": "chicote",
    "exp_changes": 3
   },
   {
@@ -229,6 +251,7 @@
    "txt": "quando ninguém está usando as estrelas para navegar.",
    "cristais": false,
    "flash": false,
+   "trans": "corte",
    "exp_changes": 1
   },
   {
@@ -238,7 +261,8 @@
    "voz": "/home/user/Claude/videos/teste-astronautas/build/audio/v23.wav",
    "txt": "E o castigo do Pipo?",
    "cristais": false,
-   "flash": true,
+   "flash": false,
+   "trans": "fusao",
    "exp_changes": 3
   },
   {
@@ -249,7 +273,8 @@
    "txt": "Contar, uma por uma, quais estrelas são de verdade.",
    "cristais": false,
    "flash": false,
-   "exp_changes": 1
+   "trans": "corte",
+   "exp_changes": 2
   },
   {
    "i": 25,
@@ -258,7 +283,8 @@
    "voz": "/home/user/Claude/videos/teste-astronautas/build/audio/v25.wav",
    "txt": "Até agora, ele contou três.",
    "cristais": false,
-   "flash": true,
+   "flash": false,
+   "trans": "corte",
    "exp_changes": 0
   }
  ]
