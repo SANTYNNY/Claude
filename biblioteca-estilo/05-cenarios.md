@@ -53,6 +53,13 @@ Todos são **3D estilizados**: geometria limpa, texturas simples mas com detalhe
 | CEN-32 | **Sala de controle** | Monitores, mesa laranja, cronômetro, janela de vigilância | Noite: azul |
 | CEN-33 | **Vista aérea do campo** | Mosaico de plantações verdes e amarelas, pivôs circulares, rio, nuvens 3D fofas, presídio, caminhão de tinta rosa | Verde saturado |
 
+### Acrescentados para novos projetos (não vistos nas referências; seguem as mesmas regras)
+| ID | Cenário | Elementos | Luz/Paleta |
+|---|---|---|---|
+| CEN-34 | **Rua de Paris, 1914, à noite** | Prédios de pedra creme de 5 andares com sacadas de ferro e telhados de zinco azul-cinza, postes a gás com luz quente, calçamento de paralelepípedo molhado refletindo, táxis vermelhos (Renault de capota alta) | Noite (`#141B3A`) + pontos quentes `#FFC86A` |
+| CEN-35 | **Esplanada dos Invalides** | Gramado e cascalho, cúpula dourada ao fundo, fileiras de táxis com faróis acesos, soldados em fila, lampiões | Noite azul + faróis quentes, cúpula com brilho dourado `#D9A931` |
+| CEN-36 | **Estrada do interior à noite** | Estrada de terra reta entre plátanos, campos escuros, comboio de táxis com faróis, poeira 3D (FX04), lua | Azul-acinzentado (como CEN-12) + faróis quentes |
+
 ## Regras comuns dos cenários
 - **Sempre há profundidade:** primeiro plano (objeto desfocado ou parcialmente visível), personagem no meio, fundo detalhado.
 - **Céu cartunesco:** nuvens brancas grandes e estilizadas (pintadas ou volumes 3D fofos), nunca fotográficas.
