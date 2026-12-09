@@ -143,3 +143,49 @@ Close-up of the head and shoulders only. Make a grid of 6 expressions of this sa
 ```
 Close-up of the head only, same angle in every drawing. Make a grid of 6 mouth positions for lip-sync animation, everything else identical: closed (M/B/P), slightly open (E), wide open (A), round (O), teeth showing (S/T), tongue up (L).
 ```
+
+---
+
+## Messi e Cristiano Ronaldo no mesmo traço do Neymar aprovado
+
+Anexe **duas imagens**: `referencia-estilo.jpg` e `neymar-gemini-base.jpg`. A imagem do Neymar garante que o elenco saia com o mesmo traço.
+
+### Passo 1: imagem base
+
+**Messi**
+```
+Attached: a style reference sheet and an approved character (Neymar). Create a NEW character in EXACTLY the same drawing style as the approved Neymar image: same line thickness, same flat colors, same face construction, same proportions and same level of detail. Do NOT copy Neymar's face or hair.
+CHARACTER: a cartoon caricature of Lionel Messi. Shorter and slimmer than Neymar. Light skin. Brown hair swept to the side with a short fringe. Full brown beard and mustache along the jaw. Brown half-lidded eyes. Full sleeve tattoo on his left arm. Shy, calm expression with a small smile.
+OUTFIT: football shirt with light blue and white vertical stripes, dark navy shorts, white socks, black boots. Number 10 on the chest. No crest, no logos, no sponsor.
+Full body, standing, relaxed, pointing one index finger to the sky. Plain flat white background, no floor shadow.
+```
+
+**Cristiano Ronaldo**
+```
+Attached: a style reference sheet and an approved character (Neymar). Create a NEW character in EXACTLY the same drawing style as the approved Neymar image: same line thickness, same flat colors, same face construction, same proportions and same level of detail. Do NOT copy Neymar's face or hair.
+CHARACTER: a cartoon caricature of Cristiano Ronaldo. Taller and more muscular than Neymar, very broad shoulders, strong square jaw. Tan skin. Short black hair styled up with gel, neat and sharp. Clean shaven. Brown confident half-lidded eyes, smug smile.
+OUTFIT: red football shirt with dark green collar and cuffs, dark green shorts, red socks, white boots. Number 7 on the chest. No crest, no logos, no sponsor.
+Full body, standing with hands on hips, chest out. Plain flat white background, no floor shadow.
+```
+
+### Passo 2: folhas (anexe só a imagem base aprovada do jogador)
+
+**Poses**
+```
+Use the attached image as the character reference. Keep EXACTLY the same character in every drawing: same face, hair, beard, tattoos, body proportions, outfit colors, drawing style, black outline and flat colors. No logos or crests, keep only the colors and the number.
+Make ONE character sheet on a plain flat white background, no floor shadows. Two rows of 4 full-body drawings, evenly spaced, whole character visible from head to feet in each one, same scale, nothing overlapping, each labeled under it:
+Row 1: 1 front view standing; 2 three-quarter view facing left; 3 side profile facing right; 4 back view showing the number.
+Row 2: 5 running fast; 6 kicking the ball hard; 7 [CELEBRATION]; 8 [GAG].
+```
+- Messi: `[CELEBRATION]` = `celebrating, pointing both index fingers to the sky` · `[GAG]` = `shy, scratching his head, looking down`
+- CR7: `[CELEBRATION]` = `landing after a jump, legs apart, both arms stretched down and out, shouting` · `[GAG]` = `posing proudly, flexing his arm muscle and winking`
+
+**Rosto**
+```
+Use the attached image as the character reference. Keep EXACTLY the same face, hair, beard, drawing style, black outline and flat colors in every drawing.
+Make ONE sheet on a plain flat white background with head-and-shoulders close-ups, all the same size and the same angle, evenly spaced, each labeled under it:
+Row 1 (expressions): neutral; big smile; smug half-lidded; angry shouting; shocked with wide eyes; [SIGNATURE].
+Row 2 (mouths for lip-sync, face otherwise identical): closed M/B/P; slightly open E; wide open A; round O; teeth showing S/T; tongue up L.
+```
+- Messi: `[SIGNATURE]` = `shy embarrassed smile, blushing`
+- CR7: `[SIGNATURE]` = `screaming in victory, eyes shut`
