@@ -167,4 +167,9 @@ def em_pe(fr, cam, img, pe, alt=2.0, flip=False, rot=0.0, sombra=True, sobe=0.0)
     if sombra: contato(fr, cam, [pe], 120, 0.3); sombra_chao(fr, lay, op=0.28)
     fr.paste(lay, (0, 0), lay)
 def ponto2d(cam, p): return cam.proj(p)[0]
-def desfoca(im, r): return im.filter(ImageFilter.GaussianBlur(r)) if r else im
+# fundo nítido como nos desenhos animados de referência (sem profundidade de campo); 1.0 volta ao desfoque antigo
+DESFOQUE = 0.0
+def desfoca(im, r): return im.filter(ImageFilter.GaussianBlur(r * DESFOQUE)) if r and DESFOQUE else im
+_sala3d_orig = E.sala3d
+def _sala3d(t, T, P, foco=(), blur=0, **kw): return _sala3d_orig(t, T, P, foco=foco, blur=blur * DESFOQUE, **kw)
+E.sala3d = _sala3d

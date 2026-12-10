@@ -323,7 +323,7 @@ ORDEM_VIES = {'cabeca': 0.06, 'antebraco_e': 0.02, 'antebraco_d': 0.02, 'braco_e
 # corpo continua sendo a arte original.
 ENCURTA = {'coxa': 0.97, 'canela': 0.8}                       # abaixo disso (comprimento na tela / comprimento real) vira volume
 CONTORNO = (35, 24, 25)
-CONTORNO_FRAC = 0.03     # contorno externo: 3% da largura da cabeça na tela (2 a 9 px)
+CONTORNO_FRAC = 0.010    # contorno externo bem fino: 1% da largura da cabeça na tela (1 a 3 px)
 CONTRASTE, SATURA = 1.08, 1.06
 N_VOLTA = 18
 
@@ -627,7 +627,7 @@ def desenha(fr, med, juntas, cam, cabeca=None, sombra=None, so=None):
         # contorno de desenho igual em volta da silhueta inteira (mesma grossura em todo o boneco)
         zc = cam.proj(np.asarray(juntas['pescoco'], float))[1]
         cab_px = cam.foc / max(zc, 1e-3) * 0.23                           # largura da cabeça na tela
-        t = float(np.clip(cab_px * CONTORNO_FRAC, 2.0, 9.0))
+        t = float(np.clip(cab_px * CONTORNO_FRAC, 1.0, 3.0))
         r_ = int(math.ceil(t)); ker = cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (2 * r_ + 1, 2 * r_ + 1))
         dil = cv2.dilate(A[..., 0], ker)
         if t < r_: dil = A[..., 0] + (dil - A[..., 0]) * 1.0
