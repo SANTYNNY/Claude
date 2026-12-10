@@ -5,6 +5,7 @@ sombra de contato, câmera parada ou em deriva lenta (CH-C01/C02), crash zoom na
 Uso: python3 ep.py [passo]  (passo = só alguns quadros para conferir)"""
 import json, math, os, sys, random, subprocess, wave
 import numpy as np
+import cv2
 from multiprocessing import Pool
 from PIL import Image, ImageDraw, ImageFilter, ImageChops, ImageFont
 import cenarios as C
@@ -66,7 +67,16 @@ def boca(quem, T):
 def falando(quem, T): return boca(quem, T) not in (None,)
 
 # ------------------------------------------------------------------ arte
-def png(n, pasta=ARTE): return Image.open(os.path.join(pasta, n + '.png')).convert('RGBA')
+def sem_halo(im):
+    """Tira o halo branco do recorte: a borda clara vira contorno (#231819) e o alfa perde 1 px."""
+    a = np.array(im); al = a[..., 3]
+    solido = (al > 250).astype(np.uint8)
+    borda = (al > 0) & (cv2.erode(solido, np.ones((5, 5), np.uint8)) == 0)
+    claro = borda & (a[..., :3].astype(np.int16).mean(axis=2) > 105)
+    a[claro, :3] = (35, 24, 25)
+    a[..., 3] = cv2.GaussianBlur(cv2.erode(al, np.ones((3, 3), np.uint8)), (3, 3), 0)
+    return Image.fromarray(a)
+def png(n, pasta=ARTE): return sem_halo(Image.open(os.path.join(pasta, n + '.png')).convert('RGBA'))
 def nit(im): return im.filter(ImageFilter.UnsharpMask(radius=1.4, percent=60, threshold=2))
 IDX = {'B01': 0, 'B02': 1, 'B03': 2, 'B04': 3, 'B05': 4, 'B06': 9, 'B07': 6, 'SORRI': 7, 'B09': 8, 'B10': 9, 'B08': 2}
 IDX_TONHO = {'B01': 0, 'B02': 1, 'B03': 2, 'B04': 3, 'B05': 4, 'B06': 6, 'B10': 6, 'B08': 2, 'B09': 8, 'B07': 9, 'SORRI': 7}
@@ -100,6 +110,8 @@ LUZ = {'noite': dict(amb=(0.86, 0.84, 1.0), base=0.78, rim=((150, 130, 255), (0,
        'treino': dict(amb=(1.03, 1.01, 0.95), base=0.85, rim=((255, 245, 200), (-1, -1), 0.6), parede=None),
        'paris': dict(amb=(1.04, 0.9, 0.92), base=0.76, rim=((255, 170, 120), (-1, -0.3), 0.95), parede=None),
        'colet': dict(amb=(0.97, 0.98, 1.04), base=0.80, rim=((200, 215, 255), (0, -1), 0.6), parede=None),
+       'sala': dict(amb=(1.0, 0.95, 0.92), base=0.80, rim=((255, 186, 120), (-1, -0.3), 0.75), parede=None, pisca=True),
+       'sala_costas': dict(amb=(0.70, 0.72, 0.84), base=0.92, rim=((150, 185, 255), (0, -1), 1.0), parede=None, pisca=True),
        'insert': dict(amb=(1, 1, 1), base=0.9, rim=((255, 255, 255), (0, -1), 0.0), parede=None),
        'logo': dict(amb=(1, 1, 1), base=1.0, rim=((255, 255, 255), (0, -1), 0.0), parede=None)}
 def ilumina(f):
@@ -254,7 +266,8 @@ def prepara_fundos():
     BG['carro'], BG['roda'] = C.carro_lateral()
     BG['colet'], BG['colet_fg'] = C.coletiva(); BG['guard'] = C.guardanapo(); BG['tv'] = C.tv_gameover()
     BG['cel1'] = C.celular(BG['vest'].crop((300, 0, 2220, 1080)), ['URGENTE!!!', 'o Ney quer sair\ndo Barça 😱'.replace(' 😱', '!!')], 'Grupo do Elenco')
-    BG['cel2'] = C.celular(BG['casa'].crop((140, 0, 2060, 1080)), ['O jatinho está\naquecendo.', '$ $ $'], 'Cartola (Paris)')
+    fc = os.path.join(PLACAS, 'cel2fundo_bg.png')
+    BG['cel2'] = C.celular(Image.open(fc).convert('RGB') if os.path.exists(fc) else BG['casa'].crop((140, 0, 2060, 1080)), ['O jatinho está\naquecendo.', '$ $ $'], 'Cartola (Paris)')
     BG['cel3'] = C.celular(BG['colet'], ['Suerte, Ney.', 'Ah... y la tapa\nsigue siendo mía. ★'], 'Leo')
     BG['colete'] = C.colete(); BG['pr0'] = C.prancheta(0); BG['pr1'] = C.prancheta(1); BG['cheque'] = C.cheque()
 CACHE = {}
@@ -312,7 +325,7 @@ def treme(T, t0, dur=0.4, amp=8):
     k = int(T * FPS); r = random.Random(k); f = 1 - (T - t0) / dur
     return r.uniform(-amp, amp) * f, r.uniform(-amp, amp) * f
 
-GRADE = {'noite': ((0.80, 0.78, 1.0), (8, 0, 18), 0.40), 'tunel': ((0.94, 0.97, 1.04), (0, 0, 4), 0.30),
+GRADE = {'sala': ((1.0, 0.97, 0.97), (4, 0, 8), 0.26), 'sala_costas': ((0.98, 0.97, 1.0), (2, 0, 8), 0.30), 'noite': ((0.80, 0.78, 1.0), (8, 0, 18), 0.40), 'tunel': ((0.94, 0.97, 1.04), (0, 0, 4), 0.30),
          'vest': ((0.98, 1.0, 1.03), (0, 0, 0), 0.18), 'casa': ((1.0, 0.93, 0.93), (8, 0, 12), 0.32),
          'conf': ((1.0, 1.0, 1.0), (0, 0, 0), 0.12), 'treino': ((1.03, 1.01, 0.96), (0, 0, 0), 0.10),
          'paris': ((1.02, 0.9, 0.96), (12, 0, 10), 0.32), 'colet': ((0.95, 0.97, 1.05), (0, 0, 6), 0.22),
@@ -414,6 +427,46 @@ def diz(cod, quando): FALANDO.append(Fala(cod, T0[0] + quando))
 def som(tipo, quando): SFX.append((tipo, T0[0] + quando))
 def plano(nome, dur, grade, fn, **k):
     PLANOS.append(dict(nome=nome, ini=T0[0], dur=dur, grade=grade, fn=fn, **k)); T0[0] += dur
+
+# ------------------------------------------------------------------ sala 3D (three.js): placas por quadro + âncoras
+SALA = os.path.join(AQUI, '..', 'sala3d'); PLACAS = os.path.join(SALA, 'placas')
+ASSENTO = {'messi': (0.42, 0.80, 1.12, 0.5), 'ney': (-0.42, 0.80, 1.12, 0.5)}
+ANC = {}
+def lerp3(a, b, k): return tuple(x + (y - x) * k for x, y in zip(a, b))
+def placa(fi):
+    if not ANC: ANC.update(json.load(open(os.path.join(PLACAS, 'ancoras.json'))))
+    bg = Image.open(os.path.join(PLACAS, f'f{fi:05d}_bg.png')).convert('RGB')
+    pf = os.path.join(PLACAS, f'f{fi:05d}_fg.png')
+    return bg, (Image.open(pf).convert('RGBA') if os.path.exists(pf) else None), ANC[f'f{fi:05d}']
+COSTAS = {}
+def sala3d(t, T, P, foco=(), blur=0, estados=None, mexe=None, costas=False):
+    """Cena 3D com os bustos 2D: os do foco nítidos e falando; os outros desfocados (primeiro plano)."""
+    fi = int(round(T * FPS)); bg, fg, an = placa(fi)
+    if blur: bg = bg.filter(ImageFilter.GaussianBlur(blur))
+    estados = estados or {}; mexe = mexe or {}
+    for quem, a in sorted(an.items(), key=lambda kv: -kv[1]['dist']):
+        if not a['frente'] or not (-500 < a['x'] < 2420): continue
+        esc = a['h'] / 470; dx, dy = mexe.get(quem, (0, 0))
+        if costas:
+            if quem not in COSTAS: COSTAS[quem] = png(f'{quem}_casual_costas')
+            cola(bg, COSTAS[quem], a['x'] + dx, a['y'] + dy, esc, rot=0.4 * math.sin(dois(T) * 1.3 + a['x']), parede=False)
+        elif quem in foco:
+            busto(bg, quem, 'casual', a['x'] + dx, a['y'] + dy, esc, T, flip=(quem == 'messi'), estado=estados.get(quem))
+        else:
+            primeiro_plano(bg, quem, 'casual', a['x'], a['y'], esc, quem == 'messi', blur=10)
+    if fg: bg.paste(fg, (0, 0), fg)
+    return bg
+def jobs3d():
+    jobs = []
+    for P in PLANOS:
+        if 'cam3d' not in P: continue
+        for fi in range(math.ceil(P['ini'] * FPS - 1e-9), math.ceil((P['ini'] + P['dur']) * FPS - 1e-9)):
+            t = fi / FPS - P['ini']; j = dict(P['cam3d'](t, P)); j['id'] = f'f{fi:05d}'
+            j['tv'] = j.get('tv', 1.0) * (0.85 + 0.15 * math.sin(fi * 0.9) * math.sin(fi * 0.37))     # a TV pisca
+            j['ancoras'] = ASSENTO; jobs.append(j)
+    jobs.append(dict(id='cel2fundo', cam=(0.6, 1.25, -1.1), alvo=(0, 1.05, 1.12), fov=40, tela='gameover', ancoras={}))
+    json.dump(jobs, open(os.path.join(SALA, 'jobs.json'), 'w'))
+    print('jobs 3D', len(jobs))
 
 def monta():
     # 0 · ABERTURA — CH-CEN-01 var. (estádio à noite), CH-C03 sobrevoo com aproximação; narrador
@@ -558,15 +611,14 @@ def monta():
     plano('cel1', 2.0, 'vest', p_cel1)
     som('plim', 0.3)
 
-    # 3 · CASA DO NEYMAR — sala de luxo à noite (CH-CEN-08 var.), roupa normal; plano de estabelecimento
+    # 3 · CASA DO NEYMAR — sala de luxo em 3D (../sala3d), personagens 2D colados nas âncoras projetadas.
+    # Abre por trás do sofá, os dois de costas jogando videogame, a TV na frente (CH-C02 push-in, V02); depois muda a câmera.
     def p_casa(t, T, P):
-        ox = 140 + 60 * inout(t / P['dur'])
-        fr = fundo('casa', ox=ox)
-        busto(fr, 'messi', 'casual', 860 - ox + 140, 960, 0.95, T, flip=True)
-        busto(fr, 'ney', 'casual', 1260 - ox + 140, 960, 0.95, T)
-        frente(fr, 'casa_fg', ox=ox)
-        return camera(fr, 1.0 + 0.05 * inout(t / P['dur']))
-    plano('casa', 2.6, 'casa', p_casa, entrada='radial')
+        td = dois(T)
+        return sala3d(t, T, P, costas=True, mexe={'ney': (6 * math.sin(td * 7.0), 2.5 * math.sin(td * 5.0)), 'messi': (2 * math.sin(td * 1.6), 0.6 * math.sin(td * 1.2))})
+    plano('casa', 3.8, 'sala_costas', p_casa, entrada='radial',
+          cam3d=lambda t, P: dict(cam=lerp3((0.45, 1.9, 3.75), (0.12, 1.62, 2.8), inout(t / P['dur'])), alvo=(0, 1.35, -3.5),
+                                  fov=50 - 4 * inout(t / P['dur']), tela='jogo', fg=['sofa']))
     som('whoosh', -0.25)
     # confessionário (CH-CEN-09) com tarja; corte de enquadramento no meio (CH-C02 deriva)
     pal = FALAS['n5']['palavras']; c5 = next(p['s'] for p in pal if p['w'] == 'E')
@@ -579,45 +631,39 @@ def monta():
         z = (1.22 + 0.04 * inout((t - c5) / 5)) if perto else (1.0 + 0.04 * inout(t / (c5 + 0.4)))
         return camera(fr, z, 960, 470)
     plano('confessionario', 0.4 + D['n5'] + 0.5, 'conf', p_conf)
-    # no sofá: plano e contraplano
+    # no sofá, de frente: plano de dois com travelling lateral lento (CH-C07, V17)
     diz('n6', 0.3); diz('m6', 0.3 + D['n6'] + 0.25)
-    def p_sofa_dois(t, T, P):
-        fr = fundo('casa', ox=140, blur=4)
-        busto(fr, 'messi', 'casual', 620, 1030, 1.6, T, flip=True)
-        busto(fr, 'ney', 'casual', 1320, 1040, 1.6, T)
-        frente(fr, 'casa_fg', ox=140, blur=1)
-        return camera(fr, 1.0 + 0.03 * inout(t / P['dur']))
-    plano('sofa_dois', 0.3 + D['n6'] + 0.25 + D['m6'] + 0.3, 'casa', p_sofa_dois)
+    def p_sofa_dois(t, T, P): return sala3d(t, T, P, foco=('ney', 'messi'), blur=2)
+    plano('sofa_dois', 0.3 + D['n6'] + 0.25 + D['m6'] + 0.3, 'sala', p_sofa_dois,
+          cam3d=lambda t, P: dict(cam=lerp3((0.42, 1.22, -0.72), (0.02, 1.2, -0.82), inout(t / P['dur'])), alvo=(0, 1.08, 1.12), fov=34, tela='jogo'))
+    # close no Ney (C05), câmera mais baixa e de lado
     diz('n7', 0.15)
-    def p_ney_n7(t, T, P):
-        fr = fundo('casa', ox=240, blur=8)
-        busto(fr, 'ney', 'casual', 1200, 1140, 2.3, T, estado=None if t < 0.15 + D['n7'] else ('expr', 1))
-        return camera(fr, 1.0)
-    plano('ney_n7', 0.15 + D['n7'] + 0.4, 'casa', p_ney_n7)
+    def p_ney_n7(t, T, P): return sala3d(t, T, P, foco=('ney',), blur=6, estados={'ney': None if t < 0.15 + D['n7'] else ('expr', 1)})
+    plano('ney_n7', 0.15 + D['n7'] + 0.4, 'sala', p_ney_n7,
+          cam3d=lambda t, P: dict(cam=(0.05, 1.14, -0.28), alvo=(-0.5, 1.12, 1.12), fov=24 - 1.5 * inout(t / P['dur']), tela='jogo'))
+    # Messi por cima do ombro do Ney (OTS, C08)
     diz('m7', 0.2)
-    def p_messi_m7(t, T, P):
-        fr = fundo('casa', ox=0, blur=8)
-        busto(fr, 'messi', 'casual', 760, 1140, 2.3, T, flip=True)
-        primeiro_plano(fr, 'ney', 'casual', 1840, 1300, 2.7, False)
-        return camera(fr, 1.0 + 0.04 * inout(t / P['dur']), 760, 500)
-    plano('messi_m7', 0.2 + D['m7'] + 0.4, 'casa', p_messi_m7)
-    def p_tv(t, T, P):                                                       # inserto da TV
-        fr = fundo('tv'); return camera(fr, 1.0 + 0.05 * inout(t / P['dur']))
-    plano('tv', 1.6, 'casa', p_tv)
+    def p_messi_m7(t, T, P): return sala3d(t, T, P, foco=('messi',), blur=6)
+    plano('messi_m7', 0.2 + D['m7'] + 0.4, 'sala', p_messi_m7,
+          cam3d=lambda t, P: dict(cam=lerp3((-0.9, 1.24, 0.62), (-0.84, 1.23, 0.58), inout(t / P['dur'])), alvo=(0.5, 1.1, 1.12), fov=28, tela='jogo'))
+    # de novo por trás: a TV mostra GAME OVER, a câmera entra entre os dois (push-in V02)
+    def p_tv(t, T, P): return sala3d(t, T, P, costas=True, mexe={'ney': (0, 0), 'messi': (0, 0)})
+    plano('tv', 2.0, 'sala_costas', p_tv,
+          cam3d=lambda t, P: dict(cam=lerp3((0.0, 1.62, 2.9), (0.0, 1.5, 2.05), inout(t / P['dur'])), alvo=(0, 1.5, -3.5),
+                                  fov=40 - 6 * inout(t / P['dur']), tela='gameover', tv=1.3, fg=['sofa']))
     som('gameover', 0.1)
+    # risada: outro ângulo (3/4, do lado da luminária)
     diz('m8', 0.2)
     def p_sofa_riso(t, T, P):
-        fr = fundo('casa', ox=140, blur=4)
-        fim = 0.2 + D['m8']
-        busto(fr, 'messi', 'casual', 620, 1030, 1.6, T, flip=True, estado=None if t < fim else ('expr', 4))
-        rindo = t >= fim
-        busto(fr, 'ney', 'casual', 1320, 1040 + (6 * abs(math.sin(t * 12)) if rindo else 0), 1.6, T, estado=('expr', 4) if rindo else ('expr', 1))
-        frente(fr, 'casa_fg', ox=140, blur=1)
-        return camera(fr, 1.0 + 0.03 * inout(t / P['dur']))
-    plano('sofa_riso', 0.2 + D['m8'] + 1.6, 'casa', p_sofa_riso)
+        fim = 0.2 + D['m8']; rindo = t >= fim
+        return sala3d(t, T, P, foco=('ney', 'messi'), blur=2,
+                      estados={'messi': None if t < fim else ('expr', 4), 'ney': ('expr', 4) if rindo else ('expr', 1)},
+                      mexe={'ney': (0, -6 * abs(math.sin(t * 12)) if rindo else 0), 'messi': (0, -4 * abs(math.sin(t * 10 + 1)) if rindo else 0)})
+    plano('sofa_riso', 0.2 + D['m8'] + 1.6, 'sala', p_sofa_riso,
+          cam3d=lambda t, P: dict(cam=lerp3((1.45, 1.24, -0.42), (1.28, 1.2, -0.52), inout(t / P['dur'])), alvo=(-0.12, 1.06, 1.12), fov=36, tela='gameover', tv=1.2))
     def p_cel2(t, T, P):
         fr = fundo('cel2'); return camera(fr, 1.0 + 0.05 * inout(t / P['dur']), 960, 500, dy=3 * math.sin(t * 3))
-    plano('cel2', 2.3, 'casa', p_cel2)
+    plano('cel2', 2.3, 'sala', p_cel2)
     som('plim', 0.3)
 
     # 4 · TREINO — estabelecimento; travelling lateral (CH-C07, V17) e os colegas virando a cara
@@ -821,6 +867,47 @@ for cod, pref, pose, dur in GDEF:
     GESTOS.append((f.quem, t0, t0 + dur, pose))
 
 # ------------------------------------------------------------------ quadro
+# ------------------------------------------------------------------ legendas em português (falas em outra língua)
+LEGENDA = {
+ 'm1': 'Calma, Ney. Foi só um jogo.',
+ 'm2': 'Sair do chuveiro? Vai lá, eu te espero.',
+ 'm3': 'Sabe como eu cheguei aqui? Eu tinha treze anos, era baixinho, e ninguém queria pagar o meu tratamento. Aí um diretor pegou um guardanapo e escreveu o contrato ali mesmo.',
+ 'm4': 'Cada um escreve a sua própria história, Ney. A minha foi num guardanapo.',
+ 'm5': 'A sua vai ser num cheque de duzentos e vinte e dois milhões.',
+ 'm6': 'Tem certeza?',
+ 'm7': 'Então vai. Se é isso que você quer, tô com você.',
+ 'm8': 'Viu? Você já tá treinando pra jogar contra mim.',
+ 'm9': 'Chega. Ele ainda é nosso. Por mais umas... quarenta e oito horas.',
+ 'm10': 'Boa sorte, Ney. Ah... e a capa continua sendo minha.',
+ 'mo1': 'Senhor, aqui em Paris o sol aparece duas vezes por ano.',
+ 'c1': 'Bem-vindo, meu investimento mais caro... quer dizer, meu craque!',
+}
+F_LEG = ImageFont.truetype(C.FX, 48)
+def pedacos(txt, maxc=56):
+    import re
+    frases = [f.strip() for f in re.split(r'(?<=[.?!])\s+', txt) if f.strip()]
+    out = []
+    for f in frases:
+        while len(f) > maxc:
+            corte = max((m.end() for m in re.finditer(r',\s|\.\.\.\s|\s', f[:maxc + 1])), default=maxc)
+            vir = [m.end() for m in re.finditer(r',\s|\.\.\.\s', f[:maxc + 1]) if m.end() > maxc * 0.45]
+            if vir: corte = vir[-1]
+            out.append(f[:corte].strip()); f = f[corte:].strip()
+        if f: out.append(f)
+    return out
+def legenda(fr, T):
+    for f in FALANDO:
+        if f.cod in LEGENDA and f.t0 - 0.05 <= T < f.fim + 0.35:
+            ps = pedacos(LEGENDA[f.cod]); tot = sum(len(p) for p in ps); a = f.t0; dur = f.fim - f.t0
+            txt = ps[-1]
+            for p in ps:
+                b = a + dur * len(p) / tot
+                if T < b: txt = p; break
+                a = b
+            d = ImageDraw.Draw(fr)
+            d.text((960, 1000), txt, font=F_LEG, fill=(255, 255, 255), anchor='mm', stroke_width=6, stroke_fill=(20, 14, 16))
+            return
+
 def quadro(fi):
     T = fi / FPS
     P = next(p for p in PLANOS if p['ini'] <= T < p['ini'] + p['dur'] - 1e-9) if T < DUR else PLANOS[-1]
@@ -842,6 +929,7 @@ def quadro(fi):
         if nxt.get('entrada') == 'radial': fr = zoom_radial(fr, 1 - seg(rest, 0, 0.2))
         if nxt.get('entrada') == 'chicote': fr = chicote(fr, 1 - seg(rest, 0, 0.13), -1)
         if nxt.get('entrada') == 'flash': fr = flash(fr, 1 - seg(rest, 0, 0.1))
+    legenda(fr, T)
     return fr
 
 def trabalho(fi):
@@ -923,6 +1011,7 @@ if __name__ == '__main__':
     print('planos', len(PLANOS), 'duração', round(DUR, 2), 's', 'quadros', N)
     json.dump([{'plano': p['nome'], 'inicio': round(p['ini'], 3), 'dur': round(p['dur'], 3)} for p in PLANOS],
               open(os.path.join(AUD, 'linha_do_tempo.json'), 'w'), ensure_ascii=False, indent=1)
+    if sys.argv[1:] == ['jobs3d']: jobs3d(); raise SystemExit
     prepara_fundos()
     if len(sys.argv) > 1:
         alvo = [int(p['ini'] * FPS + p['dur'] * FPS * 0.6) for p in PLANOS] if sys.argv[1] == 'planos' else range(0, N, int(sys.argv[1]))

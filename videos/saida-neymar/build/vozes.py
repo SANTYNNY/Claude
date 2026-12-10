@@ -7,7 +7,7 @@ VOZ = {
  'messi':    ('es-AR-TomasNeural', '-6%', '-2Hz'),
  'tonho':    ('en-US-AndrewMultilingualNeural', '+20%', '+14Hz'),
  'ramirez':  ('en-AU-WilliamMultilingualNeural', '-6%', '-12Hz'),
- 'motorista': ('it-IT-GiuseppeMultilingualNeural', '-4%', '-4Hz'),
+ 'motorista': ('fr-FR-HenriNeural', '-2%', '-6Hz'),
  'cartola':  ('fr-FR-YvesNeural', '+0%', '-2Hz'),
  'reporter': ('pt-BR-FranciscaNeural', '+8%', '+0Hz'),
 }
@@ -36,8 +36,8 @@ FALAS = [
  ('t4', 'tonho', 'Desculpa! Foi o calor! E também o seu salário!'),
  ('m9', 'messi', 'Basta. Todavía es nuestro. Por unas... cuarenta y ocho horas más.'),
  ('nar2', 'narrador', 'E assim, o camisa onze deixou a sombra... e foi procurar o próprio sol.'),
- ('mo1', 'motorista', 'Senhor, o sol aqui em Paris aparece duas vezes por ano.'),
- ('c1', 'cartola', 'Bem-vindo, meu investimento mais caro... quer dizer, meu craque!'),
+ ('mo1', 'motorista', 'Monsieur, ici à Paris, le soleil se montre deux fois par an.'),
+ ('c1', 'cartola', 'Bienvenue, mon investissement le plus cher... euh, je veux dire, ma star!'),
  ('re1', 'reporter', 'Neymar, você veio pelo dinheiro?'),
  ('n9', 'neymar', 'Claro que não. Eu vim pelo... pelo projeto.'),
  ('m10', 'messi', 'Suerte, Ney. Ah... y la tapa sigue siendo mía.'),
@@ -58,7 +58,10 @@ async def gera(cod, quem, txt):
     open(f'../audio/{cod}.mp3', 'wb').write(audio)
     return {'cod': cod, 'quem': quem, 'texto': txt, 'palavras': pal}
 async def main():
-    out = [await gera(*f) for f in FALAS]
+    import sys, os
+    so = sys.argv[1:]                                     # python3 vozes.py mo1 c1 → refaz só essas e mantém o resto
+    velho = {f['cod']: f for f in json.load(open('../audio/falas.json'))} if so and os.path.exists('../audio/falas.json') else {}
+    out = [await gera(*f) if (not so or f[0] in so) else velho[f[0]] for f in FALAS]
     json.dump(out, open('../audio/falas.json', 'w'), ensure_ascii=False, indent=1)
     tot = 0
     for f in out:
