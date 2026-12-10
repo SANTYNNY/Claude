@@ -1,5 +1,5 @@
 {
- "sobre": "Uniformes reais por clube: cores e desenho (listras, gola, calção, meião). O escudo é simplificado nas cores do clube, sem reproduzir o oficial nem marcas de patrocínio/fornecedor. Detalhes que mudam a cada temporada (tom exato, gola, faixas) devem ser conferidos com uma foto do uniforme da temporada; ajuste aqui e todos os vídeos seguintes saem iguais. Ferramenta: videos/teste-champions/build/uniformes.py",
+ "sobre": "Uniformes reais por clube: cores e desenho (listras, gola, calção, meião). O escudo é simplificado nas cores do clube, sem reproduzir o oficial nem marcas de patrocínio/fornecedor. Detalhes que mudam a cada temporada (tom exato, gola, faixas) devem ser conferidos com uma foto do uniforme da temporada; ajuste aqui e todos os vídeos seguintes saem iguais. Ferramenta: videos/teste-champions/build/uniformes.py Quando o clube tiver folha salva em uniformes/<time_ano>/ (campo \"folha\"), ela é a fonte oficial: use-a sempre no lugar das versões genéricas.",
  "clubes": {
   "santos_casa": {
    "nome": "Santos (casa)",
@@ -273,6 +273,46 @@
     "#edbb00"
    ],
    "sigla": "FCB"
+  },
+  "barcelona_2016": {
+   "nome": "Barcelona 2016/17 (folha salva)",
+   "folha": "uniformes/barcelona_2016/folha.jpg",
+   "pecas": "uniformes/barcelona_2016/pecas/",
+   "camisa": {
+    "tipo": "listras",
+    "n": 5,
+    "cores": [
+     "#8c2d40",
+     "#0a4d91"
+    ]
+   },
+   "mangas": "#094e94",
+   "gola": "#113660",
+   "calcao": "#0d4582",
+   "meiao": "#084e93",
+   "faixa_meiao": "#862e3c",
+   "escudo": "desenhado na folha",
+   "sigla": "FCB"
+  },
+  "psg_2017": {
+   "nome": "PSG 2017/18 (folha salva)",
+   "folha": "uniformes/psg_2017/folha.jpg",
+   "pecas": "uniformes/psg_2017/pecas/",
+   "camisa": {
+    "tipo": "faixa_central",
+    "cores": [
+     "#1e2c4e",
+     "#d81523"
+    ],
+    "obs": "a faixa vermelha é contínua da gola à barra"
+   },
+   "mangas": "#5c1d2c",
+   "gola": "#1e2f4e",
+   "calcao": "#1d273f",
+   "meiao": "#253859",
+   "faixa_meiao": "#55161f",
+   "escudo": "desenhado na folha",
+   "sigla": "PSG"
   }
  }
 }
