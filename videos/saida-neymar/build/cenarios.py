@@ -42,6 +42,42 @@ def elip(d, b, fill, w=LW, ol=OL): d.ellipse(B(b), fill=fill, outline=ol if w el
 def linha(d, pts, cor=OL, w=LW): d.line(PP(pts), fill=cor, width=w, joint='curve')
 def texto(d, xy, s, f, cor, anc='mm', **k): d.text((xy[0] * K, xy[1] * K), s, font=f, fill=cor, anchor=anc, **k)
 
+# ------------------------------------------------------------------ texturas desenhadas (CH 09-C: padrões em traço, nunca foto)
+def tom(c, k): return tuple(max(0, min(255, int(v * k))) for v in c)
+def veios(d, box, cor, n=7, seed=0, amp=6):
+    """Veio de madeira: linhas onduladas finas, um tom abaixo da madeira."""
+    x0, y0, x1, y1 = box; rnd = random.Random(seed)
+    for i in range(n):
+        x = x0 + (x1 - x0) * (i + 0.5 + rnd.uniform(-0.3, 0.3)) / n; f = rnd.uniform(0.012, 0.03); ph = rnd.uniform(0, 6)
+        pts = [(x + amp * math.sin(y * f + ph) + amp * 0.4 * math.sin(y * f * 3.1), y) for y in range(int(y0), int(y1), 6)]
+        if len(pts) > 1: linha(d, pts, cor, w=max(1, K // 2 + 1))
+        if rnd.random() < 0.5:                                               # nó da madeira
+            yn = rnd.uniform(y0 + 20, y1 - 20); elip(d, (x - 5, yn - 10, x + 5, yn + 10), None, w=K, ol=cor)
+def papel_parede(d, box, cor, passo=90):
+    """Papel de parede com arabescos (losangos e flor de lis estilizada), como na mansão da série."""
+    x0, y0, x1, y1 = box
+    for j, y in enumerate(range(int(y0) - passo, int(y1) + passo, passo)):
+        for x in range(int(x0) - passo, int(x1) + passo, passo):
+            cx = x + (passo / 2 if j % 2 else 0); cy = y
+            linha(d, [(cx, cy - passo * 0.5), (cx + passo * 0.5, cy), (cx, cy + passo * 0.5), (cx - passo * 0.5, cy), (cx, cy - passo * 0.5)], cor, w=K)
+            poli(d, [(cx, cy - 16), (cx + 7, cy - 2), (cx, cy + 4), (cx - 7, cy - 2)], cor, w=0)
+            elip(d, (cx - 14, cy + 2, cx - 6, cy + 10), cor, w=0); elip(d, (cx + 6, cy + 2, cx + 14, cy + 10), cor, w=0)
+def piso(d, W, y0, y1, cx, cor, n=9, ladrilho=True, abre=1.6):
+    """Piso em perspectiva: juntas horizontais que se afastam perto da câmera e juntas que fogem para o centro."""
+    for i in range(1, n + 1):
+        y = y0 + (y1 - y0) * (i / n) ** abre
+        linha(d, [(-10, y), (W + 10, y)], cor, w=K)
+    if ladrilho:
+        for x in range(-W, 2 * W, 160):
+            linha(d, [(cx + (x - cx) * 0.55, y0), (x, y1)], cor, w=K)
+def ruido(im, forca=6, seed=0, escala=3):
+    """Granulado finíssimo de pintura (variação de 2–3% no tom), só em paredes grandes e pisos."""
+    import numpy as np
+    w, h = im.size; r = np.random.default_rng(seed).normal(0, forca, (h // escala + 1, w // escala + 1))
+    r = np.asarray(Image.fromarray(r.astype(np.float32)).resize((w, h), Image.BILINEAR))
+    a = np.asarray(im).astype(np.float32); a += r[..., None]
+    return Image.fromarray(np.clip(a, 0, 255).astype(np.uint8))
+
 def brilho(im, centro, raio, cor, forca=0.6):
     """Halo aditivo (lâmpada, refletor)."""
     w, h = im.size
@@ -127,6 +163,20 @@ def tunel():
     poli(d, [(0, 1080), (1920, 1080), (fx1, fy1), (fx0, fy1)], (52, 78, 66))             # piso emborrachado
     for xa in (-400, 300, 960, 1620, 2320):
         linha(d, [(xa, 1080), (cx + (xa - cx) * 0.21, fy1)], (64, 92, 78), w=S(3))
+    for i in range(1, 9):                                                    # juntas do piso emborrachado
+        f = (i / 9) ** 1.7; y = fy1 + (1080 - fy1) * f; hw = 200 + (960 - 200) * f
+        linha(d, [(cx - hw - 40 * f, y), (cx + hw + 40 * f, y)], (60, 88, 74), w=K)
+    for i in range(1, 7):                                                    # placas de concreto nas paredes
+        f = i / 7; xl = fx0 * (1 - (1 - f) ** 1.6)
+        linha(d, [(xl, fy0 * (xl / fx0)), (xl, 1080 - (1080 - fy1) * (xl / fx0))], (112, 116, 128), w=K)
+        xr = 1920 - (1920 - fx1) * (1 - (1 - f) ** 1.6)
+        linha(d, [(xr, fy0 * ((1920 - xr) / (1920 - fx1))), (xr, 1080 - (1080 - fy1) * ((1920 - xr) / (1920 - fx1)))], (104, 108, 121), w=K)
+    for k in (0.3, 0.62):
+        linha(d, [(0, 1080 * k), (fx0, fy0 + (fy1 - fy0) * k)], (112, 116, 128), w=K)
+        linha(d, [(1920, 1080 * k), (fx1, fy0 + (fy1 - fy0) * k)], (104, 108, 121), w=K)
+    for i in range(1, 6):                                                    # painéis do teto
+        f = (i / 6) ** 1.5; y = fy0 * (1 - f); hw = 200 + 760 * f
+        linha(d, [(cx - hw, y), (cx + hw, y)], (62, 64, 74), w=K)
     # faixa azul e grená nas paredes
     poli(d, [(0, 640), (fx0, 560), (fx0, 590), (0, 720)], (60, 70, 140), w=K)
     poli(d, [(0, 720), (fx0, 590), (fx0, 615), (0, 790)], (150, 40, 72), w=K)
@@ -154,9 +204,10 @@ def tunel():
     texto(d, (430, 525), '0', fonte(FI, 96), (210, 30, 30))
     # extintor e porta lateral à direita
     poli(d, [(1500, 180), (1680, 120), (1680, 860), (1500, 780)], (150, 112, 82), w=S(3))
+    veios(d, (1515, 190, 1665, 800), (134, 98, 70), n=5, seed=3, amp=3)
     elip(d, (1640, 480, 1656, 500), (210, 180, 90))
     ret(d, (1380, 640, 1418, 760), (200, 40, 40), r=10)
-    return reduz(im)
+    return reduz(ruido(im, 3, 1))
 
 # ------------------------------------------------------------------ 2. vestiário
 def vestiario():
@@ -172,6 +223,7 @@ def vestiario():
     for i in range(11):                                                          # armários de madeira
         x = 40 + i * 214
         ret(d, (x, 312, x + 200, 860), (164, 112, 70), w=S(3))
+        veios(d, (x + 8, 356, x + 192, 856), (150, 101, 62), n=6, seed=i, amp=4)
         ret(d, (x + 12, 324, x + 188, 352), (140, 92, 56), w=K)
         texto(d, (x + 100, 339), nums[i], fonte(FX, 20), (250, 230, 190))
         linha(d, [(x + 30, 400), (x + 170, 400)], (110, 76, 48), w=S(4))
@@ -190,6 +242,8 @@ def vestiario():
     grad(im, (0, 860, W, 1080), (176, 184, 194), (150, 160, 172)); d = ImageDraw.Draw(im)
     for x in range(-600, W + 600, 90):
         linha(d, [(x, 1080), (W / 2 + (x - W / 2) * 0.8, 860)], (160, 168, 178), w=K)
+    for i in range(1, 7):
+        y = 860 + 220 * (i / 7) ** 1.5; linha(d, [(0, y), (W, y)], (160, 168, 178), w=K)
     ret(d, (0, 852, W, 870), (120, 80, 50))
     # banco comprido
     ret(d, (120, 880, W - 120, 912), (180, 128, 80), w=S(3), r=4)
@@ -203,13 +257,14 @@ def vestiario():
     for x in (300, 900, 1500, 2100):                                             # luminárias
         ret(d, (x - 90, 10, x + 90, 26), (250, 252, 255), w=K)
         im = brilho(im, (x, 30), 160, (230, 240, 255), 0.25); d = ImageDraw.Draw(im)
-    return reduz(im, W, 1080)
+    return reduz(ruido(im, 3, 2), W, 1080)
 
 # ------------------------------------------------------------------ 3. casa de luxo à noite (sala) + sofá na frente
 def casa():
     W = 2200
     im = tela(W, 1080); d = ImageDraw.Draw(im)
     grad(im, (0, 0, W, 1080), (62, 50, 58), (44, 36, 44)); d = ImageDraw.Draw(im)
+    for x in range(0, W, 110): linha(d, [(x, 0), (x, 760)], (54, 43, 51), w=K)          # ripas da parede
     # parede de vidro com mar à noite
     gx0, gx1, gy0, gy1 = 520, 1880, 90, 760
     grad(im, (gx0, gy0, gx1, 470), (24, 30, 70), (70, 66, 120)); d = ImageDraw.Draw(im)
@@ -247,7 +302,12 @@ def casa():
     # piso de mármore e luminária quente
     grad(im, (0, 760, W, 1080), (196, 178, 160), (150, 132, 118)); d = ImageDraw.Draw(im)
     linha(d, [(0, 760), (W, 760)], OL, w=S(3))
-    linha(d, [(400, 800), (520, 1080)], (176, 160, 146), w=K); linha(d, [(1500, 820), (1700, 1080)], (176, 160, 146), w=K)
+    piso(d, W, 760, 1080, W / 2, (180, 164, 148), n=6)
+    rnd = random.Random(21)
+    for _ in range(14):                                                    # veios do mármore
+        x = rnd.uniform(0, W); y = rnd.uniform(780, 1060); pts = [(x, y)]
+        for _ in range(6): x += rnd.uniform(20, 60); y += rnd.uniform(-14, 14); pts.append((x, y))
+        linha(d, pts, (172, 154, 140), w=K)
     linha(d, [(380, 760), (380, 300)], (200, 170, 90), w=S(4))
     poli(d, [(320, 300), (440, 300), (420, 230), (340, 230)], (250, 236, 200))
     im = brilho(im, (380, 280), 220, (255, 200, 120), 0.45)
@@ -267,9 +327,15 @@ def casa():
 def confessionario():
     im = tela(); d = ImageDraw.Draw(im)
     grad(im, (0, 0, 1920, 1080), (238, 230, 206), (220, 210, 184)); d = ImageDraw.Draw(im)
+    papel_parede(d, (0, 104, 1920, 820), (226, 214, 186), 96)                   # papel de parede (mansão, 09-C)
+    ret(d, (-10, 820, 1930, 1090), (150, 104, 66), w=S(3))                       # lambri de madeira
+    ret(d, (-10, 808, 1930, 826), (122, 84, 52), w=K)
+    for x in range(40, 1920, 240):
+        ret(d, (x, 850, x + 200, 1060), (160, 112, 72), w=K); veios(d, (x + 6, 854, x + 194, 1056), (146, 100, 63), n=4, seed=x, amp=3)
     ret(d, (-10, 70, 1930, 104), (122, 84, 52))                                  # viga
     d.rounded_rectangle(B((1220, 180, 1560, 1100)), radius=S(170), fill=(92, 60, 42), outline=OL, width=S(3))
     d.rounded_rectangle(B((1250, 210, 1530, 1100)), radius=S(140), fill=(60, 38, 28), outline=OL, width=K)
+    veios(d, (1262, 300, 1518, 1080), (70, 46, 34), n=6, seed=8, amp=5)
     # abajur branco com halo
     ret(d, (220, 740, 420, 1100), (120, 86, 60))
     linha(d, [(320, 740), (320, 520)], (60, 50, 40), w=S(4))
@@ -282,7 +348,7 @@ def confessionario():
     elip(d, (1720, 470, 1810, 560), (250, 250, 250))
     poli(d, [(1755, 495), (1775, 495), (1782, 515), (1765, 528), (1748, 515)], (40, 40, 44), w=K)
     texto(d, (380, 300), '★', fonte(FB, 60), (200, 160, 60))
-    return reduz(im)
+    return reduz(ruido(im, 3, 4))
 
 # ------------------------------------------------------------------ 5. campo de treino (largo, para travelling)
 def treino():
@@ -296,7 +362,9 @@ def treino():
             elip(d, (x + k * 50 - 60, y - 30 + (k % 2) * 16, x + k * 50 + 40, y + 34), (250, 252, 255), w=0)
     for i in range(60):                                                      # árvores
         x = i * 52 + random.uniform(-10, 10); r = random.uniform(48, 80)
-        elip(d, (x - r, 430 - r * 1.2, x + r, 560), (58 + random.randint(0, 20), 110 + random.randint(0, 20), 62), w=K)
+        cf = (58 + random.randint(0, 20), 110 + random.randint(0, 20), 62)
+        elip(d, (x - r, 430 - r * 1.2, x + r, 560), cf, w=K)
+        elip(d, (x - r * 0.55, 430 - r * 0.95, x + r * 0.1, 430 - r * 0.35), tom(cf, 1.18), w=0)     # luz na copa
     ret(d, (-10, 470, W + 10, 600), None, w=0)
     for x in range(0, W, 80):                                                # alambrado verde
         linha(d, [(x, 380), (x, 600)], (60, 90, 70), w=S(3))
@@ -309,6 +377,11 @@ def treino():
     for k in range(12):
         y0 = 600 + k * 40
         ret(d, (-10, y0, W + 10, y0 + 40), (92, 160, 72) if k % 2 else (104, 172, 80), w=0)
+    rnd = random.Random(31)
+    for _ in range(900):                                                     # tufos de grama desenhados
+        x = rnd.uniform(0, W); y = rnd.uniform(612, 1076); s_ = 3 + (y - 600) / 60
+        c = (82, 146, 62) if rnd.random() < 0.6 else (118, 184, 92)
+        linha(d, [(x - s_, y), (x, y - s_ * 1.6), (x + s_, y)], c, w=K)
     linha(d, [(0, 600), (W, 600)], OL, w=S(2))
     linha(d, [(0, 990), (W, 990)], (240, 244, 236), w=S(5))
     # gol pequeno e cones
@@ -349,6 +422,9 @@ def paris(W=4800, H=1080):
                 ret(d, (wx - 4, wy + 40, wx + 30, wy + 46), (60, 50, 50), w=0)
         x += w + random.uniform(0, 8)
     ret(d, (-10, H - 150, W + 10, H), (80, 74, 90), w=S(2))
+    for i, y in enumerate(range(H - 140, H, 22)):                           # paralelepípedos
+        linha(d, [(0, y), (W, y)], (70, 64, 80), w=K)
+        for x in range(-40 + (i % 2) * 22, W, 44): linha(d, [(x, y), (x, y + 22)], (70, 64, 80), w=K)
     for xx in range(0, W, 280):                                        # postes
         linha(d, [(xx, H - 150), (xx, H - 520)], (40, 36, 44), w=S(5))
         elip(d, (xx - 18, H - 560, xx + 18, H - 520), (255, 230, 160))

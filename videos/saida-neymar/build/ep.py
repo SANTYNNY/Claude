@@ -32,6 +32,14 @@ def ein(x): return V('V08', x)          # acelera até o impacto (cair, bater)
 def back(x): return V('V11', x)         # aparece: estalo que passa e volta
 def estalo(x): return V('V10', x)       # troca de pose (6–8 quadros)
 def sai(x): return V('V03', x)          # saída: arranque tardio
+def deriva(P, t, base, amp):
+    """CH-C01/C02 medidos nas referências: nos diálogos a câmera fica fixa ou deriva 2–5% (V05),
+    e AFASTA mais vezes do que aproxima. Ciclo por plano: fixa, afasta, fixa, aproxima, afasta."""
+    a = min(max(abs(amp), 0.02), 0.05); c = base + amp / 2
+    modo = ('fixa', 'afasta', 'fixa', 'aproxima', 'afasta')[PLANOS.index(P) % 5]
+    u = V('V05', t / P['dur'])
+    if modo == 'fixa': return c
+    return c - a / 2 + a * (u if modo == 'aproxima' else 1 - u)
 def seg(t, a, b): return cl((t - a) / (b - a)) if b > a else float(t >= a)
 def dois(t): return math.floor(t * FPS / 2) * 2 / FPS                   # corpo "em 2s"
 
@@ -127,7 +135,7 @@ def ilumina(f):
     rows = 1 - (1 - L['base']) * (np.linspace(0, 1, h) ** 1.4)
     a[..., :3] *= np.array(L['amb'], np.float32) * rows[:, None, None]
     cor, (dx, dy), fz = L['rim']
-    if L.get('pisca'): fz *= 0.75 + 0.25 * math.sin(CENA['T'] * 17) * math.sin(CENA['T'] * 5.3)
+    if L.get('pisca'): Tp = dois(CENA['T']); fz *= 0.75 + 0.25 * math.sin(Tp * 17) * math.sin(Tp * 5.3)
     if fz > 0:
         k = max(3, int(0.011 * max(w, h)))
         M = np.float32([[1, 0, dx * k], [0, 1, dy * k]])
@@ -361,7 +369,7 @@ def gradua(fr, chave):
     if chave != 'logo':
         x = np.clip(a / 255, 0, 1); x = x + 0.10 * x * (1 - x) * (2 * x - 1) * -1 * -1   # curva S suave
         x = 0.5 + (x - 0.5) * 1.05
-        g = x.mean(axis=2, keepdims=True); x = g + (x - g) * 1.12                       # mais cor
+        g = x.mean(axis=2, keepdims=True); x = g + (x - g) * 0.97                       # saturação no nível das referências
         lum = x.max(axis=2); hl = np.clip((lum - 0.88) / 0.12, 0, 1)[..., None]
         bloom = cv2.GaussianBlur((x * hl).astype(np.float32), (0, 0), 16)
         a = (x + bloom * 0.12) * 255
@@ -564,7 +572,7 @@ def monta():
     plano('estadio', 5.0, 'noite', p_estadio)
     som('torcida', -5.0)
     def p_placar(t, T, P):                                                 # CH-C11 inserto do placar, CH-C02 deriva
-        fr = fundo('placar'); return camera(fr, 1.02 + 0.06 * inout(t / P['dur']))
+        fr = fundo('placar'); return camera(fr, deriva(P, t, 1.02, 0.06))
     plano('placar', 0.6 + D['nar1'] - 5.0 + 0.5, 'noite', p_placar, saida='radial')
     som('whoosh', -0.25)
 
@@ -578,7 +586,7 @@ def monta():
             k = seg(t, 2.35, 3.05); gx = (x - 70 * e) + (355 - (x - 70 * e)) * eout(k); gy = yb - 14 - 520 * math.sin(math.pi * k * 0.85) * 0.8 - (yb - 14 - 470) * k
             garrafa(fr, gx, gy, -720 * k)
         corpo(fr, 'ney_barca', 1, x, yb - passo, e, T, rot=-2.0 * u)
-        return camera(fr, 1.0 + 0.03 * inout(t / P['dur']), 960, 560)
+        return camera(fr, deriva(P, t, 1.0, 0.03), 960, 560)
     plano('tunel', 3.2, 'tunel', p_tunel, entrada='radial')
     som('chute', 2.35)
     def p_cartaz(t, T, P):                                                 # CH-PIADA-09 placa-piada, CH-C12 tremor
@@ -588,7 +596,7 @@ def monta():
         else:
             k2 = seg(t, 0.25, 1.1); garrafa(fr, 800 + 260 * V('V09', k2), 600 + 500 * ein(k2) - 200 * math.sin(math.pi * k2), -200 - 500 * k2)
         dx, dy = treme(t, 0.25, 0.35, 10)
-        return camera(fr, 1.04 + 0.03 * inout(t / P['dur']), dx=dx, dy=dy)
+        return camera(fr, deriva(P, t, 1.04, 0.03), dx=dx, dy=dy)
     plano('cartaz', 1.9, 'tunel', p_cartaz)
     som('lata', 0.25)
 
@@ -599,14 +607,14 @@ def monta():
         busto(fr, 'messi', 'barca', 600, 1110, 1.9, T, flip=True)
         busto(fr, 'ney', 'barca', 1380, 1120, 1.9, T, estado=('expr', 2))
         tarja(fr, 'LIONEL MESSI', 'Barcelona', t - 0.4)
-        return camera(fr, 1.0 + 0.025 * inout(t / P['dur']))
+        return camera(fr, deriva(P, t, 1.0, 0.025))
     plano('tunel_dois', 0.35 + D['m1'] + 0.3, 'tunel', p_tunel_dois)
     diz('n1', 0.15)
     def p_ney_n1(t, T, P):
         fr = fundo('tunel', ox=0, blur=8)
         busto(fr, 'ney', 'barca', 1180, 1140, 2.3, T)
         tarja(fr, 'NEYMAR JR', 'Barcelona', t - 0.3, lado='esq')
-        return camera(fr, 1.0 + 0.03 * inout(t / P['dur']), 1150, 520)
+        return camera(fr, deriva(P, t, 1.0, 0.03), 1150, 520)
     plano('ney_n1', 0.15 + D['n1'] + 0.3, 'tunel', p_ney_n1)
     def p_sombra(t, T, P):                                                # CH-PIADA-04: a "sombra do Messi", literal
         fr = fundo('tunel')
@@ -620,7 +628,7 @@ def monta():
         escuro = Image.new('RGB', fr.size, (20, 22, 40))
         fr = Image.composite(escuro, fr, mask.point(lambda a: int(a * 0.55)))
         corpo(fr, 'messi', 0, mx, 900, 0.62, T)
-        return camera(fr, 1.0 + 0.02 * inout(t / P['dur']))
+        return camera(fr, deriva(P, t, 1.0, 0.02))
     plano('sombra', 2.9, 'tunel', p_sombra)
     som('passo', 0.5); som('passo', 0.8)
 
@@ -630,13 +638,13 @@ def monta():
         fr = vivo('vest', 240, 5, T)
         busto(fr, 'messi', 'barca', 640, 1110, 1.85, T, flip=True)
         busto(fr, 'ney', 'barca', 1330, 1120, 1.85, T)
-        return camera(fr, 1.0 + 0.02 * inout(t / P['dur']))
+        return camera(fr, deriva(P, t, 1.0, 0.02))
     plano('vest_dois', 0.45 + D['n2'] + 0.3, 'vest', p_vest_dois)
     diz('m2', 0.2)
     def p_messi_m2(t, T, P):
         fr = vivo('vest', 0, 8, T)
         busto(fr, 'messi', 'barca', 760, 1140, 2.3, T, flip=True)
-        return camera(fr, 1.0 + 0.03 * inout(t / P['dur']), 760, 520)
+        return camera(fr, deriva(P, t, 1.0, 0.03), 760, 520)
     plano('messi_m2', 0.2 + D['m2'] + 0.25, 'vest', p_messi_m2)
     diz('n3', 0.1)
     def p_ney_n3(t, T, P):
@@ -657,21 +665,28 @@ def monta():
     # história do guardanapo: close do Messi -> inserto CH-T08 -> close
     pal = FALAS['m3']['palavras']; corte = next(p['s'] for p in pal if p['w'].lower().startswith('entonces'))
     diz('m3', 0.3)
+    def ney_ouve(T, estado=None):                                             # contraplano: Ney ouvindo, Messi de costas (CH-C10)
+        fr = vivo('vest', 480, 8, T)
+        busto(fr, 'ney', 'barca', 1180, 1140, 2.3, T, estado=estado)
+        primeiro_plano(fr, 'messi', 'barca', 90, 1300, 2.7, True)
+        return camera(fr, 1.0)
     def p_messi_m3(t, T, P):
+        if 0.3 + 1.42 <= t < 0.3 + 2.72: return ney_ouve(T)                  # corte para a reação na pausa (06-D3)
         fr = vivo('vest', 0, 8, T)
         busto(fr, 'messi', 'barca', 760, 1140, 2.3, T, flip=True)
         primeiro_plano(fr, 'ney', 'barca', 1840, 1300, 2.7, False)
-        return camera(fr, 1.0 + 0.06 * inout(t / P['dur']), 760, 500)
+        return camera(fr, deriva(P, t, 1.0, 0.06), 760, 500)
     plano('messi_m3', 0.3 + corte, 'vest', p_messi_m3)
     def p_guard(t, T, P):
-        fr = fundo('guard'); return camera(fr, 1.0 + 0.07 * inout(t / P['dur']), 900, 520)
+        fr = fundo('guard'); return camera(fr, deriva(P, t, 1.0, 0.07), 900, 520)
     plano('guardanapo', D['m3'] - corte + 0.9, 'insert', p_guard, entrada='chicote')
     som('whoosh', -0.1)
     diz('m4', 0.2)
     def p_messi_m4(t, T, P):
+        if 0.2 + 2.75 <= t < 0.2 + 3.95: return ney_ouve(T, ('expr', 4))      # "a minha foi num guardanapo": Ney sente o golpe
         fr = vivo('vest', 0, 8, T)
         busto(fr, 'messi', 'barca', 760, 1140, 2.3, T, flip=True)
-        return camera(fr, 1.04 - 0.04 * inout(t / P['dur']), 760, 500)
+        return camera(fr, deriva(P, t, 1.04, -0.04), 760, 500)
     plano('messi_m4', 0.2 + D['m4'] + 0.3, 'vest', p_messi_m4, entrada='chicote')
     som('whoosh', -0.1)
     diz('n4', 0.15)
@@ -685,7 +700,7 @@ def monta():
     def p_messi_m5(t, T, P):
         fr = vivo('vest', 0, 8, T)
         busto(fr, 'messi', 'barca', 760, 1140, 2.3, T, flip=True, estado=None if t < 0.2 + D['m5'] else ('expr', 5))
-        return camera(fr, 1.0 + 0.04 * inout(t / P['dur']), 760, 500)
+        return camera(fr, deriva(P, t, 1.0, 0.04), 760, 500)
     plano('messi_m5', 0.2 + D['m5'] + 0.5, 'vest', p_messi_m5)
     def p_ney_olhos(t, T, P):                                               # reação (CH-E surpresa) + crash zoom
         fr = vivo('vest', 480, 8, T)
@@ -694,7 +709,7 @@ def monta():
     plano('ney_olhos', 1.3, 'vest', p_ney_olhos)
     som('zoom', 0.05)
     def p_cel1(t, T, P):                                                    # CH-C09 POV celular do Tonho
-        fr = fundo('cel1'); return camera(fr, 1.0 + 0.05 * inout(t / P['dur']), 960, 500, dy=3 * math.sin(t * 3))
+        fr = fundo('cel1'); return camera(fr, deriva(P, t, 1.0, 0.05), 960, 500, dy=3 * math.sin(t * 3))
     plano('cel1', 2.0, 'vest', p_cel1)
     som('plim', 0.3)
 
@@ -751,7 +766,7 @@ def monta():
     plano('sofa_riso', 0.2 + D['m8'] + 1.6, 'sala', p_sofa_riso,
           cam3d=lambda t, P: dict(cam=lerp3((1.8, 1.66, -0.9), (1.65, 1.62, -1.0), lateral(t / P['dur'])), alvo=(-0.1, 0.85, 1.0), fov=40, tela='gameover', tv=1.2))
     def p_cel2(t, T, P):
-        fr = fundo('cel2'); return camera(fr, 1.0 + 0.05 * inout(t / P['dur']), 960, 500, dy=3 * math.sin(t * 3))
+        fr = fundo('cel2'); return camera(fr, deriva(P, t, 1.0, 0.05), 960, 500, dy=3 * math.sin(t * 3))
     plano('cel2', 2.3, 'sala', p_cel2)
     som('plim', 0.3)
 
@@ -777,12 +792,12 @@ def monta():
         fr = vivo('treino', 700, 6, T)
         busto(fr, 'messi', 'barca', 640, 1110, 1.85, T, flip=True, estado=('expr', 5))
         busto(fr, 'tonho', 'barca', 1300, 1100, 1.6, T)
-        return camera(fr, 1.0 + 0.03 * inout(t / P['dur']))
+        return camera(fr, deriva(P, t, 1.0, 0.03))
     plano('cochicho', 0.3 + D['t2'] + 0.45 + D['t3'] + 0.35, 'treino', p_cochicho)
     def p_messi_olha(t, T, P):
         fr = vivo('treino', 300, 8, T)
         busto(fr, 'messi', 'barca', 760, 1140, 2.3, T, flip=True, estado=('expr', 5))
-        return camera(fr, 1.0 + 0.03 * inout(t / P['dur']), 760, 500)
+        return camera(fr, deriva(P, t, 1.0, 0.03), 760, 500)
     plano('messi_olha', 1.2, 'treino', p_messi_olha)
     diz('r1', 0.55)
     def p_clovis(t, T, P):                                                  # técnico de cara feia, apito (CH-C02)
@@ -790,7 +805,7 @@ def monta():
         fig = clovis_fala(T).crop((0, 0, CORPO['clovis'][0].width, 560))
         cola(fr, nit(fig), 960, 1110, 2.0, rot=0.5 * math.sin(dois(t) * 2.4))
         tarja(fr, 'SEU CLÓVIS', 'técnico', t - 0.7)
-        return camera(fr, 1.0 + 0.08 * inout(t / P['dur']), 960, 430)
+        return camera(fr, deriva(P, t, 1.0, 0.08), 960, 430)
     plano('clovis', 0.55 + D['r1'] + 0.35, 'treino', p_clovis)
     som('apito', 0.0)
     def p_colete(t, T, P):                                                  # colete "EX" cai (V04 + rebote)
@@ -801,7 +816,7 @@ def monta():
             g = bg.resize((1920, 1080)); fr = vivo('treino', 400, 10, T)
             lay = bg.crop((640, 100, 1280, 920)).resize((320, 410))
             fr.paste(lay, (800, int(-420 + 700 * eout(k))))
-        return camera(fr, 1.0 + 0.04 * inout(t / P['dur']))
+        return camera(fr, deriva(P, t, 1.0, 0.04))
     plano('colete', 1.6, 'treino', p_colete)
     som('pano', 0.4)
     def p_carrinho(t, T, P):                                                # CH-M carrinho + rolamento, CH-FX poeira e estrelas
@@ -830,7 +845,7 @@ def monta():
         busto(fr, 'ney', 'barca', 640 + empurra, 1120, 1.9, T, flip=True, estado=None if falando('neymar', T) else ('expr', 2))
         busto(fr, 'tonho', 'barca', 1300 - empurra, 1100, 1.65, T)
         dx, dy = treme(t, 0.25, 0.35, 8)
-        return camera(fr, 1.0 + 0.04 * inout(t / P['dur']), dx=dx, dy=dy)
+        return camera(fr, deriva(P, t, 1.0, 0.04), dx=dx, dy=dy)
     plano('treta', 0.25 + D['n8'] + 0.25 + D['t4'] + 0.35, 'treino', p_treta)
     diz('m9', 0.3)
     def p_tres(t, T, P):                                                     # Messi separa (CH-G mão em cada peito)
@@ -838,7 +853,7 @@ def monta():
         busto(fr, 'ney', 'barca', 430, 1130, 1.75, T, flip=True, estado=('expr', 2))
         busto(fr, 'tonho', 'barca', 1520, 1110, 1.55, T)
         busto(fr, 'messi', 'barca', 960, 1100, 1.85, T)
-        return camera(fr, 1.0 + 0.03 * inout(t / P['dur']))
+        return camera(fr, deriva(P, t, 1.0, 0.03))
     plano('tres', 0.3 + D['m9'] + 0.4, 'treino', p_tres)
     def p_prancheta(t, T, P):
         fr = fundo('pr0' if t < 0.45 else 'pr1')
@@ -867,7 +882,7 @@ def monta():
         for wx in (960 - 260, 960 + 280):
             r = roda.rotate(-t * 720, resample=Image.BICUBIC)
             fr.paste(r, (int(wx - 65), int(990 - 120 + bob)), r)
-        return camera(fr, 1.0 + 0.05 * inout(t / P['dur']))
+        return camera(fr, deriva(P, t, 1.0, 0.05))
     plano('estrada', 3.0, 'paris', p_estrada, entrada='radial')
     som('whoosh', -0.25); som('motor', 0.0)
     pal = FALAS['nar2']['palavras']
@@ -879,7 +894,7 @@ def monta():
         b = boca('motorista', T)
         tri = t > 0.5 + D['nar2'] - 3.0 + 0.4 + D['mo1'] - 0.1
         busto(fr, 'ney', 'casual', 1480, 1140, 2.0, T, estado=('boca', 'B09') if tri else ('expr', 0) if t < 0.6 else ('boca', 'B01'), mexe=0.6)
-        return camera(fr, 1.0 + 0.04 * inout(t / P['dur']), 1100, 520, dy=2 * math.sin(t * 11))
+        return camera(fr, deriva(P, t, 1.0, 0.04), 1100, 520, dy=2 * math.sin(t * 11))
     diz('mo1', 0.5 + D['nar2'] - 3.0 + 0.4)
     plano('janela', 0.5 + D['nar2'] - 3.0 + 0.4 + D['mo1'] + 1.2, 'paris', p_janela)
 
@@ -896,13 +911,13 @@ def monta():
         lay = lay.filter(ImageFilter.GaussianBlur(6)); fr.paste(lay, (0, 0), lay)
         flashes_foto(fr, T, 1.4)
         tarja(fr, 'NEYMAR JR', 'Paris', t - 0.8)
-        return camera(fr, 1.0 + 0.05 * inout(t / P['dur']), 960, 600)
+        return camera(fr, deriva(P, t, 1.0, 0.05), 960, 600)
     plano('coletiva', 3.0, 'colet', p_colet, entrada='flash')
     som('flash', 0.0); som('fotos', 0.1)
     diz('c1', 0.3)
     def p_cheque(t, T, P):
         fr = fundo('cheque'); flashes_foto(fr, T, 0.6)
-        return camera(fr, 1.0 + 0.08 * inout(t / P['dur']), 1100, 560)
+        return camera(fr, deriva(P, t, 1.0, 0.08), 1100, 560)
     plano('cheque', 0.3 + D['c1'] + 0.35, 'colet', p_cheque)
     som('fotos', 0.2)
     diz('re1', 0.2)
@@ -923,12 +938,12 @@ def monta():
         fr = fundo('colet', blur=8)
         busto(fr, 'ney', 'psg', 1180, 1140, 2.3, T)
         flashes_foto(fr, T, 0.5)
-        return camera(fr, 1.0 + 0.04 * inout(t / P['dur']), 1150, 520)
+        return camera(fr, deriva(P, t, 1.0, 0.04), 1150, 520)
     plano('ney_n9', 0.2 + D['n9'] + 0.4, 'colet', p_ney_n9)
     som('fotos', 0.5)
     diz('m10', 0.6)
     def p_cel3(t, T, P):
-        fr = fundo('cel3'); return camera(fr, 1.0 + 0.06 * inout(t / P['dur']), 960, 500, dy=3 * math.sin(t * 3))
+        fr = fundo('cel3'); return camera(fr, deriva(P, t, 1.0, 0.06), 960, 500, dy=3 * math.sin(t * 3))
     plano('cel3', 0.6 + D['m10'] + 0.4, 'colet', p_cel3)
     som('plim', 0.2)
     def p_final(t, T, P):                                                    # botão: reação parada + crash zoom
@@ -1003,9 +1018,6 @@ def quadro(fi):
     t = T - P['ini']
     CENA['k'] = P['grade']; CENA['T'] = T
     fr = P['fn'](t, T, P)
-    if P['nome'] != 'logo':                                                      # câmera na mão, bem sutil
-        dx = 3.2 * math.sin(T * 0.83) + 1.6 * math.sin(T * 2.1 + 1); dy = 2.2 * math.sin(T * 1.07 + 2) + 1.2 * math.sin(T * 2.7)
-        fr = camera(fr, 1.012, 960 + dx, 540 + dy)
     if P['nome'] not in ('logo',): fr = fr.filter(ImageFilter.UnsharpMask(radius=1.0, percent=35, threshold=2))
     fr = gradua(fr, P['grade'])
     ent, sai = P.get('entrada'), P.get('saida')
