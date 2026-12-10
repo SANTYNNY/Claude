@@ -55,3 +55,15 @@ Patrocínios e marca foram tirados de propósito.
 ```
 a white football shirt with a wide light grey V-neck collar with a subtle zigzag chevron pattern, thin light grey trim on the sleeve cuffs, a small shield crest on the left chest with vertical black and white stripes and a tiny gold crown with two gold stars above it, white shorts with a thin black side stripe, white socks with a black band
 ```
+
+## Escudo real do clube
+A IA não desenha escudo oficial com fidelidade: as letras saem tortas e os detalhes saem errados. O caminho é:
+1. No prompt, pedir **"a small plain white circle patch on the left chest where the crest goes, no crest"**.
+2. O usuário manda o escudo real em PNG, de preferência com fundo transparente.
+3. Na edição, eu aplico o escudo no lugar do círculo:
+   - na escala certa;
+   - inclinado na vista 3/4;
+   - com contorno e tinta da luz da cena;
+   - acompanhando o corpo em todo quadro.
+
+Patrocínios continuam fora, a não ser que o usuário peça.
