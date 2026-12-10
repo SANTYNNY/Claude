@@ -1,7 +1,45 @@
 """Personagens originais no molde da biblioteca-champions (02-personagens, 03-expressoes, 04-bocas).
 Desenho chapado, contorno quase preto, sem sombra própria. Unidades em altura de cabeça (h)."""
 import math
-from PIL import ImageDraw
+from PIL import Image, ImageDraw, ImageFilter
+
+# ---- volume desenhado (cel shading 2 tons + brilho suave). Continua 2D: nada de modelo 3D.
+LUZ = [(-1.0, -0.8)]          # direção de onde vem a luz (tela): de cima à esquerda
+VOLUME = [True]
+TOM_SOMBRA = (0.70, 0.66, 0.80)  # sombra levemente fria e arroxeada
+TOM_LUZ = (255, 246, 226)        # brilho quente
+
+
+def sombra_de(c):
+    return tuple(int(c[i] * TOM_SOMBRA[i]) for i in range(3))
+
+
+def sombrear(img, q, fill, forca=1.0):
+    """Sombra própria: área da forma que sai quando ela é deslocada em direção à luz."""
+    if not VOLUME[0] or fill is None or fill in ((255, 255, 255), (35, 24, 20)):
+        return
+    xs, ys = [a[0] for a in q], [a[1] for a in q]
+    x0, y0, x1, y1 = int(min(xs)) - 4, int(min(ys)) - 4, int(max(xs)) + 5, int(max(ys)) + 5
+    bw, bh = x1 - x0, y1 - y0
+    if bw < 24 or bh < 24:
+        return
+    lx, ly = LUZ[0]
+    n = math.hypot(lx, ly); lx, ly = lx / n, ly / n
+    tam = min(bw, bh)
+    loc = [(a[0] - x0, a[1] - y0) for a in q]
+    m = Image.new('L', (bw, bh), 0); ImageDraw.Draw(m).polygon(loc, fill=255)
+    # 1) sombra de cel (borda dura, levemente suavizada)
+    o = 0.30 * tam * forca
+    sh = Image.new('L', (bw, bh), 0); ImageDraw.Draw(sh).polygon([(a + lx * o, b + ly * o) for a, b in loc], fill=255)
+    sm = Image.composite(Image.new('L', (bw, bh), 0), m, sh).filter(ImageFilter.GaussianBlur(max(1, tam * 0.012)))
+    img.paste(sombra_de(fill), (x0, y0), sm)
+    # 2) brilho suave do lado da luz
+    o2 = 0.10 * tam
+    hl = Image.new('L', (bw, bh), 0); ImageDraw.Draw(hl).polygon([(a - lx * o2, b - ly * o2) for a, b in loc], fill=255)
+    hm = Image.composite(Image.new('L', (bw, bh), 0), m, hl).filter(ImageFilter.GaussianBlur(max(2, tam * 0.04)))
+    hm = hm.point(lambda v: int(v * 0.32))
+    hm = Image.composite(hm, Image.new('L', (bw, bh), 0), m)
+    img.paste(TOM_LUZ, (x0, y0), hm)
 
 INK = (35, 24, 20)          # contorno #231814 (faixa medida #1c1410–#26190b)
 OL = 7                      # 3,5 px a 1080p (desenhamos em 2x)
@@ -43,11 +81,13 @@ class Pen:
     def P(self, x, y):
         return (self.cx + x * self.h * self.flip, self.cy + y * self.h)
 
-    def shape(self, pts, fill, smooth=True, ol=OL, n=8):
+    def shape(self, pts, fill, smooth=True, ol=OL, n=8, vol=None):
         p = spline(pts, True, n) if smooth else pts
         q = [self.P(*a) for a in p]
         if fill is not None:
             self.d.polygon(q, fill=fill)
+            if vol if vol is not None else ol >= OL:
+                sombrear(self.d._image, q, fill, vol if isinstance(vol, float) else 1.0)
         if ol:
             self.d.line(q + [q[0], q[1]], fill=INK, width=ol, joint='curve')
 
@@ -55,9 +95,17 @@ class Pen:
         p = spline(pts, False, 8) if smooth and len(pts) > 2 else pts
         self.d.line([self.P(*a) for a in p], fill=color, width=w, joint='curve')
 
-    def ellipse(self, x, y, rx, ry, fill, ol=OL):
+    def ellipse(self, x, y, rx, ry, fill, ol=OL, vol=False):
         a, b = self.P(x - rx, y - ry), self.P(x + rx, y + ry)
         box = [min(a[0], b[0]), min(a[1], b[1]), max(a[0], b[0]), max(a[1], b[1])]
+        if vol:
+            cx, cy, ex, ey = (box[0] + box[2]) / 2, (box[1] + box[3]) / 2, (box[2] - box[0]) / 2, (box[3] - box[1]) / 2
+            q = [(cx + ex * math.cos(k * math.pi / 16), cy + ey * math.sin(k * math.pi / 16)) for k in range(32)]
+            self.d.ellipse(box, fill=fill)
+            sombrear(self.d._image, q, fill)
+            if ol:
+                self.d.ellipse(box, outline=INK, width=ol)
+            return
         self.d.ellipse(box, fill=fill, outline=INK if ol else None, width=ol)
 
     def limb(self, pts, wid, fill):
@@ -72,6 +120,16 @@ class Pen:
         for p in (q[0], q[-1]):
             r = w / 2
             self.d.ellipse([p[0] - r, p[1] - r, p[0] + r, p[1] + r], fill=fill)
+        if VOLUME[0] and w > 14:
+            lx, ly = LUZ[0]; n = math.hypot(lx, ly)
+            for a, b in zip(q, q[1:]):
+                dx, dy = b[0] - a[0], b[1] - a[1]; L = math.hypot(dx, dy) or 1
+                nx, ny = -dy / L, dx / L
+                if nx * lx + ny * ly > 0: nx, ny = -nx, -ny      # normal apontando para a sombra
+                o = w * 0.24
+                self.d.line([(a[0] + nx * o, a[1] + ny * o), (b[0] + nx * o, b[1] + ny * o)], fill=sombra_de(fill), width=max(2, int(w * 0.46)))
+                o = w * 0.22
+                self.d.line([(a[0] - nx * o, a[1] - ny * o), (b[0] - nx * o, b[1] - ny * o)], fill=mix(fill, TOM_LUZ, 0.22), width=max(2, int(w * 0.12)))
 
 
 def ik(sh, tgt, l1, l2, bend):
@@ -141,8 +199,13 @@ def olho(pen, x, y, sc, look, lid, skin, lidline=True):
     w, hh = 0.085 * sc, 0.048
     pts = [(x - w, y + 0.006), (x - w * 0.4, y - hh), (x + w * 0.5, y - hh * 0.95), (x + w, y), (x + w * 0.3, y + hh * 0.75), (x - w * 0.5, y + hh * 0.7)]
     pen.shape(pts, WHITE, ol=0)
+    if VOLUME[0]:
+        pen.shape([(x - w * 0.9, y - hh * 0.15), (x - w * 0.4, y - hh), (x + w * 0.5, y - hh * 0.95), (x + w * 0.95, y - hh * 0.1), (x, y - hh * 0.45)],
+                  (214, 212, 226), ol=0)
     px, py = x + look[0] * w * 0.5, y + look[1] * hh * 0.5
     pen.ellipse(px, py, 0.022, 0.024, INK, ol=0)
+    if VOLUME[0]:
+        pen.ellipse(px - 0.008, py - 0.009, 0.006, 0.006, WHITE, ol=0)
     if lid > 0.02:  # pálpebra cobrindo de cima para baixo
         ly = y - hh + lid * (2 * hh) * 0.95
         cover = [(x - w - 0.01, y - hh - 0.02), (x + w + 0.01, y - hh - 0.02), (x + w + 0.01, ly), (x - w - 0.01, ly + 0.004)]
@@ -195,6 +258,18 @@ class Personagem:
             bx = f * 0.06
             pen.shape([(bx - 0.30, 0.10), (bx - 0.10, 0.20), (bx + 0.10, 0.20), (bx + 0.30, 0.10), (bx + 0.25, 0.33), (bx + 0.12, 0.44),
                        (bx - 0.12, 0.44), (bx - 0.25, 0.33)], mix(skin, self.barba, 0.16), ol=0)
+        if VOLUME[0]:
+            img = pen.d._image
+            for side in (-1, 1):
+                bx, by = pen.P(f * 0.09 + side * 0.20, 0.14)
+                r = 0.09 * pen.h
+                lay = Image.new('L', (int(4 * r), int(4 * r)), 0)
+                ImageDraw.Draw(lay).ellipse([r, r * 1.3, 3 * r, r * 2.7], fill=70)
+                lay = lay.filter(ImageFilter.GaussianBlur(r * 0.35))
+                img.paste(mix(skin, (210, 70, 70), 0.5), (int(bx - 2 * r), int(by - 2 * r)), lay)
+            # sombra do nariz no lado oposto à luz
+            nx0 = f * 0.13 + 0.035
+            pen.shape([(nx0, -0.0), (nx0 + 0.05, 0.10), (nx0 + 0.04, 0.16), (nx0 - 0.01, 0.17)], sombra_de(skin), ol=0)
         ex, ey = 0.165, -0.04
         cx = f * 0.09
         lid = max(pose.get('lid', 0.0), pose.get('blink', 0.0))
@@ -254,6 +329,8 @@ class Personagem:
         if part in ('all', 'body'):
             # pescoço
             pen.shape([(-0.12, 0.3), (0.12, 0.3), (0.13, 0.72), (-0.13, 0.72)], skin, smooth=False)
+            if VOLUME[0]:
+                pen.shape([(-0.12, 0.3), (0.12, 0.3), (0.13, 0.5), (0.0, 0.56), (-0.13, 0.5)], sombra_de(skin), ol=0)
             pen.line([(-0.06 + bf * 0.1, 0.55), (0.0 + bf * 0.1, 0.6)], w=3)
             self.tronco(pen, bf)
 
@@ -327,7 +404,7 @@ class Personagem:
         # polegar
         at = ang - 1.3 * (1 if hand[0] > 0 else -1)
         pen.limb([(cx, cy), (cx + math.cos(at) * 0.15, cy + math.sin(at) * 0.15)], 0.08, skin)
-        pen.ellipse(cx, cy, r * 0.85, r * 0.8, skin)
+        pen.ellipse(cx, cy, r * 0.85, r * 0.8, skin, vol=True)
         if tipo in ('punho', 'aponta', 'segura'):
             for k in (-0.05, 0.02, 0.09):
                 pen.line([(cx - 0.06, cy + k - 0.02), (cx + 0.02, cy + k - 0.03)], w=3)
