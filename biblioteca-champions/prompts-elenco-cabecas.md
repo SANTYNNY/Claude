@@ -129,3 +129,32 @@ Ficha de edição: altura 0,94 (baixo) · porte magro · chuteira azul ou preta.
 | Coutinho | ✔ | ✔ ✔ ✔ | ✔ ✔ ✔ | corpo padrão | foto |
 
 E **uma vez só**: o corpo padrão em 4 vistas e as mãos (ver `prompts-corpo-e-vistas.md`).
+
+---
+
+## Neymar: só faltam lado e costas (ele já tem frente)
+Anexe **as artes que ele já tem** como referência: `neymar_corpo_santos.jpg` (ou o corpo do Barça) e `neymar_expressoes.jpg`.
+
+**1 · Corpo inteiro: frente, lado e costas (uma imagem)**
+```
+Character turnaround sheet of the same cartoon character as the reference image, same face, same hair, same tattoos,
+same drawing style: flat 2D cartoon, thick dark brown outline, two-tone cel shading, big cartoon head.
+Full body, three views side by side, all aligned at the same height with the feet on the same line:
+front view, side view (profile facing right), back view. Neutral A-pose: arms down and slightly away from the body,
+open hands, legs straight and slightly apart, nothing touching. Plain white background, no shadow on the floor.
+He wears a football shirt with vertical garnet and blue stripes, dark navy shorts, dark navy socks, pink football boots.
+No numbers, no text, no logos.
+Short tight curly bleached blond hair on top with dark shaved faded sides, thin beard, small diamond stud earring in the left ear,
+both arms covered with small mixed tattoos, tattoos on the lower legs, script tattoos on the neck.
+```
+
+**2 · Cabeça de lado e de costas (mais detalhe para os closes)**
+```
+Character head sheet of the same cartoon character as the reference image, same face and same hair, same drawing style:
+flat 2D cartoon, thick dark brown outline, two-tone cel shading. Head and neck only, plain white background,
+two views side by side at the same size: side view (profile facing right) and back view (back of the head).
+Neutral expression, mouth closed. Short tight curly bleached blond hair on top with dark shaved faded sides,
+thin beard, small diamond stud earring, script tattoos on the neck. No text.
+```
+
+**3 · Expressões e bocas de lado:** use os prompts B e C acima com `[VISTA]` = `side view (profile facing right)` e a descrição do Neymar.
