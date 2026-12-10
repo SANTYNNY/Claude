@@ -158,3 +158,48 @@ thin beard, small diamond stud earring, script tattoos on the neck. No text.
 ```
 
 **3 · Expressões e bocas de lado:** use os prompts B e C acima com `[VISTA]` = `side view (profile facing right)` e a descrição do Neymar.
+
+---
+
+## Cristiano Ronaldo e Coutinho no formato do Messi e do Neymar (agora com lado e costas)
+Mesmo esquema que funcionou com o Messi e o Neymar: tudo na mesma conversa da ferramenta, na maior resolução, um prompt de cada vez.
+
+### Cristiano Ronaldo
+**1 · Folha do personagem: frente, 3/4, lado e costas**
+```
+2D cartoon character sheet, same style as before: adult TV animation, flat colors, thick dark brown-black outline, caricature with exaggerated features. Caricature of a famous Portuguese football star, age 32: tall muscular athletic body, broad shoulders, short dark brown hair styled up with gel and a sharp side part, very short faded sides, clean-shaven, strong square jaw, well-groomed thick eyebrows, confident smirk, tanned skin, small diamond stud earring, no tattoos. Wearing an all-white football shirt with thin navy collar and cuffs, big navy number 7 on the chest, no logos or crests, white shorts, white high socks, white and gold football boots. Full body in four views side by side, all at the same height with the feet on the same line: front view, 3/4 view facing left, side view (profile facing left), back view. Neutral standing pose, arms down and slightly away from the body, legs slightly apart, nothing touching. Plain white background.
+```
+**2 · Bocas em 3/4**
+```
+Same character, head and shoulders only, 3/4 view facing left, 10 versions in a 5x2 grid with the same head position and size, only the mouth changes: closed confident smirk, teeth together, mid open, wide open, small O, tongue between teeth, upper teeth only, smile to one side, sad closed, slightly open. Flat colors, thick outline, plain white background.
+```
+**3 · Bocas de lado:** o mesmo prompt 2, trocando `3/4 view facing left` por `side view (profile facing left)`.
+**4 · Piscada e expressões em 3/4**
+```
+Same character, head only, 3/4 view facing left, same position and size, 6 versions in a grid: eyes closed (blink), proud smirk with chin up, angry shouting, surprised with wide eyes, laughing, frustrated with arms-crossed attitude face. Plain white background.
+```
+**5 · Expressões de lado:** o mesmo prompt 4, trocando `3/4 view facing left` por `side view (profile facing left)`.
+**6 · Braços separados**
+```
+Same character, separate body parts on plain white background for cut-out animation: left arm and right arm each in 3 poses (relaxed down, bent with hand on chest, raised pointing finger), each part isolated with space between them, same scale as the full body sheet.
+```
+
+### Philippe Coutinho
+**1 · Folha do personagem: frente, 3/4, lado e costas**
+```
+2D cartoon character sheet, same style as before: adult TV animation, flat colors, thick dark brown-black outline, caricature with exaggerated features. Caricature of a famous Brazilian football playmaker, age 25: short and slim build, short black hair with a neat fade and a defined side part, light stubble beard and thin moustache, big friendly smile, slightly prominent ears, round friendly eyes, light brown skin, a few small tattoos on the forearms. Wearing a football shirt with vertical garnet and blue stripes, big number 14 on the chest, no logos or crests, dark navy shorts, dark navy high socks, blue football boots. Full body in four views side by side, all at the same height with the feet on the same line: front view, 3/4 view facing left, side view (profile facing left), back view. Neutral standing pose, arms down and slightly away from the body, legs slightly apart, nothing touching. Plain white background.
+```
+**2 · Bocas em 3/4**
+```
+Same character, head and shoulders only, 3/4 view facing left, 10 versions in a 5x2 grid with the same head position and size, only the mouth changes: closed friendly smile, teeth together, mid open, wide open, small O, tongue between teeth, upper teeth only, big smile, sad closed, slightly open. Flat colors, thick outline, plain white background.
+```
+**3 · Bocas de lado:** o mesmo prompt 2, trocando `3/4 view facing left` por `side view (profile facing left)`.
+**4 · Piscada e expressões em 3/4**
+```
+Same character, head only, 3/4 view facing left, same position and size, 6 versions in a grid: eyes closed (blink), shy nervous smile with a sweat drop, sad puppy eyes, surprised with wide eyes, laughing, excited celebrating. Plain white background.
+```
+**5 · Expressões de lado:** o mesmo prompt 4, trocando `3/4 view facing left` por `side view (profile facing left)`.
+**6 · Braços separados**
+```
+Same character, separate body parts on plain white background for cut-out animation: left arm and right arm each in 3 poses (relaxed down, bent with hand on chest, raised pointing finger), each part isolated with space between them, same scale as the full body sheet.
+```
