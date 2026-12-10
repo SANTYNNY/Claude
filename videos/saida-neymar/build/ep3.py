@@ -385,9 +385,9 @@ def montar():
         # abraço de lado, os dois de frente para a câmera (recorte 2D nunca de perfil: de lado ele achata e quebra).
         # Chegam um no outro (V17), o Neymar passa o braço por cima do ombro do Messi, cabeças encostam.
         k = lateral(seg(t, 0.2, 1.0))
-        nx = -26.15 + 0.2 * k; mx = -25.0 - 0.15 * k
+        nx = -26.15 + 0.26 * k; mx = -25.0 - 0.2 * k
         mes = dict(B.POSES['em_pe']); mes.update(cabeca=(4, -8 * k), braco_e=(10 + 60 * k, -15 * k), antebraco_e=(10 + 70 * k, -10 * k))
-        ney = dict(B.POSES['em_pe']); ney.update(cabeca=(6, 9 * k), braco_d=(7 + 78 * k, 12 * k), antebraco_d=(4 + 96 * k, 18 * k))
+        ney = dict(B.POSES['em_pe']); ney.update(cabeca=(6, 9 * k), braco_d=(7 + 90 * k, -6 * k), antebraco_d=(4 + 84 * k, -14 * k))
         boneco(fr, cam, 'messi', 'barca', mes, (mx, hp('messi', 'barca', 'em_pe'), MES_A[1]), -14 * k, T,
                estado=mesa_estado('messi', T, ('expr', 0) if t > 1.0 else None), sombra='projetada')
         boneco(fr, cam, 'ney', 'casual', ney, (nx, hp('ney', 'casual', 'em_pe'), NEY_A[1] + 0.12), 14 * k, T,
