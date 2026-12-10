@@ -395,3 +395,16 @@ Small club crest on the left chest (viewer's right), drawn in the same flat cart
 ```
 Small club crest on the left chest (viewer's right), drawn in the same flat cartoon style with the dark outline: a round badge with a dark navy outer ring carrying the white words "PARIS" on top and "SAINT-GERMAIN" at the bottom; the inner circle is royal blue with a red Eiffel Tower silhouette in the centre, a white fleur-de-lis at the base of the tower. No sponsor, no maker logo, no other text.
 ```
+
+## Episódio v3: arte que falta
+**Messi casual, em pé** (anexe a folha do corpo em pé do Messi):
+```
+Same character and exactly the same style as the attached full body sheet: adult TV animation, flat colors with simple soft shading, clean dark brown-black outline. Now wearing casual night clothes: plain dark grey hoodie unzipped over a white t-shirt, no logos, dark jeans, black sneakers. Full body STANDING turnaround sheet: front view, 3/4 view facing right, side view (profile facing right), back view, side by side, all the same height with the feet on the same line. Neutral standing pose, arms down and slightly away from the body, legs slightly apart, nothing touching. Plain white background, 16:9, no text.
+```
+**Neymar casual, em pé, com boné, chinelo e mochila** (anexe a folha do corpo em pé do Neymar):
+```
+Same character and exactly the same style as the attached full body sheet: adult TV animation, flat colors with simple soft shading, clean dark brown-black outline. Now wearing casual clothes: plain black t-shirt with a V collar, no logos, grey shorts, black slide sandals with white socks, a black cap worn backwards, keep the neck tattoos, the forearm tattoos and the diamond earrings. Full body STANDING turnaround sheet: front view, 3/4 view facing right, side view (profile facing right), back view, side by side, all the same height with the feet on the same line. Neutral standing pose, arms down and slightly away from the body, legs slightly apart. On the far right, separately, draw a small black backpack with no logos. Plain white background, 16:9, no text.
+```
+**Luis Enrique: bocas e expressões.** Use o modelo único "Bocas e expressões de todo o elenco", com [VIEW] = front e depois 3/4, anexando a folha da cabeça dele.
+
+**Neymar com o uniforme do PSG:** prompt da seção "Uniformes", item 3 (Neymar PSG, número 10), anexando a folha `uniformes/psg_2017/folha.jpg`.
