@@ -1,0 +1,40 @@
+{
+ "escala": 1.0,
+ "uniformes": {
+  "terno": {
+   "camisa": [
+    36,
+    36,
+    40
+   ],
+   "gola": [
+    240,
+    240,
+    240
+   ],
+   "manga_longa": true,
+   "calca": true,
+   "calcao": [
+    32,
+    32,
+    36
+   ],
+   "meia": [
+    32,
+    32,
+    36
+   ],
+   "chuteira": [
+    22,
+    22,
+    24
+   ]
+  }
+ },
+ "pele": [
+  230,
+  171,
+  131
+ ],
+ "nome": "luis_enrique"
+}

@@ -32,3 +32,12 @@ O deitado usa `roll=90` no esqueleto. As poses se misturam com `mistura(p1, p2, 
 - Só existe a arte de frente. De lado e de costas (corpo inteiro) ainda não há arte: pedir ao gerar personagens novos.
 - O Clóvis, de jaqueta com o braço colado ao corpo, leva um pedaço da jaqueta quando levanta o braço.
 - Personagem novo: arte de corpo inteiro de frente, braços abaixados e afastados do tronco, pernas paralelas. Depois rodar `python3 ficha_boneco.py <nome>`.
+
+## Correções obrigatórias do boneco (valem para todas as cenas, atuais e futuras)
+O corpo continua sendo a **arte desenhada** do personagem: o estilo não muda. `videos/saida-neymar/build/boneco.py` já aplica estas regras sozinho:
+1. **Perna apontada para a câmera.** Quando a coxa ou a canela fica encurtada na tela (sentado de frente, deitado na direção da câmera), esticar a arte gerava um "calção de aba" achatado. Agora esse pedaço é redesenhado em volume (cápsula), com as mesmas cores da arte (calção, pele, meião, chuteira), 2 tons e o mesmo contorno escuro. Limites: coxa abaixo de 97% do comprimento, canela abaixo de 80%.
+2. **Ombro sem aba.** Acima da junta do ombro, o tronco fica com o ombro arredondado. A manga inteira vai com o braço, que leva só uma bola acima da junta. Ao girar o braço, não sobra pedaço de camisa reto nem manga pendurada.
+3. **Contorno no corte.** O corte entre tronco e braço ganha o mesmo traço da arte (o pescoço fica sem risco).
+4. **Cabeça do busto só até o pescoço.** A gola e os ombros são sempre os do corpo, para não aparecer a camisa do busto por cima.
+
+Conferência antes de usar um personagem novo: rode `python3 ficha_boneco.py` e olhe `fichas/<nome>_poses.jpg` (em pé, sentado, pensativo, braços cruzados, mãos na cabeça, apontando, comemorando, deitado). Nenhuma pose pode mostrar aba, fresta ou pedaço solto.

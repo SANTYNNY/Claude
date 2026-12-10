@@ -108,20 +108,59 @@ def medir(img):
     rj = 0.55 * larg_braco
     M = {}
     M['cabeca'] = al & (Y < pesc + 0.025 * Ht)
-    M['tronco'] = al & (Y >= pesc - 0.01 * Ht) & (Y < virilha + 0.03 * Ht) & ~((lado_e | lado_d) & (Y > pesc + 0.06 * Ht))
+    # tronco com ombro arredondado (superelipse entre pescoço e axila): o que passa dele é manga e vai com o braço;
+    # assim, quando o braço gira, não sobra "aba" de camisa reta no ombro
+    # tronco: acima da junta do ombro fica o ombro inteiro (arredondado); abaixo dela, só entre as laterais do tronco.
+    # O braço gira em torno da junta: acima dela ele leva só uma bola (não sobra manga "pendurada" nem aba de ombro)
+    cx_ = (tx0 + tx1) / 2; oy = (J['ombro_e'][1] + J['ombro_d'][1]) / 2
+    ro = _runs(al[int(oy)]); hw = max(cx_ - ro[0][0], ro[-1][1] - cx_) + 2; hy = max(1.0, oy - pesc)
+    ombro_red = (np.abs(X - cx_) / hw) ** 3 + (np.clip(oy - Y, 0, None) / hy) ** 3 <= 1
+    lados_ = (X >= tx0 - 2) & (X <= tx1 + 2)
+    M['tronco'] = al & (Y >= pesc - 0.01 * Ht) & (Y < virilha + 0.03 * Ht) & np.where(Y < oy, ombro_red, lados_)
     for lado, ld in (('e', lado_e), ('d', lado_d)):
         o, c, p = J['ombro_' + lado], J['cotovelo_' + lado], J['pulso_' + lado]
         braco = al & (Y > pesc + 0.03 * Ht) & (Y < lim)
-        M['braco_' + lado] = braco & ((ld & (Y < c[1])) | bola(o, rj * 1.3)) | (braco & ld & bola(c, rj))
+        lx = (X < cx_) if lado == 'e' else (X >= cx_)
+        M['braco_' + lado] = braco & lx & ~M['tronco'] & (Y >= oy) & (Y < c[1]) | (braco & ld & bola(c, rj)) | (braco & lx & bola(o, rj * 1.1))
         M['antebraco_' + lado] = braco & ld & (Y >= c[1] - rj * 0.6)
         q, j, t = J['quadril_' + lado], J['joelho_' + lado], J['tornozelo_' + lado]
         perna = al & ((X < gap) if lado == 'e' else (X >= gap)) & (Y > virilha - 0.06 * Ht)
         M['coxa_' + lado] = perna & ((Y < j[1]) | bola(j, rj * 1.1)) & ~lado_e & ~lado_d | (perna & bola(q, rj * 1.6))
         M['canela_' + lado] = perna & (Y >= j[1] - rj * 0.5)
     partes = {}
+    esp = max(2, int(round(0.0035 * Ht)))                                 # traço da arte
     for n, m in M.items():
-        p = a.copy(); p[..., 3] = (a[..., 3] * m).astype(np.uint8); partes[n] = p
-    return dict(J=J, partes=partes, W=W, H=H, topo=topo, base=base, mpp=ALTURA / Ht)
+        p = a.copy(); p[..., 3] = (a[..., 3] * m).astype(np.uint8)
+        if n == 'tronco' or n.startswith('braco'):                       # corte do ombro/manga ganha contorno como o resto
+            cs, _ = cv2.findContours((p[..., 3] > 128).astype(np.uint8), cv2.RETR_EXTERNAL, cv2.CHAIN_APPROX_NONE)
+            antes = p.copy(); cv2.drawContours(p, cs, -1, (35, 24, 25, 255), esp, cv2.LINE_AA)
+            if n == 'tronco': p[:int(pesc + 0.03 * Ht)] = antes[:int(pesc + 0.03 * Ht)]   # o pescoço fica sem risco (a cabeça entra ali)
+        partes[n] = p
+    cores = {}
+    def _pele(c):
+        h_, s_, v_ = cv2.cvtColor(np.uint8([[c]]), cv2.COLOR_RGB2HSV_FULL)[0, 0] / [256 / 360, 255, 255]
+        return 5 < h_ < 45 and 0.18 < s_ < 0.7 and v_ > 0.45
+    for l in 'ed':
+        p = partes['coxa_' + l]; op = (p[..., 3] > 200) & (p[..., :3].max(-1) > 60)
+        ys_ = np.where(op.any(1))[0]; lin = [np.median(p[y][op[y], :3], 0) for y in ys_]; n_ = len(lin)
+        calcao = np.median(lin[int(n_ * 0.2):int(n_ * 0.5)], 0)
+        corte_ = next((i for i in range(int(n_ * 0.35), n_) if _pele(lin[i])), int(n_ * 0.7))
+        pele = np.median([c for c in lin[corte_:] if _pele(c)] or [lin[corte_]], 0)
+        larg_ = np.median(op[ys_[int(n_ * 0.2):int(n_ * 0.5)]].sum(1))
+        cores['coxa_' + l] = dict(alto=tuple(int(x) for x in calcao), baixo=tuple(int(x) for x in pele), corte=corte_ / n_,
+                                  raio=larg_ / 2 * ALTURA / Ht)
+        p = partes['canela_' + l]; op = (p[..., 3] > 200) & (p[..., :3].max(-1) > 60)
+        ys_ = np.where(op.any(1))[0]; lin = [np.median(p[y][op[y], :3], 0) for y in ys_]; n_ = len(lin)
+        meia_ = np.median(lin[int(n_ * 0.35):int(n_ * 0.7)], 0)
+        larg_ = np.median(op[ys_[int(n_ * 0.3):int(n_ * 0.7)]].sum(1))
+        ini_meia = next((i for i in range(n_) if not _pele(lin[i]) and i > n_ * 0.05), int(n_ * 0.15))
+        cores['canela_' + l] = dict(alto=tuple(int(x) for x in pele), baixo=tuple(int(x) for x in meia_), corte=ini_meia / n_,
+                                    raio=larg_ / 2 * ALTURA / Ht * 1.15)
+    for l in 'ed':                                                                # chuteira: últimas linhas
+        p = partes['canela_' + l]; op = (p[..., 3] > 200) & (p[..., :3].max(-1) > 60)
+        ys_ = np.where(op.any(1))[0][-int(0.03 * Ht):]
+        cores['pe_' + l] = tuple(int(x) for x in np.median(np.concatenate([p[y][op[y], :3] for y in ys_]), 0))
+    return dict(J=J, partes=partes, W=W, H=H, topo=topo, base=base, mpp=ALTURA / Ht, cores=cores)
 
 # ossos: parte → (junta de cima, junta de baixo)
 OSSOS = {'tronco': ('pelvis', 'pescoco'), 'cabeca': ('pescoco', 'topo')}
@@ -215,6 +254,74 @@ class Camera:
 ORDEM_VIES = {'cabeca': 0.06, 'antebraco_e': 0.02, 'antebraco_d': 0.02, 'braco_e': 0.01, 'braco_d': 0.01, 'tronco': 0.0,
               'coxa_e': 0.0, 'coxa_d': 0.0, 'canela_e': -0.005, 'canela_d': -0.005}
 
+# ------------------------------------------------------------------ perna encurtada pela câmera (correção do "calção de aba")
+# Esticar a arte 2D de uma coxa que aponta para a câmera achata o desenho numa aba. Nesse caso (e só nele) o
+# pedaço é desenhado como volume (cápsula) com as MESMAS cores da arte, 2 tons e o mesmo contorno; o resto do
+# corpo continua sendo a arte original.
+ENCURTA = {'coxa': 0.97, 'canela': 0.8}                       # abaixo disso (comprimento na tela / comprimento real) vira volume
+CONTORNO = (35, 24, 25)
+N_VOLTA = 18
+
+def _capsula(a, b, ra, rb, n_eixo=10):
+    a, b = np.asarray(a, float), np.asarray(b, float); d = b - a; L = np.linalg.norm(d); ax = d / L
+    u = np.cross(ax, [0, 1.0, 0]);
+    if np.linalg.norm(u) < 1e-3: u = np.cross(ax, [0, 0, 1.0])
+    u /= np.linalg.norm(u); v = np.cross(ax, u)
+    perf = [(-ra * c, ra * s_) for c, s_ in ((0.95, 0.31), (0.81, 0.59), (0.59, 0.81), (0.31, 0.95))]
+    perf += [(L * k, ra + (rb - ra) * k) for k in np.linspace(0, 1, n_eixo)]
+    perf += [(L + rb * c, rb * s_) for c, s_ in ((0.31, 0.95), (0.59, 0.81), (0.81, 0.59), (0.95, 0.31))]
+    th = np.linspace(0, 2 * math.pi, N_VOLTA, endpoint=False)
+    P = np.array([[a + ax * t + (u * math.cos(q) + v * math.sin(q)) * r for q in th] for t, r in perf])
+    Nn = np.array([[u * math.cos(q) + v * math.sin(q) for q in th] for t, r in perf])
+    for i, (t, r) in enumerate(perf):                                       # normais das pontas
+        if t < 0: Nn[i] = Nn[i] * (r / ra) - ax * (-t / ra)
+        if t > L: Nn[i] = Nn[i] * (r / rb) + ax * ((t - L) / rb)
+    tt = np.array([min(max(t / L, 0), 1) for t, _ in perf])
+    return P, Nn, tt
+
+LUZ = np.array([-0.45, 0.75, 0.5]) / np.linalg.norm([-0.45, 0.75, 0.5])
+def _volume(base, cam, pecas, lw):
+    """pecas: lista de (P, N, tt, cor(t)). Pinta faces visíveis (2 tons) e um contorno único na silhueta da união."""
+    from PIL import ImageDraw
+    h, w = base.shape[:2]; ss = 2
+    xs, ys = [], []
+    for P, _, _, _ in pecas:
+        Q, _ = zip(*[cam.proj(p) for p in P.reshape(-1, 3)]); Q = np.array(Q); xs += [Q[:, 0].min(), Q[:, 0].max()]; ys += [Q[:, 1].min(), Q[:, 1].max()]
+    x0, y0 = max(0, int(min(xs)) - lw * 2), max(0, int(min(ys)) - lw * 2); x1, y1 = min(w, int(max(xs)) + lw * 2), min(h, int(max(ys)) + lw * 2)
+    if x1 <= x0 or y1 <= y0: return
+    lay = Image.new('RGBA', ((x1 - x0) * ss, (y1 - y0) * ss), (0, 0, 0, 0)); dr = ImageDraw.Draw(lay)
+    faces = []
+    for P, N, tt, cor in pecas:
+        na, nv = P.shape[:2]
+        pr = [[cam.proj(P[i, j]) for j in range(nv)] for i in range(na)]
+        for i in range(na - 1):
+            for j in range(nv):
+                j2 = (j + 1) % nv
+                c4 = (P[i, j] + P[i, j2] + P[i + 1, j] + P[i + 1, j2]) / 4
+                n = N[i, j] + N[i, j2] + N[i + 1, j] + N[i + 1, j2]
+                if n @ (cam.c - c4) <= 0: continue
+                poly = [tuple((pr[a_][b_][0] - [x0, y0]) * ss) for a_, b_ in ((i, j), (i, j2), (i + 1, j2), (i + 1, j))]
+                z = sum(pr[a_][b_][1] for a_, b_ in ((i, j), (i, j2), (i + 1, j2), (i + 1, j))) / 4
+                k = 1.0 if (n / np.linalg.norm(n)) @ LUZ > 0.08 else 0.76
+                c = tuple(int(x * k) for x in cor((tt[i] + tt[i + 1]) / 2))
+                faces.append((z, poly, c))
+    for _, poly, c in sorted(faces, key=lambda f: -f[0]): dr.polygon(poly, fill=c, outline=c)
+    arr = np.array(lay)
+    cs, _ = cv2.findContours((arr[..., 3] > 100).astype(np.uint8), cv2.RETR_EXTERNAL, cv2.CHAIN_APPROX_NONE)
+    cv2.drawContours(arr, cs, -1, CONTORNO + (255,), lw * ss, cv2.LINE_AA)
+    arr = cv2.resize(arr, (x1 - x0, y1 - y0), interpolation=cv2.INTER_AREA).astype(np.float32) / 255
+    wa = arr[..., 3:4]; reg = base[y0:y1, x0:x1]
+    reg[..., :3] = reg[..., :3] * (1 - wa) + arr[..., :3] * wa; reg[..., 3:4] = np.maximum(reg[..., 3:4], wa)
+
+def _cor_faixa(c):
+    return lambda t: c['alto'] if t < c['corte'] else c['baixo']
+
+def encurtado(med, juntas, cam, n):
+    a, b = OSSOS[n]; J, mpp = med['J'], med['mpp']
+    (A2, za), (B2, zb) = cam.proj(juntas[a]), cam.proj(juntas[b])
+    real = math.dist(J[a], J[b]) * mpp * cam.foc / ((za + zb) / 2)
+    return np.linalg.norm(B2 - A2) / max(real, 1e-6)
+
 def desenha(fr, med, juntas, cam, cabeca=None, sombra=None, so=None):
     """Cola as partes no quadro fr (PIL RGB/RGBA). cabeca: (img RGBA, (x,y) do pescoço na img, escala relativa) para trocar
     a cabeça da arte pela do busto (boca/expressão/piscada)."""
@@ -228,6 +335,21 @@ def desenha(fr, med, juntas, cam, cabeca=None, sombra=None, so=None):
     base = np.asarray(fr.convert('RGBA')).astype(np.float32) / 255
     for _, n in sorted(itens, reverse=True):
         a, b = OSSOS[n]
+        if n.startswith(('coxa', 'canela')) and 'cores' in med and encurtado(med, juntas, cam, n) < ENCURTA[n.split('_')[0]]:
+            c = med['cores'][n]; esc_ = math.dist(juntas[a], juntas[b]) / (math.dist(J[a], J[b]) * mpp)
+            r = c['raio'] * esc_
+            pe = []
+            Pc, Nn, tt = _capsula(juntas[a], juntas[b], r * (1.05 if n.startswith('coxa') else 1.0), r * 0.85)
+            pe.append((Pc, Nn, tt, _cor_faixa(c)))
+            if n.startswith('canela'):                                   # chuteira, deitada no chão
+                l = n[-1]; t = np.asarray(juntas[b], float); fw = np.asarray(juntas[b], float) - np.asarray(juntas[a], float)
+                fw = np.array([fw[0], 0, fw[2]]); fw = fw / (np.linalg.norm(fw) + 1e-6) if np.linalg.norm(fw) > 0.02 else None
+                if fw is not None:
+                    Pc, Nn, tt = _capsula(t - fw * 0.03, t + fw * 0.16 * esc_, r * 1.1, r * 0.95)
+                    pe.append((Pc, Nn, tt, lambda t_, cc=med['cores']['pe_' + l]: cc))
+            lw_ = max(2, int(round(cam.foc / ((cam.proj(juntas[a])[1] + cam.proj(juntas[b])[1]) / 2) * 0.012)))
+            _volume(base, cam, pe, lw_)
+            continue
         A, B = np.array(J[a], float), np.array(J[b], float)
         (A2, za), (B2, zb) = P[a], P[b]
         v, v2 = B - A, B2 - A2
@@ -242,6 +364,10 @@ def desenha(fr, med, juntas, cam, cabeca=None, sombra=None, so=None):
         img = med['partes'][n]; Ap = A
         if n == 'cabeca' and cabeca is not None:
             img, nk, k = cabeca; Ap = np.array(nk, float)
+            # o busto traz ombros e camisa: abaixo do pescoço some (degradê curto), a gola e os ombros são os do corpo
+            img = np.array(img); yy = np.arange(img.shape[0])[:, None]
+            corte_ = nk[1] + img.shape[0] * 0.012; f_ = np.clip(1 - (yy - corte_) / (img.shape[0] * 0.012), 0, 1)
+            img[..., 3] = (img[..., 3] * f_).astype(np.uint8)
             M = T(*A2) @ Rm(ang_v2 - ang_v) @ S(across * k, across * k) @ T(-Ap[0], -Ap[1])
         elif n == 'cabeca':
             M = T(*A2) @ Rm(ang_v2 - ang_v) @ S(across, across) @ T(-A[0], -A[1])
