@@ -265,3 +265,14 @@ Using the first image only as the drawing style reference and the second image o
 ```
 Same character and same style, full body turnaround sheet: front view, 3/4 view facing right, side view (profile facing right), back view, all the same height with the feet on the same line. Short slim athletic build. Yellow football shirt with a green V collar and green sleeve cuffs, green number 11 on the chest and on the back, no logos, no sponsors, no crests, blue shorts, white high socks, white football boots, small dark tattoos on the forearms. Neutral standing pose, arms down and slightly away from the body, legs slightly apart, nothing touching. Plain white background, 16:9, no text.
 ```
+
+### Neymar jovem (2017, época do Barça), versão para o Gemini
+Combina com o Coutinho jovem. Anexe a folha do Messi (estilo) e, se tiver, uma foto do Neymar de 2017 (rosto).
+**Cabeça**
+```
+Using the first image only as the drawing style reference and the second image only as the face reference, create a 2D cartoon head turnaround sheet in exactly the same style as the first image: adult TV animation, flat colors with simple soft shading, clean dark brown-black outline, slightly exaggerated caricature. The man: Brazilian, about 25 years old, light brown skin, slim youthful face, short dark hair with a bleached blond top styled up and very short faded sides, thin trimmed beard along the jaw and a light moustache, big playful smile showing white teeth, narrow cheerful eyes, thin eyebrows, small diamond stud earrings in both ears, small script tattoos on the neck. Head and neck only, four views side by side in one row, same size and same eye line: front view, 3/4 view facing right, side view (profile facing right), back view showing the haircut and the nape. Plain white background, 16:9, no text.
+```
+**Corpo**
+```
+Same character and same style, full body turnaround sheet: front view, 3/4 view facing right, side view (profile facing right), back view, all the same height with the feet on the same line. Slim athletic build. Football shirt with vertical garnet and blue stripes, yellow number 11 on the chest and on the back, no logos, no sponsors, no crests, blue shorts, blue high socks, bright orange football boots, dark tattoos on both forearms. Neutral standing pose, arms down and slightly away from the body, legs slightly apart, nothing touching. Plain white background, 16:9, no text.
+```
