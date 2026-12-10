@@ -101,3 +101,21 @@ Só para estudo do traço; **não reproduzir**. Descrevemos o que torna cada car
 3. Defina 4 cores chapadas: pele, cabelo, peça de cima e peça de baixo. Opcional: 1 cor de mancha (olheira, barba, bochecha).
 4. Crie um **uniforme do clube fictício** com escudo próprio (nunca o de um clube real) e o uniforme de casa (camiseta e chinelo).
 5. Desenhe a **folha do personagem:** frente, 3/4, perfil, costas (ver virada em `05`), as 10 bocas (`04`) e pelo menos 8 expressões (`03`).
+
+## H. Corpo modelo escolhido (v2, a partir de uma imagem enviada pelo usuário: só o corpo)
+
+Da imagem usamos **apenas a construção do corpo**. Não usamos rosto, cabelo, tatuagens, número, escudos nem marcas. Medidas em alturas de cabeça (h = do topo do crânio ao queixo), a partir do centro da cabeça:
+
+| Parte | Posição / medida |
+|---|---|
+| Gola da camisa | 0,72 (pescoço visível de ≈ 0,28 de largura) |
+| Ombro (início da manga) | ±0,72 (atleta) |
+| Manga curta larga | sai **por baixo** da linha do ombro; largura 0,44; termina a ≈ 60% do braço; punho reto com faixa dupla (cor de detalhe + acento) |
+| Barra da camisa | 3,1 (camisa reta e solta até o quadril, cintura ±0,58) |
+| Calção | 3,0 a 4,15, largo (abertura de cada perna ≈ 0,7), filete lateral na cor da camisa |
+| Meião | do joelho (≈ 4,4) ao tornozelo, faixa do clube no topo + filete de acento |
+| Tornozelo / sola | 5,9 / 6,1 → corpo inteiro ≈ 7 cabeças com cabelo |
+| Braço | 1,1 + 1,02 (mão na altura da barra da camisa quando solto) |
+| Chuteira | bico comprido para fora, sola clara com travas |
+
+Tipos de corpo no código (`videos/teste-champions/build/personagens.py`, `FISICOS`): magro, atleta, forte e barriga. Folha: `videos/teste-champions/tipos-de-corpo.jpg`.

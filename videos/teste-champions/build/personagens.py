@@ -108,7 +108,7 @@ class Pen:
             return
         self.d.ellipse(box, fill=fill, outline=INK if ol else None, width=ol)
 
-    def tubo(self, pts, wids, fill):
+    def tubo(self, pts, wids, fill, caps=(True, True), ol=OL):
         """Membro com espessura variável (coxa > joelho < panturrilha > tornozelo), pontas redondas."""
         m = len(pts)
         c = spline(pts, False, 6) if m > 2 else [pts[0], pts[1]]
@@ -126,9 +126,9 @@ class Pen:
         def cap(p, q, w):
             ang = math.atan2(p[1] - q[1], p[0] - q[0])          # direção para fora
             return [(p[0] + w * math.cos(ang + math.pi / 2 - k * math.pi / 8), p[1] + w * math.sin(ang + math.pi / 2 - k * math.pi / 8)) for k in range(1, 8)]
-        fim = cap(c[-1], c[-2], wd(tot) / 2)
-        ini = cap(c[0], c[1], wd(0) / 2)
-        self.shape(L + fim + list(reversed(R)) + ini, fill, smooth=False)
+        fim = cap(c[-1], c[-2], wd(tot) / 2) if caps[1] else []
+        ini = cap(c[0], c[1], wd(0) / 2) if caps[0] else []
+        self.shape(L + fim + list(reversed(R)) + ini, fill, smooth=False, ol=ol)
 
     def limb(self, pts, wid, fill):
         """Membro: traço grosso com contorno (palito com espessura)."""
@@ -326,6 +326,8 @@ class Personagem:
     def fis(self):
         return FISICOS[getattr(self, 'fisico', 'atleta')]
 
+    # Proporções do corpo (modelo de corpo enviado pelo usuário; só o corpo):
+    # gola 0.72 · barra da camisa 3.1 · barra do calção 4.15 · topo do meião 4.38 · joelho 4.55 · tornozelo 5.9 · sola 6.08
     def corpo(self, pen, pose, part='all'):
         F = self.fis()
         f = pose.get('face', 0.0)
@@ -334,66 +336,83 @@ class Personagem:
         legs = pose.get('legs', True)
         walk = pose.get('walk', None)
         c, bar, pm = F['cintura'], F['barriga'], F['perna']
-        L = 2.45 if self.calca else 2.38
+        L = 3.12
         if legs and part in ('all', 'body'):
-            hipy, kne, ank = 2.92, 3.95, 4.9
+            hipy, kne, ank = 3.72, 4.58, 5.9
             for side in (-1, 1):
                 sw = math.sin(walk) * side if walk is not None else 0
-                hx = side * (c * 0.48 + bar * 0.2)
-                kx = hx + sw * 0.28
-                ax = hx + sw * 0.45 - (abs(sw) * 0.05 if walk is not None else 0) + side * 0.02
+                hx = side * (c * 0.46 + bar * 0.2)
+                kx = hx + sw * 0.30
+                ax = hx + sw * 0.52 - (abs(sw) * 0.05 if walk is not None else 0) + side * 0.03
                 ky = kne - abs(sw) * 0.05
-                ay = ank - max(0, -sw) * 0.18 if walk is not None else ank
-                calf = (kx + (ax - kx) * 0.33, ky + (ay - ky) * 0.33)
+                ay = ank - max(0, -sw) * 0.2 if walk is not None else ank
+                calf = (kx + (ax - kx) * 0.3, ky + (ay - ky) * 0.3)
                 if self.calca:
-                    pen.tubo([(hx, L - 0.3), (kx, ky), (ax, ay - 0.02)], [0.36 * pm, 0.29 * pm, 0.27 * pm], self.calca)
-                    pen.line([(kx - 0.05, ky - 0.15), (kx + 0.03, ky + 0.05)], w=3)
+                    pen.tubo([(hx, L - 0.4), (kx, ky), (ax, ay - 0.02)], [0.38 * pm, 0.30 * pm, 0.28 * pm], self.calca, caps=(True, False))
+                    pen.line([(kx - 0.05, ky - 0.18), (kx + 0.03, ky + 0.05)], w=3)
                 else:
-                    pen.tubo([(hx, hipy), (kx, ky), calf, (ax, ay)], [0.27 * pm, 0.165 * pm, 0.205 * pm, 0.12 * pm], skin)
-                    pen.line([(kx - 0.05, ky - 0.01), (kx, ky + 0.025), (kx + 0.05, ky - 0.01)], w=3)
-                # tênis/chinelo: bico para fora, sola marcada
-                pe = [(-0.13, 0.06), (-0.09, -0.05), (0.09, -0.05), (0.2, 0.03), (0.21, 0.11), (-0.13, 0.12)]
+                    pen.tubo([(hx, hipy), (kx, ky), calf, (ax, ay)], [0.26 * pm, 0.19 * pm, 0.23 * pm, 0.15 * pm], skin)
+                    # meião alto: faixa do clube no topo, branco embaixo
+                    t0 = (kx + (ax - kx) * -0.15, ky + (ay - ky) * -0.15)
+                    pen.tubo([t0, calf, (ax, ay + 0.02)], [0.23 * pm, 0.25 * pm, 0.17 * pm], self.meiao, caps=(False, True))
+                    t1 = (kx + (ax - kx) * 0.12, ky + (ay - ky) * 0.12)
+                    pen.tubo([t0, t1], [0.235 * pm, 0.24 * pm], self.camisa, caps=(False, False))
+                    t2 = (kx + (ax - kx) * 0.16, ky + (ay - ky) * 0.16)
+                    pen.line([(t2[0] - 0.11 * pm, t2[1]), (t2[0] + 0.11 * pm, t2[1])], w=max(3, int(0.025 * pen.h)), color=self.acento, smooth=False)
+                # chuteira: bico comprido para fora, sola clara com travas
+                pe = [(-0.10, 0.02), (-0.08, -0.09), (0.08, -0.10), (0.27, 0.0), (0.30, 0.10), (-0.12, 0.12)]
                 pen.shape([(ax + side * x, ay + y) for x, y in pe], self.sapato)
-                pen.line([(ax - side * 0.12, ay + 0.085), (ax + side * 0.19, ay + 0.085)], w=3, color=(90, 90, 96))
+                pen.line([(ax - side * 0.11, ay + 0.10), (ax + side * 0.28, ay + 0.10)], w=max(3, int(0.03 * pen.h)), color=(225, 225, 230), smooth=False)
+                for k in (-0.05, 0.08, 0.2):
+                    pen.line([(ax + side * k, ay + 0.12), (ax + side * k, ay + 0.15)], w=max(3, int(0.03 * pen.h)), smooth=False)
             if not self.calca:
-                cw = c + bar * 0.6 + 0.02
-                sh_ = [(-cw, L - 0.1), (cw, L - 0.1), (cw + 0.09, 3.1), (cw * 0.35, 3.16), (0.0, 2.86), (-cw * 0.35, 3.16), (-cw - 0.09, 3.1)]
+                cw = c + bar * 0.6 + 0.05
+                sh_ = [(-cw, L - 0.12), (cw, L - 0.12), (cw + 0.12, 4.12), (0.05, 4.16), (0.0, 3.78), (-0.05, 4.16), (-cw - 0.12, 4.12)]
                 pen.shape(sh_, self.short, smooth=False)
-                pen.line([(-cw * 0.55, 2.55), (-cw * 0.35, 2.75)], w=3)
-                pen.line([(cw * 0.5, 2.6), (cw * 0.62, 2.85)], w=3)
-                pen.line([(-cw + 0.02, L - 0.02), (cw - 0.02, L - 0.02)], w=3)
+                for side in (-1, 1):   # filete lateral do calção
+                    pen.shape([(side * (cw - 0.005), L - 0.1), (side * (cw + 0.035), L - 0.1), (side * (cw + 0.155), 4.1), (side * (cw + 0.105), 4.1)],
+                              self.camisa, smooth=False, ol=0)
+                pen.line([(-cw * 0.55, 3.45), (-cw * 0.35, 3.7)], w=3)
+                pen.line([(cw * 0.4, 3.5), (cw * 0.55, 3.85)], w=3)
         if part in ('all', 'body'):
-            pen.shape([(-0.12, 0.3), (0.12, 0.3), (0.13, 0.72), (-0.13, 0.72)], skin, smooth=False)
+            pen.shape([(-0.13, 0.3), (0.13, 0.3), (0.14, 0.8), (-0.14, 0.8)], skin, smooth=False)
             if VOLUME[0]:
-                pen.shape([(-0.12, 0.3), (0.12, 0.3), (0.13, 0.5), (0.0, 0.56), (-0.13, 0.5)], sombra_de(skin), ol=0)
-            pen.line([(-0.06 + bf * 0.1, 0.55), (0.0 + bf * 0.1, 0.6)], w=3)
+                pen.shape([(-0.13, 0.3), (0.13, 0.3), (0.14, 0.5), (0.0, 0.57), (-0.14, 0.5)], sombra_de(skin), ol=0)
+            pen.line([(-0.06 + bf * 0.1, 0.6), (0.0 + bf * 0.1, 0.66)], w=3)
+            if pose.get('bracos', True):
+                self.bracos(pen, pose, camada='tras')
             self.tronco(pen, bf, L)
 
     def tronco(self, pen, bf, L):
         F = self.fis()
         o, c, b, pe = F['ombro'], F['cintura'], F['barriga'], F['peito']
-        lado = [(-0.21, 0.62), (-o * 0.62, 0.67), (-o * 0.9, 0.76), (-o, 0.94), (-o - pe, 1.22), (-(o + c) / 2 - b * 0.6 - pe * 0.5, 1.6),
-                (-c - b, 1.95), (-c - b * 0.7, L - 0.14), (-c + 0.04 - b * 0.4, L)]
-        pts = lado + [(0, L + 0.03)] + [(-x, y) for x, y in reversed(lado)]
-        pen.shape(pts, self.camisa, n=6)
-        if b > 0:   # barriga: dobra curva da camisa
-            pen.line([(-c * 0.7, 1.72), (0, 1.62), (c * 0.7, 1.72)], w=3)
-            pen.line([(-c * 0.75, 2.12), (0, 2.22), (c * 0.75, 2.12)], w=3)
         if self.tipo == 'jaqueta':
-            pen.shape([(-0.22, 0.58), (0.22, 0.58), (0.25, 0.83), (0.0, 0.87), (-0.25, 0.83)], self.camisa, smooth=False)
-            pen.line([(0.0, 0.87), (0.0, L + 0.02)], w=OL_IN)
-            pen.line([(-0.03, 0.9), (0.03, 0.9)], w=5)
-            pen.line([(-c - b + 0.02, L - 0.1), (c + b - 0.02, L - 0.1)], w=3)
-            pen.line([(-o * 0.55, 1.45), (-o * 0.4, 1.7)], w=3)
-            self.escudo(pen, o * 0.55, 1.12, 0.10)
-            pen.d.text(pen.P(-o * 0.72 if pen.flip > 0 else -o * 0.38, 1.02), self.iniciais, fill=WHITE, font=self.fonte(int(0.16 * pen.h)))
+            L = 3.15
+        lado = [(-0.26, 0.70), (-o * 0.72, 0.76), (-o, 0.90), (-o - pe, 1.35), (-(o + c) / 2 - b * 0.5 - pe * 0.5, 1.9),
+                (-c - b, 2.45), (-c - b * 0.6 - 0.02, L - 0.12), (-c - 0.03 - b * 0.4, L)]
+        pts = lado + [(0, L + 0.02)] + [(-x, y) for x, y in reversed(lado)]
+        pen.shape(pts, self.camisa, n=6)
+        if b > 0:
+            pen.line([(-c * 0.7, 2.0), (0, 1.9), (c * 0.7, 2.0)], w=3)
+            pen.line([(-c * 0.8, 2.7), (0, 2.82), (c * 0.8, 2.7)], w=3)
+        if self.tipo == 'jaqueta':
+            pen.shape([(-0.24, 0.64), (0.24, 0.64), (0.27, 0.92), (0.0, 0.96), (-0.27, 0.92)], self.camisa, smooth=False)
+            pen.line([(0.0, 0.96), (0.0, L + 0.02)], w=OL_IN)
+            pen.line([(-0.03, 0.99), (0.03, 0.99)], w=5)
+            pen.line([(-c - b + 0.02, L - 0.12), (c + b - 0.02, L - 0.12)], w=3)
+            pen.line([(-o * 0.55, 1.7), (-o * 0.4, 2.0)], w=3)
+            self.escudo(pen, o * 0.55, 1.22, 0.10)
+            pen.d.text(pen.P(-o * 0.72 if pen.flip > 0 else -o * 0.38, 1.12), self.iniciais, fill=WHITE, font=self.fonte(int(0.16 * pen.h)))
         else:
-            pen.shape([(-0.20, 0.62), (0.0, 0.92), (0.20, 0.62)], self.pele, smooth=False)
-            pen.line([(-0.22, 0.62), (0.0, 0.95), (0.22, 0.62)], w=int(0.035 * pen.h), color=self.detalhe)
-            pen.line([(-0.24, 0.61), (0.0, 0.98), (0.24, 0.61)], w=OL_IN)
-            self.escudo(pen, o * 0.52, 1.12, 0.09)
-            pen.line([(-o * 0.6, 1.5), (-o * 0.45, 1.78)], w=3)
-            pen.line([(o * 0.5, 1.9), (o * 0.62, 2.1)], w=3)
+            # gola V com faixa dupla
+            pen.shape([(-0.24, 0.70), (0.0, 1.02), (0.24, 0.70)], self.pele, smooth=False)
+            pen.line([(-0.26, 0.69), (0.0, 1.05), (0.26, 0.69)], w=int(0.045 * pen.h), color=self.detalhe)
+            pen.line([(-0.24, 0.71), (0.0, 1.02), (0.24, 0.71)], w=max(3, int(0.015 * pen.h)), color=self.acento)
+            pen.line([(-0.285, 0.68), (0.0, 1.09), (0.285, 0.68)], w=OL_IN)
+            self.escudo(pen, o * 0.5, 1.3, 0.1)
+            pen.line([(-o * 0.55, 1.75), (-o * 0.42, 2.1)], w=3)
+            pen.line([(o * 0.45, 2.3), (o * 0.6, 2.6)], w=3)
+            pen.line([(-c + 0.05, L - 0.1), (-c + 0.2, L - 0.02)], w=3)
 
     def escudo(self, pen, x, y, r):
         pen.shape([(x - r, y - r), (x + r, y - r), (x + r, y + r * 0.3), (x, y + r * 1.2), (x - r, y + r * 0.3)], (240, 200, 40), smooth=False, ol=4)
@@ -405,32 +424,46 @@ class Personagem:
         from PIL import ImageFont
         return ImageFont.truetype('/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf', max(8, size))
 
-    def bracos(self, pen, pose, so_maos=False):
+    def bracos(self, pen, pose, so_maos=False, camada=None):
         F = self.fis()
         skin, bm, o = self.pele, F['braco'], F['ombro']
         for side, key in ((-1, 'mao_e'), (1, 'mao_d')):
-            spec = pose.get(key, ((side * (o + 0.12 + F['barriga']), 2.52), -side, 'relaxada'))
+            spec = pose.get(key, ((side * (o + 0.06 + F['barriga']), 3.08), -side, 'relaxada'))
             tgt, bend, tipo = spec
-            sh = (side * o * 0.86, 0.88)
-            el, hand = ik(sh, tgt, 0.88, 0.82, bend)
+            sh = (side * o * 0.88, 0.98)
+            el, hand = ik(sh, tgt, 1.1, 1.02, bend)
+            frente = (abs(tgt[0]) < o + 0.02 and tgt[1] < 2.9) or tgt[1] < 0.9
+            if camada == 'tras':
+                if frente: continue
+                # braço atrás do tronco: pele e manga agora; a mão vem depois do tronco
+                pass
+            elif camada == 'frente':
+                if not frente:
+                    self.mao(pen, hand, el, tipo)
+                    continue
             if so_maos:
                 self.mao(pen, hand, el, tipo)
                 continue
             if self.tipo == 'jaqueta':
-                pen.tubo([sh, el, hand], [0.31 * bm, 0.27 * bm, 0.24 * bm], self.camisa)
+                pen.tubo([sh, el, hand], [0.33 * bm, 0.29 * bm, 0.26 * bm], self.camisa, caps=(True, False))
                 pen.line([(sh[0] + (el[0] - sh[0]) * 0.5, sh[1] + (el[1] - sh[1]) * 0.5), (el[0], el[1] + 0.02)], w=3)
+                if camada == 'tras':
+                    continue
             else:
-                pen.tubo([sh, el, hand], [0.21 * bm, 0.165 * bm, 0.13 * bm], skin)
-                k = 0.52
+                pen.tubo([sh, el, hand], [0.21 * bm, 0.17 * bm, 0.135 * bm], skin)
+                # manga curta larga, punho reto com faixa dupla
+                k = 0.62
                 fim = (sh[0] + (el[0] - sh[0]) * k, sh[1] + (el[1] - sh[1]) * k)
-                ini = (sh[0] - side * 0.02, sh[1] - 0.04)
-                pen.tubo([ini, fim], [0.37 * bm, 0.33 * bm], self.camisa)
-                # punho da manga
-                dx, dy = fim[0] - sh[0], fim[1] - sh[1]; n = math.hypot(dx, dy) or 1
-                px, py = -dy / n * 0.165 * bm, dx / n * 0.165 * bm
-                ux, uy = dx / n * 0.035, dy / n * 0.035
-                pen.line([(fim[0] - px - ux, fim[1] - py - uy), (fim[0] + px - ux, fim[1] + py - uy)], w=int(0.03 * pen.h), color=self.detalhe, smooth=False)
-            self.mao(pen, hand, el, tipo)
+                ini = (sh[0] - side * 0.03, sh[1] - 0.05)
+                pen.tubo([ini, fim], [0.44 * bm, 0.42 * bm], self.camisa, caps=(True, False))
+                dx, dy = fim[0] - ini[0], fim[1] - ini[1]; n = math.hypot(dx, dy) or 1
+                px, py = -dy / n * 0.205 * bm, dx / n * 0.205 * bm
+                ux, uy = dx / n, dy / n
+                for off, cor, wd_ in ((0.05, self.detalhe, 0.045), (0.016, self.acento, 0.018)):
+                    pen.line([(fim[0] - px - ux * off, fim[1] - py - uy * off), (fim[0] + px - ux * off, fim[1] + py - uy * off)],
+                             w=max(3, int(wd_ * pen.h)), color=cor, smooth=False)
+            if camada != 'tras':
+                self.mao(pen, hand, el, tipo)
 
     def mao(self, pen, hand, el, tipo):
         skin = self.pele
@@ -458,7 +491,7 @@ class Personagem:
         pen = Pen(d, cx, cy + pose.get('bob', 0) * h, h, flip)
         self.corpo(pen, pose)
         if pose.get('maos_atras', False) is False and pose.get('bracos', True):
-            self.bracos(pen, pose)
+            self.bracos(pen, pose, camada='frente')
         self.cabeca(pen, pose)
         return pen
 
@@ -472,13 +505,14 @@ CABECA_LARGA = [(0, -0.55), (0.30, -0.5), (0.42, -0.26), (0.43, 0.02), (0.40, 0.
                 (-0.13, 0.46), (-0.30, 0.38), (-0.40, 0.22), (-0.43, 0.02), (-0.42, -0.26), (-0.30, -0.5)]
 
 FISICOS = {
-    'magro':   dict(ombro=0.54, cintura=0.42, barriga=0.0, peito=0.0, braco=0.85, perna=0.85),
-    'atleta':  dict(ombro=0.66, cintura=0.47, barriga=0.0, peito=0.03, braco=1.0, perna=1.0),
-    'forte':   dict(ombro=0.80, cintura=0.55, barriga=0.0, peito=0.07, braco=1.3, perna=1.25),
-    'barriga': dict(ombro=0.64, cintura=0.60, barriga=0.12, peito=0.0, braco=1.05, perna=1.1),
+    'magro':   dict(ombro=0.64, cintura=0.53, barriga=0.0, peito=0.0, braco=0.88, perna=0.88),
+    'atleta':  dict(ombro=0.72, cintura=0.58, barriga=0.0, peito=0.02, braco=1.0, perna=1.0),
+    'forte':   dict(ombro=0.86, cintura=0.64, barriga=0.0, peito=0.06, braco=1.3, perna=1.25),
+    'barriga': dict(ombro=0.72, cintura=0.64, barriga=0.14, peito=0.0, braco=1.05, perna=1.1),
 }
 GRENA = (122, 22, 38)          # clube fictício "Real Barreira FC": grená com detalhes brancos
 GRENA_DET = (244, 240, 232)
+OURO = (238, 190, 40)
 
 
 def _cabelo_clovis(pen, f):
@@ -522,16 +556,16 @@ def _cabelo_tiquinho(pen, f):
     pen.line([(o + 0.05, -0.46), (o + 0.2, -0.53)], w=3, color=(70, 45, 25))
 
 
-CLOVIS = Personagem(fisico='barriga', nome='Professor Clóvis', arq='CH-ARQ-01', pele=(221, 162, 129), cabeca_pts=CABECA_LONGA, cabelo=_cabelo_clovis,
+CLOVIS = Personagem(meiao=None, acento=OURO, fisico='barriga', nome='Professor Clóvis', arq='CH-ARQ-01', pele=(221, 162, 129), cabeca_pts=CABECA_LONGA, cabelo=_cabelo_clovis,
                     olheira=True, rugas=True, barba=(120, 110, 90), camisa=(78, 78, 80), tipo='jaqueta', iniciais='CV',
                     calca=(31, 31, 34), short=None, sapato=(25, 22, 22), detalhe=(78, 78, 80), detalhe_escudo=GRENA,
                     sobr_esp=0.042, boca_w=0.20)
-JUNINHO = Personagem(fisico='magro', nome='Juninho Topete', arq='CH-ARQ-07', pele=(187, 147, 111), cabeca_pts=CABECA_OVAL, cabelo=_cabelo_juninho,
+JUNINHO = Personagem(meiao=GRENA_DET, acento=OURO, fisico='magro', nome='Juninho Topete', arq='CH-ARQ-07', pele=(187, 147, 111), cabeca_pts=CABECA_OVAL, cabelo=_cabelo_juninho,
                      camisa=GRENA, tipo='camisa', calca=None, short=GRENA_DET, sapato=(30, 30, 34), detalhe=GRENA_DET,
                      detalhe_escudo=GRENA, olho_esc=1.15, boca_w=0.21)
-DUDU = Personagem(fisico='forte', nome='Dudu', arq='coadjuvante', pele=(97, 64, 56), cabeca_pts=CABECA_LARGA, cabelo=_cabelo_dudu,
+DUDU = Personagem(meiao=GRENA_DET, acento=OURO, fisico='forte', nome='Dudu', arq='coadjuvante', pele=(97, 64, 56), cabeca_pts=CABECA_LARGA, cabelo=_cabelo_dudu,
                   camisa=GRENA, tipo='camisa', calca=None, short=GRENA_DET, sapato=(30, 30, 34), detalhe=GRENA_DET, detalhe_escudo=GRENA,
                   boca_w=0.22, sobr_esp=0.04)
-TIQUINHO = Personagem(fisico='atleta', nome='Tiquinho', arq='coadjuvante', pele=(242, 201, 167), cabeca_pts=CABECA_OVAL, cabelo=_cabelo_tiquinho,
+TIQUINHO = Personagem(meiao=GRENA_DET, acento=OURO, fisico='atleta', nome='Tiquinho', arq='coadjuvante', pele=(242, 201, 167), cabeca_pts=CABECA_OVAL, cabelo=_cabelo_tiquinho,
                       camisa=GRENA, tipo='camisa', calca=None, short=GRENA_DET, sapato=(30, 30, 34), detalhe=GRENA_DET, detalhe_escudo=GRENA,
                       boca_w=0.18)

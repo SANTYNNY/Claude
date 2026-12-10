@@ -3,7 +3,7 @@ from personagens import *
 img = Image.new('RGB', (3840, 2160), (239, 231, 195)); d = ImageDraw.Draw(img)
 h = 300
 for i, (c, f) in enumerate([(CLOVIS, 0.3), (JUNINHO, -0.3), (DUDU, 0.0), (TIQUINHO, 0.4)]):
-    c.desenhar(d, 500 + i * 900, 420, h, {'face': f, 'boca': 'B04' if i % 2 else 'B01', 'brow': (0.03, -0.02) if i == 0 else (-0.02, 0),
+    c.desenhar(d, 500 + i * 900, 330, 255, {'face': f, 'boca': 'B04' if i % 2 else 'B01', 'brow': (0.03, -0.02) if i == 0 else (-0.02, 0),
                                          'mao_d': ((0.9, 0.2), 1, 'aponta') if i == 0 else ((0.72, 2.25), 1, 'aberta')})
 img.resize((1920, 1080), Image.LANCZOS).save('/tmp/claude-0/s/494731799979/scratchpad/modelo.jpg', quality=88)
 # rostos com as bocas

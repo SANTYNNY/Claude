@@ -258,7 +258,7 @@ def quadro(pl, t):
         porta = ease_out(seg(ta, 0.1, 0.45))
         sala(img, 1, 0, 0, porta)
         d = ImageDraw.Draw(img)
-        h = 190; fy = 1950; cy = fy - 5.0 * h
+        h = 172; fy = 1950; cy = fy - 6.08 * h
         # coadjuvantes
         for c, x, tb in ((DUDU, 2700, [1.2, 4.4]), (TIQUINHO, 3080, [2.3])):
             sombra(img, x, fy, 0.75 * h)
@@ -278,7 +278,7 @@ def quadro(pl, t):
         resp = ta >= fala.t0 and ta < fala.t0 + 1.1          # "Respeito." com a mão erguida
         pose = {'face': 0.45 if andando else 0.15, 'walk': fase if andando else None, 'bob': bob, 'lid': 0.3, 'brow': (0.035, -0.02),
                 'boca': boca_de(falas, t), 'look': (0.3, 0) if andando else (0, 0), 'blink': piscada(ta, [2.4, 5.2])}
-        if resp: pose['mao_d'] = ((0.75, 0.55), 1, 'aberta')
+        if resp: pose['mao_d'] = ((0.95, 1.1), 1, 'aberta')
         if ta >= 0.35:
             sombra(img, x, fy, 0.75 * h)
             CLOVIS.desenhar(d, x, cy, h, pose)
@@ -299,8 +299,7 @@ def quadro(pl, t):
         pen = JUNINHO.desenhar(d, jx, jy, jh, jpose)
         olhar = seg(ta, f4.t0 + 1.4, f4.t0 + 1.55)
         cpose = {'face': 0.1 - 0.35 * olhar, 'legs': False, 'lid': 0.35, 'brow': (0.04, -0.02), 'boca': boca_de([f4], t),
-                 'look': (-1 * olhar, 0), 'blink': piscada(ta, [1.4, 5.1]), 'body': 0.1,
-                 'mao_e': ((-0.75, 2.4), 1, 'relaxada'), 'mao_d': ((0.75, 2.4), -1, 'relaxada')}
+                 'look': (-1 * olhar, 0), 'blink': piscada(ta, [1.4, 5.1]), 'body': 0.1}
         CLOVIS.desenhar(d, cx_, cy_, ch, cpose)
         # mãos do Juninho nos ombros do técnico (só as mãos por cima; braços ficam atrás)
         JUNINHO.bracos(pen, jpose, so_maos=True)
@@ -321,7 +320,7 @@ def quadro(pl, t):
         if cin:
             pose['lid'] = 0.35; pose['brow_r'] = (-0.03, -0.06); pose['look'] = (0.4, 0)
         if ta < f5.t0 + 1.4:
-            pose['mao_d'] = ((0.85, 1.0 - 0.15 * back(seg(ta, f5.t0, f5.t0 + 0.3))), 1, 'aberta')
+            pose['mao_d'] = ((0.95, 1.3 - 0.2 * back(seg(ta, f5.t0, f5.t0 + 0.3))), 1, 'aberta')
         CLOVIS.desenhar(d, 1920, 870, 600, pose)
         z = 1.0 + 0.12 * in_out(t / pl['dur'])            # push-in lento (CH-C push-in)
         return camera(img, z, 1920, 900)
@@ -346,7 +345,7 @@ def quadro(pl, t):
         pose = {'face': 0.15, 'legs': False, 'boca': 'B08' if final else boca_de(falas, t, 'B01'), 'lid': 0.3,
                 'brow': (0.04, -0.02), 'blink': piscada(ta, [2.2, 6.0, 9.0]), 'look': (0, 0)}
         if dedo > 0:
-            pose['mao_d'] = ((0.78, 0.55 + 0.5 * (1 - back(dedo))), 1, 'aponta')
+            pose['mao_d'] = ((0.92, 0.95 + 0.6 * (1 - back(dedo))), 1, 'aponta')
         if final:
             pose['lid'] = 0.4; pose['brow_r'] = (-0.03, -0.07); pose['look'] = (0.3, 0)
         CLOVIS.desenhar(d, 1920, 760, 820, pose)
