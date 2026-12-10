@@ -43,3 +43,15 @@ Clube que não está na tabela: mande o nome e a temporada que eu escrevo o trec
 
 ## Detalhe de temporada (2026)
 Os uniformes mudam a cada ano. Para acertar o modelo exato da temporada, mande **uma foto do uniforme real**. Eu ajusto o trecho do prompt (gola, tom, detalhes) e corrijo as cores no `uniformes.json`.
+
+## Santos casa 2026 (a partir de foto do uniforme real)
+Detalhes vistos na foto:
+- camisa branca;
+- gola V larga em cinza-claro, com padrão de zigue-zague;
+- punhos das mangas com filete cinza-claro;
+- escudo listrado preto e branco, com coroa e estrelas douradas em cima.
+
+Patrocínios e marca foram tirados de propósito.
+```
+a white football shirt with a wide light grey V-neck collar with a subtle zigzag chevron pattern, thin light grey trim on the sleeve cuffs, a small shield crest on the left chest with vertical black and white stripes and a tiny gold crown with two gold stars above it, white shorts with a thin black side stripe, white socks with a black band
+```
