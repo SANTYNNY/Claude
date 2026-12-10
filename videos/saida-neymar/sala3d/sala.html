@@ -9,6 +9,7 @@
    window.quadro(job) → {bg, fg, ancoras}. job: {cam:[x,y,z], alvo:[x,y,z], fov, tela:'jogo'|'gameover', tv:0..1, fg:[grupos], ancoras:{nome:[x,y,z,h]}} */
 import * as THREE from 'three';
 import { RoomEnvironment } from 'three/addons/environments/RoomEnvironment.js';
+import { desenho2D } from './desenho2d.js';
 const W = 1920, H = 1080, OL = 0x3a281e;
 const R = new THREE.WebGLRenderer({ antialias: true, preserveDrawingBuffer: true, alpha: true });
 R.setPixelRatio(1); R.setSize(W, H); R.shadowMap.enabled = true; R.shadowMap.type = THREE.PCFSoftShadowMap;
@@ -161,11 +162,11 @@ window.quadro = (job) => {
   telaMat.map = TELAS[job.tela || 'jogo']; telaMat.needsUpdate = true;
   luzTv.intensity = 5 * (job.tv ?? 1);
   for (const g of Object.values(GR)) g.visible = true; S.background = FUNDO;
-  R.render(S, cam); const bg = R.domElement.toDataURL('image/png');
+  rend(); const bg = R.domElement.toDataURL('image/png');
   let fg = null;
   if (job.fg && job.fg.length) {
     for (const [n, g] of Object.entries(GR)) g.visible = job.fg.includes(n);
-    S.background = null; R.setClearColor(0x000000, 0); R.render(S, cam); fg = R.domElement.toDataURL('image/png');
+    S.background = null; R.setClearColor(0x000000, 0); rend(); fg = R.domElement.toDataURL('image/png');
     for (const g of Object.values(GR)) g.visible = true; S.background = FUNDO;
   }
   const anc = {};
@@ -176,5 +177,7 @@ window.quadro = (job) => {
   }
   return { bg, fg, ancoras: anc };
 };
-THREE.DefaultLoadingManager.onLoad = () => { window.pronto = true; };
+const ESTILO = new URLSearchParams(location.search).get('estilo') || '2d';
+let D2 = null; function rend() { if (D2) D2.render(); else R.render(S, cam); }
+THREE.DefaultLoadingManager.onLoad = () => { if (ESTILO === '2d') D2 = desenho2D(THREE, R, S, cam, W, H); window.pronto = true; };
 </script></body></html>

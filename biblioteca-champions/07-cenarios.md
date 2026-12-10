@@ -45,3 +45,23 @@ Todos 2D desenhados, com traço castanho fino, cores chapadas com leve degradê 
 - **Detalhes-piada nas paredes:** quadros, placas e cartazes com comentários escondidos ("05 YEARS since Premier League title", "We blew it", nomes de lojas trocadilho).
 - **Iluminação pintada:** janelas acesas, feixes diagonais de luz em tons claros sobre a parede, sombra suave no chão sob os objetos.
 - **Desfoque** forte no fundo em planos fechados (ver 09).
+
+## D. Modo desenho 2D para cenários montados em 3D (`cenas3d/desenho2d.js`)
+
+Quando o cenário é montado em 3D (para a câmera, as âncoras e as sombras baterem com os personagens), cada quadro sai **desenhado** como nos episódios:
+
+1. **Luz em 3 faixas.**
+   - Material toon (0,42 / 0,72 / 1,0), sem reflexo de ambiente nem brilho especular.
+   - Metal e ouro viram cor clara chapada.
+2. **Cor chapada.**
+   - Filtro de pintura Kuwahara (raio 3) apaga o ruído de textura e o degradê fino.
+   - Sobram manchas lisas.
+3. **Traço fino.**
+   - Na cor escura do próprio objeto, misturada com castanho `#3a281e`, nunca preto puro.
+   - Aparece nas silhuetas (salto de profundidade) e nas quinas (salto de normal), com cerca de 2 px.
+   - Some ao longe.
+4. **Cascas de contorno do 3D desligadas:** o traço vem do passe de borda.
+
+**Liga e desliga:**
+- O modo é padrão em `cenas3d/base.js` e em `sala3d/sala.html`.
+- `?estilo=3d` na URL volta ao render realista.

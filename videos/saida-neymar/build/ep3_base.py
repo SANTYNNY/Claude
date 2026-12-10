@@ -28,9 +28,11 @@ E.FALANDO.clear(); E.PLANOS.clear(); E.SFX.clear(); E.T0[0] = 0.0; E.GESTOS.clea
 E.AUD = AUD3; E.SAIDA = os.path.join(RAIZ, 'quadros3')
 E.VOZ_DE.update({'tonho': 'tonho'})
 for k in E.LUZ: E.LUZ[k]['parede'] = None          # no 3D a sombra cai no chão de verdade (sombra_chao), não numa parede falsa
-E.LUZ['estadio_psg'] = dict(amb=(0.95, 0.97, 1.05), base=0.80, rim=((150, 180, 255), (0, -1), 0.8), parede=None)
+for k in E.LUZ:                                     # sem luz de recorte: ela pintava uma faixa clara deslocada na borda (o "outro corpo saindo")
+    c_, d_, _ = E.LUZ[k]['rim']; E.LUZ[k]['rim'] = (c_, d_, 0.0)
+E.LUZ['estadio_psg'] = dict(amb=(0.95, 0.97, 1.05), base=0.80, rim=((150, 180, 255), (0, -1), 0.0), parede=None)
 E.GRADE['estadio_psg'] = ((0.95, 0.97, 1.05), (0, 0, 8), 0.34)
-E.LUZ['ct'] = dict(amb=(1.04, 1.02, 0.96), base=0.86, rim=((255, 240, 200), (-1, -0.6), 0.55), parede=None)
+E.LUZ['ct'] = dict(amb=(1.04, 1.02, 0.96), base=0.86, rim=((255, 240, 200), (-1, -0.6), 0.0), parede=None)
 E.GRADE['ct'] = ((1.02, 1.01, 0.97), (0, 0, 0), 0.14)
 diz, som, plano = E.diz, E.som, E.plano
 
@@ -148,9 +150,9 @@ def close(fr, cam, quem, kit, pescoco, T, estado=None, flip=None, mexe=1.0, sobr
     esc = (ny - ty) / hh
     if flip: cx = img.width - cx
     x = nx + (img.width / 2 - cx) * esc; yb = ny + (img.height - cy) * esc
-    if corpo is not None and yb < sobra:
+    if corpo is not None:
+        # um corpo só: o esqueleto com a cabeça do busto (nada de busto colado por cima — era o "segundo corpo")
         boneco(fr, cam, quem, kit, pose, raiz, yw, T, estado=estado, extra=ex, flip=flip, sombra='contato')
-        E.busto(fr, quem, kit, x, yb, esc, T, flip=flip, estado=estado, mexe=mexe * 0.4, funde=0.22)
         return
     tronco = max(0, int((sobra - yb) / esc) + 2)
     E.busto(fr, quem, kit, x, yb, esc, T, flip=flip, estado=estado, mexe=mexe, tronco=tronco)

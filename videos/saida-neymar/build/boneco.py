@@ -127,14 +127,38 @@ def medir(img):
         perna = al & ((X < gap) if lado == 'e' else (X >= gap)) & (Y > virilha - 0.06 * Ht)
         M['coxa_' + lado] = perna & ((Y < j[1]) | bola(j, rj * 1.1)) & ~lado_e & ~lado_d | (perna & bola(q, rj * 1.6))
         M['canela_' + lado] = perna & (Y >= j[1] - rj * 0.5)
+    # pescoço: a pele acima da gola sai do tronco; o pescoço vem da cabeça (desenhada ATRÁS do tronco),
+    # e a gola do corpo passa por cima dele — emenda limpa, sem risco atravessando o pescoço
+    hsv_ = cv2.cvtColor(a[..., :3], cv2.COLOR_RGB2HSV_FULL).astype(np.float32)
+    hh_, ss_, vv_ = hsv_[..., 0] * 360 / 256, hsv_[..., 1] / 255, hsv_[..., 2] / 255
+    pele_ = (hh_ > 5) & (hh_ < 45) & (ss_ > 0.15) & (ss_ < 0.72) & (vv_ > 0.38)
+    rp = _runs(al[pesc]); lp_ = max((r_[1] - r_[0] for r_ in rp), default=10) / 2
+    zona = (Y < pesc + 0.07 * Ht) & (np.abs(X - cx_) < lp_ * 1.7)
+    # linha da gola: nas laterais do pescoço, a 1ª linha abaixo de pesc que não é pele
+    def gola_em(x_):
+        x_ = int(round(x_))                                             # sobe da camisa: a 1ª pele acima da gola marca a linha
+        for y_ in range(int(pesc + 0.08 * Ht), int(pesc - 0.01 * Ht), -1):
+            if pele_[y_ - 2:y_ + 1, x_].all(): return y_ + 1
+        return int(pesc + 0.02 * Ht)
+    yg = min(gola_em(cx_ - lp_ * 0.7), gola_em(cx_ + lp_ * 0.7))
+    # pele do pescoço e do decote: fica no tronco, mas é repintada na cor chapada do pescoço da cabeça usada (desenha)
+    v_pele = M['tronco'] & zona & pele_
+    v_pele = cv2.morphologyEx(v_pele.astype(np.uint8), cv2.MORPH_CLOSE, np.ones((3, 3), np.uint8)).astype(bool) & M['tronco'] & zona & (Y >= pesc - 0.004 * Ht)
     partes = {}
     esp = max(2, int(round(0.0035 * Ht)))                                 # traço da arte
     for n, m in M.items():
         p = a.copy(); p[..., 3] = (a[..., 3] * m).astype(np.uint8)
-        if n == 'tronco' or n.startswith('braco'):                       # corte do ombro/manga ganha contorno como o resto
+        if n == 'tronco':                                                # corte do ombro ganha contorno (o braço fica atrás e sai da manga)
             cs, _ = cv2.findContours((p[..., 3] > 128).astype(np.uint8), cv2.RETR_EXTERNAL, cv2.CHAIN_APPROX_NONE)
             antes = p.copy(); cv2.drawContours(p, cs, -1, (35, 24, 25, 255), esp, cv2.LINE_AA)
-            if n == 'tronco': p[:int(pesc + 0.03 * Ht)] = antes[:int(pesc + 0.03 * Ht)]   # o pescoço fica sem risco (a cabeça entra ali)
+            if n == 'tronco':                                            # sem risco na abertura da gola (o pescoço aparece por ali)
+                q = int(pesc + 0.08 * Ht); p[:q] = np.where(zona[:q, :, None], antes[:q], p[:q])
+            # o risco das laterais (abaixo do ombro) só aparece quando o braço sai de lá; com o braço caído a manga cobre
+            dif = np.any(p != antes, axis=-1) & (Y > oy)
+            cont_lado = {}
+            for l_, lado_m in (('e', X < cx_), ('d', X >= cx_)):
+                c_ = np.zeros_like(p); mm = dif & lado_m; c_[mm] = p[mm]; cont_lado[l_] = c_
+                p[mm] = antes[mm]
         partes[n] = p
     cores = {}
     def _pele(c):
@@ -160,7 +184,7 @@ def medir(img):
         p = partes['canela_' + l]; op = (p[..., 3] > 200) & (p[..., :3].max(-1) > 60)
         ys_ = np.where(op.any(1))[0][-int(0.03 * Ht):]
         cores['pe_' + l] = tuple(int(x) for x in np.median(np.concatenate([p[y][op[y], :3] for y in ys_]), 0))
-    return dict(J=J, partes=partes, W=W, H=H, topo=topo, base=base, mpp=ALTURA / Ht, cores=cores)
+    return dict(J=J, partes=partes, W=W, H=H, topo=topo, base=base, mpp=ALTURA / Ht, cores=cores, v_pele=v_pele, yg=yg, lp=lp_, cont_lado=cont_lado)
 
 # ossos: parte → (junta de cima, junta de baixo)
 OSSOS = {'tronco': ('pelvis', 'pescoco'), 'cabeca': ('pescoco', 'topo')}
@@ -322,16 +346,97 @@ def encurtado(med, juntas, cam, n):
     real = math.dist(J[a], J[b]) * mpp * cam.foc / ((za + zb) / 2)
     return np.linalg.norm(B2 - A2) / max(real, 1e-6)
 
+_NIT = {}
+def nitida(src, s=3):
+    """Amplia a arte 3x mantendo cara de desenho: cor por bicúbica em alfa pré-multiplicado, cor achatada (bilateral)
+    e borda do recorte firme (alfa reestreitado). Cache por imagem."""
+    k = (id(src), src.shape)
+    if k in _NIT: return _NIT[k][1]
+    a = src.astype(np.float32) / 255; al = a[..., 3:4]
+    up = cv2.resize(np.concatenate([a[..., :3] * al, al], -1), None, fx=s, fy=s, interpolation=cv2.INTER_CUBIC)
+    A = np.clip(up[..., 3:4], 0, 1); rgb = np.clip(up[..., :3] / np.maximum(A, 1e-3), 0, 1)
+    rgb8 = (rgb * 255).astype(np.uint8)
+    rgb8 = cv2.bilateralFilter(rgb8, 7, 28, 5)                               # achata o sombreado pintado (mais desenho animado)
+    bl = cv2.GaussianBlur(rgb8, (0, 0), 1.6); rgb8 = cv2.addWeighted(rgb8, 1.7, bl, -0.7, 0)  # traço mais seco
+    A = np.clip((A - 0.5) * 2.2 + 0.5, 0, 1)
+    out = np.concatenate([rgb8, (A * 255).astype(np.uint8)], -1)
+    if len(_NIT) > 200: _NIT.clear()
+    _NIT[k] = (src, out)                                                     # guarda a fonte viva (id estável)
+    return out
+
+_TRONCO = {}
+def tronco_com_pescoco(med, cor):
+    """Tronco com o decote pintado na cor chapada do pescoço da cabeça (a emenda some)."""
+    k = (id(med), cor)
+    if k not in _TRONCO:
+        p = med['partes']['tronco'].copy(); m = med.get('v_pele')
+        if m is not None and m.any():
+            sombra_ = cv2.erode(m.astype(np.uint8), np.ones((5, 5), np.uint8)) == 0   # borda do decote 15% mais escura (dobra)
+            c = np.array(cor, np.float32); p[m, :3] = np.where(sombra_[m][:, None], c * 0.85, c).astype(np.uint8)
+        _TRONCO[k] = p
+    return _TRONCO[k]
+def cor_pescoco(img, nk):
+    a = np.asarray(img); y = int(nk[1]); x = int(nk[0]); r = a[y:y + 10, x - 12:x + 12]
+    r = r[r[..., 3] > 200][:, :3]
+    if not len(r): return (220, 170, 130)
+    v = r.astype(np.float32).mean(1); r = r[v > np.percentile(v, 40)]          # sem traço nem sombra de queixo
+    return tuple(int(c) for c in np.median(r, 0))
+
+_CAB = {}
+def so_cabeca_e_pescoco(img, nk, meia_alvo=None):
+    """Busto → só cabeça e pescoço: abaixo do ponto do pescoço fica só a faixa da largura do pescoço (que entra por
+    baixo da gola do corpo); ombros e camisa do busto somem (eles eram o 'segundo corpo' saindo do primeiro)."""
+    k = (id(img), int(nk[0]), int(nk[1]), None if meia_alvo is None else int(meia_alvo))
+    if k in _CAB: return _CAB[k][1]
+    a = np.array(img); H_, W_ = a.shape[:2]; al = a[..., 3] > 128; y0 = int(nk[1])
+    xs = np.where(al[min(H_ - 1, y0)])[0]
+    x0, x1 = (xs[0], xs[-1]) if len(xs) else (W_ * 0.4, W_ * 0.6)
+    meia = (x1 - x0) / 2 * 1.06; cx = (x0 + x1) / 2
+    yy = np.arange(H_)[:, None]; xx = np.arange(W_)[None, :]
+    fundo = y0 + 0.05 * H_
+    if meia_alvo and meia_alvo > meia * 1.04:
+        # pescoço do busto mais fino que a gola do corpo: alarga só o pescoço (a partir do queixo), linha a linha, sem quebra
+        ya = int(y0 - 0.03 * H_); src = a.copy()
+        for y in range(max(0, ya), min(H_, int(fundo) + 2)):
+            f = 1 + (meia_alvo / meia - 1) * min(1, (y - ya) / max(1, y0 - ya))
+            xs_ = cx + (xx[0] - cx) / f
+            ok = np.abs(xx[0] - cx) <= meia * f
+            for c in range(4):
+                a[y, :, c] = np.where(ok, np.interp(xs_, np.arange(W_), src[y, :, c]), src[y, :, c] if y < y0 else 0)
+        meia = meia_alvo
+    vert = np.clip(1 - (yy - fundo) / (0.03 * H_), 0, 1) ** 1.5
+    # abaixo do pescoço só fica pele (e o traço colado nela): gola e camisa do busto saem
+    hsv = cv2.cvtColor(a[..., :3], cv2.COLOR_RGB2HSV_FULL).astype(np.float32)
+    pel = ((hsv[..., 0] * 360 / 256 > 5) & (hsv[..., 0] * 360 / 256 < 45) & (hsv[..., 1] > 38) & (hsv[..., 1] < 184) & (hsv[..., 2] > 97))
+    pel = cv2.dilate(pel.astype(np.uint8), np.ones((5, 5), np.uint8)).astype(bool)
+    vert = np.where((yy > y0 + 0.004 * H_) & ~pel, 0, vert)
+    horiz = np.where(yy > y0, np.clip(1 - (np.abs(xx - cx) - meia) / 6.0, 0, 1), 1)
+    a[..., 3] = (a[..., 3] * vert * horiz).astype(np.uint8)
+    if len(_CAB) > 300: _CAB.clear()
+    _CAB[k] = (img, a)
+    return a
+
 def desenha(fr, med, juntas, cam, cabeca=None, sombra=None, so=None):
     """Cola as partes no quadro fr (PIL RGB/RGBA). cabeca: (img RGBA, (x,y) do pescoço na img, escala relativa) para trocar
     a cabeça da arte pela do busto (boca/expressão/piscada)."""
     J, mpp = med['J'], med['mpp']
     P = {k: cam.proj(v) for k, v in juntas.items()}
     itens = []
+    zt = (P['pelvis'][1] + P['pescoco'][1]) / 2
+    caido = {}
+    for l in 'ed':
+        d_ = np.asarray(juntas['cotovelo_' + l], float) - np.asarray(juntas['ombro_' + l], float)
+        caido[l] = d_[1] / (np.linalg.norm(d_) + 1e-9) < -0.85           # braço caído (até ~30°): a manga cobre o corte do tronco
     for n, (a, b) in OSSOS.items():
         if so and n not in so: continue
         za = (P[a][1] + P[b][1]) / 2
-        itens.append((za - ORDEM_VIES.get(n, 0), n))
+        if n == 'cabeca': k_ = za - ORDEM_VIES.get(n, 0)
+        elif n.startswith('braco'):
+            # o braço sai de DENTRO da manga: fica atrás do tronco, a não ser que o cotovelo venha para a frente do peito
+            l = n[-1]; frente = P['ombro_' + l][1] - P['cotovelo_' + l][1]
+            k_ = zt + 0.001 if (frente < 0.10 and not caido[l]) else za - ORDEM_VIES.get(n, 0)
+        else: k_ = za - ORDEM_VIES.get(n, 0)
+        itens.append((k_, n))
     base = np.asarray(fr.convert('RGBA')).astype(np.float32) / 255
     for _, n in sorted(itens, reverse=True):
         a, b = OSSOS[n]
@@ -362,12 +467,16 @@ def desenha(fr, med, juntas, cam, cabeca=None, sombra=None, so=None):
         def Rm(t): return np.array([[math.cos(t), -math.sin(t), 0], [math.sin(t), math.cos(t), 0], [0, 0, 1]], float)
         def S(sx, sy): return np.array([[sx, 0, 0], [0, sy, 0], [0, 0, 1]], float)
         img = med['partes'][n]; Ap = A
+        if n == 'tronco':
+            if cabeca is not None: img = tronco_com_pescoco(med, cor_pescoco(cabeca[0], cabeca[1]))
+            cl_ = med.get('cont_lado', {})
+            if any(not caido[l] for l in cl_):
+                img = img.copy()
+                for l in cl_:
+                    if not caido[l]: mm = cl_[l][..., 3] > 0; img[mm] = cl_[l][mm]
         if n == 'cabeca' and cabeca is not None:
             img, nk, k = cabeca; Ap = np.array(nk, float)
-            # o busto traz ombros e camisa: abaixo do pescoço some (degradê curto), a gola e os ombros são os do corpo
-            img = np.array(img); yy = np.arange(img.shape[0])[:, None]
-            corte_ = nk[1] + img.shape[0] * 0.012; f_ = np.clip(1 - (yy - corte_) / (img.shape[0] * 0.012), 0, 1)
-            img[..., 3] = (img[..., 3] * f_).astype(np.uint8)
+            img = so_cabeca_e_pescoco(img, nk, med.get('lp', 0) / k if med.get('lp') else None)
             M = T(*A2) @ Rm(ang_v2 - ang_v) @ S(across * k, across * k) @ T(-Ap[0], -Ap[1])
         elif n == 'cabeca':
             M = T(*A2) @ Rm(ang_v2 - ang_v) @ S(across, across) @ T(-A[0], -A[1])
@@ -375,6 +484,9 @@ def desenha(fr, med, juntas, cam, cabeca=None, sombra=None, so=None):
             M = T(*A2) @ Rm(ang_v2) @ S(along, across) @ Rm(-ang_v) @ T(-A[0], -A[1])
         h, w = base.shape[:2]
         src = img if isinstance(img, np.ndarray) else np.asarray(img)
+        esc_tela = abs(np.linalg.det(M[:2, :2])) ** 0.5
+        if esc_tela > 1.15:                                                  # ampliado na tela: usa a versão nítida 3x (sem borrão)
+            src = nitida(src); M = M @ np.diag([1 / 3, 1 / 3, 1.0])
         warp = cv2.warpAffine(src, M[:2], (w, h), flags=cv2.INTER_LINEAR, borderMode=cv2.BORDER_CONSTANT, borderValue=(0, 0, 0, 0))
         wa = warp[..., 3:4].astype(np.float32) / 255
         base[..., :3] = base[..., :3] * (1 - wa) + warp[..., :3].astype(np.float32) / 255 * wa
@@ -413,10 +525,16 @@ def recolore(img, camisa=None, calcao=None, meia=None, calcado=None):
         if cor is None: continue
         if i < 3:                                                   # peça inteira (menos pele), sombreado suavizado: some listra, número e escudo
             m = faixa & op & ~pele
-            if i == 0: m &= (X > J['ombro_e'][0] - 0.2 * W) & (X < J['ombro_d'][0] + 0.2 * W)
+            if i == 0:
+                m &= (X > J['ombro_e'][0] - 0.2 * W) & (X < J['ombro_d'][0] + 0.2 * W)
+                # miolo do peito (escudo, número, patrocínio): tudo vira camisa, até o traço do desenho do escudo
+                miolo = (a[..., 3] > 200) & (X > J['ombro_e'][0] + 0.06 * W) & (X < J['ombro_d'][0] - 0.06 * W) & \
+                        (Y > pesc + 0.075 * Ht) & (Y < pel - 0.03 * Ht)
+                m |= miolo
             mf = m.astype(np.float32)
+            v = np.where(m, cv2.medianBlur((v * 255).astype(np.uint8), 7) / 255, v)
             vb = cv2.GaussianBlur(v * mf, (0, 0), 9) / np.maximum(cv2.GaussianBlur(mf, (0, 0), 9), 1e-3)
-            f = np.clip(vb / np.median(vb[m]), 0.6, 1.15)[..., None]
+            f = np.clip(vb / np.median(vb[m]), 0.6, 1.06)[..., None]
             rgb = np.where(m[..., None], np.clip(np.array(cor, np.float32) * f, 0, 255), rgb)
             continue
         for g in grupos:

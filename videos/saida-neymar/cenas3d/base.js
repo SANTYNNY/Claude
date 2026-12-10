@@ -3,6 +3,7 @@
    Os personagens NÃO entram aqui: são recortes 2D colados depois (ep3.py), nas âncoras projetadas. */
 import * as THREE from 'three';
 import { RoomEnvironment } from 'three/addons/environments/RoomEnvironment.js';
+import { desenho2D } from './desenho2d.js';
 export { THREE };
 export const W = 1920, H = 1080, OL = 0x3a281e;
 export const R = new THREE.WebGLRenderer({ antialias: true, preserveDrawingBuffer: true, alpha: true });
@@ -66,12 +67,12 @@ window.quadro = (job) => {
   if (job.rolo) cam.rotateZ(job.rolo);
   ATUALIZA(job);
   for (const g of Object.values(GR)) g.visible = !(job.esconde || []).includes(g.name); S.background = FUNDO;
-  R.render(S, cam); const bg = R.domElement.toDataURL('image/png');
+  rend(); const bg = R.domElement.toDataURL('image/png');
   let fg = null;
   if (job.fg && job.fg.length) {
     for (const [n, g] of Object.entries(GR)) g.visible = job.fg.includes(n);
     const soltos = S.children.filter(o => (o.isMesh || o.isSprite || o.isPoints) && !Object.values(GR).includes(o)); soltos.forEach(o => o.visible = false);
-    S.background = null; R.setClearColor(0x000000, 0); R.render(S, cam); fg = R.domElement.toDataURL('image/png');
+    S.background = null; R.setClearColor(0x000000, 0); rend(); fg = R.domElement.toDataURL('image/png');
     for (const g of Object.values(GR)) g.visible = true; S.background = FUNDO;
     soltos.forEach(o => o.visible = true);
   }
@@ -83,4 +84,7 @@ window.quadro = (job) => {
   }
   return { bg, fg, ancoras: anc, cam: { pos: job.cam, alvo: job.alvo, fov: job.fov } };
 };
-export function pronto() { setTimeout(() => { window.pronto = true; }, 300); }
+/* estilo do cenário: '2d' (padrão, desenho chapado com traço) ou '3d' (render realista da v3) — ?estilo=3d na URL */
+const ESTILO = new URLSearchParams(location.search).get('estilo') || '2d';
+let D2 = null; function rend() { if (D2) D2.render(); else R.render(S, cam); }
+export function pronto(op = {}) { setTimeout(() => { if (ESTILO === '2d') D2 = desenho2D(THREE, R, S, cam, W, H, op); window.pronto = true; }, 300); }

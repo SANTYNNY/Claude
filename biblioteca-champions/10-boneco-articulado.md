@@ -56,3 +56,35 @@ Base de toda animação de personagem no estilo Champions. O corpo continua send
 
 ## Bases sentadas (elenco)
 `elenco/<jogador>/folha_sentado.jpg` e `folha_sentado_relaxado.jpg`, recortadas em `vistas/sentado_{frente,tres_quartos,lado,costas}.png` e `vistas/sentado_relaxado_*.png`. Já existem para **Messi** e **Neymar** (roupa casual). O recorte usa `ferramentas/recortar_vistas.py`, que separa por desenho conectado: um braço apoiado que invade a coluna vizinha não junta duas vistas.
+
+## Correções de encaixe (v4 do "Adeus do Camisa 11")
+
+Bugs vistos na v3 e a regra que os corrige (código em `videos/saida-neymar/build/boneco.py`):
+
+1. **"Outro corpo saindo do corpo" no close.**
+   - **Causa:** o busto inteiro (cabeça, ombros e camisa) era colado por cima do esqueleto, e os dois troncos não batiam.
+   - **Regra:** um corpo só. No close, desenha-se o esqueleto com a cabeça do busto. Do busto entram só a cabeça e o pescoço (`so_cabeca_e_pescoco`).
+2. **Luz de recorte (rim light).**
+   - **Causa:** ela pintava uma faixa clara deslocada na borda do personagem, o que também parecia um segundo contorno.
+   - **Regra:** desligada. No estilo Champions o personagem não tem sombreado próprio: a luz vem só da gradação da cena (09-paleta).
+3. **Pescoço.**
+   - **Causa:** a emenda entre a cabeça do busto e o tronco do corpo aparecia.
+   - **Regra:**
+     - abaixo do pescoço, o busto guarda só pele, sem gola nem camisa;
+     - o pescoço do busto é alargado linha a linha até a largura do pescoço do corpo;
+     - a pele do pescoço e do decote do tronco é repintada na cor chapada do pescoço da cabeça (`tronco_com_pescoco`);
+     - a base do busto some num degradê curto.
+4. **Braço que sobe.**
+   - **Causa:** o braço girava por cima do ombro e deixava a aba da manga solta.
+   - **Regra:**
+     - braço caído (até cerca de 30° da vertical): vai na frente do tronco, e a manga cobre o corte;
+     - braço levantado ou aberto: vai atrás do tronco e "sai de dentro da manga";
+     - o risco da lateral do tronco só aparece no lado em que o braço saiu.
+5. **Ampliação.**
+   - **Causa:** peças ampliadas mais de 1,15× ficavam borradas.
+   - **Regra:** essas peças usam a versão nítida 3× (`nitida`), com bicúbica em alfa pré-multiplicado, cor achatada por filtro bilateral (mais desenho animado) e borda do recorte firme.
+6. **Roupa recolorida.**
+   - **Causa:** o escudo, o número e o patrocínio da camisa original ficavam como manchas.
+   - **Regra:** o miolo do peito vira camisa lisa.
+
+Teste rápido de poses (em pé, andando, braços cruzados, apontando, comemorando, sentado, mão na cabeça e close): `python3 <script de teste>` com `ep3_base.boneco` e `ep3_base.close` num fundo liso. Confira o pescoço e os ombros em close antes de renderizar.
