@@ -706,7 +706,7 @@ def monta():
     diz('n6', 0.3); diz('m6', 0.3 + D['n6'] + 0.25)
     def p_sofa_dois(t, T, P): return sala3d(t, T, P, foco=('ney', 'messi'), blur=2)
     plano('sofa_dois', 0.3 + D['n6'] + 0.25 + D['m6'] + 0.3, 'sala', p_sofa_dois,
-          cam3d=lambda t, P: dict(cam=lerp3((0.5, 1.72, -1.6), (0.05, 1.7, -1.72), inout(t / P['dur'])), alvo=(0, 0.85, 1.0), fov=42, tela='jogo'))
+          cam3d=lambda t, P: dict(cam=lerp3((-1.75, 1.62, -0.85), (-1.58, 1.6, -0.98), inout(t / P['dur'])), alvo=(0.1, 0.9, 1.0), fov=38, tela='jogo'))
     # close no Ney (C05), câmera mais baixa e de lado
     diz('n7', 0.15)
     def p_ney_n7(t, T, P): return sala3d(t, T, P, foco=('ney',), blur=6, estados={'ney': None if t < 0.15 + D['n7'] else ('expr', 1)},
