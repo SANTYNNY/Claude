@@ -41,3 +41,18 @@ O corpo continua sendo a **arte desenhada** do personagem: o estilo não muda. `
 4. **Cabeça do busto só até o pescoço.** A gola e os ombros são sempre os do corpo, para não aparecer a camisa do busto por cima.
 
 Conferência antes de usar um personagem novo: rode `python3 ficha_boneco.py` e olhe `fichas/<nome>_poses.jpg` (em pé, sentado, pensativo, braços cruzados, mãos na cabeça, apontando, comemorando, deitado). Nenhuma pose pode mostrar aba, fresta ou pedaço solto.
+
+## Princípios de movimento (como aplicar no boneco)
+Base de toda animação de personagem no estilo Champions. O corpo continua sendo a arte desenhada; os princípios só mudam **as juntas e o tempo**.
+
+1. **Linha de ação.** Antes de posar as juntas, defina uma curva única de cabeça → quadril. No boneco: incline `tronco` e `cabeca` para o mesmo lado (arco em C) ou em sentidos opostos (arco em S). Evite a pose "reta e simétrica", com os dois braços iguais.
+2. **Articulações e proporções.** Os ângulos ficam sempre dentro do limite: o joelho e o cotovelo dobram para um só lado, e o ombro não sobe acima da orelha. O comprimento dos segmentos não muda: só a projeção encurta, e a correção 1 cuida do volume.
+3. **Poses-chave e intermediárias.** Primeiro as 2 ou 3 poses que contam a ação (`POSES`). As intermediárias saem da `mistura` com uma curva V (troca de pose V10, gesto V05, chegada V04), nunca linear. Para sentar, use as folhas `vistas/sentado*.png` como poses-chave de referência.
+4. **Peso, equilíbrio e antecipação.**
+   - Todo gesto grande começa com um contra-movimento curto (2 a 4 quadros) na direção oposta.
+   - Ao terminar, o corpo assenta, com leve passagem e retorno (V09).
+   - Sentado, o peso fica no quadril: ombros e cabeça "afundam" 1 a 2% ao relaxar.
+5. **Coordenação de membros.** As partes não chegam juntas: o tronco lidera, o ombro segue 1 a 2 quadros depois, o antebraço e a mão 2 a 3 quadros depois (sobreposição). Braços e pernas opostos se compensam, e a cabeça olha antes de o corpo virar (V07).
+
+## Bases sentadas (elenco)
+`elenco/<jogador>/folha_sentado.jpg` e `folha_sentado_relaxado.jpg`, recortadas em `vistas/sentado_{frente,tres_quartos,lado,costas}.png` e `vistas/sentado_relaxado_*.png`. Já existem para **Messi** e **Neymar** (roupa casual). O recorte usa `ferramentas/recortar_vistas.py`, que separa por desenho conectado: um braço apoiado que invade a coluna vizinha não junta duas vistas.
