@@ -276,3 +276,25 @@ Using the first image only as the drawing style reference and the second image o
 ```
 Same character and same style, full body turnaround sheet: front view, 3/4 view facing right, side view (profile facing right), back view, all the same height with the feet on the same line. Slim athletic build. Football shirt with vertical garnet and blue stripes, yellow number 11 on the chest and on the back, no logos, no sponsors, no crests, blue shorts, blue high socks, bright orange football boots, dark tattoos on both forearms. Neutral standing pose, arms down and slightly away from the body, legs slightly apart, nothing touching. Plain white background, 16:9, no text.
 ```
+
+### O que falta no elenco (prompts para o Gemini)
+**Neymar, cabeça** (anexar: folha da cabeça do Messi + folha do corpo do Neymar)
+```
+Using the first image as the drawing style reference and the second image as the character reference, create a 2D cartoon head turnaround sheet in exactly the same style as the first image: adult TV animation, flat colors with simple soft shading, clean dark brown-black outline, slightly exaggerated caricature. The same man as in the second image: Brazilian, about 25 years old, light brown skin, short tight curly hair bleached platinum blond on top with very short dark faded sides, thin trimmed beard along the jaw and a light moustache, playful confident half smile, narrow cheerful eyes, thin eyebrows, small diamond stud earrings in both ears, small script tattoos on the neck. Head and neck only, four views side by side in one row, same size and same eye line: front view, 3/4 view facing right, side view (profile facing right), back view showing the haircut and the nape. Plain white background, 16:9, no text.
+```
+**Messi, corpo** (anexar: folha da cabeça do Messi)
+```
+Same character and exactly the same style as the attached head sheet, full body turnaround sheet: front view, 3/4 view facing right, side view (profile facing right), back view, all the same height with the feet on the same line. Short compact athletic build, slightly shorter than average. Football shirt with vertical garnet and blue stripes, yellow number 10 on the chest and on the back, no logos, no sponsors, no crests, blue shorts, blue high socks, light blue football boots, a dark tattoo sleeve on the left arm. Neutral standing pose, arms down and slightly away from the body, legs slightly apart, nothing touching. Plain white background, 16:9, no text.
+```
+**Cristiano Ronaldo, cabeça** (anexar: folha da cabeça do Messi + foto do CR7)
+```
+Using the first image only as the drawing style reference and the second image only as the face reference, create a 2D cartoon head turnaround sheet in exactly the same style as the first image: adult TV animation, flat colors with simple soft shading, clean dark brown-black outline, slightly exaggerated caricature. The man: Portuguese, about 32 years old, tanned skin, short dark brown hair with a textured top combed up and slightly forward, very short faded sides, clean-shaven, strong square jaw, thick dark well-groomed eyebrows, intense brown eyes, defined cheekbones, confident closed-lip half smile, slightly prominent ears, small diamond stud earring. Head and neck only, four views side by side in one row, same size and same eye line: front view, 3/4 view facing right, side view (profile facing right), back view showing the haircut and the nape. Plain white background, 16:9, no text.
+```
+**Cristiano Ronaldo, corpo** (mesma conversa)
+```
+Same character and same style, full body turnaround sheet: front view, 3/4 view facing right, side view (profile facing right), back view, all the same height with the feet on the same line. Tall muscular athletic build, broad shoulders, the tallest of the cast. All-white football shirt with thin navy collar and cuffs, navy number 7 on the chest and on the back, no logos, no sponsors, no crests, white shorts, white high socks, white and gold football boots, no tattoos. Neutral standing pose, arms down and slightly away from the body, legs slightly apart, nothing touching. Plain white background, 16:9, no text.
+```
+**Coutinho, corpo no Barça** (na conversa do Coutinho, para trocar o uniforme branco)
+```
+Same character, same style and same pose as the previous full body sheet, only change the clothes: football shirt with vertical garnet and blue stripes, yellow number 14 on the chest and on the back, no logos, no sponsors, no crests, blue shorts, blue high socks, keep the black football boots, the forearm tattoos and the wristwatch. Four views side by side: front, 3/4 facing right, side (profile facing right), back. Plain white background, 16:9, no text.
+```
