@@ -6,8 +6,9 @@ Para recortar uma folha nova:
 
 | Jogador | Cabeça (4 vistas) | Corpo (4 vistas) |
 |---|---|---|
-| Messi | ok | falta |
-| Neymar | falta a folha nova | ok (Barça, cabelo cacheado loiro) |
-| Coutinho | ok (sorrindo) | ok (uniforme branco liso) |
+| Messi | ok | ok (Barça, 10) |
+| Neymar | ok (cacheado loiro, tatuagens no pescoço) | ok (Barça, sem número) |
+| Coutinho | ok (sorrindo) | ok (uniforme branco liso; falta a versão do Barça) |
 | Luis Enrique | ok | ok (terno) |
-| Cristiano Ronaldo | falta | falta |
+| Cristiano Ronaldo | ok | ok (branco, 7; tirar o logo das chuteiras) |
+| Corpo padrão (sem rosto) | n/a | ok: molde para jogadores novos |
