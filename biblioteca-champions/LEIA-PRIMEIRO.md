@@ -90,3 +90,6 @@ Requer `opencv-python-headless scikit-learn faster-whisper` e o áudio em WAV mo
 - `10-boneco-articulado.md`: esqueleto, poses e escala real (CH-RIG).
 - `prompts-corpo-e-vistas.md`: prompts para o corpo padrão em 4 vistas (gerado uma vez) e a cabeça de cada jogador em frente, 3/4, lado e costas, mais as tatuagens.
 - `prompts-elenco-cabecas.md`: prompts prontos (cabeça em 4 vistas, expressões, bocas e tatuagens) de Neymar, Messi, Cristiano Ronaldo, Luis Enrique (técnico) e Coutinho.
+
+## Uniformes de time (obrigatório)
+Todo personagem que vestir camisa de time usa o uniforme salvo em `uniformes/<time_ano>/` (`barcelona_2016`, `psg_2017`...). Não se redesenha a camisa em cada vídeo. Time ou temporada novos: gere a folha antes (prompts em `prompts-elenco-cabecas.md`, seção "Uniformes"), salve em `uniformes/` e atualize `uniformes/LEIAME.md`.

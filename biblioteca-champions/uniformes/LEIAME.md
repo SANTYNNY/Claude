@@ -1,4 +1,7 @@
 # Uniformes (estilo Champions)
+
+**REGRA:** todo vídeo que mostrar um destes times usa o uniforme salvo aqui, sem redesenhar. Time ou temporada novos: primeiro gere a folha, salve uma pasta nova `<time_ano>/` aqui, e só depois use no vídeo.
+
 Folhas de uniforme geradas no Gemini com os prompts de `prompts-elenco-cabecas.md` (seção "Uniformes"). Cada pasta guarda a folha original (`folha.jpg`) e as peças recortadas com fundo transparente em `pecas/`: `camisa_frente`, `camisa_costas`, `meia_esq`, `meia_dir` e `calcao`.
 
 | Pasta | Uniforme | Escudo | Observação |
