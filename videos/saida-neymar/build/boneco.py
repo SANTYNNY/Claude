@@ -214,7 +214,16 @@ def medir(img):
         p = partes['canela_' + l]; op = (p[..., 3] > 200) & (p[..., :3].max(-1) > 60)
         ys_ = np.where(op.any(1))[0][-int(0.03 * Ht):]
         cores['pe_' + l] = tuple(int(x) for x in np.median(np.concatenate([p[y][op[y], :3] for y in ys_]), 0))
-    return dict(J=J, partes=partes, W=W, H=H, topo=topo, base=base, mpp=ALTURA / Ht, cores=cores, v_pele=v_pele, yg=yg, lp=lp_, cont_lado=cont_lado)
+    ys_ab = np.where(abertura.any(1))[0]
+    yv = float(ys_ab.max()) if len(ys_ab) else yg + 0.025 * Ht
+    yv = float(np.clip(yv, yg + 0.012 * Ht, yg + 0.05 * Ht))
+    anel = cv2.dilate(abertura.astype(np.uint8), np.ones((15, 15), np.uint8)).astype(bool) & ~cv2.dilate(abertura.astype(np.uint8), np.ones((5, 5), np.uint8)).astype(bool)
+    anel &= M['tronco'] & (vv_ > 0.18) & (Y >= yg)
+    cor_g = tuple(int(c) for c in np.median(a[anel][:, :3], 0)) if anel.sum() > 10 else (40, 40, 60)
+    cc = np.where(corte[max(0, int(yg) - 3)])[0]                         # largura real da abertura (onde o pescoço foi cortado)
+    a_ = (cc.max() - cc.min()) / 2 if len(cc) > 4 else lp_ * 1.2
+    gola = dict(cx=float((cc.max() + cc.min()) / 2 if len(cc) > 4 else cx_), yg=float(yg), a=float(a_), yv=yv, w=float(max(3.0, 0.009 * Ht)), cor=cor_g, esp=esp)
+    return dict(J=J, partes=partes, W=W, H=H, topo=topo, base=base, mpp=ALTURA / Ht, cores=cores, v_pele=v_pele, yg=yg, lp=lp_, cont_lado=cont_lado, gola=gola)
 
 # ossos: parte → (junta de cima, junta de baixo)
 OSSOS = {'tronco': ('pelvis', 'pescoco'), 'cabeca': ('pescoco', 'topo')}
@@ -404,8 +413,51 @@ def tronco_com_pescoco(med, cor):
             opaco = (p[..., 3] > 128) & ~m                               # borda escura só onde encosta na gola (não no corte de cima)
             sombra_ = (cv2.erode(m.astype(np.uint8), np.ones((5, 5), np.uint8)) == 0) & cv2.dilate(opaco.astype(np.uint8), np.ones((5, 5), np.uint8)).astype(bool)
             c = np.array(cor, np.float32); p[m, :3] = np.where(sombra_[m][:, None], c * 0.85, c).astype(np.uint8)
+        g = med.get('gola')
+        if g is not None: p = desenha_gola(p, g, cor, med.get('forma_gola', FORMA_GOLA))
         _TRONCO[k] = p
     return _TRONCO[k]
+
+FORMA_GOLA = 'v'          # 'v' ou 'redonda': a gola é sempre desenhada limpa por cima do tronco (e por baixo do rosto)
+def curvas_gola(g, forma):
+    """Borda de dentro (abertura do pescoço) e de fora da gola, em px da arte."""
+    cx, yg, a, yv, w = g['cx'], g['yg'], g['a'], g['yv'], g['w']
+    t = np.linspace(0, math.pi, 25)
+    if forma == 'redonda':
+        d = (yv - yg) * 0.75
+        den = np.stack([cx - a * np.cos(t), yg + d * np.sin(t)], 1)
+        fora = np.stack([cx - (a + w) * np.cos(t), yg - w * 0.5 + (d + w * 1.5) * np.sin(t)], 1)
+    else:
+        den = np.array([(cx - a, yg), (cx - a * 0.55, yg + (yv - yg) * 0.45), (cx, yv), (cx + a * 0.55, yg + (yv - yg) * 0.45), (cx + a, yg)])
+        fora = np.array([(cx - a - w, yg - w * 0.5), (cx, yv + w * 1.5), (cx + a + w, yg - w * 0.5)])
+    return den, fora
+def desenha_gola(p, g, cor_pele, forma='v'):
+    p = p.copy(); S = 4                                                  # desenha em 4x e reduz (borda lisa)
+    den, fora = curvas_gola(g, forma)
+    x0, y0 = int(min(fora[:, 0].min(), den[:, 0].min())) - 6, int(g['yg'] - g['w'] * 8) - 6
+    x1, y1 = int(max(fora[:, 0].max(), den[:, 0].max())) + 7, int(max(fora[:, 1].max(), den[:, 1].max())) + 7
+    x0, y0 = max(0, x0), max(0, y0); x1, y1 = min(p.shape[1], x1), min(p.shape[0], y1)
+    hh, ww = (y1 - y0) * S, (x1 - x0) * S
+    def pts(c): return np.round((c - (x0, y0)) * S).astype(np.int32)
+    cor_l = np.zeros((hh, ww, 4), np.uint8); K_ = (35, 24, 25, 255)
+    # apaga a gola velha da arte: tudo acima da borda de fora (dentro da largura da gola) sai
+    apaga = np.zeros((hh, ww), np.uint8)
+    cv2.fillPoly(apaga, [np.concatenate([pts(np.array([(fora[0][0], g['yg'] - g['w'] * 8)])), pts(fora), pts(np.array([(fora[-1][0], g['yg'] - g['w'] * 8)]))])], 255)
+    apaga = cv2.resize(apaga, (x1 - x0, y1 - y0), interpolation=cv2.INTER_AREA) > 127
+    p[y0:y1, x0:x1, 3] = np.where(apaga, 0, p[y0:y1, x0:x1, 3])
+    faixa = np.concatenate([pts(fora), pts(den)[::-1]])
+    cv2.fillPoly(cor_l, [faixa], (*g['cor'], 255), cv2.LINE_AA)
+    tope = np.array([(den[0][0], g['yg'] - g['w'] * 3), *den, (den[-1][0], g['yg'] - g['w'] * 3)])
+    cv2.fillPoly(cor_l, [pts(den)], (*cor_pele, 255), cv2.LINE_AA)
+    e = int(g['esp'] * S)
+    cv2.polylines(cor_l, [pts(fora)], False, K_, e, cv2.LINE_AA)
+    cv2.polylines(cor_l, [pts(den)], False, K_, e, cv2.LINE_AA)
+    sm = cv2.resize(cor_l, (x1 - x0, y1 - y0), interpolation=cv2.INTER_AREA).astype(np.float32) / 255
+    reg = p[y0:y1, x0:x1].astype(np.float32) / 255; al_ = sm[..., 3:4]
+    reg[..., :3] = reg[..., :3] * (1 - al_) + sm[..., :3] * al_
+    reg[..., 3:4] = np.maximum(reg[..., 3:4], al_)
+    p[y0:y1, x0:x1] = (reg * 255).astype(np.uint8)
+    return p
 def cor_pescoco(img, nk):
     a = np.asarray(img); y = int(nk[1]); x = int(nk[0]); r = a[y:y + 10, x - 12:x + 12]
     r = r[r[..., 3] > 200][:, :3]
@@ -486,6 +538,10 @@ def desenha(fr, med, juntas, cam, cabeca=None, sombra=None, so=None):
             k_ = zt + 0.001 if (frente < 0.10 and not caido[l]) else za - ORDEM_VIES.get(n, 0)
         else: k_ = za - ORDEM_VIES.get(n, 0)
         itens.append((k_, n))
+    if cabeca is not None and 'gola' in med:                             # o rosto fica SEMPRE por cima da gola (gola atrás)
+        kt = next((k_ for k_, n in itens if n == 'tronco'), None)
+        if kt is not None: itens = [((min(k_, kt - 0.0005) if n == 'cabeca' else k_), n) for k_, n in itens]
+    Mt = None
     base = np.asarray(fr.convert('RGBA')).astype(np.float32) / 255
     for _, n in sorted(itens, reverse=True):
         a, b = OSSOS[n]
@@ -529,8 +585,21 @@ def desenha(fr, med, juntas, cam, cabeca=None, sombra=None, so=None):
             gb = gola_busto(img, nk)
             # a gola do busto encaixa na gola do corpo (não o ponto mais fino do pescoço): pescoço com o comprimento certo, uma peça só
             Ap = np.array((nk[0], gb - (med['yg'] - J['pescoco'][1]) / k), float) if 'yg' in med else np.array(nk, float)
-            img = so_cabeca_e_pescoco(img, nk, med.get('lp', 0) / k if med.get('lp') else None, fundo_y=gb)
+            meia_ = (med['gola']['a'] + med['gola']['w'] * 0.6) if 'gola' in med else med.get('lp', 0)
+            img = so_cabeca_e_pescoco(img, nk, meia_ / k if meia_ else None, fundo_y=gb + (med['gola']['yv'] - med['gola']['yg']) / k if 'gola' in med else gb)
             M = T(*A2) @ Rm(ang_v2 - ang_v) @ S(across * k, across * k) @ T(-Ap[0], -Ap[1])
+            if Mt is not None and 'gola' in med:
+                # o pescoço (abaixo do ponto mais fino) só aparece dentro da abertura da gola; queixo e barba ficam livres
+                den, fo = curvas_gola(med['gola'], med.get('forma_gola', FORMA_GOLA))
+                yt = med['gola']['yg'] - 2000
+                pol = np.array([(fo[0][0], yt), fo[0], *den, fo[-1], (fo[-1][0], yt)], float)
+                q = (np.linalg.inv(M) @ Mt @ np.c_[pol, np.ones(len(pol))].T).T[:, :2]
+                img = np.array(img); hb, wb = img.shape[:2]; S4 = 4
+                mk = np.zeros((hb * S4, wb * S4), np.uint8)
+                cv2.fillPoly(mk, [np.round(q * S4).astype(np.int32)], 255, cv2.LINE_AA)
+                mk = cv2.resize(mk, (wb, hb), interpolation=cv2.INTER_AREA).astype(np.float32) / 255
+                livre = (np.arange(hb)[:, None] < nk[1]).astype(np.float32)
+                img[..., 3] = (img[..., 3] * np.maximum(mk, livre)).astype(np.uint8)
         elif n == 'cabeca':
             M = T(*A2) @ Rm(ang_v2 - ang_v) @ S(across, across) @ T(-A[0], -A[1])
         else:
@@ -540,6 +609,7 @@ def desenha(fr, med, juntas, cam, cabeca=None, sombra=None, so=None):
         esc_tela = abs(np.linalg.det(M[:2, :2])) ** 0.5
         if esc_tela > 1.15:                                                  # ampliado na tela: usa a versão nítida 3x (sem borrão)
             src = nitida(src); M = M @ np.diag([1 / 3, 1 / 3, 1.0])
+        if n == 'tronco': Mt = M.copy() if esc_tela <= 1.15 else M @ np.diag([3.0, 3.0, 1.0])
         warp = cv2.warpAffine(src, M[:2], (w, h), flags=cv2.INTER_LINEAR, borderMode=cv2.BORDER_CONSTANT, borderValue=(0, 0, 0, 0))
         wa = warp[..., 3:4].astype(np.float32) / 255
         base[..., :3] = base[..., :3] * (1 - wa) + warp[..., :3].astype(np.float32) / 255 * wa
