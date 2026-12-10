@@ -65,15 +65,15 @@ for (let r = 0; r < 3; r++) for (let k = 0; k < 6; k++) m(new THREE.PlaneGeometr
 const faixa = cv(1024, 64, (c, w, h) => { c.fillStyle = '#d4202e'; c.fillRect(0, 0, w, h); c.fillStyle = '#fff'; c.font = 'bold 40px sans-serif'; c.textAlign = 'center'; c.fillText('CONFÉRENCE DE PRESSE', w / 2, 46); });
 m(new THREE.PlaneGeometry(8, 0.45), new THREE.MeshBasicMaterial({ map: faixa }), sala, B, 3.4, -4.33, 0, false);
 // mesa com toalha azul, placa com nome, microfones, garrafas
-m(new THREE.BoxGeometry(4.2, 0.78, 0.9), mat(0x14307a, { roughness: 0.8 }), sala, B, 0.39, -2.0, 0.012);
-m(new THREE.BoxGeometry(4.3, 0.05, 1.0), mat(0xf2f2f2), sala, B, 0.8, -2.0, 0.01);
+m(new THREE.BoxGeometry(4.2, 0.78, 0.9), mat(0x14307a, { roughness: 0.8 }), 'mesa', B, 0.39, -2.0, 0.012);
+m(new THREE.BoxGeometry(4.3, 0.05, 1.0), mat(0xf2f2f2), 'mesa', B, 0.8, -2.0, 0.01);
 const nome = cv(512, 128, (c, w, h) => { c.fillStyle = '#fff'; c.fillRect(0, 0, w, h); c.fillStyle = '#0f2a78'; c.font = 'bold 72px sans-serif'; c.textAlign = 'center'; c.fillText('NEYMAR JR', w / 2, 92); });
-{ const k = m(new THREE.BoxGeometry(0.9, 0.22, 0.02), mat(0xffffff, { map: nome }), sala, B, 0.95, -1.62, 0.004); k.rotation.x = -0.25; }
+{ const k = m(new THREE.BoxGeometry(0.9, 0.22, 0.02), mat(0xffffff, { map: nome }), 'mesa', B, 0.95, -1.62, 0.004); k.rotation.x = -0.25; }
 for (let i = 0; i < 7; i++) { const x = B - 0.6 + i * 0.2, cor = [0xd4202e, 0x1d4bb0, 0xf2f2f2, 0x222222, 0xf5c518, 0x2a9a4a, 0xd4202e][i];
-  const h = m(new THREE.CylinderGeometry(0.012, 0.012, 0.32, 6), mat(0x202020), sala, x, 0.98, -1.85, 0);
-  h.rotation.x = 0.35; const c = m(new THREE.CylinderGeometry(0.03, 0.025, 0.12, 10), mat(0x1a1a1a, { roughness: 0.3 }), sala, x, 1.15, -1.78, 0.003); c.rotation.x = 0.35;
-  m(new THREE.BoxGeometry(0.07, 0.07, 0.03), mat(cor), sala, x, 1.07, -1.79, 0.003); }
-for (const x of [-1.3, 1.3]) { m(new THREE.CylinderGeometry(0.035, 0.035, 0.22, 12), mat(0x9fd0ff, { transparent: true, opacity: 0.7, roughness: 0.1 }), sala, B + x, 0.93, -2.1, 0.004); m(new THREE.CylinderGeometry(0.04, 0.04, 0.12, 12), mat(0xffffff, { transparent: true, opacity: 0.4 }), sala, B + x + 0.15, 0.88, -2.05, 0.004); }
+  const h = m(new THREE.CylinderGeometry(0.012, 0.012, 0.32, 6), mat(0x202020), 'mesa', x, 0.98, -1.85, 0);
+  h.rotation.x = 0.35; const c = m(new THREE.CylinderGeometry(0.03, 0.025, 0.12, 10), mat(0x1a1a1a, { roughness: 0.3 }), 'mesa', x, 1.15, -1.78, 0.003); c.rotation.x = 0.35;
+  m(new THREE.BoxGeometry(0.07, 0.07, 0.03), mat(cor), 'mesa', x, 1.07, -1.79, 0.003); }
+for (const x of [-1.3, 1.3]) { m(new THREE.CylinderGeometry(0.035, 0.035, 0.22, 12), mat(0x9fd0ff, { transparent: true, opacity: 0.7, roughness: 0.1 }), 'mesa', B + x, 0.93, -2.1, 0.004); m(new THREE.CylinderGeometry(0.04, 0.04, 0.12, 12), mat(0xffffff, { transparent: true, opacity: 0.4 }), 'mesa', B + x + 0.15, 0.88, -2.05, 0.004); }
 // cadeira do Neymar (atrás da mesa) e cadeiras dos repórteres
 m(rbox(0.55, 0.08, 0.5, 0.03), mat(0x111111), sala, B, 0.48, -2.65, 0.008); m(rbox(0.5, 0.7, 0.07, 0.03), mat(0x111111), sala, B, 0.9, -2.9, 0.008);
 for (let r = 0; r < 4; r++) for (let k = 0; k < 7; k++) { const x = B - 4.2 + k * 1.4 + (r % 2) * 0.3, z = 1.2 + r * 1.2;

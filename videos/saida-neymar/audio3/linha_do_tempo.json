@@ -1,0 +1,247 @@
+[
+ {
+  "plano": "cn_aereo",
+  "inicio": 0.0,
+  "dur": 4.516
+ },
+ {
+  "plano": "cn_placar",
+  "inicio": 4.516,
+  "dur": 3.312
+ },
+ {
+  "plano": "cn_campo",
+  "inicio": 7.828,
+  "dur": 3.557
+ },
+ {
+  "plano": "cn_tunel",
+  "inicio": 11.385,
+  "dur": 2.6
+ },
+ {
+  "plano": "v_entra",
+  "inicio": 13.985,
+  "dur": 6.693
+ },
+ {
+  "plano": "v_ney_n1",
+  "inicio": 20.678,
+  "dur": 2.525
+ },
+ {
+  "plano": "v_mes_m2",
+  "inicio": 23.203,
+  "dur": 3.58
+ },
+ {
+  "plano": "v_ney_n2",
+  "inicio": 26.783,
+  "dur": 1.734
+ },
+ {
+  "plano": "v_tonho",
+  "inicio": 28.517,
+  "dur": 3.354
+ },
+ {
+  "plano": "v_mes_m3",
+  "inicio": 31.872,
+  "dur": 3.748
+ },
+ {
+  "plano": "v_ney_n3",
+  "inicio": 35.619,
+  "dur": 5.28
+ },
+ {
+  "plano": "v_engasga",
+  "inicio": 40.899,
+  "dur": 2.724
+ },
+ {
+  "plano": "v_dois",
+  "inicio": 43.623,
+  "dur": 9.841
+ },
+ {
+  "plano": "ma_geral",
+  "inicio": 53.464,
+  "dur": 3.2
+ },
+ {
+  "plano": "ma_messi",
+  "inicio": 56.664,
+  "dur": 3.51
+ },
+ {
+  "plano": "ma_campainha",
+  "inicio": 60.174,
+  "dur": 1.8
+ },
+ {
+  "plano": "ma_porta",
+  "inicio": 61.974,
+  "dur": 5.573
+ },
+ {
+  "plano": "ma_mes_porta",
+  "inicio": 67.547,
+  "dur": 2.492
+ },
+ {
+  "plano": "s_costas",
+  "inicio": 70.039,
+  "dur": 3.4
+ },
+ {
+  "plano": "s_dois",
+  "inicio": 73.439,
+  "dur": 5.211
+ },
+ {
+  "plano": "s_ney",
+  "inicio": 78.65,
+  "dur": 8.084
+ },
+ {
+  "plano": "s_mes",
+  "inicio": 86.734,
+  "dur": 5.454
+ },
+ {
+  "plano": "s_ney2",
+  "inicio": 92.188,
+  "dur": 6.205
+ },
+ {
+  "plano": "s_mes2",
+  "inicio": 98.392,
+  "dur": 2.293
+ },
+ {
+  "plano": "s_ney3",
+  "inicio": 100.685,
+  "dur": 2.809
+ },
+ {
+  "plano": "s_gol",
+  "inicio": 103.494,
+  "dur": 9.317
+ },
+ {
+  "plano": "s_tv",
+  "inicio": 112.811,
+  "dur": 2.0
+ },
+ {
+  "plano": "s_riso",
+  "inicio": 114.811,
+  "dur": 2.4
+ },
+ {
+  "plano": "ct_chega",
+  "inicio": 117.211,
+  "dur": 3.0
+ },
+ {
+  "plano": "ct_cochicho",
+  "inicio": 120.211,
+  "dur": 2.256
+ },
+ {
+  "plano": "ct_ney_passa",
+  "inicio": 122.467,
+  "dur": 2.642
+ },
+ {
+  "plano": "ct_rondo",
+  "inicio": 125.109,
+  "dur": 4.265
+ },
+ {
+  "plano": "ct_tecnico",
+  "inicio": 129.374,
+  "dur": 5.104
+ },
+ {
+  "plano": "ct_ney_n9",
+  "inicio": 134.477,
+  "dur": 2.284
+ },
+ {
+  "plano": "ct_tecnico2",
+  "inicio": 136.762,
+  "dur": 5.862
+ },
+ {
+  "plano": "de_sai",
+  "inicio": 142.624,
+  "dur": 3.0
+ },
+ {
+  "plano": "de_abraco",
+  "inicio": 145.624,
+  "dur": 4.397
+ },
+ {
+  "plano": "de_mes_so",
+  "inicio": 150.021,
+  "dur": 4.245
+ },
+ {
+  "plano": "pa_estrada",
+  "inicio": 154.266,
+  "dur": 4.341
+ },
+ {
+  "plano": "pa_dentro",
+  "inicio": 158.607,
+  "dur": 5.172
+ },
+ {
+  "plano": "pa_janela",
+  "inicio": 163.779,
+  "dur": 2.2
+ },
+ {
+  "plano": "psg_estadio",
+  "inicio": 165.979,
+  "dur": 4.2
+ },
+ {
+  "plano": "psg_palco",
+  "inicio": 170.179,
+  "dur": 2.2
+ },
+ {
+  "plano": "pr_cheque",
+  "inicio": 172.379,
+  "dur": 4.438
+ },
+ {
+  "plano": "pr_ots",
+  "inicio": 176.817,
+  "dur": 2.456
+ },
+ {
+  "plano": "pr_ney",
+  "inicio": 179.272,
+  "dur": 4.336
+ },
+ {
+  "plano": "pr_cel",
+  "inicio": 183.609,
+  "dur": 3.0
+ },
+ {
+  "plano": "pr_final",
+  "inicio": 186.609,
+  "dur": 2.2
+ },
+ {
+  "plano": "logo",
+  "inicio": 188.809,
+  "dur": 4.0
+ }
+]
