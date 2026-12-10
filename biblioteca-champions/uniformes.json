@@ -1,19 +1,257 @@
 {
  "sobre": "Uniformes reais por clube: cores e desenho (listras, gola, calção, meião). O escudo é simplificado nas cores do clube, sem reproduzir o oficial nem marcas de patrocínio/fornecedor. Detalhes que mudam a cada temporada (tom exato, gola, faixas) devem ser conferidos com uma foto do uniforme da temporada; ajuste aqui e todos os vídeos seguintes saem iguais. Ferramenta: videos/teste-champions/build/uniformes.py",
  "clubes": {
-  "santos_casa":        {"nome": "Santos (casa)", "camisa": "#f5f5f3", "gola": "#141414", "calcao": "#f5f5f3", "filete": "#141414", "meiao": "#f5f5f3", "faixa_meiao": "#141414", "escudo": ["#141414", "#f5f5f3"], "sigla": "SFC"},
-  "santos_fora":        {"nome": "Santos (fora, listrado)", "camisa": {"tipo": "listras", "n": 9, "cores": ["#141414", "#f5f5f3"]}, "gola": "#141414", "calcao": "#141414", "filete": "#f5f5f3", "meiao": "#141414", "faixa_meiao": "#f5f5f3", "escudo": ["#141414", "#f5f5f3"], "sigla": "SFC"},
-  "barcelona_casa":     {"nome": "Barcelona (casa, blaugrana)", "camisa": {"tipo": "listras", "n": 5, "cores": ["#a50044", "#004d98"]}, "gola": "#edbb00", "calcao": "#0b2a6b", "filete": "#a50044", "meiao": "#0b2a6b", "faixa_meiao": "#a50044", "escudo": ["#a50044", "#edbb00"], "sigla": "FCB"},
-  "inter_miami_casa":   {"nome": "Inter Miami (casa, rosa)", "camisa": "#f5b6cd", "gola": "#231f20", "calcao": "#f5b6cd", "filete": "#231f20", "meiao": "#f5b6cd", "faixa_meiao": "#231f20", "escudo": ["#231f20", "#f5b6cd"], "sigla": "IMF"},
-  "inter_miami_fora":   {"nome": "Inter Miami (fora, preto)", "camisa": "#231f20", "gola": "#f5b6cd", "calcao": "#231f20", "filete": "#f5b6cd", "meiao": "#231f20", "faixa_meiao": "#f5b6cd", "escudo": ["#f5b6cd", "#231f20"], "sigla": "IMF"},
-  "brasil_casa":        {"nome": "Seleção Brasileira (amarela)", "camisa": "#fedd00", "gola": "#009c3b", "calcao": "#1c3f94", "filete": "#fedd00", "meiao": "#f5f5f3", "faixa_meiao": "#009c3b", "escudo": ["#1c3f94", "#fedd00"], "sigla": "CBF"},
-  "brasil_fora":        {"nome": "Seleção Brasileira (azul)", "camisa": "#1c3f94", "gola": "#fedd00", "calcao": "#f5f5f3", "filete": "#1c3f94", "meiao": "#1c3f94", "faixa_meiao": "#fedd00", "escudo": ["#fedd00", "#1c3f94"], "sigla": "CBF"},
-  "argentina_casa":     {"nome": "Argentina (albiceleste)", "camisa": {"tipo": "listras", "n": 5, "cores": ["#75aadb", "#f5f5f3"]}, "gola": "#141414", "calcao": "#141414", "filete": "#75aadb", "meiao": "#f5f5f3", "faixa_meiao": "#75aadb", "escudo": ["#141414", "#75aadb"], "sigla": "AFA"},
-  "portugal_casa":      {"nome": "Portugal (vermelha)", "camisa": "#c8102e", "gola": "#00684a", "calcao": "#00684a", "filete": "#c8102e", "meiao": "#c8102e", "faixa_meiao": "#00684a", "escudo": ["#00684a", "#c8102e"], "sigla": "FPF"},
-  "al_nassr_casa":      {"nome": "Al-Nassr (amarela)", "camisa": "#fcd116", "gola": "#1b3b8b", "calcao": "#1b3b8b", "filete": "#fcd116", "meiao": "#fcd116", "faixa_meiao": "#1b3b8b", "escudo": ["#1b3b8b", "#fcd116"], "sigla": "NSR"},
-  "real_madrid_casa":   {"nome": "Real Madrid (branca)", "camisa": "#f7f7f5", "gola": "#c9a227", "calcao": "#f7f7f5", "filete": "#1b2a5e", "meiao": "#f7f7f5", "faixa_meiao": "#1b2a5e", "escudo": ["#1b2a5e", "#c9a227"], "sigla": "RMA"},
-  "psg_casa":           {"nome": "PSG (azul-marinho com faixa)", "camisa": {"tipo": "listras", "n": 9, "cores": ["#0b1f4b", "#0b1f4b", "#0b1f4b", "#0b1f4b", "#da291c", "#0b1f4b", "#0b1f4b", "#0b1f4b", "#0b1f4b"]}, "gola": "#f5f5f3", "calcao": "#0b1f4b", "filete": "#da291c", "meiao": "#0b1f4b", "faixa_meiao": "#da291c", "escudo": ["#0b1f4b", "#da291c"], "sigla": "PSG"},
-  "man_city_casa":      {"nome": "Manchester City (celeste)", "camisa": "#6cabdd", "gola": "#f5f5f3", "calcao": "#f5f5f3", "filete": "#6cabdd", "meiao": "#6cabdd", "faixa_meiao": "#f5f5f3", "escudo": ["#1c2c5b", "#6cabdd"], "sigla": "MCI"},
-  "flamengo_casa":      {"nome": "Flamengo (rubro-negro)", "camisa": {"tipo": "aros", "n": 8, "cores": ["#c8102e", "#141414"]}, "gola": "#141414", "calcao": "#f5f5f3", "filete": "#c8102e", "meiao": "#141414", "faixa_meiao": "#c8102e", "escudo": ["#141414", "#c8102e"], "sigla": "CRF"}
+  "santos_casa": {
+   "nome": "Santos (casa)",
+   "camisa": "#f5f5f3",
+   "gola": "#141414",
+   "calcao": "#f5f5f3",
+   "filete": "#141414",
+   "meiao": "#f5f5f3",
+   "faixa_meiao": "#141414",
+   "escudo": [
+    "#141414",
+    "#f5f5f3"
+   ],
+   "sigla": "SFC"
+  },
+  "santos_fora": {
+   "nome": "Santos (fora, listrado)",
+   "camisa": {
+    "tipo": "listras",
+    "n": 9,
+    "cores": [
+     "#141414",
+     "#f5f5f3"
+    ]
+   },
+   "gola": "#141414",
+   "calcao": "#141414",
+   "filete": "#f5f5f3",
+   "meiao": "#141414",
+   "faixa_meiao": "#f5f5f3",
+   "escudo": [
+    "#141414",
+    "#f5f5f3"
+   ],
+   "sigla": "SFC"
+  },
+  "barcelona_casa": {
+   "nome": "Barcelona (casa, blaugrana)",
+   "camisa": {
+    "tipo": "listras",
+    "n": 5,
+    "cores": [
+     "#a50044",
+     "#004d98"
+    ]
+   },
+   "gola": "#edbb00",
+   "calcao": "#0b2a6b",
+   "filete": "#a50044",
+   "meiao": "#0b2a6b",
+   "faixa_meiao": "#a50044",
+   "escudo": [
+    "#a50044",
+    "#edbb00"
+   ],
+   "sigla": "FCB"
+  },
+  "inter_miami_casa": {
+   "nome": "Inter Miami (casa, rosa)",
+   "camisa": "#f5b6cd",
+   "gola": "#231f20",
+   "calcao": "#f5b6cd",
+   "filete": "#231f20",
+   "meiao": "#f5b6cd",
+   "faixa_meiao": "#231f20",
+   "escudo": [
+    "#231f20",
+    "#f5b6cd"
+   ],
+   "sigla": "IMF"
+  },
+  "inter_miami_fora": {
+   "nome": "Inter Miami (fora, preto)",
+   "camisa": "#231f20",
+   "gola": "#f5b6cd",
+   "calcao": "#231f20",
+   "filete": "#f5b6cd",
+   "meiao": "#231f20",
+   "faixa_meiao": "#f5b6cd",
+   "escudo": [
+    "#f5b6cd",
+    "#231f20"
+   ],
+   "sigla": "IMF"
+  },
+  "brasil_casa": {
+   "nome": "Seleção Brasileira (amarela)",
+   "camisa": "#fedd00",
+   "gola": "#009c3b",
+   "calcao": "#1c3f94",
+   "filete": "#fedd00",
+   "meiao": "#f5f5f3",
+   "faixa_meiao": "#009c3b",
+   "escudo": [
+    "#1c3f94",
+    "#fedd00"
+   ],
+   "sigla": "CBF"
+  },
+  "brasil_fora": {
+   "nome": "Seleção Brasileira (azul)",
+   "camisa": "#1c3f94",
+   "gola": "#fedd00",
+   "calcao": "#f5f5f3",
+   "filete": "#1c3f94",
+   "meiao": "#1c3f94",
+   "faixa_meiao": "#fedd00",
+   "escudo": [
+    "#fedd00",
+    "#1c3f94"
+   ],
+   "sigla": "CBF"
+  },
+  "argentina_casa": {
+   "nome": "Argentina (albiceleste)",
+   "camisa": {
+    "tipo": "listras",
+    "n": 5,
+    "cores": [
+     "#75aadb",
+     "#f5f5f3"
+    ]
+   },
+   "gola": "#141414",
+   "calcao": "#141414",
+   "filete": "#75aadb",
+   "meiao": "#f5f5f3",
+   "faixa_meiao": "#75aadb",
+   "escudo": [
+    "#141414",
+    "#75aadb"
+   ],
+   "sigla": "AFA"
+  },
+  "portugal_casa": {
+   "nome": "Portugal (vermelha)",
+   "camisa": "#c8102e",
+   "gola": "#00684a",
+   "calcao": "#00684a",
+   "filete": "#c8102e",
+   "meiao": "#c8102e",
+   "faixa_meiao": "#00684a",
+   "escudo": [
+    "#00684a",
+    "#c8102e"
+   ],
+   "sigla": "FPF"
+  },
+  "al_nassr_casa": {
+   "nome": "Al-Nassr (amarela)",
+   "camisa": "#fcd116",
+   "gola": "#1b3b8b",
+   "calcao": "#1b3b8b",
+   "filete": "#fcd116",
+   "meiao": "#fcd116",
+   "faixa_meiao": "#1b3b8b",
+   "escudo": [
+    "#1b3b8b",
+    "#fcd116"
+   ],
+   "sigla": "NSR"
+  },
+  "real_madrid_casa": {
+   "nome": "Real Madrid (branca)",
+   "camisa": "#f7f7f5",
+   "gola": "#c9a227",
+   "calcao": "#f7f7f5",
+   "filete": "#1b2a5e",
+   "meiao": "#f7f7f5",
+   "faixa_meiao": "#1b2a5e",
+   "escudo": [
+    "#1b2a5e",
+    "#c9a227"
+   ],
+   "sigla": "RMA"
+  },
+  "psg_casa": {
+   "nome": "PSG (azul-marinho com faixa)",
+   "camisa": {
+    "tipo": "listras",
+    "n": 9,
+    "cores": [
+     "#0b1f4b",
+     "#0b1f4b",
+     "#0b1f4b",
+     "#0b1f4b",
+     "#da291c",
+     "#0b1f4b",
+     "#0b1f4b",
+     "#0b1f4b",
+     "#0b1f4b"
+    ]
+   },
+   "gola": "#f5f5f3",
+   "calcao": "#0b1f4b",
+   "filete": "#da291c",
+   "meiao": "#0b1f4b",
+   "faixa_meiao": "#da291c",
+   "escudo": [
+    "#0b1f4b",
+    "#da291c"
+   ],
+   "sigla": "PSG"
+  },
+  "man_city_casa": {
+   "nome": "Manchester City (celeste)",
+   "camisa": "#6cabdd",
+   "gola": "#f5f5f3",
+   "calcao": "#f5f5f3",
+   "filete": "#6cabdd",
+   "meiao": "#6cabdd",
+   "faixa_meiao": "#f5f5f3",
+   "escudo": [
+    "#1c2c5b",
+    "#6cabdd"
+   ],
+   "sigla": "MCI"
+  },
+  "flamengo_casa": {
+   "nome": "Flamengo (rubro-negro)",
+   "camisa": {
+    "tipo": "aros",
+    "n": 8,
+    "cores": [
+     "#c8102e",
+     "#141414"
+    ]
+   },
+   "gola": "#141414",
+   "calcao": "#f5f5f3",
+   "filete": "#c8102e",
+   "meiao": "#141414",
+   "faixa_meiao": "#c8102e",
+   "escudo": [
+    "#141414",
+    "#c8102e"
+   ],
+   "sigla": "CRF"
+  },
+  "santos_casa_2026": {
+   "nome": "Santos casa 2026",
+   "camisa": "#f5f5f3",
+   "gola": "#c9ccd2",
+   "calcao": "#f5f5f3",
+   "filete": "#141414",
+   "meiao": "#f5f5f3",
+   "faixa_meiao": "#141414",
+   "escudo": [
+    "#141414",
+    "#f5f5f3"
+   ],
+   "sigla": "SFC"
+  }
  }
 }
