@@ -67,3 +67,14 @@ A IA não desenha escudo oficial com fidelidade: as letras saem tortas e os deta
    - acompanhando o corpo em todo quadro.
 
 Patrocínios continuam fora, a não ser que o usuário peça.
+
+## Barcelona casa — listras finas, mangas azuis (a partir de foto)
+Detalhes vistos na foto:
+- listras verticais finas, alternando grená `#8a2a3c` e azul-marinho `#33346a`;
+- mangas raglan inteiras em azul-marinho;
+- gola redonda/V curta azul-escura, com a faixinha da bandeira catalã (amarelo e vermelho) na nuca.
+
+Escudo aplicado na edição (círculo branco reservado). Patrocínio e marca ficam fora.
+```
+a football shirt with many thin vertical stripes alternating deep garnet red (#8a2a3c) and navy blue (#33346a), solid navy blue raglan sleeves, a short dark navy V-neck collar with a tiny yellow and red striped tab at the back of the neck, a small plain white circle patch on the left chest where the crest goes (no crest), dark navy blue shorts, dark navy blue socks
+```
