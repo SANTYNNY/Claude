@@ -1101,9 +1101,9 @@ def audio():
     import trilha
     mus, amb = trilha.gera(PLANOS, DUR)
     pad_ = lambda x: np.r_[x, np.zeros(n - len(x))]
-    mus = pad_(mus) * 10 ** (-20 / 20) / max(1e-6, np.abs(mus).max())
+    mus = pad_(mus) * (1.0 if getattr(trilha, 'NIVELADA', False) else 10 ** (-20 / 20) / max(1e-6, np.abs(mus).max()))
     amb = pad_(amb) * 10 ** (-26 / 20) / max(1e-6, np.abs(amb).max())
-    lvl = filtro(np.abs(voz), 4800); duck = 1 - 0.45 * np.clip(lvl / 0.05, 0, 1)
+    lvl = filtro(np.abs(voz), 4800); duck = 1 - (0.65 if getattr(trilha, 'NIVELADA', False) else 0.45) * np.clip(lvl / 0.05, 0, 1)   # CH-SOM-MIX: trilha ~9 dB abaixo sob a voz
     mix += mus * duck + amb * (0.5 + 0.5 * duck)
     mix = mix[:int(DUR * SR)]; mix *= 0.89 / max(1e-6, np.abs(mix).max())
     w = wave.open(os.path.join(AUD, 'mix.wav'), 'wb'); w.setnchannels(1); w.setsampwidth(2); w.setframerate(SR)

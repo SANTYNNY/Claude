@@ -330,14 +330,15 @@ def montar():
     TEC = (-3.0, -5.2)
     pal = FALAS3['l1']['palavras']; c_col = next(p['s'] for p in pal if p['w'].lower().startswith('con'))
     diz('l1', 0.6)
-    def tec_fala(T): return E.abre_boca(E.CORPO['clovis'][0], E.BOCA_CLF, E.boca('tecnico', T))
+    import luis                                                                # técnico = Luis Enrique da biblioteca de treinadores
+    def tec_fala(T): return luis.figura(E.boca('tecnico', T))
     def j_tec(t, P):
         k = eout(seg(t, 0.6 + c_col - 0.1, 0.6 + c_col + 0.2)); a = (TEC[0], 1.62, TEC[1])
         return dict(cam=der3(P, t, (-2.4, 1.6, -1.6), a, 0.03), alvo=a, fov=34 - 16 * k)
     def p_tec(t, T, P):
         fr = placa(P, T)[0]; cam, _ = cam_de(P, t)
-        em_pe(fr, cam, E.nit(tec_fala(T)), (TEC[0], 0, TEC[1]), alt=2.0, rot=0.5 * math.sin(dois(t) * 2.4))
-        E.tarja(fr, 'O TÉCNICO', 'Barcelona', t - 0.3)
+        em_pe(fr, cam, tec_fala(T), (TEC[0], 0, TEC[1]), alt=1.95, rot=0.5 * math.sin(dois(t) * 2.4))
+        E.tarja(fr, 'LUIS ENRIQUE', 'Técnico do Barcelona', t - 0.3)
         return fr
     plano('ct_tecnico', 0.6 + D['l1'] + 0.35, 'ct', p_tec, c3='ct', cam=j_tec)
     som('apito', 0.0); som('zoom', 0.6 + c_col - 0.1)
@@ -355,7 +356,7 @@ def montar():
     def p_tec2(t, T, P):
         fr = placa(P, T)[0]; cam, _ = cam_de(P, t)
         sobe = 0.05 * estalo(seg(t, 0.1, 0.35)) * (1 - estalo(seg(t, 0.75, 1.0)))      # dá de ombros (V10 sobe e desce)
-        em_pe(fr, cam, E.nit(tec_fala(T)), (TEC[0], 0, TEC[1]), alt=2.0, sobe=sobe)
+        em_pe(fr, cam, tec_fala(T), (TEC[0], 0, TEC[1]), alt=1.95, sobe=sobe)
         return fr
     plano('ct_tecnico2', 0.35 + D['l2'] + 0.5, 'ct', p_tec2, c3='ct',
           cam=lambda t, P: dict(cam=der3(P, t, (-2.1, 1.65, -2.4), (TEC[0], 1.5, TEC[1]), 0.04), alvo=(TEC[0], 1.5, TEC[1]), fov=36))
@@ -565,24 +566,63 @@ def prepara():
 
 # ------------------------------------------------------------------ som: trilha da v3 e efeitos novos
 import trilha
+trilha.NIVELADA = True
+# trilha e efeitos: kit próprio da biblioteca (biblioteca-champions/som, sons sintetizados por nós, 12-som-efeitos-e-musica)
+SOM = os.path.join(RAIZ, '..', '..', 'biblioteca-champions', 'som')
+_KIT = {}
+def kit(nome):
+    if nome not in _KIT:
+        import wave, glob
+        f = glob.glob(os.path.join(SOM, '*', nome + '*.wav'))[0]; w = wave.open(f)
+        _KIT[nome] = np.frombuffer(w.readframes(w.getnframes()), np.int16).astype(np.float32) / 32768; w.close()
+    return _KIT[nome]
+def rms_db(x): return 20 * np.log10(max(1e-9, float(np.sqrt(np.mean(x ** 2)))))
+def nivel(x, db): return x * 10 ** ((db - rms_db(x)) / 20)
 def gera3(planos, dur):
-    n = int(dur * trilha.SR) + trilha.SR; mus = np.zeros(n); amb = np.zeros(n)
+    """CH-SOM: troca de trilha = troca de cena (começa no corte de entrada, para no corte de saída), rampas de 0,3 s (V05),
+    ferrão (M09) para fechar a piada. Níveis da tabela CH-SOM-MIX (o ducking sob a voz é feito no ep.audio)."""
+    SR = trilha.SR; n = int(dur * SR) + SR; mus = np.zeros(n); amb = np.zeros(n)
     P = {p['nome']: (p['ini'], p['ini'] + p['dur']) for p in planos}
     ini = lambda k: P[k][0]; fim = lambda k: P[k][1]
-    trilha.abertura(mus, 0, fim('cn_placar')); trilha.tenso(mus, ini('cn_campo'), fim('cn_tunel'))
-    trilha.comico(mus, ini('v_entra'), fim('v_mes_m3')); trilha.ferrao(mus, ini('v_engasga') + 0.5, 'impacto')
-    trilha.comico(mus, ini('v_dois'), fim('ma_mes_porta')); trilha.ferrao(mus, ini('ma_porta') + 0.25, 'dundun')
-    trilha.groove(mus, ini('s_costas'), ini('s_ney')); trilha.ternura(mus, ini('s_ney'), ini('s_gol'))
-    trilha.ferrao(mus, ini('s_tv') + 0.1, 'trombone'); trilha.groove(mus, ini('s_riso'), fim('s_riso'))
-    trilha.marcha(mus, ini('ct_chega'), ini('ct_tecnico')); trilha.ferrao(mus, ini('ct_tecnico') + 0.5, 'impacto')
-    trilha.marcha(mus, ini('ct_ney_n9'), fim('ct_tecnico2')); trilha.ternura(mus, ini('de_sai'), fim('de_mes_so'))
-    trilha.valsa(mus, ini('pa_estrada'), fim('pa_janela')); trilha.fanfarra(mus, ini('psg_estadio'), ini('pr_cel'))
-    trilha.ternura(mus, ini('pr_cel'), fim('pr_cel')); trilha.ferrao(mus, ini('pr_final') + 0.5, 'dundun'); trilha.ferrao(mus, ini('logo'), 'vinheta')
-    for a, z, tipo in ((0, fim('cn_tunel'), 'torcida'), (ini('v_entra'), fim('v_dois'), 'vest'), (ini('ma_geral'), fim('s_riso'), 'casa'),
-                       (ini('ct_chega'), fim('de_mes_so'), 'treino'), (ini('pa_estrada'), fim('pa_janela'), 'paris'), (ini('psg_estadio'), fim('pr_final'), 'colet')):
+    def rampa(m, r):
+        u = np.clip(np.arange(m) / max(1, r), 0, 1); return np.array([V('V05', x) for x in u[:r]] + [1.0] * (m - r)) if r < m else np.array([V('V05', x) for x in u])
+    def trecho(nome, a, z, db=-25, ofs=0.0):
+        x = nivel(kit(nome), db); i, j = int(a * SR), int(z * SR); m = j - i
+        if m <= 0: return
+        k0 = int(ofs * SR) % len(x); y = np.tile(x, m // len(x) + 3)[k0:k0 + m]
+        r = int(0.3 * SR); e = np.minimum(rampa(m, r), rampa(m, r)[::-1]); mus[i:j] += y * e
+    def ferrao(nome, t, db=-19):
+        x = nivel(kit('CH-SOM-M09_sting_' + nome), db); i = int(t * SR); mus[i:i + len(x)] += x[:n - i]
+    trecho('CH-SOM-M02', 0, ini('cn_placar'), -24); trecho('CH-SOM-M01', ini('cn_placar') - 0.3, fim('cn_placar'), -20)
+    trecho('CH-SOM-M05', ini('cn_campo'), fim('cn_tunel'), -25)                                   # drama falso: a saída de cabeça baixa
+    trecho('CH-SOM-M03', ini('v_entra'), ini('v_engasga') + 0.5, -26)                            # bastidor
+    ferrao('impacto', ini('v_engasga') + 0.5)
+    trecho('CH-SOM-M03', ini('v_dois'), fim('v_dois'), -26, 3.0)
+    trecho('CH-SOM-M04', ini('ma_geral'), ini('ma_porta'), -26)                                  # mansão: turma
+    ferrao('dundun', ini('ma_porta') + 0.25)
+    trecho('CH-SOM-M03', ini('ma_mes_porta'), fim('ma_mes_porta'), -26, 1.5)
+    trecho('CH-SOM-M04', ini('s_costas'), ini('s_ney'), -25, 6.0)                                # videogame
+    trecho('CH-SOM-M05', ini('s_ney'), ini('s_gol'), -27)                                        # a conversa séria
+    trecho('CH-SOM-M04', ini('s_gol'), ini('s_tv'), -26, 10.0)
+    ferrao('trombone_triste', ini('s_tv') + 0.1)
+    trecho('CH-SOM-M04', ini('s_riso'), fim('s_riso'), -24, 2.0)
+    trecho('CH-SOM-M07', ini('ct_chega'), ini('ct_tecnico'), -26)                                # treino
+    ferrao('impacto', ini('ct_tecnico') + 0.5)
+    trecho('CH-SOM-M03', ini('ct_ney_n9'), fim('ct_tecnico2'), -26, 4.0)
+    ferrao('boing', fim('ct_tecnico2') - 0.6, -21)
+    trecho('CH-SOM-M05', ini('de_sai'), fim('de_mes_so'), -25, 4.0)                              # despedida
+    trecho('CH-SOM-M03', ini('pa_estrada'), fim('pa_janela'), -26, 2.0)
+    trecho('CH-SOM-M06', ini('psg_estadio'), ini('pr_cheque'), -21)                              # entrada triunfal
+    trecho('CH-SOM-M08', ini('pr_cheque'), ini('pr_cel'), -27)
+    trecho('CH-SOM-M05', ini('pr_cel'), fim('pr_cel'), -25, 8.0)
+    ferrao('dundun', ini('pr_final') + 0.5)
+    ferrao('vinheta', ini('logo'), -18); trecho('CH-SOM-M01', ini('logo') + 0.4, fim('logo'), -18, 8.0)
+    for (a, z, tipo) in ((0, fim('cn_tunel'), 'torcida'), (ini('v_entra'), fim('v_dois'), 'vest'), (ini('ma_geral'), fim('s_riso'), 'casa'),
+                         (ini('ct_chega'), fim('de_mes_so'), 'treino'), (ini('pa_estrada'), fim('pa_janela'), 'paris'), (ini('psg_estadio'), fim('pr_final'), 'colet')):
         trilha.ambiente(amb, a, z, tipo)
-    mus = trilha.reverb(mus, 1.6, 0.25)
-    return mus[:int(dur * trilha.SR)], amb[:int(dur * trilha.SR)]
+    return mus[:int(dur * SR)], amb[:int(dur * SR)]
+# efeitos do kit no lugar dos sintetizados antigos (o ep.audio pula 'kit:'; efeitos_novos mistura no nível CH-SOM-MIX)
+TROCA_FX = {'whoosh': 'CH-SOM-FX14', 'cuspe': 'CH-SOM-FX13', 'risada': 'CH-SOM-FX10', 'porta': 'CH-SOM-FX09'}
 def efeitos_novos():
     """Sons que o motor da v2 não tem: somados por cima do mix (campainha desafinada, gol, porta, cuspe, grilos, controle, risada)."""
     import wave
@@ -593,6 +633,8 @@ def efeitos_novos():
     def filtro(x, k): return np.convolve(x, np.ones(k) / k, 'same')
     for tipo, q in E.SFX:
         i = int(max(0, q) * SR)
+        if tipo.startswith('kit:'):
+            x = nivel(kit(tipo[4:]), -21); mix[i:i + len(x)] += x[:len(mix) - i]; continue
         if tipo == 'campainha':                                     # começo do hino do Barça, desafinado de propósito
             notas = [(392, .22), (392, .22), (440, .22), (494, .45), (440, .22), (392, .22), (523, .6)]; x = np.zeros(0)
             for k, (f, d) in enumerate(notas):
@@ -633,6 +675,7 @@ if __name__ == '__main__':
                 por.setdefault(P['c3'], []).extend(js)
         for c, js in por.items(): json.dump(js, open(os.path.join(PL3, c, 'refaz.json'), 'w')); print('refaz', c, len(js))
         raise SystemExit
+    E.SFX[:] = [('kit:' + TROCA_FX[t] if t in TROCA_FX else t, q) for t, q in E.SFX]
     if sys.argv[1:] == ['audio']: trilha.gera = gera3; E.audio(); efeitos_novos(); print('mix ok'); raise SystemExit
     prepara(); os.makedirs(E.SAIDA, exist_ok=True)
     if len(sys.argv) > 1:
