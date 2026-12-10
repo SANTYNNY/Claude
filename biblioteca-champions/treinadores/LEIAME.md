@@ -11,14 +11,15 @@ São caricaturas nossas: nunca copie a arte de outra série. Escudo de clube pod
 
 | Treinador | Pasta | Tem | Falta |
 |---|---|---|---|
-| Luis Enrique | `luis_enrique/` | cabeça em 4 vistas; corpo em pé com suéter azul-marinho em 4 vistas | agasalho de clube; terno de coletiva; sentado; gestos; expressões; bocas |
+| Luis Enrique | `luis_enrique/` | cabeça e suéter em pé (4 vistas); sentado relaxado (4 vistas); 8 expressões; 8 bocas | agasalho Barça 2017 e PSG; terno de coletiva; gestos |
 
 Arte antiga (estilo anterior) continua em `elenco/luis_enrique/`. Use a pasta daqui nas cenas novas em 2D.
 
 ## Organização de cada pasta
 - `folha_cabeca.jpg` e `vistas_cabeca/<nome>_cabeca_{frente,tres_quartos,lado,costas}.png`
 - `corpo_<roupa>.jpg` e `vistas_<roupa>/<nome>_<roupa>_{...}.png`
-- Recorte: `python3 ferramentas/recortar_vistas.py <folha> <pasta_saida> <prefixo>`
+- Recorte de 4 vistas: `python3 ferramentas/recortar_vistas.py <folha> <pasta_saida> <prefixo>`
+- Recorte de folha com fundo verde (expressões, bocas, gestos): `python3 ferramentas/recortar_verde.py <folha> <pasta_saida> <prefixo> <nome1,nome2,...>`, com os nomes na ordem de leitura
 
 ## Pacote de prompts de treinador novo (Gemini)
 Comece cada prompt pelo bloco de estilo de `prompts-elenco-2d.md` e troque `<TREINADOR>` pela descrição física (cabelo, barba, formato do rosto, idade). Peça sempre:
