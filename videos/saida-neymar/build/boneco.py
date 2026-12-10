@@ -147,12 +147,12 @@ def pose(**k):
     p = dict(BASE); p.update(k); return p
 POSES = {
     'em_pe': pose(),
-    'sentado': pose(tronco=(-6, 0), braco_e=(12, 14), antebraco_e=(-25, 72), braco_d=(12, 14), antebraco_d=(-25, 72),
-                    coxa_e=(7, 78), canela_e=(4, 4), coxa_d=(7, 78), canela_d=(4, 4)),
+    'sentado': pose(tronco=(-8, 0), braco_e=(8, 24), antebraco_e=(-6, 84), braco_d=(8, 24), antebraco_d=(-6, 84),
+                    coxa_e=(9, 98), canela_e=(5, 2), coxa_d=(9, 98), canela_d=(5, 2)),
     'sentado_largado': pose(tronco=(-14, 0), cabeca=(-6, 0), braco_e=(38, -10), antebraco_e=(60, -10), braco_d=(38, -10), antebraco_d=(60, -10),
-                            coxa_e=(14, 76), canela_e=(10, 10), coxa_d=(14, 76), canela_d=(10, 10)),
+                            coxa_e=(14, 96), canela_e=(10, 10), coxa_d=(14, 96), canela_d=(10, 10)),
     'sentado_pensativo': pose(tronco=(18, 0), cabeca=(6, 0), braco_e=(6, 62), antebraco_e=(-20, 170), braco_d=(12, 14), antebraco_d=(-25, 72),
-                              coxa_e=(7, 80), canela_e=(4, 2), coxa_d=(7, 80), canela_d=(4, 2)),
+                              coxa_e=(7, 98), canela_e=(4, 2), coxa_d=(7, 98), canela_d=(4, 2)),
     'mao_na_cabeca': pose(cabeca=(6, -6), braco_e=(140, 12), antebraco_e=(-78, 14)),
     'maos_na_cabeca': pose(cabeca=(8, 0), braco_e=(140, 12), antebraco_e=(-78, 14), braco_d=(140, 12), antebraco_d=(-78, 14)),
     'bracos_cruzados': pose(braco_e=(6, 22), antebraco_e=(-88, 40), braco_d=(6, 22), antebraco_d=(-92, 46)),

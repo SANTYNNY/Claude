@@ -511,7 +511,7 @@ def sala3d(t, T, P, foco=(), blur=0, estados=None, mexe=None, costas=False, pose
             if quem not in COSTAS: COSTAS[quem] = png(f'{quem}_casual_costas')
             (nx, ny), _ = cam.proj(jun['pescoco']); (tx, ty), _ = cam.proj(jun['topo'])
             esc = math.hypot(tx - nx, ty - ny) / 332
-            cola(bg, COSTAS[quem], nx, ny + 110 * esc, esc, rot=0.4 * math.sin(dois(T) * 1.3 + nx), parede=False)
+            cola(bg, estende(COSTAS[quem], 400), nx, ny + 510 * esc, esc, rot=0.4 * math.sin(dois(T) * 1.3 + nx), parede=False)
             continue
         cab = cabeca_img(quem, 'casual', T, estados.get(quem))
         if quem == 'messi': cab = cab.transpose(Image.FLIP_LEFT_RIGHT)
@@ -521,8 +521,8 @@ def sala3d(t, T, P, foco=(), blur=0, estados=None, mexe=None, costas=False, pose
         lay = Image.new('RGBA', bg.size, (0, 0, 0, 0))
         lay = B.desenha(lay, med, jun, cam, cabeca=(np.asarray(cab), (cx, cy), k))
         lay = ilumina(lay)
-        if quem not in foco: lay = lay.filter(ImageFilter.GaussianBlur(9))
-        else: B.contato(bg, {'a': (jun['pelvis'][0], 0.447, jun['pelvis'][2] - 0.08)}, cam, ('a',), forca=90, raio=0.22)
+        if quem not in foco: continue
+        else: B.contato(bg, {'a': (jun['pelvis'][0], 0.405, jun['pelvis'][2] - 0.1)}, cam, ('a',), forca=120, raio=0.26)
         B.contato(bg, jun, cam, ('tornozelo_e', 'tornozelo_d'), forca=110, raio=0.1)
         bg.paste(lay, (0, 0), lay)
     if fg: bg.paste(fg, (0, 0), fg)
@@ -535,7 +535,7 @@ def jobs3d():
             t = fi / FPS - P['ini']; j = dict(P['cam3d'](t, P)); j['id'] = f'f{fi:05d}'
             j['tv'] = j.get('tv', 1.0) * (0.85 + 0.15 * math.sin(fi * 0.9) * math.sin(fi * 0.37))     # a TV pisca
             j['ancoras'] = ASSENTO; jobs.append(j)
-    jobs.append(dict(id='cel2fundo', cam=(0.6, 1.4, -1.3), alvo=(0, 1.0, 1.0), fov=40, tela='gameover', ancoras={}))
+    jobs.append(dict(id='cel2fundo', cam=(0.6, 1.6, -1.4), alvo=(0, 0.85, 1.0), fov=40, tela='gameover', ancoras={}))
     json.dump(jobs, open(os.path.join(SALA, 'jobs.json'), 'w'))
     print('jobs 3D', len(jobs))
 
@@ -706,18 +706,18 @@ def monta():
     diz('n6', 0.3); diz('m6', 0.3 + D['n6'] + 0.25)
     def p_sofa_dois(t, T, P): return sala3d(t, T, P, foco=('ney', 'messi'), blur=2)
     plano('sofa_dois', 0.3 + D['n6'] + 0.25 + D['m6'] + 0.3, 'sala', p_sofa_dois,
-          cam3d=lambda t, P: dict(cam=lerp3((0.5, 1.4, -1.5), (0.05, 1.38, -1.62), inout(t / P['dur'])), alvo=(0, 1.0, 1.0), fov=42, tela='jogo'))
+          cam3d=lambda t, P: dict(cam=lerp3((0.5, 1.72, -1.6), (0.05, 1.7, -1.72), inout(t / P['dur'])), alvo=(0, 0.85, 1.0), fov=42, tela='jogo'))
     # close no Ney (C05), câmera mais baixa e de lado
     diz('n7', 0.15)
     def p_ney_n7(t, T, P): return sala3d(t, T, P, foco=('ney',), blur=6, estados={'ney': None if t < 0.15 + D['n7'] else ('expr', 1)},
                                           poses={'ney': ('sentado', dict(braco_e=(6, 22), antebraco_e=(-88, 40), braco_d=(6, 22), antebraco_d=(-92, 46)))})
     plano('ney_n7', 0.15 + D['n7'] + 0.4, 'sala', p_ney_n7,
-          cam3d=lambda t, P: dict(cam=(0.15, 1.5, -0.25), alvo=(-0.45, 1.35, 1.0), fov=30 - 2 * inout(t / P['dur']), tela='jogo'))
+          cam3d=lambda t, P: dict(cam=(0.15, 1.45, -0.3), alvo=(-0.45, 1.2, 1.0), fov=30 - 2 * inout(t / P['dur']), tela='jogo'))
     # Messi por cima do ombro do Ney (OTS, C08)
     diz('m7', 0.2)
     def p_messi_m7(t, T, P): return sala3d(t, T, P, foco=('messi',), blur=6)
     plano('messi_m7', 0.2 + D['m7'] + 0.4, 'sala', p_messi_m7,
-          cam3d=lambda t, P: dict(cam=lerp3((-1.0, 1.55, 0.45), (-0.95, 1.54, 0.4), inout(t / P['dur'])), alvo=(0.5, 1.4, 1.0), fov=32, tela='jogo'))
+          cam3d=lambda t, P: dict(cam=lerp3((-0.35, 1.48, -0.35), (-0.3, 1.47, -0.4), inout(t / P['dur'])), alvo=(0.5, 1.2, 1.0), fov=30, tela='jogo'))
     # de novo por trás: a TV mostra GAME OVER, a câmera entra entre os dois (push-in V02)
     def p_tv(t, T, P): return sala3d(t, T, P, costas=True, mexe={'ney': (0, 0), 'messi': (0, 0)})
     plano('tv', 2.0, 'sala_costas', p_tv,
@@ -733,7 +733,7 @@ def monta():
                       mexe={'ney': (0, 0.014 * abs(math.sin(t * 12)) if rindo else 0), 'messi': (0, 0.01 * abs(math.sin(t * 10 + 1)) if rindo else 0)},
                       poses={'ney': ('sentado_largado' if rindo else 'sentado', None)})
     plano('sofa_riso', 0.2 + D['m8'] + 1.6, 'sala', p_sofa_riso,
-          cam3d=lambda t, P: dict(cam=lerp3((1.7, 1.45, -0.8), (1.55, 1.4, -0.9), inout(t / P['dur'])), alvo=(-0.1, 1.0, 1.0), fov=40, tela='gameover', tv=1.2))
+          cam3d=lambda t, P: dict(cam=lerp3((1.8, 1.66, -0.9), (1.65, 1.62, -1.0), inout(t / P['dur'])), alvo=(-0.1, 0.85, 1.0), fov=40, tela='gameover', tv=1.2))
     def p_cel2(t, T, P):
         fr = fundo('cel2'); return camera(fr, 1.0 + 0.05 * inout(t / P['dur']), 960, 500, dy=3 * math.sin(t * 3))
     plano('cel2', 2.3, 'sala', p_cel2)
