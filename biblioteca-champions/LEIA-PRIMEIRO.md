@@ -81,3 +81,7 @@ python3 biblioteca-champions/ferramentas/tira.py VIDEO.mp4 q0 q1 x0 y0 x1 y1 sai
 ```
 
 Requer `opencv-python-headless scikit-learn faster-whisper` e o áudio em WAV mono 16 kHz (`ffmpeg -i video.mp4 -ac 1 -ar 16000 audio.wav`).
+
+## Uniformes de clubes reais
+- `uniformes.json`: cores de cada clube (casa/fora).
+- `prompts-uniformes.md`: prompts para gerar o personagem com o uniforme do clube; na edição troco a cabeça.
