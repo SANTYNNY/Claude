@@ -9,6 +9,8 @@ import cv2
 from multiprocessing import Pool
 from PIL import Image, ImageDraw, ImageFilter, ImageChops, ImageFont
 import cenarios as C
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..', '..', 'biblioteca-champions', 'ferramentas'))
+from curvas import V, seg_v                       # curvas de velocidade V01–V17 (11-curvas-de-movimento)
 
 FPS = 24
 AQUI = os.path.dirname(os.path.abspath(__file__))
@@ -21,10 +23,15 @@ D = {k: v['palavras'][-1]['e'] for k, v in FALAS.items()}
 
 # ------------------------------------------------------------------ curvas (CH-: nada em velocidade constante)
 def cl(x): return max(0.0, min(1.0, x))
-def inout(x): x = cl(x); return x * x * (3 - 2 * x)                       # V05 deslocamento / V02 push-in
-def eout(x): x = cl(x); return 1 - (1 - x) ** 3                           # V04 chegada
-def ein(x): x = cl(x); return x ** 3                                      # aceleração (impacto)
-def back(x): x = cl(x); c = 1.7; return 1 + (c + 1) * (x - 1) ** 3 + c * (x - 1) ** 2   # V11 aparece com rebote
+# Todas saem das curvas estudadas V01–V17 (biblioteca-champions/11-curvas-de-movimento.md).
+def inout(x): return V('V05', x)        # deslocamento, deriva lenta da câmera, travelling descritivo
+def pushin(x): return V('V02', x)       # push-in / movimento principal de câmera
+def lateral(x): return V('V17', x)      # travelling lateral: chega e assenta
+def eout(x): return V('V04', x)         # chegada, reação, crash zoom
+def ein(x): return V('V08', x)          # acelera até o impacto (cair, bater)
+def back(x): return V('V11', x)         # aparece: estalo que passa e volta
+def estalo(x): return V('V10', x)       # troca de pose (6–8 quadros)
+def sai(x): return V('V03', x)          # saída: arranque tardio
 def seg(t, a, b): return cl((t - a) / (b - a)) if b > a else float(t >= a)
 def dois(t): return math.floor(t * FPS / 2) * 2 / FPS                   # corpo "em 2s"
 
@@ -209,7 +216,7 @@ def gesto_em(quem_voz, T):
     return None
 def desenha_braco(fr, quem, kit, x, yb, esc, bw, bh, flip, g, T):
     _, t0, t1, pose = g
-    sobe = back(seg(T, t0, t0 + 0.3)); desce = inout(seg(T, t1 - 0.25, t1))
+    sobe = estalo(seg(T, t0, t0 + 0.3)); desce = estalo(seg(T, t1 - 0.25, t1))
     k = sobe * (1 - desce)
     if k <= 0.01: return
     arm = BRACO[(quem, kit, pose)]
@@ -385,7 +392,7 @@ F_NOME = ImageFont.truetype(C.FX, 46); F_SUB = ImageFont.truetype(C.FI, 38)
 def tarja(fr, nome, sub, t, dur=3.2, lado='esq'):
     """Tarja dourada (lower third) que entra deslizando (V04) e sai."""
     if t < 0 or t > dur: return
-    p = eout(t / 0.35) * (1 - inout((t - dur + 0.3) / 0.3))
+    p = eout(t / 0.35) * (1 - sai((t - dur + 0.3) / 0.3))
     w, h = 620, 132
     x = (90 if lado == 'esq' else 1920 - 90 - w) + (-(w + 100) if lado == 'esq' else (w + 100)) * (1 - p)
     y = 840
@@ -483,12 +490,19 @@ def pose_de(quem, nome, T, extra=None):
     td = dois(T); fala = boca(VOZ_DE[quem], T)
     p['cabeca'] = (p['cabeca'][0] + (2.5 * math.sin(td * 4.1) if fala else 0.8 * math.sin(td * 1.2)), p['cabeca'][1] + (3 * math.sin(td * 2.7 + 1) if fala else 0))
     p['tronco'] = (p['tronco'][0] + 0.8 * math.sin(td * 1.5), p['tronco'][1])
-    g = gesto_em(VOZ_DE[quem], T)
+    g = gesto_em(VOZ_DE[quem], T) or gesto_em(VOZ_DE[quem], T + 3 / FPS)
     if g:
-        _, t0, t1, _ = g; k = back(seg(T, t0, t0 + 0.3)) * (1 - inout(seg(T, t1 - 0.25, t1)))
+        _, t0, t1, _ = g; q = 1 / FPS
+        # antecipação: o braço recua um pouco (V06) nos 3 quadros antes de subir
+        ant = -0.12 * V('V06', seg(T, t0 - 3 * q, t0 + q))
+        # ombro: troca de pose V10; antebraço: 2 quadros depois, V11 (passa e volta = acomodação)
+        k = (estalo(seg(T, t0, t0 + 0.3)) + ant) * (1 - estalo(seg(T, t1 - 0.25, t1)))
+        ka = (back(seg(T, t0 + 2 * q, t0 + 2 * q + 0.35)) + ant) * (1 - estalo(seg(T, t1 - 0.25 + 2 * q, t1 + 2 * q)))
         l = 'd' if quem == 'messi' else 'e'
-        alvo = dict(p); alvo['braco_' + l] = (24, 40); alvo['antebraco_' + l] = (48, 100)
+        alvo = dict(p); alvo['braco_' + l] = (24, 40)
         p = B.mistura(p, alvo, k)
+        alvo = dict(p); alvo['antebraco_' + l] = (48, 100)
+        p = B.mistura(p, alvo, ka)
     return p
 def camera3d(P, t):
     j = P['cam3d'](t, P); return B.Camera(j['cam'], j['alvo'], j['fov']), j
@@ -503,6 +517,8 @@ def sala3d(t, T, P, foco=(), blur=0, estados=None, mexe=None, costas=False, pose
         med = corpo3d(quem); (x, _, z), yaw = LUGAR[quem]
         nome = poses.get(quem, ('sentado', None))
         pz = pose_de(quem, nome[0], T, nome[1])
+        if len(nome) == 4:                       # (pose, extra, pose_anterior, k): transição com curva, nunca seca
+            pz = B.mistura(pose_de(quem, nome[2], T, nome[1]), pz, nome[3])
         hp = B.altura_pelvis_sentado(med, 'sentado'); dx, dy = mexe.get(quem, (0, 0))
         jun = B.esqueleto(med, pz, raiz=(x, hp + dy, z), yaw=yaw)
         figs.append((cam.proj(jun['pescoco'])[1], quem, med, jun))
@@ -544,7 +560,7 @@ def monta():
     diz('nar1', 0.6)
     def p_estadio(t, T, P):
         fr = fundo('estadio')
-        return camera(fr, 1.0 + 0.16 * inout(t / P['dur']), 960, 470)
+        return camera(fr, 1.0 + 0.16 * pushin(t / P['dur']), 960, 470)
     plano('estadio', 5.0, 'noite', p_estadio)
     som('torcida', -5.0)
     def p_placar(t, T, P):                                                 # CH-C11 inserto do placar, CH-C02 deriva
@@ -567,10 +583,10 @@ def monta():
     som('chute', 2.35)
     def p_cartaz(t, T, P):                                                 # CH-PIADA-09 placa-piada, CH-C12 tremor
         fr = fundo('cartaz')
-        k = seg(t, 0.0, 0.25)
+        k = ein(seg(t, 0.0, 0.25))                                         # V08 até bater na placa
         if t < 0.25: garrafa(fr, 1300 - 500 * k, 300 + 300 * k, -200 * k)
         else:
-            k2 = seg(t, 0.25, 1.1); garrafa(fr, 800 + 260 * k2, 600 + 500 * ein(k2) - 200 * math.sin(math.pi * k2), -200 - 500 * k2)
+            k2 = seg(t, 0.25, 1.1); garrafa(fr, 800 + 260 * V('V09', k2), 600 + 500 * ein(k2) - 200 * math.sin(math.pi * k2), -200 - 500 * k2)
         dx, dy = treme(t, 0.25, 0.35, 10)
         return camera(fr, 1.04 + 0.03 * inout(t / P['dur']), dx=dx, dy=dy)
     plano('cartaz', 1.9, 'tunel', p_cartaz)
@@ -688,8 +704,8 @@ def monta():
         td = dois(T)
         return sala3d(t, T, P, costas=True, mexe={'ney': (0, 0.012 * math.sin(td * 7.0)), 'messi': (0, 0.004 * math.sin(td * 1.6))})
     plano('casa', 3.8, 'sala_costas', p_casa, entrada='radial',
-          cam3d=lambda t, P: dict(cam=lerp3((0.45, 2.15, 3.9), (0.12, 1.95, 3.0), inout(t / P['dur'])), alvo=(0, 1.4, -3.5),
-                                  fov=50 - 4 * inout(t / P['dur']), tela='jogo', fg=['sofa']))
+          cam3d=lambda t, P: dict(cam=lerp3((0.45, 2.15, 3.9), (0.12, 1.95, 3.0), pushin(t / P['dur'])), alvo=(0, 1.4, -3.5),
+                                  fov=50 - 4 * pushin(t / P['dur']), tela='jogo', fg=['sofa']))
     som('whoosh', -0.25)
     # confessionário (CH-CEN-09) com tarja; corte de enquadramento no meio (CH-C02 deriva)
     pal = FALAS['n5']['palavras']; c5 = next(p['s'] for p in pal if p['w'] == 'E')
@@ -706,7 +722,7 @@ def monta():
     diz('n6', 0.3); diz('m6', 0.3 + D['n6'] + 0.25)
     def p_sofa_dois(t, T, P): return sala3d(t, T, P, foco=('ney', 'messi'), blur=2)
     plano('sofa_dois', 0.3 + D['n6'] + 0.25 + D['m6'] + 0.3, 'sala', p_sofa_dois,
-          cam3d=lambda t, P: dict(cam=lerp3((-1.75, 1.62, -0.85), (-1.58, 1.6, -0.98), inout(t / P['dur'])), alvo=(0.1, 0.9, 1.0), fov=38, tela='jogo'))
+          cam3d=lambda t, P: dict(cam=lerp3((-1.75, 1.62, -0.85), (-1.58, 1.6, -0.98), lateral(t / P['dur'])), alvo=(0.1, 0.9, 1.0), fov=38, tela='jogo'))
     # close no Ney (C05), câmera mais baixa e de lado
     diz('n7', 0.15)
     def p_ney_n7(t, T, P): return sala3d(t, T, P, foco=('ney',), blur=6, estados={'ney': None if t < 0.15 + D['n7'] else ('expr', 1)},
@@ -721,8 +737,8 @@ def monta():
     # de novo por trás: a TV mostra GAME OVER, a câmera entra entre os dois (push-in V02)
     def p_tv(t, T, P): return sala3d(t, T, P, costas=True, mexe={'ney': (0, 0), 'messi': (0, 0)})
     plano('tv', 2.0, 'sala_costas', p_tv,
-          cam3d=lambda t, P: dict(cam=lerp3((0.0, 1.85, 2.9), (0.0, 1.75, 2.2), inout(t / P['dur'])), alvo=(0, 1.6, -3.5),
-                                  fov=40 - 6 * inout(t / P['dur']), tela='gameover', tv=1.3, fg=['sofa']))
+          cam3d=lambda t, P: dict(cam=lerp3((0.0, 1.85, 2.9), (0.0, 1.75, 2.2), pushin(t / P['dur'])), alvo=(0, 1.6, -3.5),
+                                  fov=40 - 6 * pushin(t / P['dur']), tela='gameover', tv=1.3, fg=['sofa']))
     som('gameover', 0.1)
     # risada: outro ângulo (3/4, do lado da luminária)
     diz('m8', 0.2)
@@ -731,9 +747,9 @@ def monta():
         return sala3d(t, T, P, foco=('ney', 'messi'), blur=2,
                       estados={'messi': None if t < fim else ('expr', 4), 'ney': ('expr', 4) if rindo else ('expr', 1)},
                       mexe={'ney': (0, 0.014 * abs(math.sin(t * 12)) if rindo else 0), 'messi': (0, 0.01 * abs(math.sin(t * 10 + 1)) if rindo else 0)},
-                      poses={'ney': ('sentado_largado' if rindo else 'sentado', None)})
+                      poses={'ney': ('sentado_largado', None, 'sentado', V('V17', seg(t, fim, fim + 0.6)))})
     plano('sofa_riso', 0.2 + D['m8'] + 1.6, 'sala', p_sofa_riso,
-          cam3d=lambda t, P: dict(cam=lerp3((1.8, 1.66, -0.9), (1.65, 1.62, -1.0), inout(t / P['dur'])), alvo=(-0.1, 0.85, 1.0), fov=40, tela='gameover', tv=1.2))
+          cam3d=lambda t, P: dict(cam=lerp3((1.8, 1.66, -0.9), (1.65, 1.62, -1.0), lateral(t / P['dur'])), alvo=(-0.1, 0.85, 1.0), fov=40, tela='gameover', tv=1.2))
     def p_cel2(t, T, P):
         fr = fundo('cel2'); return camera(fr, 1.0 + 0.05 * inout(t / P['dur']), 960, 500, dy=3 * math.sin(t * 3))
     plano('cel2', 2.3, 'sala', p_cel2)
@@ -857,7 +873,7 @@ def monta():
     pal = FALAS['nar2']['palavras']
     def p_janela(t, T, P):
         fr = fundo('paris', ox=1400 + t * 260)
-        a = seg(t, 0.8, 1.4) * (1 - seg(t, 2.4, 3.0))
+        a = inout(seg(t, 0.8, 1.4)) * (1 - sai(seg(t, 2.4, 3.0)))
         if a > 0: busto(fr, 'messi', 'casual', 620, 900, 1.25, T, flip=True, estado=('expr', 5), mexe=0.3, alpha=0.32 * a)
         frente(fr, 'carro_fg')
         b = boca('motorista', T)
@@ -922,7 +938,7 @@ def monta():
     plano('final', 2.0, 'colet', p_final)
     som('zoom', 0.1)
     def p_logo(t, T, P):
-        fr = C.logo(t); return flash(fr, 1 - seg(t, 0, 0.35))
+        fr = C.logo(t); return flash(fr, 1 - V('V09', seg(t, 0, 0.35)))
     plano('logo', 4.0, 'logo', p_logo)
     som('logo', 0.0)
 monta()
@@ -993,15 +1009,15 @@ def quadro(fi):
     if P['nome'] not in ('logo',): fr = fr.filter(ImageFilter.UnsharpMask(radius=1.0, percent=35, threshold=2))
     fr = gradua(fr, P['grade'])
     ent, sai = P.get('entrada'), P.get('saida')
-    if ent == 'radial': fr = zoom_radial(fr, 1 - seg(t, 0, 0.2))
-    if ent == 'chicote': fr = chicote(fr, 1 - seg(t, 0, 0.17), -1)
-    if ent == 'flash': fr = flash(fr, 1 - seg(t, 0, 0.3))
+    if ent == 'radial': fr = zoom_radial(fr, 1 - V('V09', seg(t, 0, 0.2)))
+    if ent == 'chicote': fr = chicote(fr, 1 - V('V09', seg(t, 0, 0.17)), -1)
+    if ent == 'flash': fr = flash(fr, 1 - V('V09', seg(t, 0, 0.3)))
     nxt = PLANOS[PLANOS.index(P) + 1] if P is not PLANOS[-1] else None
     if nxt:
         rest = P['dur'] - t
-        if nxt.get('entrada') == 'radial': fr = zoom_radial(fr, 1 - seg(rest, 0, 0.2))
-        if nxt.get('entrada') == 'chicote': fr = chicote(fr, 1 - seg(rest, 0, 0.13), -1)
-        if nxt.get('entrada') == 'flash': fr = flash(fr, 1 - seg(rest, 0, 0.1))
+        if nxt.get('entrada') == 'radial': fr = zoom_radial(fr, ein(1 - seg(rest, 0, 0.2)))
+        if nxt.get('entrada') == 'chicote': fr = chicote(fr, ein(1 - seg(rest, 0, 0.13)), -1)
+        if nxt.get('entrada') == 'flash': fr = flash(fr, ein(1 - seg(rest, 0, 0.1)))
     legenda(fr, T)
     return fr
 

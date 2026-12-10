@@ -40,6 +40,7 @@ Vale para todo vídeo, de qualquer tema. O `CLAUDE.md` do projeto resume estas r
 
 ## 4. Movimento
 - **Todo movimento de personagem e de câmera usa uma curva V01–V17**, escolhida pela tabela “Onde usar” (`3-movimento/09-curvas-de-movimento.md`, código em `7-motor/ferramentas/curvas.js`). Nada se move em velocidade constante.
+- **Vale para todos os estilos do projeto.** O estilo Champions usa as mesmas curvas em Python (`biblioteca-champions/ferramentas/curvas.py`, regra em `biblioteca-champions/11-curvas-de-movimento.md`).
 - **V12 (constante) é proibida em personagem e câmera.** Ela só serve para rodas, veículo em cruzeiro, fundo que passa e rotação contínua.
 - **Padrões de curva:**
 

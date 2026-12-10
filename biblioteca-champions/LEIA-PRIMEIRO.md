@@ -93,3 +93,6 @@ Requer `opencv-python-headless scikit-learn faster-whisper` e o áudio em WAV mo
 
 ## Uniformes de time (obrigatório)
 Todo personagem que vestir camisa de time usa o uniforme salvo em `uniformes/<time_ano>/` (`barcelona_2016`, `psg_2017`...). Não se redesenha a camisa em cada vídeo. Time ou temporada novos: gere a folha antes (prompts em `prompts-elenco-cabecas.md`, seção "Uniformes"), salve em `uniformes/` e atualize `uniformes/LEIAME.md`.
+
+## Curvas de movimento (obrigatório)
+Todo movimento de personagem e de câmera usa uma curva V01–V17 (`11-curvas-de-movimento.md`, código em `ferramentas/curvas.py`). Nada em velocidade constante, e nenhuma troca de pose seca. Só expressão e boca trocam secas.
