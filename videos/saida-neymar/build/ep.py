@@ -250,7 +250,7 @@ def estende(img, px):
         a = np.asarray(img); ult = a[-3:-2]; ext = np.repeat(ult, px, axis=0)
         EST[k] = Image.fromarray(np.concatenate([a, ext], axis=0))
     return EST[k]
-def busto(fr, quem, kit, x, yb, esc, T, flip=False, estado=None, mexe=1.0, alpha=1.0, tronco=0):
+def busto(fr, quem, kit, x, yb, esc, T, flip=False, estado=None, mexe=1.0, alpha=1.0, tronco=0, funde=0.0):
     """estado: None = fala/repouso automático; ('expr', i); ('boca', 'B..')."""
     art = BUSTO[(quem, kit)]
     b = boca(VOZ_DE[quem], T)
@@ -265,6 +265,9 @@ def busto(fr, quem, kit, x, yb, esc, T, flip=False, estado=None, mexe=1.0, alpha
     else: bob, rot = 2 * math.sin(td * 1.7 + x) * mexe, 0.35 * math.sin(td * 1.3 + x) * mexe
     ih = img.height
     if tronco: img = estende(img, tronco); yb = yb + tronco * esc
+    if funde > 0:                                    # base do busto se funde no corpo desenhado embaixo (v3)
+        a = np.array(img); n = int(a.shape[0] * funde); r = np.linspace(1, 0, n) ** 1.5
+        a[-n:, :, 3] = (a[-n:, :, 3] * r[:, None]).astype(np.uint8); img = Image.fromarray(a)
     cola(fr, img, x, yb + bob, esc, rot=rot if not flip else -rot, flip=flip, alpha=alpha)
     if tronco: yb = yb - tronco * esc
     if quem in ('ney', 'messi') and alpha >= 1:

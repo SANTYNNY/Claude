@@ -70,8 +70,10 @@ window.quadro = (job) => {
   let fg = null;
   if (job.fg && job.fg.length) {
     for (const [n, g] of Object.entries(GR)) g.visible = job.fg.includes(n);
+    const soltos = S.children.filter(o => (o.isMesh || o.isSprite || o.isPoints) && !Object.values(GR).includes(o)); soltos.forEach(o => o.visible = false);
     S.background = null; R.setClearColor(0x000000, 0); R.render(S, cam); fg = R.domElement.toDataURL('image/png');
     for (const g of Object.values(GR)) g.visible = true; S.background = FUNDO;
+    soltos.forEach(o => o.visible = true);
   }
   const anc = {};
   for (const [n, a] of Object.entries(job.ancoras || {})) {

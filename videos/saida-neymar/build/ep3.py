@@ -47,11 +47,12 @@ def montar():
     plano('cn_campo', D['nar2'] - s_e + 1.5, 'noite', p_campo, c3='campnou', cam=j_campo, entrada='radial')
     som('whoosh', -0.2)
     def j_tunel(t, P):
-        return dict(cam=der3(P, t, (-2.3, 1.45, -41.0), (-0.2, 1.3, -37.0), 0.03), alvo=(-0.2, 1.3, -37.0), fov=36, placar=1)
+        z = -33.0 - 7.0 * inout(t / P['dur'])                                      # a câmera acompanha (panorâmica V05)
+        return dict(cam=(-2.4, 1.5, -42.0), alvo=(-0.9, 1.35, z), fov=34, placar=1)
     def p_tunel(t, T, P):
-        fr = placa(P, T)[0]; cam, _ = cam_de(P, t); u = inout(t / P['dur']); z = -35.0 - 6.5 * u; fase = (P['ini'] + t) * 6.8
-        boneco(fr, cam, 'ney', 'barca', pose_andar(fase, 0.7), (0.2, hp('ney', 'barca', 'em_pe') + bob_andar(fase, 0.7), z), 180, T,
-               estado=('expr', 5) if t > 1.2 else None, extra=dict(cabeca=(20, 0)), sombra='projetada')
+        fr = placa(P, T)[0]; cam, _ = cam_de(P, t); u = inout(t / P['dur']); z = -33.0 - 7.0 * u; fase = (P['ini'] + t) * 6.8
+        boneco(fr, cam, 'ney', 'barca', pose_andar(fase, 0.7), (-0.9, hp('ney', 'barca', 'em_pe') + bob_andar(fase, 0.7), z), 180, T,
+               estado=('expr', 0) if 1.2 < t < 1.45 else None, extra=dict(cabeca=(20, 0)), sombra='projetada')
         return fr
     plano('cn_tunel', 2.6, 'noite', p_tunel, c3='campnou', cam=j_tunel)
     som('passo', 0.4); som('passo', 0.95); som('passo', 1.5)
@@ -98,7 +99,7 @@ def montar():
             fr = desfoca(placa(P, T)[0], 5); cam, _ = cam_de(P, t)
             if fg:
                 m = MES_PESC(T); E.primeiro_plano(fr, 'messi', 'barca', ponto2d(cam, m)[0], 1500, 2.6, True, blur=12)
-            close(fr, cam, 'ney', 'barca', NEY_PESC(T), T, estado=mesa_estado('ney', T, estado_fora), yaw=18)
+            close(fr, cam, 'ney', 'barca', None, T, estado=mesa_estado('ney', T, estado_fora), corpo=(SENT, (NEY_V[0], hp('ney', 'barca', SENT), NEY_V[1]), 18))
             if treme_t is not None:
                 dx, dy = E.treme(t, treme_t, 0.4, 12); fr = E.camera(fr, 1.02, dx=dx, dy=dy)
             return fr
@@ -108,7 +109,7 @@ def montar():
             fr = desfoca(placa(P, T)[0], 5); cam, _ = cam_de(P, t)
             if fg:
                 n = NEY_PESC(T); E.primeiro_plano(fr, 'ney', 'barca', ponto2d(cam, n)[0], 1500, 2.6, False, blur=12)
-            close(fr, cam, 'messi', 'barca', MES_PESC(T), T, estado=mesa_estado('messi', T, estado_fora), yaw=-22)
+            close(fr, cam, 'messi', 'barca', None, T, estado=mesa_estado('messi', T, estado_fora), corpo=(SENT, (MES_V[0], hp('messi', 'barca', SENT), MES_V[1]), -22))
             return fr
         return f
     diz('n1', 0.25)
@@ -140,7 +141,7 @@ def montar():
     def p_engasga(t, T, P):
         fr = desfoca(placa(P, T)[0], 5); cam, _ = cam_de(P, t); n = MES_PESC(T)
         est = ('boca', 'B05') if t < 0.5 else (('expr', 3) if not E.falando('messi', T) else None)
-        close(fr, cam, 'messi', 'barca', n, T, estado=est, yaw=-22)
+        close(fr, cam, 'messi', 'barca', None, T, estado=est, corpo=(SENT, (MES_V[0], hp('messi', 'barca', SENT), MES_V[1]), -22))
         (bx, by), _ = cam.proj((n[0] + 0.12, n[1] + 0.22, n[2] + 0.25)); esc = 900 / max(1, cam.proj(n)[1])
         if t < 0.55: E.garrafa(fr, bx + 60, by + 40, -60 - 30 * inout(seg(t, 0, 0.3)))
         if 0.5 <= t < 1.2:                                                       # borrifo: gotas saem com V04 e caem com V08
@@ -169,7 +170,7 @@ def montar():
         u = inout(t / P['dur']); return dict(cam=lerp3((-12, 3.3, 24), (-3, 3.0, 23), u), alvo=lerp3((-2, 2.2, 0), (1, 2.0, 0), u), fov=40)
     def p_ma_geral(t, T, P):
         fr = placa(P, T)[0]; cam, _ = cam_de(P, t)
-        boneco(fr, cam, 'messi', 'casual', 'em_pe', (4.2, hp('messi', 'casual', 'em_pe'), 14.4), 200, T, sombra='projetada')
+        boneco(fr, cam, 'messi', 'casual', 'em_pe', (1.6, hp('messi', 'casual', 'em_pe'), 12.6), 190, T, sombra='projetada')
         return fr
     plano('ma_geral', 3.2, 'casa', p_ma_geral, c3='mansao', cam=j_ma_geral, entrada='radial')
     som('whoosh', -0.2); som('grilos', 0.0)
@@ -180,8 +181,7 @@ def montar():
         return dict(cam=der3(P, t, (1.05, n[1] + 0.15, MES_M[1] - 2.6), (n[0], n[1] + 0.05, n[2]), 0.03), alvo=(n[0], n[1] + 0.05, n[2]), fov=36)
     def p_ma_messi(t, T, P):
         fr = desfoca(placa(P, T)[0], 3); cam, _ = cam_de(P, t)
-        n = juntas('messi', 'casual', 'em_pe', (MES_M[0], hp('messi', 'casual', 'em_pe'), MES_M[1]), 180, T)['pescoco']
-        close(fr, cam, 'messi', 'casual', n, T, estado=mesa_estado('messi', T, ('expr', 3) if t < 0.4 else ('expr', 1)), yaw=180)
+        close(fr, cam, 'messi', 'casual', None, T, estado=mesa_estado('messi', T, ('expr', 3) if t < 0.4 else ('expr', 1)), corpo=('em_pe', (MES_M[0], hp('messi', 'casual', 'em_pe'), MES_M[1]), 180))
         return fr
     plano('ma_messi', 0.4 + D['m6'] + 0.4, 'casa', p_ma_messi, c3='mansao', cam=j_ma_messi)
     BOTAO = (1.05, 1.31, 0.26)
@@ -203,7 +203,7 @@ def montar():
     # 3.4 a porta abre (V04); Neymar de boné e chinelo
     NEY_P = (0.0, 0.12)
     diz('n5', 1.0)
-    def j_porta(t, P): return dict(cam=der3(P, t, (0.85, 1.55, 3.7), (0.0, 1.45, 0.0), 0.03), alvo=(0.0, 1.45, 0.0), fov=36, porta=eout(seg(t, 0.25, 0.85)))
+    def j_porta(t, P): return dict(cam=der3(P, t, (0.7, 1.55, 2.75), (0.0, 1.4, 0.0), 0.03), alvo=(0.0, 1.4, 0.0), fov=36, porta=eout(seg(t, 0.25, 0.85)))
     def p_porta(t, T, P):
         fr = placa(P, T)[0]; cam, _ = cam_de(P, t)
         if t > 0.6:
@@ -216,8 +216,7 @@ def montar():
     def j_mes_porta(t, P): return dict(cam=der3(P, t, (-0.55, 1.6, 0.25), (0.35, 1.5, 2.0), 0.03), alvo=(0.35, 1.5, 2.0), fov=34)
     def p_mes_porta(t, T, P):
         fr = desfoca(placa(P, T)[0], 2); cam, _ = cam_de(P, t)
-        n = juntas('messi', 'casual', 'em_pe', (0.35, hp('messi', 'casual', 'em_pe'), 2.0), 185, T)['pescoco']
-        close(fr, cam, 'messi', 'casual', n, T, estado=mesa_estado('messi', T, ('expr', 1)), yaw=185, sobra=1300)
+        close(fr, cam, 'messi', 'casual', None, T, estado=mesa_estado('messi', T, ('expr', 1)), corpo=('em_pe', (0.35, hp('messi', 'casual', 'em_pe'), 2.0), 185))
         E.primeiro_plano(fr, 'ney', 'casual', 1700, 1350, 2.8, True, blur=14)
         return fr
     plano('ma_mes_porta', 0.2 + D['m7'] + 0.5, 'casa', p_mes_porta, c3='mansao', cam=j_mes_porta)
@@ -300,8 +299,8 @@ def montar():
         return dict(cam=(x + 1.9, 1.55, 1.2), alvo=(x, 1.45, 3.6), fov=32)
     def p_ney_passa(t, T, P):
         fr = desfoca(placa(P, T)[0], 4); cam, _ = cam_de(P, t); x = -1.6 + 1.3 * inout(t / P['dur'])
-        n = juntas('ney', 'barca', 'em_pe', (x, hp('ney', 'barca', 'em_pe'), 3.6), 160, T)['pescoco']
-        close(fr, cam, 'ney', 'barca', (n[0], n[1] + 0.012 * abs(math.sin(T * 6.6)), n[2]), T, estado=('expr', 1), yaw=160)
+        fase = T * 6.6
+        close(fr, cam, 'ney', 'barca', None, T, estado=('expr', 1), corpo=(pose_andar(fase, 0.6), (x, hp('ney', 'barca', 'em_pe') + bob_andar(fase, 0.6), 3.6), 160))
         return fr
     plano('ct_ney_passa', 0.25 + D['j1'] + 0.4, 'ct', p_ney_passa, c3='ct', cam=j_ney_passa)
     # 5.3 rondo: o Neymar dá uma caneta (bola V08 entre as pernas, rebote V09); travelling V17
@@ -348,8 +347,7 @@ def montar():
         return dict(cam=(n[0] - 0.4, n[1] + 0.12, n[2] - 1.6), alvo=a, fov=32)
     def p_ct_ney(t, T, P):
         fr = desfoca(placa(P, T)[0], 5); cam, _ = cam_de(P, t)
-        n = juntas('ney', 'barca', 'em_pe', (-2.6, hp('ney', 'barca', 'em_pe'), -2.0), 200, T)['pescoco']
-        close(fr, cam, 'ney', 'barca', n, T, estado=mesa_estado('ney', T, ('expr', 2)), yaw=200)
+        close(fr, cam, 'ney', 'barca', None, T, estado=mesa_estado('ney', T, ('expr', 2)), corpo=('em_pe', (-2.6, hp('ney', 'barca', 'em_pe'), -2.0), 200))
         dx, dy = E.treme(t, 0.15, 0.45, 14)
         return E.camera(fr, 1.03, dx=dx, dy=dy)
     plano('ct_ney_n9', 0.15 + D['n9'] + 0.35, 'ct', p_ct_ney, c3='ct', cam=j_ct_ney)
@@ -381,11 +379,11 @@ def montar():
     plano('de_sai', 3.0, 'ct', p_de_sai, c3='ct', cam=j_de_sai)
     NEY_A = (-26.0, -40.35); MES_A = (-25.15, -40.1)
     diz('m13', 1.3)
-    def j_abraco(t, P): return dict(cam=der3(P, t, (-22.7, 1.55, -38.0), (-25.6, 1.35, -40.2), 0.04), alvo=(-25.6, 1.35, -40.2), fov=34)
+    def j_abraco(t, P): return dict(cam=der3(P, t, (-25.4, 1.6, -36.3), (-25.6, 1.35, -40.2), 0.04), alvo=(-25.6, 1.35, -40.2), fov=34)
     def p_abraco(t, T, P):
         fr = placa(P, T)[0]; cam, _ = cam_de(P, t)
         k = lateral(seg(t, 0.2, 1.0))                                            # chegam e assentam no abraço (V17)
-        nx = -26.0 + 0.3 * k; mx = -25.15 - 0.2 * k
+        nx = -26.0 + 0.12 * k; mx = -25.15 - 0.08 * k
         boneco(fr, cam, 'ney', 'casual', ('em_pe', 'abraco', k), (nx, hp('ney', 'casual', 'em_pe'), NEY_A[1]), 70, T,
                estado=('expr', 5) if t > 1.0 else None, sombra='projetada')
         boneco(fr, cam, 'messi', 'barca', ('em_pe', 'abraco', k), (mx, hp('messi', 'barca', 'em_pe'), MES_A[1]), -110, T,
@@ -402,8 +400,7 @@ def montar():
         if t < 1.4:
             jun, _ = boneco(fr, cam, 'ney', 'casual', pose_andar(fase, 0.8), (x, hp('ney', 'casual', 'em_pe') + bob_andar(fase, 0.8), -41.2), -90, T, sombra='projetada')
             mochila(fr, cam, jun, 'e')
-        n = juntas('messi', 'barca', 'em_pe', (MES_A[0], hp('messi', 'barca', 'em_pe'), MES_A[1]), -20, T)['pescoco']
-        close(fr, cam, 'messi', 'barca', n, T, estado=('expr', 5) if t < 1.4 else mesa_estado('messi', T, ('expr', 5)), flip=False if t < 1.2 else None, yaw=-20)
+        close(fr, cam, 'messi', 'barca', None, T, estado=('expr', 5) if t < 1.4 else mesa_estado('messi', T, ('expr', 5)), flip=False if t < 1.2 else None, corpo=('em_pe', (MES_A[0], hp('messi', 'barca', 'em_pe'), MES_A[1]), -20))
         return fr
     plano('de_mes_so', 1.4 + D['m14'] + 1.0, 'ct', p_mes_so, c3='ct', cam=j_mes_so)
 
@@ -438,7 +435,7 @@ def montar():
     def camisa10(fr, cam, jun):
         (ax, ay), _ = cam.proj(jun['pulso_e']); (bx, by), _ = cam.proj(jun['pulso_d'])
         w = abs(bx - ax) * 1.15; c = CAMISA_PSG.resize((max(4, int(w)), max(4, int(w * CAMISA_PSG.height / CAMISA_PSG.width))), Image.LANCZOS)
-        c = E.ilumina(c); fr.paste(c, (int((ax + bx) / 2 - c.width / 2), int(min(ay, by) - c.height * 0.08)), c)
+        c = E.ilumina(c); fr.paste(c, (int((ax + bx) / 2 - c.width / 2), int(min(ay, by) - c.height * 0.98)), c)
     def j_psg(t, P):
         u = pushin(t / P['dur'])
         return dict(cam=lerp3((0, 13, 34), (0, 3.6, 9.5), u), alvo=lerp3((0, 4, -2), (0, 2.6, -1), u), fov=44, confete=t * 0.35, flash=t)
@@ -485,11 +482,10 @@ def montar():
     diz('n10', 0.2)
     def j_pr_ney(t, P):
         n = juntas('ney', 'psg', SENT, (NEY_PR[0], hp('ney', 'psg', SENT), NEY_PR[1]), 0, 0)['pescoco']; a = (n[0] + 0.05, n[1] + 0.02, n[2])
-        return dict(cam=der3(P, t, (n[0] + 0.55, n[1] + 0.1, n[2] + 1.9), a, 0.04), alvo=a, fov=32, fg=['mesa'], flash=t)
+        return dict(cam=der3(P, t, (n[0] + 0.45, n[1] + 0.42, n[2] + 2.3), a, 0.04), alvo=a, fov=30, fg=['mesa'], flash=t)
     def p_pr_ney(t, T, P):
         bg, fg = placa(P, T); bg = desfoca(bg, 4); cam, _ = cam_de(P, t)
-        n = juntas('ney', 'psg', SENT, (NEY_PR[0], hp('ney', 'psg', SENT), NEY_PR[1]), 0, T)['pescoco']
-        close(bg, cam, 'ney', 'psg', n, T, estado=mesa_estado('ney', T, ('boca', 'SORRI')), flip=False)
+        close(bg, cam, 'ney', 'psg', None, T, estado=mesa_estado('ney', T, ('boca', 'SORRI')), flip=False, corpo=(SENT, (NEY_PR[0], hp('ney', 'psg', SENT), NEY_PR[1]), 0))
         if fg: bg.paste(fg, (0, 0), fg)
         E.flashes_foto(bg, T, 0.5); E.tarja(bg, 'NEYMAR JR', 'Paris Saint-Germain', t - 0.4, dur=3.4)
         return bg
@@ -501,8 +497,7 @@ def montar():
     som('plim', 0.3)
     def p_final(t, T, P):                                                           # olha o celular, depois a câmera; parada e crash zoom
         bg, fg = placa(P, T); bg = desfoca(bg, 4); cam, _ = cam_de(P, t)
-        n = juntas('ney', 'psg', SENT, (NEY_PR[0], hp('ney', 'psg', SENT), NEY_PR[1]), 0, T)['pescoco']
-        close(bg, cam, 'ney', 'psg', n, T, estado=('expr', 3) if t > 0.5 else ('expr', 1), flip=t < 0.5, mexe=0.2)
+        close(bg, cam, 'ney', 'psg', None, T, estado=('expr', 3) if t > 0.5 else ('expr', 1), flip=t < 0.5, mexe=0.2, corpo=(SENT, (NEY_PR[0], hp('ney', 'psg', SENT), NEY_PR[1]), 0))
         if fg: bg.paste(fg, (0, 0), fg)
         return E.camera(bg, 1.0 + 0.3 * eout(seg(t, 0.5, 0.75)), 960, 420)
     plano('pr_final', 2.2, 'colet', p_final, c3='psg', cam=j_pr_ney)
@@ -625,6 +620,16 @@ if __name__ == '__main__':
     json.dump([{'plano': p['nome'], 'inicio': round(p['ini'], 3), 'dur': round(p['dur'], 3)} for p in E.PLANOS],
               open(os.path.join(AUD3, 'linha_do_tempo.json'), 'w'), ensure_ascii=False, indent=1)
     if sys.argv[1:] == ['jobs']: jobs(); raise SystemExit
+    if sys.argv[1:2] == ['refaz']:                       # python3 ep3.py refaz plano1,plano2 → jobs só desses planos (placas3/<cena>/refaz.json)
+        jobs(); nomes = sys.argv[2].split(','); por = {}
+        for P in E.PLANOS:
+            if P['nome'] in nomes:
+                a, b = math.ceil(P['ini'] * FPS - 1e-9), math.ceil((P['ini'] + P['dur']) * FPS - 1e-9)
+                js = [j for j in json.load(open(os.path.join(PL3, P['c3'], 'jobs.json'))) if a <= int(j['id'][1:]) < b]
+                por.setdefault(P['c3'], []).extend(js)
+        for c, js in por.items(): json.dump(js, open(os.path.join(PL3, c, 'refaz.json'), 'w')); print('refaz', c, len(js))
+        raise SystemExit
+    if sys.argv[1:] == ['audio']: trilha.gera = gera3; E.audio(); efeitos_novos(); print('mix ok'); raise SystemExit
     prepara(); os.makedirs(E.SAIDA, exist_ok=True)
     if len(sys.argv) > 1:
         alvo = [int(p['ini'] * FPS + p['dur'] * FPS * 0.6) for p in E.PLANOS] if sys.argv[1] == 'planos' else [int(a) for a in sys.argv[1].split(',')]

@@ -67,7 +67,7 @@ def pose_andar(fase, amp=1.0, base=None):
     return p
 def bob_andar(fase, amp=1.0): return 0.035 * abs(math.cos(fase)) * amp
 B.POSES['abraco'] = B.pose(tronco=(6, 0), cabeca=(4, 0), braco_e=(70, 70), antebraco_e=(20, 140), braco_d=(70, 70), antebraco_d=(20, 140))
-B.POSES['segura_camisa'] = B.pose(cabeca=(-6, 0), braco_e=(150, 20), antebraco_e=(160, 30), braco_d=(150, 20), antebraco_d=(160, 30))
+B.POSES['segura_camisa'] = B.pose(cabeca=(-6, 0), braco_e=(162, 8), antebraco_e=(172, 8), braco_d=(162, 8), antebraco_d=(172, 8))
 B.POSES['alonga'] = B.pose(tronco=(4, 0), braco_e=(160, -10), antebraco_e=(175, -20), braco_d=(8, 0))
 B.POSES['ombros'] = B.pose(braco_e=(30, 10), antebraco_e=(-60, 60), braco_d=(30, 10), antebraco_d=(-60, 60))
 
@@ -134,8 +134,12 @@ def boneco(fr, cam, quem, kit, pose, raiz, yaw, T, estado=None, extra=None, chao
         if sombra == 'sentado': contato(fr, cam, [(jun['pelvis'][0], chao, jun['pelvis'][2])], 110, 0.3); contato(fr, cam, pes, 100, 0.12)
     if desenha: fr.paste(lay, (0, 0), lay)
     return jun, lay
-def close(fr, cam, quem, kit, pescoco, T, estado=None, flip=None, mexe=1.0, sobra=1100, yaw=None):
-    """Busto em alta resolução preso no pescoço 3D (escala pela altura da cabeça projetada)."""
+def close(fr, cam, quem, kit, pescoco, T, estado=None, flip=None, mexe=1.0, sobra=1100, yaw=None, corpo=None):
+    """Busto em alta resolução preso no pescoço 3D (escala pela altura da cabeça projetada).
+    corpo=(pose, raiz, yaw[, extra]): desenha o esqueleto embaixo e funde a base do busto nele (nada de tronco esticado)."""
+    if corpo is not None:
+        pose, raiz, yw = corpo[:3]; ex = corpo[3] if len(corpo) > 3 else None
+        jun = juntas(quem, kit, pose, raiz, yw, T, ex); pescoco = jun['pescoco']; yaw = yw if yaw is None else yaw
     if flip is None: flip = olha_direita(cam, pescoco, yaw) if yaw is not None else False
     art = E.BUSTO[(quem, kit)]; img = art['boca']['B01']
     cx, cy, hh = E.pescoco_busto(img)
@@ -144,6 +148,10 @@ def close(fr, cam, quem, kit, pescoco, T, estado=None, flip=None, mexe=1.0, sobr
     esc = (ny - ty) / hh
     if flip: cx = img.width - cx
     x = nx + (img.width / 2 - cx) * esc; yb = ny + (img.height - cy) * esc
+    if corpo is not None and yb < sobra:
+        boneco(fr, cam, quem, kit, pose, raiz, yw, T, estado=estado, extra=ex, flip=flip, sombra='contato')
+        E.busto(fr, quem, kit, x, yb, esc, T, flip=flip, estado=estado, mexe=mexe * 0.4, funde=0.22)
+        return
     tronco = max(0, int((sobra - yb) / esc) + 2)
     E.busto(fr, quem, kit, x, yb, esc, T, flip=flip, estado=estado, mexe=mexe, tronco=tronco)
 def em_pe(fr, cam, img, pe, alt=2.0, flip=False, rot=0.0, sombra=True, sobe=0.0):
