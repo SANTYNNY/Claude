@@ -203,3 +203,15 @@ Same character, head only, 3/4 view facing left, same position and size, 6 versi
 ```
 Same character, separate body parts on plain white background for cut-out animation: left arm and right arm each in 3 poses (relaxed down, bent with hand on chest, raised pointing finger), each part isolated with space between them, same scale as the full body sheet.
 ```
+
+### Cabeça em 4 vistas no modelo da folha do Messi (frente, 3/4, lado, costas)
+O modelo é a folha da cabeça do Messi que o usuário fez: cabeça e pescoço em 4 vistas, fundo branco, 16:9. Use este prompt como primeiro passo de cada jogador. Os prompts de boca e expressão acima são feitos depois, na mesma conversa.
+
+**Cristiano Ronaldo**
+```
+2D cartoon character turnaround sheet, same style as before: adult TV animation, flat colors with simple soft shading, clean dark brown-black outline. Head and neck only of a caricature of a famous Portuguese football star, age 32: short dark brown hair styled up with gel and a sharp side part, very short faded sides, clean-shaven, strong square jaw, well-groomed thick eyebrows, confident half smile, tanned skin, small diamond stud earring. Four views side by side in one row, same size and same eye line: front view, 3/4 view facing right, side view (profile facing right), back view showing the haircut and the nape. Neutral expression, mouth closed. Plain white background, 16:9.
+```
+**Philippe Coutinho**
+```
+2D cartoon character turnaround sheet, same style as before: adult TV animation, flat colors with simple soft shading, clean dark brown-black outline. Head and neck only of a caricature of a famous Brazilian football playmaker, age 25: short black hair with a neat fade and a defined side part, light stubble beard and thin moustache, slightly prominent ears, round friendly eyes, light brown skin, soft friendly smile. Four views side by side in one row, same size and same eye line: front view, 3/4 view facing right, side view (profile facing right), back view showing the haircut and the nape. Neutral expression, mouth closed. Plain white background, 16:9.
+```
