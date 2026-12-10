@@ -352,3 +352,34 @@ Same character and exactly the same style as the attached full body sheet: adult
 Same character, same clothes and same style. Full body SITTING turnaround sheet: front view, 3/4 view facing right, side view (profile facing right), back view, side by side, same size, feet on the same line. Relaxed slouched sitting on an invisible seat (do NOT draw any chair, sofa or box): back leaning slightly backwards, legs a bit apart and stretched forward, feet flat on the floor, one arm resting along an invisible backrest, the other hand on the thigh, confident cocky attitude. Plain white background, 16:9, no text.
 ```
 Uniforme de jogo em vez da roupa de casa: troque a frase "Now wearing casual home clothes: ..." pela descrição do uniforme da folha em pé.
+
+## Uniformes: Barcelona 2016/17 e PSG 2017/18
+Regra da biblioteca: **sem escudo, patrocínio, marca de fornecedor ou texto**. A camisa fica reconhecível só pelas cores e pelo desenho (listras, gola, faixa). Use o mesmo chat do Gemini em que estão as folhas do elenco, para manter o traço.
+
+### 1. Folha do uniforme (camisa, calção e meião sozinhos)
+**Barcelona:**
+```
+2D cartoon flat clothing sheet, same style as the character sheets: flat colors, 2-tone cel shading, thick dark brown-black outline. A football kit laid flat, no body inside: shirt front view and shirt back view side by side, shorts and one pair of socks below. Shirt: wide vertical stripes alternating royal blue and deep garnet red (about 5 stripes on the front, the centre stripe is blue), raglan sleeves in solid royal blue, simple round blue crew neck, plain blue cuffs. Back: the same stripes. Shorts: royal blue. Socks: royal blue with a thin garnet band at the top. No crest, no logos, no sponsor, no text, no numbers. Plain white background, 16:9.
+```
+**PSG:**
+```
+2D cartoon flat clothing sheet, same style as the character sheets: flat colors, 2-tone cel shading, thick dark brown-black outline. A football kit laid flat, no body inside: shirt front view and shirt back view side by side, shorts and one pair of socks below. Shirt: dark navy blue body, raglan sleeves in dark burgundy maroon, round crew neck in navy with a thin red and white trim, one thin bright red vertical stripe running down the centre of the front from the collar to the hem. Back: plain dark navy body with the same maroon sleeves. Shorts: dark navy. Socks: dark navy with a thin red band at the top. No crest, no logos, no sponsor, no text, no numbers. Plain white background, 16:9.
+```
+
+### 2. Uniforme vestido no corpo padrão (4 vistas)
+Anexe a folha do **corpo padrão** (`elenco/corpo_padrao/folha_*.jpg`) e a folha do item 1:
+```
+Same faceless standard body and same style as the attached sheet, now wearing the attached [Barcelona-style blue and garnet striped / PSG-style navy and maroon] kit exactly as drawn in the clothing sheet. Full body turnaround: front view, 3/4 view facing left, side view (profile facing left), back view, all the same height with the feet on the same line. Neutral standing pose, arms down and slightly away from the body, legs slightly apart, nothing touching. Keep the same proportions, outline thickness and flat 2-tone shading. No crest, no logos, no sponsor, no text. Plain white background, 16:9.
+```
+
+### 3. Jogador com o uniforme (exemplos)
+Anexe a folha de cabeça e a de corpo do jogador e a folha do uniforme:
+```
+Same character and same style as the attached sheets, now wearing the attached [KIT] kit exactly as drawn in the clothing sheet, with a big white number [N] on the back and a small one on the front centre. Full body turnaround: front view, 3/4 view facing left, side view (profile facing left), back view, all the same height with the feet on the same line. Neutral standing pose, arms down and slightly away from the body, legs slightly apart, nothing touching. Keep his face, hair, tattoos and body proportions exactly the same. Football boots in [COR DA CHUTEIRA]. No crest, no logos, no sponsor, no text other than the number. Plain white background, 16:9.
+```
+| Jogador | [KIT] | [N] | Chuteira |
+|---|---|---|---|
+| Neymar (Barça 16/17) | Barcelona-style blue and garnet striped | 11 | pink |
+| Neymar (PSG 17/18) | PSG-style navy and maroon | 10 | pink |
+| Messi (Barça 16/17) | Barcelona-style blue and garnet striped | 10 | white |
+| Coutinho (Barça) | Barcelona-style blue and garnet striped | 14 | blue |
