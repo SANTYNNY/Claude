@@ -344,7 +344,7 @@ def montar():
     diz('n9', 0.15)
     def j_ct_ney(t, P):
         n = juntas('ney', 'barca', 'em_pe', (-2.6, hp('ney', 'barca', 'em_pe'), -2.0), 200, 0)['pescoco']; a = (n[0], n[1] + 0.06, n[2])
-        return dict(cam=(n[0] - 0.4, n[1] + 0.12, n[2] - 1.6), alvo=a, fov=32)
+        return dict(cam=der3(P, t, (n[0] - 0.4, n[1] + 0.12, n[2] - 1.6), a, 0.03), alvo=a, fov=32)    # deriva CH-C02 (V05), nunca congelada
     def p_ct_ney(t, T, P):
         fr = desfoca(placa(P, T)[0], 5); cam, _ = cam_de(P, t)
         close(fr, cam, 'ney', 'barca', None, T, estado=mesa_estado('ney', T, ('expr', 2)), corpo=('em_pe', (-2.6, hp('ney', 'barca', 'em_pe'), -2.0), 200))
@@ -400,7 +400,7 @@ def montar():
         return dict(cam=der3(P, t, (n[0] + 0.5, n[1] + 0.1, n[2] + 1.9), a, 0.03), alvo=a, fov=34)
     def p_mes_so(t, T, P):
         fr = desfoca(placa(P, T)[0], 4); cam, _ = cam_de(P, t)
-        x = -26.3 - 3.0 * inout(seg(t, 0.0, 1.6)); fase = T * 6.2                   # o Neymar sai de quadro andando
+        x = -26.3 - 3.0 * sai(seg(t, 0.0, 1.6)); fase = T * 6.2                     # o Neymar sai de quadro andando (saída V03)
         if t < 1.4:
             jun, _ = boneco(fr, cam, 'ney', 'casual', pose_andar(fase, 0.8), (x, hp('ney', 'casual', 'em_pe') + bob_andar(fase, 0.8), -41.2), -90, T, sombra='projetada')
             mochila(fr, cam, jun, 'e')
@@ -496,7 +496,7 @@ def montar():
     plano('pr_ney', 0.2 + D['n10'] + 0.5, 'colet', p_pr_ney, c3='psg', cam=j_pr_ney)
     som('fotos', 0.4)
     def p_cel(t, T, P):
-        fr = E.fundo('cel3'); return E.camera(fr, 1.0 + 0.05 * V('V07', t / P['dur']), 960, 500, dy=3 * math.sin(t * 3))
+        fr = E.fundo('cel3'); return E.camera(fr, 1.0 + 0.05 * V('V07', t / P['dur']), 960, 500)          # close V07, sem balanço de mão (11-curvas: não se aplica no Champions)
     plano('pr_cel', 3.0, 'colet', p_cel)
     som('plim', 0.3)
     def p_final(t, T, P):                                                           # olha o celular, depois a câmera; parada e crash zoom

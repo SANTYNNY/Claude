@@ -1,7 +1,7 @@
 /* Paris ao entardecer (v3, cena 8). Avenida ao longo de x, prédios haussmannianos nos dois lados (z=±16), árvores, postes,
    Torre Eiffel ao fundo em (40,0,-150). Carro preto com interior (assentos, painel, janelas abertas) na posição job.carro (x),
    faixa z=2. Dentro do carro: banco de trás em x=carro-0.6, olhos do passageiro em y≈1.15; janela esquerda olha para -z (a torre). */
-import { THREE, S, grupo, cv, mat, luzMat, m, rbox, ponto, sol, rr, semente, texRuido, texLadrilho, fundo, aoQuadro, pronto } from './base.js';
+import { THREE, S, grupo, cv, mat, luzMat, m, rbox, ponto, sol, rr, semente, texRuido, texLadrilho, texCouro, texMadeira, fundo, aoQuadro, pronto } from './base.js';
 semente(75); fundo('#f2b67a');
 const ceu = cv(1024, 512, (c, w, h) => { const g = c.createLinearGradient(0, 0, 0, h); g.addColorStop(0, '#3a4f8a'); g.addColorStop(0.45, '#c98a8a'); g.addColorStop(0.75, '#f4b06a'); g.addColorStop(1, '#ffd59a'); c.fillStyle = g; c.fillRect(0, 0, w, h);
   for (let i = 0; i < 14; i++) { const x = rr() * w, y = 60 + rr() * h * 0.4; c.fillStyle = 'rgba(255,190,150,0.55)'; for (let k = 0; k < 6; k++) { c.beginPath(); c.ellipse(x + k * 18, y + (rr() - 0.5) * 6, 30 + rr() * 20, 6 + rr() * 4, 0, 0, 7); c.fill(); } } });
@@ -53,15 +53,16 @@ const arcoG = new THREE.TorusGeometry(13, 1, 6, 24, Math.PI); for (const r of [0
 const brilho = new THREE.PointLight(0xffc070, 50, 80, 2); brilho.position.set(0, 60, 10); torre.add(brilho);
 // carro preto com interior aberto (janelas sem vidro para a câmera ver dentro e fora)
 const carro = new THREE.Group(); grupo('carro').add(carro);
-const lata = mat(0x0c0d10, { metalness: 0.8, roughness: 0.25, envMapIntensity: 1.5 }), couro = mat(0xc8b49a, { roughness: 0.65 }), painel = mat(0x1e1e22, { roughness: 0.6 });
+const lata = mat(0x0c0d10, { metalness: 0.8, roughness: 0.25, envMapIntensity: 1.5 }), couro = mat(0xffffff, { map: texCouro('#a8836a', 'rgba(80,50,34,0.28)', 'rgba(240,226,200,0.55)', 4, [1, 1]), roughness: 0.65 }), nogueira = mat(0xffffff, { map: texMadeira([110, 66, 40], [4, 1], 3, false), roughness: 0.4 }), painel = mat(0x1e1e22, { roughness: 0.6 });
 function p(geo, mt, x, y, z) { const k = new THREE.Mesh(geo, mt); k.position.set(x, y, z); k.castShadow = k.receiveShadow = true; carro.add(k); return k; }
 p(rbox(1.35, 0.7, 2, 0.22), lata, 1.85, 0.7, 0); p(rbox(0.8, 0.75, 2, 0.22), lata, -2.12, 0.72, 0);   // capô e porta-malas
 p(new THREE.BoxGeometry(3.0, 0.05, 1.95), lata, -0.28, 1.53, 0);                                          // teto
-const forro = mat(0xd9ccb8, { map: texRuido('#d9ccb8', 'rgba(90,70,50,A)', 6000, 2, 0.08), roughness: 0.95 });
+const forro = mat(0xece6dc, { map: texRuido('#ece6dc', 'rgba(90,70,50,A)', 6000, 2, 0.08), roughness: 0.95 });
 p(new THREE.BoxGeometry(2.9, 0.02, 1.85), forro, -0.28, 1.5, 0);                                         // forro do teto
 for (const x of [-1.74, -0.35, 1.15]) for (const z of [-0.94, 0.94]) p(new THREE.BoxGeometry(x === -0.35 ? 0.08 : 0.14, 0.52, 0.05), lata, x, 1.26, z);   // colunas A, B, C
 for (const z of [-0.95, 0.95]) { p(new THREE.BoxGeometry(2.95, 0.66, 0.05), lata, -0.28, 0.68, z);                          // portas (lado de fora)
   p(new THREE.BoxGeometry(2.9, 0.5, 0.03), mat(0x2a2522, { roughness: 0.7 }), -0.28, 0.72, z * 0.97);                       // painel interno
+  p(new THREE.BoxGeometry(2.9, 0.09, 0.035), nogueira, -0.28, 0.93, z * 0.965);                                              // friso de madeira
   p(rbox(2.6, 0.06, 0.1, 0.02), couro, -0.35, 0.82, z * 0.92);                                                              // apoio de braço
   p(new THREE.BoxGeometry(2.9, 0.04, 0.08), mat(0xb8a68a, { metalness: 0.6, roughness: 0.3 }), -0.28, 1.0, z * 0.96); }     // friso da janela
 p(new THREE.BoxGeometry(0.05, 0.55, 1.85), new THREE.MeshStandardMaterial({ color: 0x8aa0b8, transparent: true, opacity: 0.18, roughness: 0.05 }), 1.2, 1.25, 0).rotation.z = 0.45;
@@ -72,7 +73,7 @@ p(new THREE.BoxGeometry(4.5, 0.05, 1.85), mat(0x1a1716), 0, 0.42, 0);           
 p(rbox(0.62, 0.17, 1.75, 0.06), couro, -0.98, 0.54, 0); p(rbox(0.17, 0.62, 1.75, 0.06), couro, -1.36, 0.92, 0).rotation.z = -0.12;   // banco de trás
 for (const z of [-0.5, 0, 0.5]) p(new THREE.BoxGeometry(0.02, 0.5, 0.01), mat(0x9a866a), -1.27, 0.95, z + 0.25);                          // costuras
 for (const z of [-0.45, 0.45]) { p(rbox(0.55, 0.16, 0.62, 0.05), couro, 0.48, 0.55, z); p(rbox(0.15, 0.6, 0.58, 0.05), couro, 0.18, 0.9, z).rotation.z = -0.1; p(rbox(0.12, 0.2, 0.34, 0.04), couro, 0.13, 1.3, z); }
-p(rbox(0.45, 0.28, 1.85, 0.06), painel, 1.0, 0.92, 0); p(new THREE.BoxGeometry(0.02, 0.08, 0.5), luzMat(0x6fb8ff), 0.78, 1.0, 0);
+p(rbox(0.45, 0.28, 1.85, 0.06), painel, 1.0, 0.92, 0); p(new THREE.BoxGeometry(0.03, 0.08, 1.8), nogueira, 0.77, 0.9, 0); p(new THREE.BoxGeometry(0.02, 0.08, 0.5), luzMat(0x6fb8ff), 0.78, 1.0, 0);
 p(new THREE.TorusGeometry(0.18, 0.025, 8, 20).rotateY(Math.PI / 2).rotateZ(-0.4), painel, 0.74, 1.06, -0.45);
 for (const [x, z] of [[-1.55, 0.95], [1.55, 0.95], [-1.55, -0.95], [1.55, -0.95]]) { p(new THREE.CylinderGeometry(0.36, 0.36, 0.26, 24).rotateX(Math.PI / 2), mat(0x111111), x, 0.36, z); p(new THREE.CylinderGeometry(0.22, 0.22, 0.27, 16).rotateX(Math.PI / 2), mat(0x8a8c92, { metalness: 1, roughness: 0.3 }), x, 0.36, z); }
 for (const z of [-0.7, 0.7]) { p(new THREE.BoxGeometry(0.05, 0.1, 0.4), luzMat(0xffffff), 2.52, 0.68, z); p(new THREE.BoxGeometry(0.05, 0.08, 0.45), luzMat(0xff2a2a), -2.52, 0.7, z); }

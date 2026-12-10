@@ -3,18 +3,32 @@
 import { THREE, S, grupo, cv, mat, luzMat, m, rbox, ponto, rr, semente, texMadeira, texLadrilho, fundo, aoQuadro, pronto } from './base.js';
 semente(23); fundo('#20242c');
 const X0 = -6, X1 = 6, Z0 = -3.6, Z1 = 5, ALT = 3.0;
-const tl = new THREE.TextureLoader(); const tCamisa = tl.load('tex/camisa_barca.png'); tCamisa.colorSpace = THREE.SRGBColorSpace;
-m(new THREE.PlaneGeometry(X1 - X0, Z1 - Z0).rotateX(-Math.PI / 2), mat(0xffffff, { map: texLadrilho('#8c949c', 'rgba(50,56,64,0.55)', 10, [6, 4]), roughness: 0.35, envMapIntensity: 0.8 }), 'sala', 0, 0, (Z0 + Z1) / 2, 0, false);
+const tl = new THREE.TextureLoader(); const tEsc = tl.load('tex/escudo_barca.png');
+/* camisa pendurada = mesmo uniforme que os jogadores vestem (listras finas grená e azul-marinho, manga azul com punho grená, gola V) */
+const tCamisa = cv(512, 512, (c, w, h) => {
+  const corpo = new Path2D(); corpo.moveTo(170, 40); corpo.lineTo(205, 30); corpo.quadraticCurveTo(256, 80, 307, 30); corpo.lineTo(342, 40); corpo.lineTo(480, 110); corpo.lineTo(440, 220);
+  corpo.lineTo(375, 190); corpo.lineTo(380, 490); corpo.lineTo(132, 490); corpo.lineTo(137, 190); corpo.lineTo(72, 220); corpo.lineTo(32, 110); corpo.closePath();
+  c.save(); c.clip(corpo); c.fillStyle = '#1b2a6b'; c.fillRect(0, 0, w, h);
+  for (let x = 140; x < 380; x += 34) { c.fillStyle = '#a3123f'; c.fillRect(x, 30, 17, 470); }
+  c.fillStyle = '#1b2a6b'; c.beginPath(); c.moveTo(170, 40); c.lineTo(32, 110); c.lineTo(72, 220); c.lineTo(137, 190); c.closePath(); c.fill();
+  c.beginPath(); c.moveTo(342, 40); c.lineTo(480, 110); c.lineTo(440, 220); c.lineTo(375, 190); c.closePath(); c.fill();
+  c.strokeStyle = '#a3123f'; c.lineWidth = 14; c.beginPath(); c.moveTo(38, 128); c.lineTo(76, 210); c.moveTo(474, 128); c.lineTo(436, 210); c.stroke();
+  c.fillStyle = 'rgba(0,0,0,0.22)'; c.fillRect(132, 300, 248, 190); c.restore();
+  c.fillStyle = '#e9edf0'; c.beginPath(); c.moveTo(205, 30); c.lineTo(256, 92); c.lineTo(307, 30); c.quadraticCurveTo(256, 60, 205, 30); c.fill();
+  c.strokeStyle = '#a3123f'; c.lineWidth = 8; c.beginPath(); c.moveTo(203, 32); c.lineTo(256, 96); c.lineTo(309, 32); c.stroke();
+  c.strokeStyle = '#231819'; c.lineWidth = 7; c.stroke(corpo); });
+const escCam = new THREE.MeshBasicMaterial({ map: tEsc, transparent: true }); tEsc.colorSpace = THREE.SRGBColorSpace;
+m(new THREE.PlaneGeometry(X1 - X0, Z1 - Z0).rotateX(-Math.PI / 2), mat(0xffffff, { map: texLadrilho('#8c949c', 'rgba(40,46,54,0.8)', 10, [6, 4]), roughness: 0.35, envMapIntensity: 0.8 }), 'sala', 0, 0, (Z0 + Z1) / 2, 0, false);
 m(new THREE.PlaneGeometry(X1 - X0, Z1 - Z0).rotateX(Math.PI / 2), mat(0xe6e8ea), 'sala', 0, ALT, (Z0 + Z1) / 2, 0, false);
-const azulejo = mat(0xffffff, { map: texLadrilho('#e9edf0', 'rgba(150,160,170,0.7)', 8, [5, 2]), roughness: 0.3, envMapIntensity: 0.7 });
+const azulejo = mat(0xffffff, { map: texLadrilho('#e9edf0', 'rgba(120,130,140,0.85)', 8, [5, 2]), roughness: 0.3, envMapIntensity: 0.7 });
 m(new THREE.PlaneGeometry(X1 - X0, ALT), azulejo, 'sala', 0, ALT / 2, Z0, 0, false);
 m(new THREE.PlaneGeometry(Z1 - Z0, ALT).rotateY(Math.PI / 2), azulejo, 'sala', X0, ALT / 2, (Z0 + Z1) / 2, 0, false);
 m(new THREE.PlaneGeometry(Z1 - Z0, ALT).rotateY(-Math.PI / 2), azulejo, 'sala', X1, ALT / 2, (Z0 + Z1) / 2, 0, false);
 // faixa azul e grená na parede
 for (const [y, c] of [[1.95, 0x23409a], [1.85, 0x8a1a3a]]) { m(new THREE.BoxGeometry(X1 - X0, 0.1, 0.02), mat(c), 'sala', 0, y, Z0 + 0.62, 0, false); }
 // armários abertos
-const madeira = mat(0xffffff, { map: texMadeira([128, 82, 46], [1, 1], 4), roughness: 0.55 });
-const madeiraEsc = mat(0xffffff, { map: texMadeira([84, 52, 30], [1, 1], 4), roughness: 0.6 });
+const madeira = mat(0xffffff, { map: texMadeira([136, 100, 68], [1, 1], 4), roughness: 0.55 });
+const madeiraEsc = mat(0xffffff, { map: texMadeira([92, 66, 46], [1, 1], 4), roughness: 0.6 });
 const nums = ['3', '5', '8', '10', '11', '14', '18', '20', '22', '23'];
 for (let i = 0; i < 10; i++) { const x = X0 + 0.7 + i * 1.18;
   m(new THREE.BoxGeometry(1.1, 2.3, 0.04), madeiraEsc, 'armarios', x, 1.15, Z0 + 0.04, 0.008);
@@ -28,7 +42,8 @@ for (let i = 0; i < 10; i++) { const x = X0 + 0.7 + i * 1.18;
   m(new THREE.CylinderGeometry(0.01, 0.01, 0.9, 6).rotateZ(Math.PI / 2), mat(0xc0c0c8, { metalness: 1, roughness: 0.3 }), 'armarios', x, 1.82, Z0 + 0.32, 0, false);
   const cm = m(new THREE.PlaneGeometry(0.78, 0.78), new THREE.MeshStandardMaterial({ map: tCamisa, alphaTest: 0.5, roughness: 0.8, side: THREE.DoubleSide }), 'armarios', x, 1.4, Z0 + 0.3, 0, true);
   cm.rotation.y = (rr() - 0.5) * 0.25;
-  for (const s of [-1, 1]) { const b = m(rbox(0.12, 0.08, 0.28, 0.035), mat(i % 3 ? 0xd4246a : 0x202024, { roughness: 0.4 }), 'armarios', x + s * 0.1, 0.49, Z0 + 0.35, 0.006); b.rotation.y = s * 0.1; }
+  { const e = new THREE.Mesh(new THREE.PlaneGeometry(0.1, 0.1), escCam); e.position.set(0.12, 0.12, 0.004); cm.add(e); }
+  for (const s of [-1, 1]) { const b = m(rbox(0.12, 0.08, 0.28, 0.035), mat(i % 3 ? 0x1d3a8a : 0x202024, { roughness: 0.4 }), 'armarios', x + s * 0.1, 0.49, Z0 + 0.35, 0.006); b.rotation.y = s * 0.1; }
   if (i % 2) m(rbox(0.5, 0.3, 0.3, 0.06), mat(0x1d3a8a, { roughness: 0.8 }), 'armarios', x, 2.1, Z0 + 0.32, 0.006); }
 // banco comprido de madeira (assento a 0,46 m) — onde os dois sentam
 m(rbox(7.5, 0.07, 0.42, 0.02), madeira, 'banco', 0, 0.46, -2.2, 0.01);

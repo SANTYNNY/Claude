@@ -50,10 +50,21 @@ export function texGrama(rep = [8, 8], faixas = 8) { return cv(1024, 1024, (c, w
 export function texMadeira(cor = [120, 76, 44], rep, tabuas = 6, vert = true) { return cv(512, 512, (c, w, h) => {
   for (let i = 0; i < tabuas; i++) { const k = rr(); c.fillStyle = `rgb(${cor[0] + k * 24},${cor[1] + k * 16},${cor[2] + k * 10})`;
     if (vert) c.fillRect(i * w / tabuas, 0, w / tabuas, h); else c.fillRect(0, i * h / tabuas, w, h / tabuas);
-    c.strokeStyle = 'rgba(40,24,14,0.22)'; c.lineWidth = 1.2;
-    for (let q = 0; q < 6; q++) { c.beginPath(); if (vert) { const x = i * w / tabuas + rr() * w / tabuas; c.moveTo(x, 0); c.bezierCurveTo(x + 8, h * 0.3, x - 8, h * 0.6, x + 3, h); }
+    c.strokeStyle = 'rgba(40,24,14,0.34)'; c.lineWidth = 3;                     // veio grosso: sobrevive ao filtro de pintura do modo 2D
+    for (let q = 0; q < 4; q++) { c.beginPath(); if (vert) { const x = i * w / tabuas + rr() * w / tabuas; c.moveTo(x, 0); c.bezierCurveTo(x + 8, h * 0.3, x - 8, h * 0.6, x + 3, h); }
       else { const y = i * h / tabuas + rr() * h / tabuas; c.moveTo(0, y); c.bezierCurveTo(w * 0.3, y + 6, w * 0.6, y - 6, w, y + 2); } c.stroke(); }
-    c.fillStyle = 'rgba(40,24,14,0.6)'; if (vert) c.fillRect(i * w / tabuas, 0, 2, h); else c.fillRect(0, i * h / tabuas, w, 2); } }, rep); }
+    if (rr() < 0.7) { c.fillStyle = 'rgba(40,24,14,0.3)'; const nx = vert ? i * w / tabuas + (0.3 + rr() * 0.4) * w / tabuas : rr() * w, ny = vert ? rr() * h : i * h / tabuas + (0.3 + rr() * 0.4) * h / tabuas;
+      c.beginPath(); c.ellipse(nx, ny, vert ? 6 : 14, vert ? 14 : 6, 0, 0, 7); c.fill(); }                          // nó da madeira
+    c.fillStyle = 'rgba(40,24,14,0.7)'; if (vert) c.fillRect(i * w / tabuas, 0, 4, h); else c.fillRect(0, i * h / tabuas, w, 4); } }, rep); }
+/* piso de pedra em dois tons com junta grossa (padrão desenhado, legível depois do filtro de pintura) */
+export function texPiso(a, b, junta, n = 6, rep) { return cv(512, 512, (c, w, h) => { const t = w / n;
+  for (let i = 0; i < n; i++) for (let j = 0; j < n; j++) { c.fillStyle = (i + j) % 2 ? a : b; c.fillRect(i * t, j * t, t, t);
+    c.fillStyle = 'rgba(255,255,255,0.10)'; c.fillRect(i * t + 6, j * t + 6, t * 0.5, 5); }
+  c.strokeStyle = junta; c.lineWidth = 6; for (let i = 0; i <= n; i++) { c.beginPath(); c.moveTo(i * t, 0); c.lineTo(i * t, h); c.stroke(); c.beginPath(); c.moveTo(0, i * t); c.lineTo(w, i * t); c.stroke(); } }, rep); }
+/* couro capitonê: gomos verticais em dois tons e costura grossa */
+export function texCouro(base, escuro, costura, gomos = 6, rep) { return cv(512, 512, (c, w, h) => { c.fillStyle = base; c.fillRect(0, 0, w, h); const t = w / gomos;
+  for (let i = 0; i < gomos; i++) { c.fillStyle = escuro; c.fillRect(i * t, 0, t * 0.22, h); c.fillStyle = 'rgba(255,255,255,0.06)'; c.fillRect(i * t + t * 0.45, 0, t * 0.12, h); }
+  c.strokeStyle = costura; c.lineWidth = 4; c.setLineDash([14, 10]); for (let i = 0; i <= gomos; i++) { c.beginPath(); c.moveTo(i * t + t * 0.24, 0); c.lineTo(i * t + t * 0.24, h); c.stroke(); } }, rep); }
 export function texLadrilho(base, junta, n = 8, rep) { return cv(512, 512, (c, w, h) => { c.fillStyle = base; c.fillRect(0, 0, w, h);
   for (let i = 0; i < 2500; i++) { c.fillStyle = `rgba(0,0,0,${rr() * 0.05})`; c.fillRect(rr() * w, rr() * h, 3, 3); }
   c.strokeStyle = junta; c.lineWidth = 3; for (let i = 0; i <= n; i++) { c.beginPath(); c.moveTo(i * w / n, 0); c.lineTo(i * w / n, h); c.stroke(); c.beginPath(); c.moveTo(0, i * h / n); c.lineTo(w, i * h / n); c.stroke(); } }, rep); }

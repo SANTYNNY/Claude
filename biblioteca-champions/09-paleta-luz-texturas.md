@@ -39,6 +39,15 @@ Paletas: k-means de 6 cores do quadro central de cada plano (todas em `dados/*_p
 - **Cenários:** quase lisos. Há padrões desenhados (papel de parede com arabescos, carpete galáctico do fliperama, xadrez do sofá, ladrilho hexagonal) e um leve degradê em céus e paredes grandes.
 - **Composição:** desfoque gaussiano de profundidade, brilho aditivo, partículas douradas, leve granulação apenas na abertura dourada.
 
+### Texturas no motor 3D (modo desenho 2D)
+O filtro de pintura do modo 2D (`cenas3d/desenho2d.js`) apaga ruído fino. Por isso a textura do cenário precisa ser um **padrão desenhado grande**, como nos originais:
+- madeira com veio grosso e nó (`texMadeira`);
+- piso de pedra em dois tons com junta grossa (`texPiso`);
+- couro capitonê com gomos e costura (`texCouro`);
+- vidro com reflexo diagonal largo e caixilho grosso.
+
+Nunca deixe um vão preto ou uma parede lisa atrás do personagem. Ponha ali o que existe no lugar: grade com a rua atrás, floreira, faixa do clube ou placa do escudo.
+
 ## D. Regras rápidas de cor para o nosso estilo
 
 1. Cores de time saturadas nos personagens (vermelho `#d4070a`, amarelo `#f4de19`); cenário 15–30% menos saturado.

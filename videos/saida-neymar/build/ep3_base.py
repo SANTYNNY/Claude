@@ -32,6 +32,10 @@ for k in E.LUZ:                                     # sem luz de recorte: ela pi
     c_, d_, _ = E.LUZ[k]['rim']; E.LUZ[k]['rim'] = (c_, d_, 0.0)
 E.LUZ['estadio_psg'] = dict(amb=(0.95, 0.97, 1.05), base=0.80, rim=((150, 180, 255), (0, -1), 0.0), parede=None)
 E.GRADE['estadio_psg'] = ((0.95, 0.97, 1.05), (0, 0, 8), 0.34)
+# Paris: luz de fim de tarde quente, mas sem afogar tudo em rosa (09-paleta: cada lugar tem cor-assinatura, personagem continua com a cor dele)
+E.LUZ['paris'] = dict(E.LUZ['paris'], amb=(1.03, 0.96, 0.94)); E.GRADE['paris'] = ((1.02, 0.96, 0.97), (8, 2, 6), 0.26)
+# vestiário: menos vinheta e um pouco mais de luz (closes estavam com brilho 0,46)
+E.GRADE['vest'] = ((1.03, 1.04, 1.06), (6, 6, 6), 0.12)
 E.LUZ['ct'] = dict(amb=(1.04, 1.02, 0.96), base=0.86, rim=((255, 240, 200), (-1, -0.6), 0.0), parede=None)
 E.GRADE['ct'] = ((1.02, 1.01, 0.97), (0, 0, 0), 0.14)
 diz, som, plano = E.diz, E.som, E.plano
