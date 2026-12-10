@@ -235,3 +235,23 @@ Using the first image only as the drawing style reference and the second image o
 ```
 Same character and same style, full body turnaround sheet: front view, 3/4 view facing right, side view (profile facing right), back view, all the same height with the feet on the same line. Lean fit build. Slim black suit jacket and trousers, white shirt, thin black tie, black shoes, purple wristband on the right wrist. Neutral standing pose, arms down and slightly away from the body, legs slightly apart, nothing touching. Plain white background, 16:9, no text.
 ```
+
+### Versões para o Gemini a partir de fotos (Neymar e Cristiano Ronaldo)
+Mesmo esquema: a imagem 1 é a folha da cabeça do Messi (estilo), a imagem 2 é a foto (rosto).
+
+**Neymar, cabeça**
+```
+Using the first image only as the drawing style reference and the second image only as the face reference, create a 2D cartoon head turnaround sheet in exactly the same style as the first image: adult TV animation, flat colors with simple soft shading, clean dark brown-black outline, slightly exaggerated caricature. The man: Brazilian, about 30 years old, light brown skin, short tight curly hair on top with bleached blond tips and very short faded sides, full short beard and moustache, big bright smile showing white teeth, narrow cheerful eyes, small stud earrings in both ears, small script tattoos on the neck. Head and neck only, four views side by side in one row, same size and same eye line: front view, 3/4 view facing right, side view (profile facing right), back view showing the haircut and the nape. Plain white background, 16:9, no text.
+```
+**Neymar, corpo**
+```
+Same character and same style, full body turnaround sheet: front view, 3/4 view facing right, side view (profile facing right), back view, all the same height with the feet on the same line. Slim athletic build. Yellow football shirt with a green V collar and green sleeve cuffs, green number 10 on the chest and on the back, no logos, no sponsors, no crests, blue shorts, white high socks, yellow football boots, a small script tattoo below the collar and dark tattoos on both forearms. Neutral standing pose, arms down and slightly away from the body, legs slightly apart, nothing touching. Plain white background, 16:9, no text.
+```
+**Cristiano Ronaldo, cabeça**
+```
+Using the first image only as the drawing style reference and the second image only as the face reference, create a 2D cartoon head turnaround sheet in exactly the same style as the first image: adult TV animation, flat colors with simple soft shading, clean dark brown-black outline, slightly exaggerated caricature. The man: Portuguese, about 38 years old, tanned skin, short dark brown hair with a textured top combed forward and very short faded sides, clean-shaven, strong square jaw, thick dark well-groomed eyebrows, intense brown eyes, defined cheekbones, serious confident expression with closed lips, slightly prominent ears. Head and neck only, four views side by side in one row, same size and same eye line: front view, 3/4 view facing right, side view (profile facing right), back view showing the haircut and the nape. Plain white background, 16:9, no text.
+```
+**Cristiano Ronaldo, corpo**
+```
+Same character and same style, full body turnaround sheet: front view, 3/4 view facing right, side view (profile facing right), back view, all the same height with the feet on the same line. Tall muscular athletic build, broad shoulders. Yellow football shirt with a navy V collar and navy shoulder stripes, navy number 7 on the chest and on the back, no logos, no sponsors, no crests, navy shorts, yellow high socks, white football boots, no tattoos. Neutral standing pose, arms down and slightly away from the body, legs slightly apart, nothing touching. Plain white background, 16:9, no text.
+```
