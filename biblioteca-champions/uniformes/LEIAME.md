@@ -1,0 +1,9 @@
+# Uniformes (estilo Champions)
+Folhas de uniforme geradas no Gemini com os prompts de `prompts-elenco-cabecas.md` (seção "Uniformes"). Cada pasta guarda a folha original (`folha.jpg`) e as peças recortadas com fundo transparente em `pecas/`: `camisa_frente`, `camisa_costas`, `meia_esq`, `meia_dir` e `calcao`.
+
+| Pasta | Uniforme | Escudo | Observação |
+|---|---|---|---|
+| `barcelona_2016/` | Barcelona 2016/17: listras azul e grená, manga raglan azul | sim | ok |
+| `psg_2017/` | PSG 2017/18: azul-marinho, manga bordô, faixa vermelha central | sim | a faixa vermelha saiu cortada no meio (no lugar do patrocínio); na camisa real ela é contínua. Corrigir na folha do jogador. |
+
+Sem patrocínio e sem marca de fornecedor, sempre. Os números entram na folha do jogador.
