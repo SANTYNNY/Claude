@@ -3,3 +3,8 @@ quadros3/
 placas3/*/f*.png
 placas3/psg_extra/
 placas3/log_*
+placas3/*/refaz.json
+placas3/*/ancoras.json
+audio3/mix.wav
+quadros3_log.txt
+placas3/render3.log
