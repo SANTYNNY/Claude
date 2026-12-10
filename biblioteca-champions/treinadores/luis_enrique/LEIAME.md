@@ -15,7 +15,7 @@
 
   Recortes em `vistas_sueter/`.
 
-## Falta pedir (use o modelo em `../LEIAME.md`)
+## Falta pedir (prompts prontos em `prompts.md`)
 - agasalho do Barcelona 2017 e do PSG (escudo sim, patrocínio não);
 - terno de coletiva;
 - sentado;
