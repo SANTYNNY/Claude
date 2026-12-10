@@ -45,3 +45,6 @@ Tudo para recriar o estilo com **qualquer tema** (futebol, agricultura, Bíblia,
 ## Produção de vídeo
 - Motor: `videos/<projeto>/index.html` (three.js). Render quadro a quadro com `build/render.js` (relógio pausado: `clock.pauseAt` + `runFor`). Avance o relógio em passos inteiros de 33/33/34 ms, nunca `runFor(1000/30)`: ele arredonda para 34 ms e a imagem adianta 2% em relação à narração.
 - Antes de entregar, confira o vídeo pronto com uma folha de contato e com `comparar_referencia.py`, sempre contra os vídeos originais.
+
+## Biblioteca de um segundo estilo: `biblioteca-champions/`
+Análise quadro a quadro de outra série de referência, toda em 2D chapado e 16:9 (códigos com prefixo `CH-`). **É um estilo separado:** não se mistura com as regras do `cerebro/` acima. Use-a só quando o pedido for nesse estilo. Comece por `biblioteca-champions/LEIA-PRIMEIRO.md`. Os personagens dessa série são pessoas reais: crie sempre um elenco original.

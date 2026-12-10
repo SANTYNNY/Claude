@@ -1,0 +1,1173 @@
+{
+ "estilo": "The Champions (2D chapado, 1920x1080, 24 fps)",
+ "leia": "LEIA-PRIMEIRO.md",
+ "categorias": {
+  "CH-ARQ": {
+   "CH-ARQ-01": {
+    "colunas": [
+     "O técnico vaidoso** (\"o mais condecorado\")",
+     "Cabelo grisalho perfeito, olheira, jaqueta com iniciais",
+     "Frases curtas, autoelogio, sarcasmo, \"Respect.\""
+    ],
+    "documento": "02-personagens.md"
+   },
+   "CH-ARQ-02": {
+    "colunas": [
+     "O técnico obcecado por tática",
+     "Careca, barba aparada, quadro tático sempre ao lado",
+     "Fala rápido demais, ninguém entende"
+    ],
+    "documento": "02-personagens.md"
+   },
+   "CH-ARQ-03": {
+    "colunas": [
+     "O técnico bonachão",
+     "Óculos, cabelo loiro bagunçado, sorriso largo",
+     "Riso alto, \"é só diversão\""
+    ],
+    "documento": "02-personagens.md"
+   },
+   "CH-ARQ-04": {
+    "colunas": [
+     "O craque convencido",
+     "Postura ereta, sorriso de canto, sobrancelha arqueada",
+     "Competição de ego com o rival"
+    ],
+    "documento": "02-personagens.md"
+   },
+   "CH-ARQ-05": {
+    "colunas": [
+     "O gigante ingênuo / inexpressivo",
+     "Cara inexpressiva, olhos pequenos, bochecha rosada",
+     "Respostas literais e lentas"
+    ],
+    "documento": "02-personagens.md"
+   },
+   "CH-ARQ-06": {
+    "colunas": [
+     "O lesionado eterno",
+     "Muleta, faixa na perna",
+     "Toda cena termina com ele se machucando"
+    ],
+    "documento": "02-personagens.md"
+   },
+   "CH-ARQ-07": {
+    "colunas": [
+     "O coadjuvante leal / puxa-saco",
+     "Cabelo marcante (afro volumoso)",
+     "Concorda com o chefe, vira bode expiatório"
+    ],
+    "documento": "02-personagens.md"
+   },
+   "CH-ARQ-08": {
+    "colunas": [
+     "O jovem deslumbrado",
+     "Roupa de grife chamativa, celular na mão",
+     "Gírias, quer entrar no \"grupo dos ricos\""
+    ],
+    "documento": "02-personagens.md"
+   },
+   "CH-ARQ-09": {
+    "colunas": [
+     "O cartola corrupto",
+     "Terno, careca, sorriso falso, mãos juntas",
+     "Fala em patrocinadores e dinheiro"
+    ],
+    "documento": "02-personagens.md"
+   },
+   "CH-ARQ-10": {
+    "colunas": [
+     "O mascote ou apresentador absurdo",
+     "Bola com olhos e boca enorme, de terno",
+     "Fecha o episódio com chamada para assinar o canal"
+    ],
+    "documento": "02-personagens.md"
+   }
+  },
+  "CH-E": {
+   "CH-E01": {
+    "colunas": [
+     "Raiva contida",
+     "\"V\" forte, baixa",
+     "abertos, pupila fixa, olheira",
+     "dentes cerrados (B02)",
+     "ep. 01, 54 s"
+    ],
+    "documento": "03-expressoes.md"
+   },
+   "CH-E02": {
+    "colunas": [
+     "Sarcasmo, olhos fechados",
+     "arqueada, relaxada",
+     "fechados em arco ↓",
+     "meio sorriso com dentes",
+     "ep. 01, 57 s"
+    ],
+    "documento": "03-expressoes.md"
+   },
+   "CH-E03": {
+    "colunas": [
+     "Explicando, sobrancelha alta",
+     "uma alta",
+     "abertos",
+     "aberta média (B03)",
+     "ep. 01, 58,5 s"
+    ],
+    "documento": "03-expressoes.md"
+   },
+   "CH-E04": {
+    "colunas": [
+     "Fúria extrema (supercloseup)",
+     "\"V\" esmagando os olhos",
+     "arregalados, veias",
+     "lábio inferior para fora",
+     "ep. 01, 94 s (fundo vermelho com linhas de velocidade)"
+    ],
+    "documento": "03-expressoes.md"
+   },
+   "CH-E05": {
+    "colunas": [
+     "Susto, olho arregalado",
+     "altas",
+     "redondos, pupila pequena",
+     "entreaberta",
+     "ep. 01, 49 s"
+    ],
+    "documento": "03-expressoes.md"
+   },
+   "CH-E06": {
+    "colunas": [
+     "Ceticismo",
+     "uma alta, outra franzida",
+     "meio fechados",
+     "lábios cerrados para baixo",
+     "ep. 01, 53,5 s"
+    ],
+    "documento": "03-expressoes.md"
+   },
+   "CH-E07": {
+    "colunas": [
+     "Olhar de lado",
+     "baixas",
+     "pupilas no canto",
+     "fechada, reta",
+     "ep. 01, 53,5 s"
+    ],
+    "documento": "03-expressoes.md"
+   },
+   "CH-E08": {
+    "colunas": [
+     "Sorriso nervoso",
+     "\"^\"",
+     "abertos, pupila trêmula",
+     "sorriso largo com dentes",
+     "ep. 01, 100 s"
+    ],
+    "documento": "03-expressoes.md"
+   },
+   "CH-E09": {
+    "colunas": [
+     "Malícia de lado",
+     "uma alta",
+     "pupilas de lado, pálpebra baixa",
+     "sorriso de canto com dentes",
+     "ep. 01, 139 s"
+    ],
+    "documento": "03-expressoes.md"
+   },
+   "CH-E10": {
+    "colunas": [
+     "Preocupado",
+     "\"^\" forte",
+     "arregalados",
+     "fechada triste (B09)",
+     "ep. 01, 141 s"
+    ],
+    "documento": "03-expressoes.md"
+   },
+   "CH-E11": {
+    "colunas": [
+     "Sorriso de canto (confiante)",
+     "uma alta",
+     "semicerrados",
+     "canto levantado, dentes",
+     "ep. 01, 158,5 s"
+    ],
+    "documento": "03-expressoes.md"
+   },
+   "CH-E12": {
+    "colunas": [
+     "Encantado",
+     "altas",
+     "abertos",
+     "sorriso aberto, mãos no rosto",
+     "ep. 03, 151,5 s"
+    ],
+    "documento": "03-expressoes.md"
+   },
+   "CH-E13": {
+    "colunas": [
+     "Careta de dor",
+     "franzidas",
+     "apertados",
+     "dentes à mostra, de lado",
+     "ep. 03, 150 s"
+    ],
+    "documento": "03-expressoes.md"
+   },
+   "CH-E14": {
+    "colunas": [
+     "Determinado",
+     "\"V\"",
+     "grandes, pupila fixa",
+     "fechada firme",
+     "ep. 04, 205 s"
+    ],
+    "documento": "03-expressoes.md"
+   },
+   "CH-E15": {
+    "colunas": [
+     "Risada com dentes",
+     "altas",
+     "apertados ou redondos",
+     "dentes grandes",
+     "ep. 04, 205 s"
+    ],
+    "documento": "03-expressoes.md"
+   },
+   "CH-E16": {
+    "colunas": [
+     "Inexpressivo (deadpan)",
+     "reta",
+     "meio fechados",
+     "lábios grossos fechados",
+     "ep. 04, 89 s (arquétipo 05)"
+    ],
+    "documento": "03-expressoes.md"
+   },
+   "CH-E17": {
+    "colunas": [
+     "Choque elétrico",
+     "—",
+     "redondos, pupila mínima",
+     "dentes cerrados, raios em volta",
+     "ep. 04, 324 s (alterna com raio-x de esqueleto, FX09)"
+    ],
+    "documento": "03-expressoes.md"
+   },
+   "CH-E18": {
+    "colunas": [
+     "Raiva com dentes",
+     "\"V\"",
+     "estreitos",
+     "dentes cerrados tortos",
+     "ep. 04, 224,6 s"
+    ],
+    "documento": "03-expressoes.md"
+   },
+   "CH-E19": {
+    "colunas": [
+     "Piscada: pálpebra descendo",
+     "—",
+     "meio fechados",
+     "—",
+     "ep. 05, 174 s (ver 04 · piscada)"
+    ],
+    "documento": "03-expressoes.md"
+   },
+   "CH-E20": {
+    "colunas": [
+     "Pânico",
+     "\"^\"",
+     "redondos",
+     "aberta torta, mão no peito",
+     "ep. 05, 300 s"
+    ],
+    "documento": "03-expressoes.md"
+   },
+   "CH-E21": {
+    "colunas": [
+     "Superioridade",
+     "uma alta",
+     "semicerrados, olhando de cima",
+     "fechada, canto para cima",
+     "ep. 05, 304 s"
+    ],
+    "documento": "03-expressoes.md"
+   },
+   "CH-E22": {
+    "colunas": [
+     "Gargalhada",
+     "altas",
+     "fechados em arco ↑",
+     "aberta larga com dentes",
+     "ep. 02, 181 s"
+    ],
+    "documento": "03-expressoes.md"
+   },
+   "CH-E23": {
+    "colunas": [
+     "Acusando (com gesto)",
+     "\"V\"",
+     "fixos no alvo",
+     "aberta",
+     "ep. 04, 321 s (com CH-G09)"
+    ],
+    "documento": "03-expressoes.md"
+   },
+   "CH-E24": {
+    "colunas": [
+     "Olhos semicerrados",
+     "baixas",
+     "pálpebra na metade",
+     "fala normal",
+     "ep. 05, 174 s"
+    ],
+    "documento": "03-expressoes.md"
+   }
+  },
+  "CH-B": {
+   "CH-B01": {
+    "colunas": [
+     "Fechada / repouso",
+     "traço da boca + lábio inferior curvo",
+     "M, B, P e pausas"
+    ],
+    "documento": "04-bocas-e-falas.md"
+   },
+   "CH-B02": {
+    "colunas": [
+     "Dentes cerrados",
+     "fileira de dentes de cima e de baixo encostadas, sem fundo escuro",
+     "S, Z, T, D, \"ch\""
+    ],
+    "documento": "04-bocas-e-falas.md"
+   },
+   "CH-B03": {
+    "colunas": [
+     "Aberta média",
+     "dentes de cima + faixa escura + ponta da língua",
+     "E, A curtos"
+    ],
+    "documento": "04-bocas-e-falas.md"
+   },
+   "CH-B04": {
+    "colunas": [
+     "Aberta larga (forma de \"D\" deitado)",
+     "dentes de cima, fundo escuro grande, língua embaixo",
+     "A, O fortes, grito"
+    ],
+    "documento": "04-bocas-e-falas.md"
+   },
+   "CH-B05": {
+    "colunas": [
+     "\"O\" pequeno",
+     "oval preta pequena, lábios em bico",
+     "O, U, W"
+    ],
+    "documento": "04-bocas-e-falas.md"
+   },
+   "CH-B06": {
+    "colunas": [
+     "Língua entre os dentes",
+     "dentes de cima e de baixo afastados, língua vermelha visível",
+     "L, N, TH"
+    ],
+    "documento": "04-bocas-e-falas.md"
+   },
+   "CH-B07": {
+    "colunas": [
+     "Só dentes de cima",
+     "dentes de cima, lábio inferior logo abaixo, boca estreita",
+     "I, E longo"
+    ],
+    "documento": "04-bocas-e-falas.md"
+   },
+   "CH-B08": {
+    "colunas": [
+     "Lateral / torta",
+     "abertura deslocada para um canto",
+     "fala irônica, de canto"
+    ],
+    "documento": "04-bocas-e-falas.md"
+   },
+   "CH-B09": {
+    "colunas": [
+     "Fechada triste",
+     "lábio inferior curvado para baixo, cantos caídos",
+     "pausa emotiva"
+    ],
+    "documento": "04-bocas-e-falas.md"
+   },
+   "CH-B10": {
+    "colunas": [
+     "Entreaberta (transição)",
+     "fenda fina com a ponta dos dentes",
+     "entre duas formas, final de palavra"
+    ],
+    "documento": "04-bocas-e-falas.md"
+   }
+  },
+  "CH-G": {
+   "CH-G01": {
+    "colunas": [
+     "Indicador apontando para a frente, na altura do peito",
+     "\"você\", dar bronca"
+    ],
+    "documento": "05-corpo-bracos-pernas.md"
+   },
+   "CH-G02": {
+    "colunas": [
+     "Palma aberta para cima, oferecendo, braço estendido",
+     "\"veja bem\", argumentar"
+    ],
+    "documento": "05-corpo-bracos-pernas.md"
+   },
+   "CH-G03": {
+    "colunas": [
+     "Punho fechado na altura do peito",
+     "convicção, \"vamos\""
+    ],
+    "documento": "05-corpo-bracos-pernas.md"
+   },
+   "CH-G04": {
+    "colunas": [
+     "Dedo indicador erguido",
+     "\"uma regra\", \"escuta aqui\""
+    ],
+    "documento": "05-corpo-bracos-pernas.md"
+   },
+   "CH-G05": {
+    "colunas": [
+     "Braços cruzados",
+     "julgando, irredutível (pose de espera favorita)"
+    ],
+    "documento": "05-corpo-bracos-pernas.md"
+   },
+   "CH-G06": {
+    "colunas": [
+     "Polegar para cima",
+     "falsa aprovação, ironia"
+    ],
+    "documento": "05-corpo-bracos-pernas.md"
+   },
+   "CH-G07": {
+    "colunas": [
+     "As duas mãos espalmadas na altura dos ombros",
+     "\"calma\", \"não fui eu\", surpresa"
+    ],
+    "documento": "05-corpo-bracos-pernas.md"
+   },
+   "CH-G08": {
+    "colunas": [
+     "Mão na nuca ou na orelha",
+     "sem graça, pensando"
+    ],
+    "documento": "05-corpo-bracos-pernas.md"
+   },
+   "CH-G09": {
+    "colunas": [
+     "Braço esticado apontando para o lado",
+     "acusar, mandar sair"
+    ],
+    "documento": "05-corpo-bracos-pernas.md"
+   },
+   "CH-G10": {
+    "colunas": [
+     "Palma lateral explicando (mão aberta, de lado)",
+     "gesto de fala no confessionário"
+    ],
+    "documento": "05-corpo-bracos-pernas.md"
+   },
+   "CH-G11": {
+    "colunas": [
+     "Apontar para baixo, sentado",
+     "dar ordem"
+    ],
+    "documento": "05-corpo-bracos-pernas.md"
+   },
+   "CH-G12": {
+    "colunas": [
+     "Os dois braços erguidos",
+     "comemoração, explicação animada"
+    ],
+    "documento": "05-corpo-bracos-pernas.md"
+   }
+  },
+  "CH-M": {
+   "CH-M01": {
+    "colunas": [
+     "Andar normal",
+     "Passos de ≈ 12 quadros (0,5 s), pernas retas oscilando, pouco balanço vertical. Em 1s quando a câmera acompanha, em 2s no resto. Mãos no bolso ou balançando pouco. (ep. 01, q1012–1059)"
+    ],
+    "documento": "05-corpo-bracos-pernas.md"
+   },
+   "CH-M02": {
+    "colunas": [
+     "Entrar em cena e acomodar",
+     "Entra andando, para, e nos 6 a 8 quadros seguintes os pés se ajustam; aí vira pose parada."
+    ],
+    "documento": "05-corpo-bracos-pernas.md"
+   },
+   "CH-M03": {
+    "colunas": [
+     "Passo lateral (duelo)",
+     "Joelhos dobrados, passos curtos laterais em 2s, braços com objeto apontado (ep. 02, 183 s)"
+    ],
+    "documento": "05-corpo-bracos-pernas.md"
+   },
+   "CH-M04": {
+    "colunas": [
+     "Virar de 3/4 para costas",
+     "4 desenhos: 3/4 → perfil → 3/4 de costas → costas, cada um por 2 a 3 quadros, enquanto a câmera faz panorâmica (ep. 01, q3536–3559)"
+    ],
+    "documento": "05-corpo-bracos-pernas.md"
+   },
+   "CH-M05": {
+    "colunas": [
+     "Sentar ou levantar",
+     "Corte para a pose final em vez de animar a transição."
+    ],
+    "documento": "05-corpo-bracos-pernas.md"
+   },
+   "CH-M06": {
+    "colunas": [
+     "Correr",
+     "Em 1s, inclinado para a frente; geralmente atravessa o quadro com a câmera em chicote."
+    ],
+    "documento": "05-corpo-bracos-pernas.md"
+   },
+   "CH-M07": {
+    "colunas": [
+     "Cair ou ser atingido",
+     "1 a 2 quadros de impacto com efeito (tinta, estrela, raio), depois a pose de caído, parada."
+    ],
+    "documento": "05-corpo-bracos-pernas.md"
+   },
+   "CH-M08": {
+    "colunas": [
+     "Comemorar / dançar",
+     "Ciclo de 2 poses alternadas a cada 6 quadros (braços para cima e para baixo), em grupo e fora de sincronia (ep. 04, 45 s; ep. 05, festa)."
+    ],
+    "documento": "05-corpo-bracos-pernas.md"
+   },
+   "CH-M09": {
+    "colunas": [
+     "Inclinar a cabeça",
+     "Rotação de 3° a 8° da cabeça no mesmo quadro da troca de expressão."
+    ],
+    "documento": "05-corpo-bracos-pernas.md"
+   },
+   "CH-M10": {
+    "colunas": [
+     "Tremer (choque ou medo)",
+     "Deslocamento de 2 a 4 px alternado a cada quadro, com linhas de tremor."
+    ],
+    "documento": "05-corpo-bracos-pernas.md"
+   }
+  },
+  "CH-C": {
+   "CH-C01": {
+    "colunas": [
+     "Fixa** (diálogo, confessionário)",
+     "a maioria dos planos de fala"
+    ],
+    "documento": "06-camera-e-edicao.md"
+   },
+   "CH-C02": {
+    "colunas": [
+     "Deriva lenta** (2 a 5% de zoom ao longo do plano)",
+     "confessionário e reações, dá vida ao plano parado"
+    ],
+    "documento": "06-camera-e-edicao.md"
+   },
+   "CH-C03": {
+    "colunas": [
+     "Sobrevoo aéreo com aproximação",
+     "abertura: ilha → mansão (ep. 01–04, 0–3 s)"
+    ],
+    "documento": "06-camera-e-edicao.md"
+   },
+   "CH-C04": {
+    "colunas": [
+     "Panorâmica descritiva por cenário",
+     "abertura: piscina, lustre, escadaria, jardim, portão"
+    ],
+    "documento": "06-camera-e-edicao.md"
+   },
+   "CH-C05": {
+    "colunas": [
+     "Aproximação de \"abertura de portão\"",
+     "portão dourado se abrindo e a câmera entrando pela alameda até a mansão (9–12 s)"
+    ],
+    "documento": "06-camera-e-edicao.md"
+   },
+   "CH-C06": {
+    "colunas": [
+     "Panorâmica acompanhando o personagem",
+     "andar e entrar em cena (ep. 01, 42 s), virar e sair"
+    ],
+    "documento": "06-camera-e-edicao.md"
+   },
+   "CH-C07": {
+    "colunas": [
+     "Travelling lateral em grupo",
+     "fila de jogadores passando (ep. 03, 72 s)"
+    ],
+    "documento": "06-camera-e-edicao.md"
+   },
+   "CH-C08": {
+    "colunas": [
+     "Zoom rápido (crash zoom) no rosto",
+     "reação de fúria (ep. 01, 93 s; o zoom medido chega a ×2,5 em 1,5 s)"
+    ],
+    "documento": "06-camera-e-edicao.md"
+   },
+   "CH-C09": {
+    "colunas": [
+     "Plano subjetivo (POV)",
+     "binóculo com vinheta preta (ep. 02, 136 s), celular na mão (ep. 03 e 04)"
+    ],
+    "documento": "06-camera-e-edicao.md"
+   },
+   "CH-C10": {
+    "colunas": [
+     "Over the shoulder",
+     "costas desfocadas em primeiro plano, ação no fundo (ep. 02, 40 s; ep. 04, 171 s)"
+    ],
+    "documento": "06-camera-e-edicao.md"
+   },
+   "CH-C11": {
+    "colunas": [
+     "Close de detalhe (inserto)",
+     "mão com medalha, cereja, moeda, dado, celular (ep. 01, 123 s; ep. 03, 222 s; ep. 04, 304 s)"
+    ],
+    "documento": "06-camera-e-edicao.md"
+   },
+   "CH-C12": {
+    "colunas": [
+     "Tremor de câmera",
+     "impacto, explosão, choque (2 a 6 px por quadro, 6 a 12 quadros)"
+    ],
+    "documento": "06-camera-e-edicao.md"
+   }
+  },
+  "CH-T": {
+   "CH-T01": {
+    "colunas": [
+     "Corte seco",
+     "padrão (≈ 85% das trocas)"
+    ],
+    "documento": "06-camera-e-edicao.md"
+   },
+   "CH-T02": {
+    "colunas": [
+     "Chicote (whip pan)",
+     "3 a 5 quadros de borrão de movimento horizontal entre planos; nos cartões de apresentação, o chicote passa por letras douradas gigantes de \"CHAMPIONS\""
+    ],
+    "documento": "06-camera-e-edicao.md"
+   },
+   "CH-T03": {
+    "colunas": [
+     "Zoom borrado radial",
+     "o quadro \"explode\" em borrão radial do centro para fora (troca de cena dentro do episódio, ep. 03, 82,9 s)"
+    ],
+    "documento": "06-camera-e-edicao.md"
+   },
+   "CH-T04": {
+    "colunas": [
+     "Flash branco ou dourado",
+     "estouro de luz entre o cartão e o logo; também a \"bola de luz\" que vira o episódio (ep. 01, 33,5 s)"
+    ],
+    "documento": "06-camera-e-edicao.md"
+   },
+   "CH-T05": {
+    "colunas": [
+     "Desfoque de profundidade (rack focus)",
+     "o primeiro plano desfoca e o fundo entra em foco, ou o contrário"
+    ],
+    "documento": "06-camera-e-edicao.md"
+   },
+   "CH-T06": {
+    "colunas": [
+     "Corte para letreiro (establishing)",
+     "placa ou fachada do lugar (cartaz \"TONIGHT\", \"RESERVED FOR\", \"BIG BALLERS MALL\", \"VARCADE\") antes da cena"
+    ],
+    "documento": "06-camera-e-edicao.md"
+   },
+   "CH-T07": {
+    "colunas": [
+     "Abrir de porta",
+     "a porta se abre para a nova cena ou a nova personagem entra pela porta"
+    ],
+    "documento": "06-camera-e-edicao.md"
+   },
+   "CH-T08": {
+    "colunas": [
+     "Inserto de livro de receitas / cartão",
+     "página ilustrada com o título e setas de comentário (ep. 03, receitas)"
+    ],
+    "documento": "06-camera-e-edicao.md"
+   }
+  },
+  "CH-CEN": {
+   "CH-CEN-01": {
+    "colunas": [
+     "Ilha da mansão (aéreo)",
+     "falésia, cachoeira, mar turquesa, jardins geométricos, heliponto; na T5, cúpula de vidro em forma de bola por cima (bolha da pandemia)",
+     "verdes `#5c6b2c`, marrom terra, turquesa `#2bb3b0`",
+     "01 P000, 04 P000–001"
+    ],
+    "documento": "07-cenarios.md"
+   },
+   "CH-CEN-02": {
+    "colunas": [
+     "Piscina em forma de chuteira/país",
+     "piso de ladrilho hexagonal creme, água azul-ciano brilhante, espreguiçadeiras, guarda-sóis listrados vermelho e branco, placa \"NO DIVING\"",
+     "ciano `#19d2e8`, creme `#f0e3a8`",
+     "01 P001"
+    ],
+    "documento": "07-cenarios.md"
+   },
+   "CH-CEN-03": {
+    "colunas": [
+     "Lustre de bola de cristal",
+     "lustre de cristais com bola de futebol de vidro, fundo desfocado",
+     "branco e azul-gelo",
+     "01 P002"
+    ],
+    "documento": "07-cenarios.md"
+   },
+   "CH-CEN-04": {
+    "colunas": [
+     "Hall com escadaria dupla",
+     "escadas com tapete vermelho, taça dourada gigante no centro, retratos, estrelas douradas, lustre",
+     "creme, vermelho `#b01818`, dourado",
+     "01 P003"
+    ],
+    "documento": "07-cenarios.md"
+   },
+   "CH-CEN-05": {
+    "colunas": [
+     "Jardim com fonte e estátuas",
+     "estátua de bicicleta (voleio), fonte em camadas, estátuas de jogadas famosas (cabeçada), sebes",
+     "verde-escuro, mármore cinza-claro",
+     "01 P004–006"
+    ],
+    "documento": "07-cenarios.md"
+   },
+   "CH-CEN-06": {
+    "colunas": [
+     "Portão dourado e alameda",
+     "grade preta com bola e estrela douradas, colunas brancas com troféus, alameda de terra até a fachada",
+     "creme, dourado, verde",
+     "01 P007–010; no especial, com placa \"CLOSED\""
+    ],
+    "documento": "07-cenarios.md"
+   },
+   "CH-CEN-07": {
+    "colunas": [
+     "Fachada da mansão",
+     "palácio branco estilo francês, janelas iluminadas, céu rosado",
+     "branco, amarelo de janela, rosa",
+     "01 P010"
+    ],
+    "documento": "07-cenarios.md"
+   },
+   "CH-CEN-08": {
+    "colunas": [
+     "Sala de estar dos jogadores",
+     "sofás xadrez verde e bege, mesa de centro, papel de parede creme, lambri de madeira escura, quadros de ídolos, bandeirola do clube, janelas de grade",
+     "creme `#f4edc3`, lambri `#3d2919`, xadrez",
+     "01 (37–48 s)"
+    ],
+    "documento": "07-cenarios.md"
+   },
+   "CH-CEN-09": {
+    "colunas": [
+     "Quarto/confessionário do técnico",
+     "parede creme, arco de porta escuro, abajur branco, malas com escudos de ex-clubes ao fundo, viga de madeira",
+     "creme, cinza, marrom",
+     "01 P050 (54 s)"
+    ],
+    "documento": "07-cenarios.md"
+   },
+   "CH-CEN-10": {
+    "colunas": [
+     "Salão de jantar \"Dining Room of Dreams\"",
+     "mesa longa de toalha vermelha, castiçais, taças, cortinas vermelhas, painéis dourados, lustre, faixa com o nome",
+     "vermelho `#a60e12`, dourado, creme",
+     "01 (65–90 s)"
+    ],
+    "documento": "07-cenarios.md"
+   },
+   "CH-CEN-11": {
+    "colunas": [
+     "Palco com piano",
+     "cortina vinho, piano de cauda preto, holofote",
+     "vinho, preto",
+     "01 (87–98 s)"
+    ],
+    "documento": "07-cenarios.md"
+   },
+   "CH-CEN-12": {
+    "colunas": [
+     "Sala da lareira",
+     "lareira branca, retrato a óleo, troféus, poltronas vinho, mesa com jogo de tabuleiro",
+     "creme, vinho",
+     "01 (124–148 s)"
+    ],
+    "documento": "07-cenarios.md"
+   },
+   "CH-CEN-13": {
+    "colunas": [
+     "Quarto coletivo** (T5 e especial)",
+     "camas com colcha do país, abajures, cortinas mostarda, pôsteres de time, parede lilás-acinzentado",
+     "lilás `#d8c3c5`, vermelho, marrom",
+     "05 P059–091"
+    ],
+    "documento": "07-cenarios.md"
+   },
+   "CH-CEN-14": {
+    "colunas": [
+     "Cozinha / mesa de café",
+     "bancada, cúpulas de prato, cafeteira, mesa longa de madeira, comida chapada (batata, peru)",
+     "creme, madeira",
+     "05 P075–078"
+    ],
+    "documento": "07-cenarios.md"
+   },
+   "CH-CEN-15": {
+    "colunas": [
+     "Entrada noturna com cavalete",
+     "escada de pedra, arbustos, cavalete \"TONIGHT: ... NO MEDIA\", janelas amarelas",
+     "azul-noite `#2a3150`, amarelo",
+     "01 (63 s)"
+    ],
+    "documento": "07-cenarios.md"
+   },
+   "CH-CEN-16": {
+    "colunas": [
+     "Floresta de paintball",
+     "troncos marrons, copas em massa verde, pilhas de pneus pintados, toras, barricadas de madeira, placa \"RESERVED FOR...\"",
+     "verde-escuro `#0a270b`/`#0b481c`, marrom `#402b17`",
+     "02 inteiro"
+    ],
+    "documento": "07-cenarios.md"
+   },
+   "CH-CEN-17": {
+    "colunas": [
+     "Tenda de concurso de bolos",
+     "tenda branca, bandeirolas azul-marinho, lâmpadas amarelas, bancadas azul-claras com fornos, estantes de potes coloridos, placa do programa",
+     "branco `#fefefe`, marinho `#151e49`, azul `#99b1c6`",
+     "03 (79–240 s)"
+    ],
+    "documento": "07-cenarios.md"
+   },
+   "CH-CEN-18": {
+    "colunas": [
+     "Jardim dos fundos",
+     "gramado, cerca de madeira, árvores, casa ao fundo, churrasqueira",
+     "verde `#2b592d`, céu claro",
+     "03 (34–60 s), 04 (35–75 s)"
+    ],
+    "documento": "07-cenarios.md"
+   },
+   "CH-CEN-19": {
+    "colunas": [
+     "Shopping de luxo",
+     "pisos quadriculados, vitrines, letreiros de lojas-paródia, claraboia",
+     "cinza-claro `#cfd6d5`, laranja",
+     "04 (91–175 s)"
+    ],
+    "documento": "07-cenarios.md"
+   },
+   "CH-CEN-20": {
+    "colunas": [
+     "Fliperama neon",
+     "carpete galáctico, máquinas de arcade, neon magenta e ciano, teto de placas, luz vermelha de saída",
+     "roxo `#2f223e`, magenta, ciano",
+     "04 (175–369 s)"
+    ],
+    "documento": "07-cenarios.md"
+   },
+   "CH-CEN-21": {
+    "colunas": [
+     "Cidade-sede futurista** (especial)",
+     "arranha-céus de vidro, troféu gigante como prédio, baía em ilhas, palmeiras",
+     "turquesa, azul-vidro, areia",
+     "05 P006, P042"
+    ],
+    "documento": "07-cenarios.md"
+   },
+   "CH-CEN-22": {
+    "colunas": [
+     "Orla com palmeiras",
+     "calçadão, grade preta, mar turquesa, iate, asfalto cinza-areia",
+     "`#2b9990`, `#988f78`, céu azul",
+     "05 P030–032"
+    ],
+    "documento": "07-cenarios.md"
+   },
+   "CH-CEN-23": {
+    "colunas": [
+     "Aeroporto / pista",
+     "jato com a pintura da bandeira, escada, pista bege",
+     "creme, azul, vermelho",
+     "05 P004–005"
+    ],
+    "documento": "07-cenarios.md"
+   },
+   "CH-CEN-24": {
+    "colunas": [
+     "Torre do cartola",
+     "prédio dourado com placa-piada, escadaria, plateia de jogadores",
+     "dourado `#d8a830`",
+     "05 P045–056"
+    ],
+    "documento": "07-cenarios.md"
+   },
+   "CH-CEN-25": {
+    "colunas": [
+     "Festa dos favoritos",
+     "balões em verde, amarelo e azul, faixa \"WELCOME FAVORITES\", bandeiras, palco gramado, mesa de DJ, luzes coloridas",
+     "roxo `#764c86`, amarelo, verde",
+     "05 P092–138"
+    ],
+    "documento": "07-cenarios.md"
+   },
+   "CH-CEN-26": {
+    "colunas": [
+     "Palcos de abertura e encerramento",
+     "(a) palco dourado com chão refletor e partículas; (b) estúdio de foto com rebatedores; (c) cortina vinho do apresentador; (d) cenário de talk show com letreiro de lâmpadas",
+     "ouro `#cd9927`, preto `#130e09`, vinho",
+     "todos"
+    ],
+    "documento": "07-cenarios.md"
+   }
+  },
+  "CH-FX": {
+   "CH-FX01": {
+    "colunas": [
+     "Fundo de fúria",
+     "fundo vermelho com faixas radiais claras (linhas de velocidade) atrás do supercloseup",
+     "ep. 01, 93 s"
+    ],
+    "documento": "08-objetos-e-efeitos.md"
+   },
+   "CH-FX02": {
+    "colunas": [
+     "Borrão de movimento (chicote)",
+     "borrão direcional de 3 a 5 quadros",
+     "todas as transições rápidas"
+    ],
+    "documento": "08-objetos-e-efeitos.md"
+   },
+   "CH-FX03": {
+    "colunas": [
+     "Zoom radial",
+     "borrão radial do centro para fora",
+     "ep. 03, 82,9 s; ep. 04, 31 s"
+    ],
+    "documento": "08-objetos-e-efeitos.md"
+   },
+   "CH-FX04": {
+    "colunas": [
+     "Desfoque de profundidade",
+     "gaussiano no fundo (raio ≈ 6 a 15 px a 1080p) ou no primeiro plano",
+     "closes e over the shoulder"
+    ],
+    "documento": "08-objetos-e-efeitos.md"
+   },
+   "CH-FX05": {
+    "colunas": [
+     "Brilho dourado e partículas",
+     "poeira dourada cintilante, lens flare com estrela de 4 pontas, feixes de luz",
+     "cartões de apresentação e logo"
+    ],
+    "documento": "08-objetos-e-efeitos.md"
+   },
+   "CH-FX06": {
+    "colunas": [
+     "Bola de luz / flash",
+     "estouro branco-amarelo cobrindo o quadro",
+     "transição do logo para o episódio"
+    ],
+    "documento": "08-objetos-e-efeitos.md"
+   },
+   "CH-FX07": {
+    "colunas": [
+     "Projétil com rastro",
+     "linha reta fina e colorida (vermelha ou azul) cruzando o quadro em 1 a 2 quadros",
+     "paintball, ep. 02"
+    ],
+    "documento": "08-objetos-e-efeitos.md"
+   },
+   "CH-FX08": {
+    "colunas": [
+     "Respingo de tinta",
+     "mancha vermelha ou azul de borda irregular que surge no impacto e fica",
+     "paintball, ep. 02"
+    ],
+    "documento": "08-objetos-e-efeitos.md"
+   },
+   "CH-FX09": {
+    "colunas": [
+     "Choque e raio-x",
+     "raios amarelos em volta, contorno brilhando, alternando a cada 4 a 5 quadros com o esqueleto (ou o robô por baixo da pele)",
+     "ep. 04, 324 s"
+    ],
+    "documento": "08-objetos-e-efeitos.md"
+   },
+   "CH-FX10": {
+    "colunas": [
+     "Vinheta de binóculo",
+     "máscara preta com dois círculos e borda suave",
+     "ep. 02, 136 s"
+    ],
+    "documento": "08-objetos-e-efeitos.md"
+   },
+   "CH-FX11": {
+    "colunas": [
+     "Fumaça e explosão",
+     "nuvem amarela ou cinza chapada",
+     "ep. 04, 326 s"
+    ],
+    "documento": "08-objetos-e-efeitos.md"
+   },
+   "CH-FX12": {
+    "colunas": [
+     "Confete e champanhe",
+     "pontos e tiras coloridas caindo; jato de espuma",
+     "ep. 03, 228 s"
+    ],
+    "documento": "08-objetos-e-efeitos.md"
+   },
+   "CH-FX13": {
+    "colunas": [
+     "Gotas de suor e linhas de tensão",
+     "gotas azul-claras com contorno, traços curtos em volta da cabeça",
+     "ep. 04, 315 s"
+    ],
+    "documento": "08-objetos-e-efeitos.md"
+   },
+   "CH-FX14": {
+    "colunas": [
+     "Neon e luz colorida",
+     "brilho aditivo magenta, ciano ou vermelho atrás dos personagens",
+     "ep. 04, fliperama"
+    ],
+    "documento": "08-objetos-e-efeitos.md"
+   },
+   "CH-FX15": {
+    "colunas": [
+     "Lasers de festa",
+     "feixes verdes cruzando o quadro",
+     "ep. 05, 357 s"
+    ],
+    "documento": "08-objetos-e-efeitos.md"
+   },
+   "CH-FX16": {
+    "colunas": [
+     "Derreter / desmanchar",
+     "o objeto perde a forma em 3 a 4 desenhos e vira poça",
+     "carro de chocolate, ep. 05, 62 s"
+    ],
+    "documento": "08-objetos-e-efeitos.md"
+   }
+  },
+  "CH-PIADA": {
+   "CH-PIADA-01": {
+    "colunas": [
+     "Autoelogio exagerado** do vaidoso",
+     "\"Respect. I'm the most decorated.\""
+    ],
+    "documento": "10-roteiro.md"
+   },
+   "CH-PIADA-02": {
+    "colunas": [
+     "Ato falho com a verdade** (diz o fato real e corrige)",
+     "\"I lost the dressing room. I mean, I lost my way to the dressing room.\""
+    ],
+    "documento": "10-roteiro.md"
+   },
+   "CH-PIADA-03": {
+    "colunas": [
+     "Duplo sentido com jargão do futebol",
+     "\"This penalty needed new energy\" / \"throw a player under the bus\" (literalmente, no jogo \"Park the Bus\")"
+    ],
+    "documento": "10-roteiro.md"
+   },
+   "CH-PIADA-04": {
+    "colunas": [
+     "Literalizar a fama",
+     "o time \"que estaciona o ônibus\" vira jogo de tabuleiro; \"spurs are spursy\"; \"Tottenham cake: crumbly and fragile\""
+    ],
+    "documento": "10-roteiro.md"
+   },
+   "CH-PIADA-05": {
+    "colunas": [
+     "Lesão em série",
+     "\"I pulled my calf.\" / \"It's just paint.\" / \"No, I pulled my OTHER calf.\""
+    ],
+    "documento": "10-roteiro.md"
+   },
+   "CH-PIADA-06": {
+    "colunas": [
+     "Resposta literal do ingênuo",
+     "\"Do you mean on the map? Like the map of England behind you?\" \"That's England?\""
+    ],
+    "documento": "10-roteiro.md"
+   },
+   "CH-PIADA-07": {
+    "colunas": [
+     "Rivalidade de ego** que vira elogio",
+     "\"You truly are my greatest rival, you clever clappo.\" \"Ah, you are mine, you brilliant bald Barcelonian.\" \"Get a room, you two.\""
+    ],
+    "documento": "10-roteiro.md"
+   },
+   "CH-PIADA-08": {
+    "colunas": [
+     "Terceiro elemento ignorado",
+     "\"I'm your rival. I'm everyone's rival.\" → \"I'll be your rival, Josie.\" → \"Ugh, not you.\""
+    ],
+    "documento": "10-roteiro.md"
+   },
+   "CH-PIADA-09": {
+    "colunas": [
+     "Placa ou objeto com a piada escrita",
+     "\"05 YEARS since Premier League title\", \"We blew it — Man Utd\", \"Trespassers will be shot. With paint.\""
+    ],
+    "documento": "10-roteiro.md"
+   },
+   "CH-PIADA-10": {
+    "colunas": [
+     "Regra de três com quebra",
+     "três receitas sérias, a quarta é \"Manchester United are making a huge mistake\""
+    ],
+    "documento": "10-roteiro.md"
+   },
+   "CH-PIADA-11": {
+    "colunas": [
+     "Cartola sincero demais",
+     "\"How are my favorite cash cows? I mean players.\""
+    ],
+    "documento": "10-roteiro.md"
+   },
+   "CH-PIADA-12": {
+    "colunas": [
+     "Autoconsciência no fim",
+     "\"Holy s***, we ARE annoying.\""
+    ],
+    "documento": "10-roteiro.md"
+   }
+  }
+ },
+ "episodios": [
+  "01-t1e3-festa-obrigatoria",
+  "02-t1e5-paintball",
+  "03-t2e3-concurso-de-bolos",
+  "04-t5e4-fliperama",
+  "05-especial-copa"
+ ]
+}
