@@ -323,6 +323,8 @@ ORDEM_VIES = {'cabeca': 0.06, 'antebraco_e': 0.02, 'antebraco_d': 0.02, 'braco_e
 # corpo continua sendo a arte original.
 ENCURTA = {'coxa': 0.97, 'canela': 0.8}                       # abaixo disso (comprimento na tela / comprimento real) vira volume
 CONTORNO = (35, 24, 25)
+CONTORNO_FRAC = 0.03     # contorno externo: 3% da largura da cabeça na tela (2 a 9 px)
+CONTRASTE, SATURA = 1.08, 1.06
 N_VOLTA = 18
 
 def _capsula(a, b, ra, rb, n_eixo=10):
@@ -374,7 +376,7 @@ def _volume(base, cam, pecas, lw):
     cv2.drawContours(arr, cs, -1, CONTORNO + (255,), lw * ss, cv2.LINE_AA)
     arr = cv2.resize(arr, (x1 - x0, y1 - y0), interpolation=cv2.INTER_AREA).astype(np.float32) / 255
     wa = arr[..., 3:4]; reg = base[y0:y1, x0:x1]
-    reg[..., :3] = reg[..., :3] * (1 - wa) + arr[..., :3] * wa; reg[..., 3:4] = np.maximum(reg[..., 3:4], wa)
+    reg[..., :3] = reg[..., :3] * (1 - wa) + arr[..., :3] * wa; reg[..., 3:4] = reg[..., 3:4] + wa * (1 - reg[..., 3:4])
 
 def _cor_faixa(c):
     return lambda t: c['alto'] if t < c['corte'] else c['baixo']
@@ -542,7 +544,8 @@ def desenha(fr, med, juntas, cam, cabeca=None, sombra=None, so=None):
         kt = next((k_ for k_, n in itens if n == 'tronco'), None)
         if kt is not None: itens = [((min(k_, kt - 0.0005) if n == 'cabeca' else k_), n) for k_, n in itens]
     Mt = None
-    base = np.asarray(fr.convert('RGBA')).astype(np.float32) / 255
+    fundo_ = np.asarray(fr.convert('RGBA')).astype(np.float32) / 255
+    base = np.zeros_like(fundo_)                                       # o boneco é montado numa camada própria (rgb pré-multiplicado)
     for _, n in sorted(itens, reverse=True):
         a, b = OSSOS[n]
         if n.startswith(('coxa', 'canela')) and 'cores' in med and encurtado(med, juntas, cam, n) < ENCURTA[n.split('_')[0]]:
@@ -613,8 +616,30 @@ def desenha(fr, med, juntas, cam, cabeca=None, sombra=None, so=None):
         warp = cv2.warpAffine(src, M[:2], (w, h), flags=cv2.INTER_LINEAR, borderMode=cv2.BORDER_CONSTANT, borderValue=(0, 0, 0, 0))
         wa = warp[..., 3:4].astype(np.float32) / 255
         base[..., :3] = base[..., :3] * (1 - wa) + warp[..., :3].astype(np.float32) / 255 * wa
-        base[..., 3:4] = np.maximum(base[..., 3:4], wa)
-    out = Image.fromarray((np.clip(base, 0, 1) * 255).astype(np.uint8), 'RGBA')
+        base[..., 3:4] = base[..., 3:4] + wa * (1 - base[..., 3:4])
+    A = base[..., 3:4]
+    if A.max() > 0:
+        # contraste do desenho: cor um pouco mais firme (tons médios separados, saturação leve)
+        c = np.where(A > 1e-3, base[..., :3] / np.maximum(A, 1e-3), 0)
+        c = np.clip((c - 0.5) * CONTRASTE + 0.5, 0, 1)
+        g = c.mean(2, keepdims=True); c = np.clip(g + (c - g) * SATURA, 0, 1)
+        base[..., :3] = c * A
+        # contorno de desenho igual em volta da silhueta inteira (mesma grossura em todo o boneco)
+        zc = cam.proj(np.asarray(juntas['pescoco'], float))[1]
+        cab_px = cam.foc / max(zc, 1e-3) * 0.23                           # largura da cabeça na tela
+        t = float(np.clip(cab_px * CONTORNO_FRAC, 2.0, 9.0))
+        r_ = int(math.ceil(t)); ker = cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (2 * r_ + 1, 2 * r_ + 1))
+        dil = cv2.dilate(A[..., 0], ker)
+        if t < r_: dil = A[..., 0] + (dil - A[..., 0]) * 1.0
+        dil = cv2.GaussianBlur(dil, (0, 0), 0.6)[..., None]
+        K = np.array(CONTORNO, np.float32) / 255
+        base[..., :3] = base[..., :3] + K * dil * (1 - A)
+        base[..., 3:4] = A + dil * (1 - A)
+    A = base[..., 3:4]
+    a0 = fundo_[..., 3:4]; a1 = A + a0 * (1 - A)                       # 'sobre' em alfa (serve para quadro opaco e para camada transparente)
+    fundo_[..., :3] = np.where(a1 > 1e-4, (fundo_[..., :3] * a0 * (1 - A) + base[..., :3]) / np.maximum(a1, 1e-4), 0)
+    fundo_[..., 3:4] = a1
+    out = Image.fromarray((np.clip(fundo_, 0, 1) * 255).astype(np.uint8), 'RGBA')
     return out.convert(fr.mode)
 
 def contato(fr, juntas, cam, pontos=('tornozelo_e', 'tornozelo_d'), forca=110, raio=0.16):
