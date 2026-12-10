@@ -85,3 +85,7 @@ Requer `opencv-python-headless scikit-learn faster-whisper` e o áudio em WAV mo
 ## Uniformes de clubes reais
 - `uniformes.json`: cores de cada clube (casa/fora).
 - `prompts-uniformes.md`: prompts para gerar o personagem com o uniforme do clube; na edição troco a cabeça.
+
+## Corpo padrão e vistas dos jogadores
+- `10-boneco-articulado.md`: esqueleto, poses e escala real (CH-RIG).
+- `prompts-corpo-e-vistas.md`: prompts para o corpo padrão em 4 vistas (gerado uma vez) e a cabeça de cada jogador em frente, 3/4, lado e costas, mais as tatuagens.
