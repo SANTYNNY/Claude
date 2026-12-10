@@ -8,5 +8,7 @@ Folhas de uniforme geradas no Gemini com os prompts de `prompts-elenco-cabecas.m
 |---|---|---|---|
 | `barcelona_2016/` | Barcelona 2016/17: listras azul e grená, manga raglan azul | sim | ok |
 | `psg_2017/` | PSG 2017/18: azul-marinho, manga bordô, faixa vermelha central | sim | a faixa vermelha saiu cortada no meio (no lugar do patrocínio); na camisa real ela é contínua. Corrigir na folha do jogador. |
+| `santos_2026/` | Santos 2026 (titular): branca com detalhes pretos | sim | **falta gerar** (prompt em `prompts-elenco-2d.md`, passo 0) |
+| `brasil/` | Seleção Brasileira (titular): amarela, gola e punho verdes, calção azul | sim | **falta gerar** (prompt em `prompts-elenco-2d.md`, passo 0) |
 
 Sem patrocínio e sem marca de fornecedor, sempre. Os números entram na folha do jogador.
