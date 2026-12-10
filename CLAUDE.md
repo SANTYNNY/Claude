@@ -48,3 +48,5 @@ Tudo para recriar o estilo com **qualquer tema** (futebol, agricultura, Bíblia,
 
 ## Biblioteca de um segundo estilo: `biblioteca-champions/`
 Análise quadro a quadro de outra série de referência, toda em 2D chapado e 16:9 (códigos com prefixo `CH-`). **É um estilo separado:** não se mistura com as regras do `cerebro/` acima. Use-a só quando o pedido for nesse estilo. Comece por `biblioteca-champions/LEIA-PRIMEIRO.md`. Os personagens dessa série são pessoas reais: crie sempre um elenco original.
+
+- **Jogador novo no estilo Champions:** mande sempre o pacote completo de prompts (cabeça e corpo em pé em 4 vistas, corpo sentado e sentado relaxado em 4 vistas, expressões e bocas). A regra e os modelos estão em `biblioteca-champions/prompts-elenco-cabecas.md` (seção "REGRA: pacote de prompts de todo jogador novo").

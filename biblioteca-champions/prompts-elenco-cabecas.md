@@ -319,3 +319,36 @@ Using the attached head sheet as the exact character and style reference, draw t
 ```
 Same character, same style and same pose as the previous full body sheet, only add a yellow number 11 on the chest and a big yellow number 11 on the back of the shirt, no logos. Four views side by side: front, 3/4 facing right, side (profile facing right), back. Plain white background, 16:9, no text.
 ```
+
+---
+
+## REGRA: pacote de prompts de todo jogador novo
+Sempre que um jogador entrar no elenco, mande todos estes prompts, no mesmo formato dos que já existem acima, e guarde a arte em `elenco/<nome>/`:
+1. **Cabeça em 4 vistas:** frente, 3/4, lado, costas. Anexar a folha da cabeça do Messi (estilo) e a foto do jogador.
+2. **Corpo em pé em 4 vistas**, com o uniforme da história.
+3. **Corpo sentado em 4 vistas:** frente, 3/4, lado, costas. É a base das cenas de sofá, banco e cadeira.
+4. **Corpo sentado relaxado em 4 vistas** (encostado, pernas abertas).
+5. **Expressões e bocas** de frente, 3/4 e lado (o prompt único acima).
+
+Para cada folha nova: `ferramentas/recortar_vistas.py` (4 vistas) ou `ferramentas/recortar_grade.py` (grade).
+
+## Sentado: Messi e Neymar (roupa de casa do episódio "O Adeus do Camisa 11")
+Anexe a folha do **corpo em pé** do jogador (referência de personagem e estilo). Gere na mesma conversa em que fez o corpo dele.
+
+**Messi, sentado**
+```
+Same character and exactly the same style as the attached full body sheet: adult TV animation, flat colors with simple soft shading, clean dark brown-black outline. Now wearing casual home clothes: plain light blue t-shirt with a dark navy collar, no logos, dark navy shorts, white high socks, black sneakers, the dark tattoo sleeve on the left arm. Full body SITTING turnaround sheet: front view, 3/4 view facing right, side view (profile facing right), back view, side by side, all the same size with the feet on the same line. Sitting upright on an invisible seat (do NOT draw any chair, sofa or box): thighs horizontal, knees bent at 90 degrees, feet flat on the floor, hands resting on the knees, relaxed shoulders. Plain white background, 16:9, no text.
+```
+**Messi, sentado relaxado**
+```
+Same character, same clothes and same style. Full body SITTING turnaround sheet: front view, 3/4 view facing right, side view (profile facing right), back view, side by side, same size, feet on the same line. Relaxed slouched sitting on an invisible seat (do NOT draw any chair, sofa or box): back leaning slightly backwards, legs a bit apart and stretched forward, feet flat on the floor, arms relaxed with the hands resting on the thighs. Plain white background, 16:9, no text.
+```
+**Neymar, sentado**
+```
+Same character and exactly the same style as the attached full body sheet: adult TV animation, flat colors with simple soft shading, clean dark brown-black outline. Now wearing casual home clothes: plain black t-shirt with a V collar, no logos, grey shorts, white high socks, white sneakers, keep the neck tattoos, the forearm tattoos and the diamond earrings. Full body SITTING turnaround sheet: front view, 3/4 view facing right, side view (profile facing right), back view, side by side, all the same size with the feet on the same line. Sitting upright on an invisible seat (do NOT draw any chair, sofa or box): thighs horizontal, knees bent at 90 degrees, feet flat on the floor, hands resting on the knees, relaxed shoulders. Plain white background, 16:9, no text.
+```
+**Neymar, sentado relaxado**
+```
+Same character, same clothes and same style. Full body SITTING turnaround sheet: front view, 3/4 view facing right, side view (profile facing right), back view, side by side, same size, feet on the same line. Relaxed slouched sitting on an invisible seat (do NOT draw any chair, sofa or box): back leaning slightly backwards, legs a bit apart and stretched forward, feet flat on the floor, one arm resting along an invisible backrest, the other hand on the thigh, confident cocky attitude. Plain white background, 16:9, no text.
+```
+Uniforme de jogo em vez da roupa de casa: troque a frase "Now wearing casual home clothes: ..." pela descrição do uniforme da folha em pé.
