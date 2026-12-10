@@ -1,0 +1,232 @@
+[
+ {
+  "plano": "estadio",
+  "inicio": 0.0,
+  "dur": 5.0
+ },
+ {
+  "plano": "placar",
+  "inicio": 5.0,
+  "dur": 5.397
+ },
+ {
+  "plano": "tunel",
+  "inicio": 10.397,
+  "dur": 3.2
+ },
+ {
+  "plano": "cartaz",
+  "inicio": 13.597,
+  "dur": 1.9
+ },
+ {
+  "plano": "tunel_dois",
+  "inicio": 15.497,
+  "dur": 4.174
+ },
+ {
+  "plano": "ney_n1",
+  "inicio": 19.671,
+  "dur": 5.223
+ },
+ {
+  "plano": "sombra",
+  "inicio": 24.894,
+  "dur": 2.9
+ },
+ {
+  "plano": "vest_dois",
+  "inicio": 27.794,
+  "dur": 2.664
+ },
+ {
+  "plano": "messi_m2",
+  "inicio": 30.457,
+  "dur": 3.974
+ },
+ {
+  "plano": "ney_n3",
+  "inicio": 34.431,
+  "dur": 1.773
+ },
+ {
+  "plano": "tonho_t1",
+  "inicio": 36.204,
+  "dur": 2.548
+ },
+ {
+  "plano": "messi_m3",
+  "inicio": 38.752,
+  "dur": 8.066
+ },
+ {
+  "plano": "guardanapo",
+  "inicio": 46.818,
+  "dur": 5.169
+ },
+ {
+  "plano": "messi_m4",
+  "inicio": 51.986,
+  "dur": 5.793
+ },
+ {
+  "plano": "ney_n4",
+  "inicio": 57.779,
+  "dur": 1.198
+ },
+ {
+  "plano": "messi_m5",
+  "inicio": 58.977,
+  "dur": 4.168
+ },
+ {
+  "plano": "ney_olhos",
+  "inicio": 63.144,
+  "dur": 1.3
+ },
+ {
+  "plano": "cel1",
+  "inicio": 64.444,
+  "dur": 2.0
+ },
+ {
+  "plano": "casa",
+  "inicio": 66.444,
+  "dur": 2.6
+ },
+ {
+  "plano": "confessionario",
+  "inicio": 69.044,
+  "dur": 12.264
+ },
+ {
+  "plano": "sofa_dois",
+  "inicio": 81.308,
+  "dur": 4.289
+ },
+ {
+  "plano": "ney_n7",
+  "inicio": 85.597,
+  "dur": 1.35
+ },
+ {
+  "plano": "messi_m7",
+  "inicio": 86.947,
+  "dur": 4.882
+ },
+ {
+  "plano": "tv",
+  "inicio": 91.829,
+  "dur": 1.6
+ },
+ {
+  "plano": "sofa_riso",
+  "inicio": 93.429,
+  "dur": 5.457
+ },
+ {
+  "plano": "cel2",
+  "inicio": 98.886,
+  "dur": 2.3
+ },
+ {
+  "plano": "treino",
+  "inicio": 101.186,
+  "dur": 2.0
+ },
+ {
+  "plano": "travelling",
+  "inicio": 103.186,
+  "dur": 3.6
+ },
+ {
+  "plano": "cochicho",
+  "inicio": 106.786,
+  "dur": 6.965
+ },
+ {
+  "plano": "messi_olha",
+  "inicio": 113.75,
+  "dur": 1.2
+ },
+ {
+  "plano": "clovis",
+  "inicio": 114.95,
+  "dur": 4.476
+ },
+ {
+  "plano": "colete",
+  "inicio": 119.427,
+  "dur": 1.6
+ },
+ {
+  "plano": "carrinho",
+  "inicio": 121.027,
+  "dur": 2.6
+ },
+ {
+  "plano": "treta",
+  "inicio": 123.627,
+  "dur": 4.54
+ },
+ {
+  "plano": "tres",
+  "inicio": 128.167,
+  "dur": 6.551
+ },
+ {
+  "plano": "prancheta",
+  "inicio": 134.718,
+  "dur": 1.3
+ },
+ {
+  "plano": "clovis_grito",
+  "inicio": 136.018,
+  "dur": 1.2
+ },
+ {
+  "plano": "estrada",
+  "inicio": 137.218,
+  "dur": 3.0
+ },
+ {
+  "plano": "janela",
+  "inicio": 140.218,
+  "dur": 8.276
+ },
+ {
+  "plano": "coletiva",
+  "inicio": 148.494,
+  "dur": 3.0
+ },
+ {
+  "plano": "cheque",
+  "inicio": 151.494,
+  "dur": 4.762
+ },
+ {
+  "plano": "ots",
+  "inicio": 156.256,
+  "dur": 2.356
+ },
+ {
+  "plano": "ney_n9",
+  "inicio": 158.612,
+  "dur": 3.93
+ },
+ {
+  "plano": "cel3",
+  "inicio": 162.541,
+  "dur": 5.136
+ },
+ {
+  "plano": "final",
+  "inicio": 167.677,
+  "dur": 2.0
+ },
+ {
+  "plano": "logo",
+  "inicio": 169.677,
+  "dur": 4.0
+ }
+]
