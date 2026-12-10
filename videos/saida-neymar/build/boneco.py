@@ -34,7 +34,11 @@ def _runs(row, minw=3):
 
 def medir(img):
     """Acha as juntas da arte de corpo inteiro (px) e recorta as partes."""
-    a = np.asarray(img.convert('RGBA')); al = a[..., 3] > 128; H, W = al.shape
+    a = np.asarray(img.convert('RGBA')).copy(); al = a[..., 3] > 128; H, W = al.shape
+    # franja clara na borda da arte (pontilhado branco em volta do corpo): vira traço
+    _b = al & ~cv2.erode(al.astype(np.uint8), np.ones((5, 5), np.uint8)).astype(bool)
+    _hsv = cv2.cvtColor(np.ascontiguousarray(a[..., :3]), cv2.COLOR_RGB2HSV_FULL)
+    a[_b & (_hsv[..., 2] > 150) & (_hsv[..., 1] < 60), :3] = (35, 24, 25)
     ys = np.where(al.any(axis=1))[0]; topo, base = int(ys[0]), int(ys[-1]); Ht = base - topo
     larg = np.array([al[y].sum() for y in range(H)])
     y0, y1 = topo + int(0.16 * Ht), topo + int(0.31 * Ht)
@@ -146,8 +150,29 @@ def medir(img):
             if pele_[y_ - 2:y_ + 1, x_].all(): return y_ + 1
         return int(pesc + 0.02 * Ht)
     yg = min(gola_em(cx_ - lp_ * 0.7), gola_em(cx_ + lp_ * 0.7))
+    # acima da gola o tronco não leva nada do pescoço nem do queixo/barba do desenho de corpo inteiro:
+    # o pescoço vem só da cabeça (desenhada atrás) e a gola do corpo passa por cima dele
+    corte = np.zeros_like(al)
+    for x_ in range(int(cx_ - lp_ * 1.4), int(cx_ + lp_ * 1.4) + 1):      # coluna a coluna, só acima da gola daquela coluna
+        y_ = int(pesc + 0.08 * Ht)
+        while y_ > pesc - 0.01 * Ht and not pele_[y_ - 2:y_ + 1, x_].all(): y_ -= 1
+        if y_ > pesc - 0.01 * Ht: corte[:min(y_, yg) - 1, x_] = True    # até a gola (no decote em V a pele abaixo da gola fica)
+    corte = cv2.dilate(corte.astype(np.uint8), np.ones((1, 5), np.uint8)).astype(bool) & (np.abs(X - cx_) < lp_ * 1.4)
+    M['tronco'] = M['tronco'] & ~corte
     # pele do pescoço e do decote: fica no tronco, mas é repintada na cor chapada do pescoço da cabeça usada (desenha)
     v_pele = M['tronco'] & zona & pele_
+    # vão do decote: região clara (pele/forro) abaixo de yg cercada pela gola azul; as linhas finas de dentro são fechadas
+    azul = al & (hh_ > 190) & (hh_ < 300) & (ss_ > 0.25)
+    escuro = (vv_ < 0.3) & (ss_ < 0.5)
+    claro = al & ~azul & ~escuro & (Y >= yg) & (Y < pesc + 0.09 * Ht) & (np.abs(X - cx_) < lp_ * 1.3)
+    claro = cv2.morphologyEx(claro.astype(np.uint8), cv2.MORPH_CLOSE, np.ones((7, 3), np.uint8)).astype(bool) & ~azul & al
+    n_, lab_ = cv2.connectedComponents(claro.astype(np.uint8), connectivity=4)
+    sem = lab_[min(int(yg) + 3, H - 1), int(cx_) - 3:int(cx_) + 4]
+    sem = [v_ for v_ in sem if v_ > 0]
+    abertura = np.isin(lab_, sem) if sem else np.zeros_like(al)
+    forro = M['tronco'] & abertura & (np.abs(X - cx_) < lp_ * 1.2) & (ss_ > 0.45) & ((hh_ < 70) | (hh_ > 330)) & (vv_ > 0.45)
+    forro = cv2.morphologyEx(forro.astype(np.uint8), cv2.MORPH_CLOSE, np.ones((7, 3), np.uint8)).astype(bool) & M['tronco']
+    v_pele = ((v_pele & (Y < yg)) | forro | abertura) & M['tronco']       # o vão inteiro do decote vira pescoço chapado
     v_pele = cv2.morphologyEx(v_pele.astype(np.uint8), cv2.MORPH_CLOSE, np.ones((3, 3), np.uint8)).astype(bool) & M['tronco'] & zona & (Y >= pesc - 0.004 * Ht)
     partes = {}
     esp = max(2, int(round(0.0035 * Ht)))                                 # traço da arte
@@ -376,7 +401,8 @@ def tronco_com_pescoco(med, cor):
     if k not in _TRONCO:
         p = med['partes']['tronco'].copy(); m = med.get('v_pele')
         if m is not None and m.any():
-            sombra_ = cv2.erode(m.astype(np.uint8), np.ones((5, 5), np.uint8)) == 0   # borda do decote 15% mais escura (dobra)
+            opaco = (p[..., 3] > 128) & ~m                               # borda escura só onde encosta na gola (não no corte de cima)
+            sombra_ = (cv2.erode(m.astype(np.uint8), np.ones((5, 5), np.uint8)) == 0) & cv2.dilate(opaco.astype(np.uint8), np.ones((5, 5), np.uint8)).astype(bool)
             c = np.array(cor, np.float32); p[m, :3] = np.where(sombra_[m][:, None], c * 0.85, c).astype(np.uint8)
         _TRONCO[k] = p
     return _TRONCO[k]
@@ -491,7 +517,8 @@ def desenha(fr, med, juntas, cam, cabeca=None, sombra=None, so=None):
         def S(sx, sy): return np.array([[sx, 0, 0], [0, sy, 0], [0, 0, 1]], float)
         img = med['partes'][n]; Ap = A
         if n == 'tronco':
-            if cabeca is not None: img = tronco_com_pescoco(med, cor_pescoco(cabeca[0], cabeca[1]))
+            if cabeca is not None:                                       # cor tirada logo acima da gola do busto (mesmo tom da emenda)
+                gb_ = gola_busto(cabeca[0], cabeca[1]); img = tronco_com_pescoco(med, cor_pescoco(cabeca[0], (cabeca[1][0], gb_ - 14)))
             cl_ = med.get('cont_lado', {})
             if any(not caido[l] for l in cl_):
                 img = img.copy()
@@ -551,7 +578,7 @@ def recolore(img, camisa=None, calcao=None, meia=None, calcado=None):
         if cor is None: continue
         if i < 3:                                                   # peça inteira (menos pele), sombreado suavizado: some listra, número e escudo
             pele_i = pele & (h > 8) & (h < 34) if i == 0 else pele             # forro listrado da gola não passa por pele
-            m = faixa & op & ~pele_i
+            m = faixa & op & ~pele_i & ~(med['v_pele'] if i == 0 else False)     # vão do decote fica como está (vira pescoço depois)
             if i == 0:
                 m &= (X > J['ombro_e'][0] - 0.2 * W) & (X < J['ombro_d'][0] + 0.2 * W)
                 # miolo do peito (escudo, número, patrocínio): tudo vira camisa, até o traço do desenho do escudo
