@@ -383,3 +383,15 @@ Same character and same style as the attached sheets, now wearing the attached [
 | Neymar (PSG 17/18) | PSG-style navy and maroon | 10 | pink |
 | Messi (Barça 16/17) | Barcelona-style blue and garnet striped | 10 | white |
 | Coutinho (Barça) | Barcelona-style blue and garnet striped | 14 | blue |
+
+### Versão com o escudo do time (quando pedido)
+O escudo fica liberado quando o pedido for com escudo. Patrocínio e marca de fornecedor continuam proibidos. O escudo vai simplificado no traço cartoon, no peito esquerdo do jogador (à direita de quem olha). Nos prompts dos itens 1 a 3, troque `No crest, no logos, no sponsor, no text` pela linha do time abaixo.
+
+**Barcelona:**
+```
+Small club crest on the left chest (viewer's right), drawn in the same flat cartoon style with the dark outline: a pointed shield with a gold border; the top half is split in two, the left quarter white with a red cross, the right quarter vertical red and yellow stripes; a thin gold horizontal band across the middle with the white letters "FCB"; the bottom half has vertical blue and garnet stripes with a small yellow football in the centre. No sponsor, no maker logo, no other text.
+```
+**PSG:**
+```
+Small club crest on the left chest (viewer's right), drawn in the same flat cartoon style with the dark outline: a round badge with a dark navy outer ring carrying the white words "PARIS" on top and "SAINT-GERMAIN" at the bottom; the inner circle is royal blue with a red Eiffel Tower silhouette in the centre, a white fleur-de-lis at the base of the tower. No sponsor, no maker logo, no other text.
+```
