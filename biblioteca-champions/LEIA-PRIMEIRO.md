@@ -93,6 +93,7 @@ Requer `opencv-python-headless scikit-learn faster-whisper` e o áudio em WAV mo
 - `prompts-elenco-cabecas.md`: prompts prontos (cabeça em 4 vistas, expressões, bocas e tatuagens) de Neymar, Messi, Cristiano Ronaldo, Luis Enrique (técnico) e Coutinho.
 - `13-referencia-desenho-animado.md`: estudo de acabamento de um desenho animado 2D (cortes secos, cor, luz, fundo nítido, corpo sem emenda) e o que já foi aplicado no motor.
 - `prompts-elenco-2d.md`: elenco refeito em 2D chapado para combinar com o cenário 2D (Neymar primeiro), com a imagem de estilo `elenco/neymar-2d/ref_estilo_cenario.jpg`.
+- `treinadores/`: biblioteca de treinadores em 2D (Luis Enrique primeiro), com índice e modelo de prompts para treinador novo.
 
 ## Uniformes de time (obrigatório)
 Todo personagem que vestir camisa de time usa o uniforme salvo em `uniformes/<time_ano>/` (`barcelona_2016`, `psg_2017`...). Não se redesenha a camisa em cada vídeo. Time ou temporada novos: gere a folha antes (prompts em `prompts-elenco-cabecas.md`, seção "Uniformes"), salve em `uniformes/` e atualize `uniformes/LEIAME.md`.
