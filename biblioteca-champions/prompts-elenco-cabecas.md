@@ -255,3 +255,13 @@ Using the first image only as the drawing style reference and the second image o
 ```
 Same character and same style, full body turnaround sheet: front view, 3/4 view facing right, side view (profile facing right), back view, all the same height with the feet on the same line. Tall muscular athletic build, broad shoulders. Yellow football shirt with a navy V collar and navy shoulder stripes, navy number 7 on the chest and on the back, no logos, no sponsors, no crests, navy shorts, yellow high socks, white football boots, no tattoos. Neutral standing pose, arms down and slightly away from the body, legs slightly apart, nothing touching. Plain white background, 16:9, no text.
 ```
+
+### Coutinho jovem (Seleção), versão para o Gemini a partir da foto
+**Cabeça**
+```
+Using the first image only as the drawing style reference and the second image only as the face reference, create a 2D cartoon head turnaround sheet in exactly the same style as the first image: adult TV animation, flat colors with simple soft shading, clean dark brown-black outline, slightly exaggerated caricature. The man: Brazilian, about 26 years old, light brown skin, youthful oval face, short dark brown almost black hair, slightly spiky and pushed forward on top, short faded sides, very light stubble on the chin and upper lip, thick straight dark eyebrows, narrow dark brown eyes, small slightly pouty closed mouth, serious focused expression, ears slightly sticking out. Head and neck only, four views side by side in one row, same size and same eye line: front view, 3/4 view facing right, side view (profile facing right), back view showing the haircut and the nape. Plain white background, 16:9, no text.
+```
+**Corpo**
+```
+Same character and same style, full body turnaround sheet: front view, 3/4 view facing right, side view (profile facing right), back view, all the same height with the feet on the same line. Short slim athletic build. Yellow football shirt with a green V collar and green sleeve cuffs, green number 11 on the chest and on the back, no logos, no sponsors, no crests, blue shorts, white high socks, white football boots, small dark tattoos on the forearms. Neutral standing pose, arms down and slightly away from the body, legs slightly apart, nothing touching. Plain white background, 16:9, no text.
+```
