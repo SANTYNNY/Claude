@@ -26,6 +26,7 @@ const srv = http.createServer((q, r) => {
     anc[j.id] = r.ancoras;
     if (i % 20 === 0) console.log(`${i + 1}/${jobs.length}  ${((Date.now() - t0) / 1000 / (i + 1)).toFixed(2)} s/quadro`);
   }
-  fs.writeFileSync(path.join(OUT, 'ancoras.json'), JSON.stringify(anc));
+  const fa = path.join(OUT, 'ancoras.json'); const velho = fs.existsSync(fa) ? JSON.parse(fs.readFileSync(fa, 'utf8')) : {};
+  fs.writeFileSync(fa, JSON.stringify(Object.assign(velho, anc)));   // mescla: render parcial não apaga âncoras dos outros quadros
   await b.close(); srv.close(); console.log('pronto', jobs.length);
 })();

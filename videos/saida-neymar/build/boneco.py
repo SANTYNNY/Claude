@@ -127,6 +127,11 @@ def medir(img):
         perna = al & ((X < gap) if lado == 'e' else (X >= gap)) & (Y > virilha - 0.06 * Ht)
         M['coxa_' + lado] = perna & ((Y < j[1]) | bola(j, rj * 1.1)) & ~lado_e & ~lado_d | (perna & bola(q, rj * 1.6))
         M['canela_' + lado] = perna & (Y >= j[1] - rj * 0.5)
+    # sangria: cada peça avança 3 px sobre a vizinha com os pixels reais da arte; as peças se sobrepõem e a emenda
+    # (fresta clara entre tronco e manga, coxa e calção) some
+    for n_ in list(M):
+        if n_ == 'cabeca': continue
+        M[n_] = cv2.dilate(M[n_].astype(np.uint8), np.ones((7, 7), np.uint8)).astype(bool) & al & (Y > pesc - 0.01 * Ht)
     # pescoço: a pele acima da gola sai do tronco; o pescoço vem da cabeça (desenhada ATRÁS do tronco),
     # e a gola do corpo passa por cima dele — emenda limpa, sem risco atravessando o pescoço
     hsv_ = cv2.cvtColor(a[..., :3], cv2.COLOR_RGB2HSV_FULL).astype(np.float32)
@@ -382,18 +387,36 @@ def cor_pescoco(img, nk):
     v = r.astype(np.float32).mean(1); r = r[v > np.percentile(v, 40)]          # sem traço nem sombra de queixo
     return tuple(int(c) for c in np.median(r, 0))
 
+_GB = {}
+def gola_busto(img, nk):
+    """Linha da gola no busto: nas laterais do pescoço (±70% da meia largura), sobe da camisa até a 1ª pele."""
+    k = (id(img), int(nk[1]))
+    if k in _GB: return _GB[k][1]
+    a = np.asarray(img); H_ = a.shape[0]; y0 = int(nk[1])
+    hsv = cv2.cvtColor(np.ascontiguousarray(a[..., :3]), cv2.COLOR_RGB2HSV_FULL).astype(np.float32)
+    h, s_, v = hsv[..., 0] * 360 / 256, hsv[..., 1] / 255, hsv[..., 2] / 255
+    pel = (h > 5) & (h < 45) & (s_ > 0.15) & (s_ < 0.72) & (v > 0.38) & (a[..., 3] > 128)
+    xs = np.where(a[y0, :, 3] > 128)[0]; cx = (xs[0] + xs[-1]) / 2; me = (xs[-1] - xs[0]) / 2; res = []
+    for f in (-0.7, 0.7):
+        x = int(cx + f * me)
+        for y in range(min(H_ - 1, y0 + int(0.2 * H_)), y0, -1):
+            if pel[y - 2:y + 1, x].all(): res.append(y + 1); break
+    g = min(res) if res else y0 + 0.05 * H_
+    if len(_GB) > 300: _GB.clear()
+    _GB[k] = (img, g); return g
+
 _CAB = {}
-def so_cabeca_e_pescoco(img, nk, meia_alvo=None):
+def so_cabeca_e_pescoco(img, nk, meia_alvo=None, fundo_y=None):
     """Busto → só cabeça e pescoço: abaixo do ponto do pescoço fica só a faixa da largura do pescoço (que entra por
     baixo da gola do corpo); ombros e camisa do busto somem (eles eram o 'segundo corpo' saindo do primeiro)."""
-    k = (id(img), int(nk[0]), int(nk[1]), None if meia_alvo is None else int(meia_alvo))
+    k = (id(img), int(nk[0]), int(nk[1]), None if meia_alvo is None else int(meia_alvo), fundo_y)
     if k in _CAB: return _CAB[k][1]
     a = np.array(img); H_, W_ = a.shape[:2]; al = a[..., 3] > 128; y0 = int(nk[1])
     xs = np.where(al[min(H_ - 1, y0)])[0]
     x0, x1 = (xs[0], xs[-1]) if len(xs) else (W_ * 0.4, W_ * 0.6)
     meia = (x1 - x0) / 2 * 1.06; cx = (x0 + x1) / 2
     yy = np.arange(H_)[:, None]; xx = np.arange(W_)[None, :]
-    fundo = y0 + 0.05 * H_
+    fundo = (fundo_y + 0.006 * H_) if fundo_y else y0 + 0.05 * H_
     if meia_alvo and meia_alvo > meia * 1.04:
         # pescoço do busto mais fino que a gola do corpo: alarga só o pescoço (a partir do queixo), linha a linha, sem quebra
         ya = int(y0 - 0.03 * H_); src = a.copy()
@@ -404,7 +427,7 @@ def so_cabeca_e_pescoco(img, nk, meia_alvo=None):
             for c in range(4):
                 a[y, :, c] = np.where(ok, np.interp(xs_, np.arange(W_), src[y, :, c]), src[y, :, c] if y < y0 else 0)
         meia = meia_alvo
-    vert = np.clip(1 - (yy - fundo) / (0.03 * H_), 0, 1) ** 1.5
+    vert = np.clip(1 - (yy - fundo) / (0.012 * H_), 0, 1)
     # abaixo do pescoço só fica pele (e o traço colado nela): gola e camisa do busto saem
     hsv = cv2.cvtColor(a[..., :3], cv2.COLOR_RGB2HSV_FULL).astype(np.float32)
     pel = ((hsv[..., 0] * 360 / 256 > 5) & (hsv[..., 0] * 360 / 256 < 45) & (hsv[..., 1] > 38) & (hsv[..., 1] < 184) & (hsv[..., 2] > 97))
@@ -475,8 +498,11 @@ def desenha(fr, med, juntas, cam, cabeca=None, sombra=None, so=None):
                 for l in cl_:
                     if not caido[l]: mm = cl_[l][..., 3] > 0; img[mm] = cl_[l][mm]
         if n == 'cabeca' and cabeca is not None:
-            img, nk, k = cabeca; Ap = np.array(nk, float)
-            img = so_cabeca_e_pescoco(img, nk, med.get('lp', 0) / k if med.get('lp') else None)
+            img, nk, k = cabeca
+            gb = gola_busto(img, nk)
+            # a gola do busto encaixa na gola do corpo (não o ponto mais fino do pescoço): pescoço com o comprimento certo, uma peça só
+            Ap = np.array((nk[0], gb - (med['yg'] - J['pescoco'][1]) / k), float) if 'yg' in med else np.array(nk, float)
+            img = so_cabeca_e_pescoco(img, nk, med.get('lp', 0) / k if med.get('lp') else None, fundo_y=gb)
             M = T(*A2) @ Rm(ang_v2 - ang_v) @ S(across * k, across * k) @ T(-Ap[0], -Ap[1])
         elif n == 'cabeca':
             M = T(*A2) @ Rm(ang_v2 - ang_v) @ S(across, across) @ T(-A[0], -A[1])
@@ -524,7 +550,8 @@ def recolore(img, camisa=None, calcao=None, meia=None, calcado=None):
     for i, (cor, faixa, grupos) in enumerate(faixas):
         if cor is None: continue
         if i < 3:                                                   # peça inteira (menos pele), sombreado suavizado: some listra, número e escudo
-            m = faixa & op & ~pele
+            pele_i = pele & (h > 8) & (h < 34) if i == 0 else pele             # forro listrado da gola não passa por pele
+            m = faixa & op & ~pele_i
             if i == 0:
                 m &= (X > J['ombro_e'][0] - 0.2 * W) & (X < J['ombro_d'][0] + 0.2 * W)
                 # miolo do peito (escudo, número, patrocínio): tudo vira camisa, até o traço do desenho do escudo
@@ -534,7 +561,9 @@ def recolore(img, camisa=None, calcao=None, meia=None, calcado=None):
             mf = m.astype(np.float32)
             v = np.where(m, cv2.medianBlur((v * 255).astype(np.uint8), 7) / 255, v)
             vb = cv2.GaussianBlur(v * mf, (0, 0), 9) / np.maximum(cv2.GaussianBlur(mf, (0, 0), 9), 1e-3)
-            f = np.clip(vb / np.median(vb[m]), 0.6, 1.06)[..., None]
+            f = np.clip(vb / np.median(vb[m]), 0.6, 1.06)
+            f = np.ones_like(f) * np.where(vb < np.median(vb[m]) * 0.82, 0.9, 1.0)   # cor chapada (estilo Champions); só a dobra funda escurece
+            f = f[..., None]
             rgb = np.where(m[..., None], np.clip(np.array(cor, np.float32) * f, 0, 255), rgb)
             continue
         for g in grupos:

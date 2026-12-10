@@ -382,12 +382,16 @@ def montar():
     def j_abraco(t, P): return dict(cam=der3(P, t, (-25.4, 1.6, -36.3), (-25.6, 1.35, -40.2), 0.04), alvo=(-25.6, 1.35, -40.2), fov=34)
     def p_abraco(t, T, P):
         fr = placa(P, T)[0]; cam, _ = cam_de(P, t)
-        k = lateral(seg(t, 0.2, 1.0))                                            # chegam e assentam no abraço (V17)
-        nx = -26.0 + 0.12 * k; mx = -25.15 - 0.08 * k
-        boneco(fr, cam, 'ney', 'casual', ('em_pe', 'abraco', k), (nx, hp('ney', 'casual', 'em_pe'), NEY_A[1]), 70, T,
-               estado=('expr', 5) if t > 1.0 else None, sombra='projetada')
-        boneco(fr, cam, 'messi', 'barca', ('em_pe', 'abraco', k), (mx, hp('messi', 'barca', 'em_pe'), MES_A[1]), -110, T,
+        # abraço de lado, os dois de frente para a câmera (recorte 2D nunca de perfil: de lado ele achata e quebra).
+        # Chegam um no outro (V17), o Neymar passa o braço por cima do ombro do Messi, cabeças encostam.
+        k = lateral(seg(t, 0.2, 1.0))
+        nx = -26.15 + 0.2 * k; mx = -25.0 - 0.15 * k
+        mes = dict(B.POSES['em_pe']); mes.update(cabeca=(4, -8 * k), braco_e=(10 + 60 * k, -15 * k), antebraco_e=(10 + 70 * k, -10 * k))
+        ney = dict(B.POSES['em_pe']); ney.update(cabeca=(6, 9 * k), braco_d=(7 + 78 * k, 12 * k), antebraco_d=(4 + 96 * k, 18 * k))
+        boneco(fr, cam, 'messi', 'barca', mes, (mx, hp('messi', 'barca', 'em_pe'), MES_A[1]), -14 * k, T,
                estado=mesa_estado('messi', T, ('expr', 0) if t > 1.0 else None), sombra='projetada')
+        boneco(fr, cam, 'ney', 'casual', ney, (nx, hp('ney', 'casual', 'em_pe'), NEY_A[1] + 0.12), 14 * k, T,
+               estado=('expr', 5) if t > 1.0 else None, sombra='projetada')
         return fr
     plano('de_abraco', 1.3 + D['m13'] + 0.8, 'ct', p_abraco, c3='ct', cam=j_abraco)
     diz('m14', 1.4)
@@ -421,9 +425,9 @@ def montar():
         return dict(cam=(x + 0.55, 1.33, 3.32), alvo=(x - 0.95, 1.22, 2.55), fov=50, carro=x)
     def p_dentro(t, T, P):
         fr = placa(P, T)[0]; cam, _ = cam_de(P, t); x = carro_x(T)
-        n = juntas('ney', 'casual', SENT, (x - 0.98, 0.72, 2.6), 120, T)['pescoco']
-        bal = 0.006 * math.sin(T * 11)
-        close(fr, cam, 'ney', 'casual', (n[0], n[1] + bal, n[2]), T, estado=('expr', 1) if t > 0.6 + D['mo1'] else ('boca', 'B01'), yaw=120, sobra=1250)
+        bal = 0.006 * math.sin(T * 11)                                           # sentado de verdade no banco de trás, virado para a câmera
+        close(fr, cam, 'ney', 'casual', None, T, estado=('expr', 1) if t > 0.6 + D['mo1'] else ('boca', 'B01'),
+              corpo=(SENT, (x - 0.98, 0.72 + bal, 2.6), 72))
         return fr
     plano('pa_dentro', 0.6 + D['mo1'] + 0.9, 'paris', p_dentro, c3='paris', cam=j_dentro)
     def j_janela(t, P):
