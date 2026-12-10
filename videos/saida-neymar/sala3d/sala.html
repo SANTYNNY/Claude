@@ -39,7 +39,7 @@ function rbox(w, h, d, r) {
   s.moveTo(x, y - r); s.lineTo(x + ww, y - r); s.quadraticCurveTo(x + ww + r, y - r, x + ww + r, y); s.lineTo(x + ww + r, y + hh);
   s.quadraticCurveTo(x + ww + r, y + hh + r, x + ww, y + hh + r); s.lineTo(x, y + hh + r); s.quadraticCurveTo(x - r, y + hh + r, x - r, y + hh);
   s.lineTo(x - r, y); s.quadraticCurveTo(x - r, y - r, x, y - r);
-  const g = new THREE.ExtrudeGeometry(s, { depth: d - 2 * r, bevelEnabled: true, bevelThickness: r, bevelSize: r * 0.98, bevelSegments: 4, curveSegments: 6 });
+  const g = new THREE.ExtrudeGeometry(s, { depth: d - 2 * r, bevelEnabled: true, bevelThickness: r, bevelSize: r * 0.98, bevelSegments: 10, curveSegments: 10 });
   g.translate(0, 0, -(d - 2 * r) / 2); return g; }
 
 /* ---------------- texturas pintadas ---------------- */
@@ -111,12 +111,13 @@ for (const lado of [-1, 1]) for (let i = 0; i < 9; i++)                         
 m(rbox(4.0, 0.02, 3.0, 0.01), mat(0xffffff, { map: tTapete, roughness: 1 }), 'sala', 0, 0.011, -0.25, false, false);
 // SOFÁ creme (de costas para a câmera no plano de estabelecimento)
 const couro = mat(0xeee6da, { roughness: 0.55, envMapIntensity: 0.5 }), couro2 = mat(0xe4dacb, { roughness: 0.6 });
-m(rbox(3.0, 0.3, 1.05, 0.06), couro2, 'sofa', 0, 0.25, 1.2);
-m(rbox(3.0, 0.62, 0.3, 0.1), couro, 'sofa', 0, 0.68, 1.62);
-for (const x of [-1.38, 1.38]) m(rbox(0.26, 0.64, 1.05, 0.1), couro, 'sofa', x, 0.38, 1.2);
-for (const x of [-0.84, 0, 0.84]) m(rbox(0.84, 0.16, 0.86, 0.06), couro, 'sofa', x, 0.47, 1.12);
-for (const [x, c] of [[-1.05, 0xb9874a], [1.05, 0x33467a], [0.68, 0xd9a640]]) { const a = m(rbox(0.42, 0.42, 0.14, 0.06), mat(c, { roughness: 0.9 }), 'sofa', x, 0.74, 1.42); a.rotation.x = -0.25; a.rotation.z = x > 0 ? 0.12 : -0.12; }
-for (const x of [-1.4, 1.4]) for (const z of [0.75, 1.65]) m(new THREE.CylinderGeometry(0.03, 0.02, 0.1, 8), OURO, 'sofa', x, 0.05, z, false);
+// medidas do sofá na escala do boneco (2,0 m em pé): assento a 0,44 m, profundidade = coxa sentada, encosto atrás das costas
+m(rbox(3.0, 0.27, 0.74, 0.05), couro2, 'sofa', 0, 0.165, 1.05);
+m(rbox(3.0, 0.62, 0.28, 0.1), couro, 'sofa', 0, 0.66, 1.27);
+for (const x of [-1.38, 1.38]) m(rbox(0.26, 0.58, 0.78, 0.1), couro, 'sofa', x, 0.31, 1.05);
+for (const x of [-0.84, 0, 0.84]) m(rbox(0.84, 0.15, 0.46, 0.06), couro, 'sofa', x, 0.365, 0.93);
+for (const [x, c] of [[-1.07, 0xb9874a], [1.07, 0x33467a]]) { const a = m(rbox(0.42, 0.42, 0.14, 0.06), mat(c, { roughness: 0.9 }), 'sofa', x, 0.62, 1.08); a.rotation.x = -0.25; a.rotation.z = x > 0 ? 0.12 : -0.12; }
+for (const x of [-1.4, 1.4]) for (const z of [0.72, 1.38]) m(new THREE.CylinderGeometry(0.03, 0.02, 0.06, 8), OURO, 'sofa', x, 0.03, z, false);
 // mesa de centro de mármore com controles e pipoca
 m(new THREE.CylinderGeometry(0.62, 0.62, 0.05, 48), mat(0xffffff, { map: tMarmoreClaro, roughness: 0.15, envMapIntensity: 0.9 }), 'mesa', 0, 0.4, -0.35);
 m(new THREE.CylinderGeometry(0.2, 0.3, 0.37, 24), OURO, 'mesa', 0, 0.19, -0.35);
