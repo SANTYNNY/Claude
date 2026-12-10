@@ -215,3 +215,23 @@ O modelo é a folha da cabeça do Messi que o usuário fez: cabeça e pescoço e
 ```
 2D cartoon character turnaround sheet, same style as before: adult TV animation, flat colors with simple soft shading, clean dark brown-black outline. Head and neck only of a caricature of a famous Brazilian football playmaker, age 25: short black hair with a neat fade and a defined side part, light stubble beard and thin moustache, slightly prominent ears, round friendly eyes, light brown skin, soft friendly smile. Four views side by side in one row, same size and same eye line: front view, 3/4 view facing right, side view (profile facing right), back view showing the haircut and the nape. Neutral expression, mouth closed. Plain white background, 16:9.
 ```
+
+### Versões para o Gemini a partir de fotos (Coutinho e Luis Enrique)
+Anexe junto a folha da cabeça do Messi (referência de estilo) e a foto do jogador (referência de rosto). Peça a cabeça primeiro e o corpo depois, na mesma conversa.
+
+**Coutinho, cabeça**
+```
+Using the first image only as the drawing style reference and the second image only as the face reference, create a 2D cartoon head turnaround sheet in exactly the same style as the first image: adult TV animation, flat colors with simple soft shading, clean dark brown-black outline, slightly exaggerated caricature. The man: Brazilian, about 30 years old, light brown skin, short dark brown wavy curly hair on top with very short faded sides, short trimmed beard along the jaw and a thin moustache, big warm smile, friendly dark brown eyes, slightly prominent ears. Head and neck only, four views side by side in one row, same size and same eye line: front view, 3/4 view facing right, side view (profile facing right), back view showing the haircut and the nape. Plain white background, 16:9, no text.
+```
+**Coutinho, corpo**
+```
+Same character and same style, full body turnaround sheet: front view, 3/4 view facing right, side view (profile facing right), back view, all the same height with the feet on the same line. Short slim athletic build. Plain white football shirt with a thin black collar, no logos, no sponsors, no crests, white shorts, white high socks, black football boots, dark tattoo sleeves on both forearms, silver wristwatch on the left wrist. Neutral standing pose, arms down and slightly away from the body, legs slightly apart, nothing touching. Plain white background, 16:9, no text.
+```
+**Luis Enrique (técnico), cabeça**
+```
+Using the first image only as the drawing style reference and the second image only as the face reference, create a 2D cartoon head turnaround sheet in exactly the same style as the first image: adult TV animation, flat colors with simple soft shading, clean dark brown-black outline, slightly exaggerated caricature. The man: Spanish football coach, about 47 years old, lean angular face, tanned skin, short brown hair going grey, a bit messy on top and receding at the temples, short salt-and-pepper beard and moustache, strong nose, intense deep-set eyes with raised eyebrows, serious focused expression. Head and neck only, four views side by side in one row, same size and same eye line: front view, 3/4 view facing right, side view (profile facing right), back view showing the haircut and the nape. Plain white background, 16:9, no text.
+```
+**Luis Enrique, corpo**
+```
+Same character and same style, full body turnaround sheet: front view, 3/4 view facing right, side view (profile facing right), back view, all the same height with the feet on the same line. Lean fit build. Slim black suit jacket and trousers, white shirt, thin black tie, black shoes, purple wristband on the right wrist. Neutral standing pose, arms down and slightly away from the body, legs slightly apart, nothing touching. Plain white background, 16:9, no text.
+```
