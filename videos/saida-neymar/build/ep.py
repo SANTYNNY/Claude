@@ -69,7 +69,7 @@ def falando(quem, T): return boca(quem, T) not in (None,)
 def png(n, pasta=ARTE): return Image.open(os.path.join(pasta, n + '.png')).convert('RGBA')
 def nit(im): return im.filter(ImageFilter.UnsharpMask(radius=1.4, percent=60, threshold=2))
 IDX = {'B01': 0, 'B02': 1, 'B03': 2, 'B04': 3, 'B05': 4, 'B06': 9, 'B07': 6, 'SORRI': 7, 'B09': 8, 'B10': 9, 'B08': 2}
-IDX_TONHO = {'B01': 0, 'B02': 1, 'B03': 2, 'B04': 3, 'B05': 4, 'B06': 5, 'B10': 6, 'B08': 2, 'B09': 8, 'B07': 9, 'SORRI': 7}
+IDX_TONHO = {'B01': 0, 'B02': 1, 'B03': 2, 'B04': 3, 'B05': 4, 'B06': 6, 'B10': 6, 'B08': 2, 'B09': 8, 'B07': 9, 'SORRI': 7}
 BUSTO = {}
 for quem, kits in (('ney', ('barca', 'casual', 'psg')), ('messi', ('barca', 'casual'))):
     for kit in kits:
@@ -81,43 +81,157 @@ CORPO = {'ney_barca': [png(f'ney_barca_corpo_{v:02d}') for v in (0, 1)],
          'tonho': [png(f'tonho_barca_corpo_{v:02d}') for v in (0, 1)],
          'messi': [png(f'messi_corpo_barca_{v:02d}', ARTE0) for v in (0, 1)],
          'clovis': [png(f'ccorpo_{v:02d}', ARTE0) for v in (0, 1)]}
+for _f in ('fig1', 'fig2', 'fig3', 'fig4'): CORPO[_f] = [png(f'{_f}_corpo_{v:02d}') for v in (0, 1)]
 VOZ_DE = {'ney': 'neymar', 'messi': 'messi', 'tonho': 'tonho'}
 # Clóvis (técnico): boca desenhada sobre a arte de frente (mesmo método do teste)
 sys.path.insert(0, os.path.join(AQUI, '..', '..', 'teste-champions', 'build'))
 from render_arte import abre_boca, BOCA_CLF
 
 # ------------------------------------------------------------------ composição
-def cola(fr, fig, x, yb, esc, rot=0.0, flip=False, sombra=False, alpha=1.0, resp=0.0):
-    """Cola a figura com a base (pés ou corte do busto) em (x, yb)."""
+import cv2
+CENA = {'k': 'conf', 'T': 0.0}
+# luz por cena: ambiente (multiplica), base (escurece embaixo), luz de recorte (cor, direção de onde vem, força),
+# sombra projetada na parede (dx, dy, opacidade, desfoque) — "personagem tingido pela luz da cena" (09-paleta)
+LUZ = {'noite': dict(amb=(0.86, 0.84, 1.0), base=0.78, rim=((150, 130, 255), (0, -1), 0.5), parede=None),
+       'tunel': dict(amb=(0.93, 0.96, 1.02), base=0.74, rim=((255, 250, 225), (0, -1), 0.85), parede=(40, 30, 0.30, 14)),
+       'vest': dict(amb=(1.0, 1.0, 1.02), base=0.80, rim=((235, 245, 255), (-1, -0.4), 0.55), parede=(55, 20, 0.22, 18)),
+       'casa': dict(amb=(1.0, 0.92, 0.88), base=0.74, rim=((170, 120, 255), (1, -0.2), 0.9), parede=None, pisca=True),
+       'conf': dict(amb=(1.02, 0.99, 0.95), base=0.84, rim=((255, 225, 170), (-1, -0.3), 0.6), parede=(70, 26, 0.24, 20)),
+       'treino': dict(amb=(1.03, 1.01, 0.95), base=0.85, rim=((255, 245, 200), (-1, -1), 0.6), parede=None),
+       'paris': dict(amb=(1.04, 0.9, 0.92), base=0.76, rim=((255, 170, 120), (-1, -0.3), 0.95), parede=None),
+       'colet': dict(amb=(0.97, 0.98, 1.04), base=0.80, rim=((200, 215, 255), (0, -1), 0.6), parede=None),
+       'insert': dict(amb=(1, 1, 1), base=0.9, rim=((255, 255, 255), (0, -1), 0.0), parede=None),
+       'logo': dict(amb=(1, 1, 1), base=1.0, rim=((255, 255, 255), (0, -1), 0.0), parede=None)}
+def ilumina(f):
+    L = LUZ[CENA['k']]
+    a = np.asarray(f).astype(np.float32); al = a[..., 3] / 255.0; h, w = al.shape
+    rows = 1 - (1 - L['base']) * (np.linspace(0, 1, h) ** 1.4)
+    a[..., :3] *= np.array(L['amb'], np.float32) * rows[:, None, None]
+    cor, (dx, dy), fz = L['rim']
+    if L.get('pisca'): fz *= 0.75 + 0.25 * math.sin(CENA['T'] * 17) * math.sin(CENA['T'] * 5.3)
+    if fz > 0:
+        k = max(3, int(0.011 * max(w, h)))
+        M = np.float32([[1, 0, dx * k], [0, 1, dy * k]])
+        sh = cv2.warpAffine(al, M, (w, h))
+        borda = np.clip(al - sh, 0, 1)
+        borda = cv2.GaussianBlur(borda, (0, 0), max(1.0, k * 0.4)) * al
+        a[..., :3] += np.array(cor, np.float32) * borda[..., None] * fz
+    a[..., 3] = al * 255
+    return Image.fromarray(np.clip(a, 0, 255).astype(np.uint8))
+
+def cola(fr, fig, x, yb, esc, rot=0.0, flip=False, sombra=False, alpha=1.0, resp=0.0, luz=True, parede=True):
+    """Cola a figura com a base (pés ou corte do busto) em (x, yb), já tingida pela luz da cena."""
     if flip: fig = fig.transpose(Image.FLIP_LEFT_RIGHT)
     w, h = fig.size; W2, H2 = max(1, int(w * esc)), max(1, int(h * esc * (1 + resp)))
     f = fig.resize((W2, H2), Image.LANCZOS)
     if abs(rot) > 0.01:
         f = f.rotate(rot, resample=Image.BICUBIC, expand=True)
+    if luz: f = ilumina(f)
     if alpha < 1: f.putalpha(f.getchannel('A').point(lambda a: int(a * alpha)))
     fw, fh = f.size
+    P = LUZ[CENA['k']].get('parede')
+    if P and parede and alpha >= 1:
+        sdx, sdy, op, bl = P
+        sil = f.getchannel('A').point(lambda v: int(v * op)).filter(ImageFilter.GaussianBlur(bl))
+        fr.paste((18, 14, 24), (int(x - fw / 2 + sdx), int(yb - fh + (fh - H2) / 2 + sdy)), sil)
     if sombra:
         ov = Image.new('L', fr.size, 0); dd = ImageDraw.Draw(ov); rx = W2 * 0.5
         dd.ellipse([x - rx, yb - rx * 0.09, x + rx, yb + rx * 0.09], fill=110)
         fr.paste((25, 18, 14), (0, 0), ov.filter(ImageFilter.GaussianBlur(9)))
     fr.paste(f, (int(x - fw / 2), int(yb - fh + (fh - H2) / 2)), f)
 
+OLHOS = {}
+FAIXA_OLHO = {'ney': (0.27, 0.52), 'messi': (0.27, 0.52), 'tonho': (0.45, 0.74), 'clovis': (0.12, 0.2)}
+def olhos(img, quem):
+    k = id(img)
+    if k not in OLHOS:
+        a = np.asarray(img); h = a.shape[0]; y0, y1 = FAIXA_OLHO[quem]
+        rgb = a[..., :3].astype(np.int16)
+        m = (rgb.min(axis=2) > 222) & (a[..., 3] > 200); m[:int(y0 * h)] = 0; m[int(y1 * h):] = 0
+        n, lab, st, _ = cv2.connectedComponentsWithStats(m.astype(np.uint8), 8)
+        tot = m.shape[0] * m.shape[1]; res = []
+        for i in range(1, n):
+            x, y, ww, hh, ar = st[i]
+            if 0.0004 * tot < ar < 0.03 * tot and 0.4 < ww / max(hh, 1) < 3.5: res.append((lab == i, x, y, ww, hh))
+        res = sorted(res, key=lambda r: -r[0].sum())[:2]
+        OLHOS[k] = res
+    return OLHOS[k]
+def fecha_olhos(img, quem, quanto):
+    """Pálpebra desenhada por cima do branco do olho: quanto 0.55 = meio, 1 = fechado (troca seca)."""
+    ol = olhos(img, quem)
+    if not ol: return img
+    a = np.array(img)
+    for m, x, y, ww, hh in ol:
+        anel = cv2.dilate(m.astype(np.uint8), np.ones((9, 9), np.uint8)).astype(bool) & ~m
+        anel[:y + hh] = False
+        pele = np.median(a[anel & (a[..., 3] > 200), :3], axis=0) if (anel & (a[..., 3] > 200)).any() else (200, 150, 120)
+        corte = y + int(hh * (quanto if quanto < 1 else 1.2))
+        mm = m.copy(); mm[corte:] = False
+        mm = cv2.dilate(mm.astype(np.uint8), np.ones((3, 3), np.uint8)).astype(bool)
+        a[mm, :3] = pele
+        yl = min(y + hh - 2, corte) if quanto < 1 else y + int(hh * 0.62)
+        cv2.line(a, (x - 2, yl), (x + ww + 2, yl), (35, 24, 20, 255), max(2, hh // 9), cv2.LINE_AA)
+    return Image.fromarray(a)
+def piscada(quem, T):
+    """Piscadas aleatórias (2,5–5,5 s), às vezes duplas: devolve 0, 0.55 (meio) ou 1 (fechado)."""
+    r = random.Random(len(quem) * 7919); t = r.uniform(0, 2); seq = []
+    while t < T + 1:
+        seq.append(t)
+        if r.random() < 0.22: seq.append(t + 0.3)
+        t += r.uniform(2.5, 5.5)
+    for tb in seq:
+        dt = T - tb
+        if 0 <= dt < 0.16:
+            return 1.0 if 0.04 <= dt < 0.12 else 0.55
+    return 0.0
+
+BRACO = {}
+for quem, kits in (('ney', ('barca', 'casual', 'psg')), ('messi', ('barca', 'casual'))):
+    for kit in kits:
+        for pose in ('palma', 'aponta'):
+            BRACO[(quem, kit, pose)] = nit(png(f'{quem}_{kit}_braco_{pose}'))
+GESTOS = []
+def gesto_em(quem_voz, T):
+    for g in GESTOS:
+        if g[0] == quem_voz and g[1] <= T < g[2]: return g
+    return None
+def desenha_braco(fr, quem, kit, x, yb, esc, bw, bh, flip, g, T):
+    _, t0, t1, pose = g
+    sobe = back(seg(T, t0, t0 + 0.3)); desce = inout(seg(T, t1 - 0.25, t1))
+    k = sobe * (1 - desce)
+    if k <= 0.01: return
+    arm = BRACO[(quem, kit, pose)]
+    e = esc * (1.3 if pose == 'palma' else 1.45)
+    wob = 2.5 * math.sin(dois(T) * 5) if pose == 'palma' else 4 * math.sin(dois(T) * 4)
+    # ombro do lado de quem ele olha (busto espelhado olha para a direita)
+    lado = 1 if flip else -1
+    ox = x + lado * bw * 0.26; oy = yb - bh * 0.04
+    a = arm if lado == 1 else arm.transpose(Image.FLIP_LEFT_RIGHT)
+    W2, H2 = int(a.width * e), int(a.height * e)
+    a = a.resize((W2, H2), Image.LANCZOS).rotate(-lado * wob, resample=Image.BICUBIC, expand=True)
+    a = ilumina(a)
+    if pose == 'palma': ax, ay = (0.18 if lado == 1 else 0.82), 0.08
+    else: ax, ay = (0.06 if lado == 1 else 0.94), 0.86
+    px = ox - a.width * ax; py = oy - a.height * ay + (1 - k) * H2 * 0.9 - (0 if pose == 'palma' else bh * 0.10)
+    fr.paste(a, (int(px), int(py)), a)
+
 def busto(fr, quem, kit, x, yb, esc, T, flip=False, estado=None, mexe=1.0, alpha=1.0):
     """estado: None = fala/repouso automático; ('expr', i); ('boca', 'B..')."""
     art = BUSTO[(quem, kit)]
     b = boca(VOZ_DE[quem], T)
     if estado is None:
-        if b: img = art['boca'][b]
-        else:
-            img = art['boca']['B01']
-            fase = (T + len(quem) * 0.37) % 3.4                                  # piscada
-            if art['expr'] and 0 < fase < 0.13: img = art['expr'][0]
+        img = art['boca'][b] if b else art['boca']['B01']
     elif estado[0] == 'expr': img = art['expr'][estado[1]] if art['expr'] else art['boca']['B04']
     else: img = art['boca'][estado[1]]
+    p = piscada(quem, T)
+    if p and not (estado and estado[0] == 'expr' and estado[1] in (0, 4, 5)): img = fecha_olhos(img, quem, p)
     td = dois(T)
     if b: bob, rot = 5 * math.sin(td * 5.2 + x) * mexe, 1.1 * math.sin(td * 3.1 + x) * mexe
     else: bob, rot = 2 * math.sin(td * 1.7 + x) * mexe, 0.35 * math.sin(td * 1.3 + x) * mexe
     cola(fr, img, x, yb + bob, esc, rot=rot if not flip else -rot, flip=flip, alpha=alpha)
+    if quem in ('ney', 'messi') and alpha >= 1:
+        g = gesto_em(VOZ_DE[quem], T)
+        if g: desenha_braco(fr, quem, kit, x, yb + bob, esc, img.width * esc, img.height * esc, flip, g, T)
 
 def corpo(fr, nome, vista, x, yb, esc, T, flip=False, rot=0.0, sombra=True, resp=True):
     td = dois(T)
@@ -160,6 +274,34 @@ def frente(fr, nome, ox=0, blur=0):
     im = CACHE[k]; ox = int(max(0, min(im.width - 1920, ox)))
     l = im.crop((ox, 0, ox + 1920, 1080)); fr.paste(l, (0, 0), l)
 
+def anda(T, periodo, x0, passo, mn, mx):
+    """Figurante que anda em trechos (V05, nunca velocidade constante) e para; devolve x e se está andando."""
+    n = math.floor(T / periodo); f = (T % periodo) / (periodo * 0.65)
+    x = x0 + passo * (n + inout(f)); span = mx - mn
+    return mn + ((x - mn) % span), f < 1
+def vivo(nome, ox, blur, T):
+    fr = fundo(nome, ox=ox)
+    if nome == 'vest':
+        figs = [('fig1', 1, 420, 905, 0.62, False, 0), ('fig3', 0, 2060, 905, 0.62, False, 0)]
+        wx, mov = anda(T, 5.0, 2600, -900, -300, 2700)
+        figs.append(('fig2', 1, wx, 912, 0.64, False, mov))
+        figs.append(('fig4', 0, 1180, 905, 0.6, False, 0))
+    elif nome == 'treino':
+        figs = []
+        for i, f in enumerate(('fig1', 'fig2', 'fig3', 'fig4')):
+            wx, mov = anda(T + i * 1.3, 3.0 + i * 0.4, 300 + i * 650, 420, 0, 3000)
+            figs.append((f, 1, wx, 660, 0.36, True, mov))
+    else: figs = []
+    for f, v, wx, yb, e, fl, mov in figs:
+        passo = abs(math.sin(dois(T) * 7)) * 9 * e if mov else 0
+        corpo(fr, f, v, wx - ox, yb - passo, e, T, flip=fl)
+    return fr.filter(ImageFilter.GaussianBlur(blur)) if blur else fr
+def primeiro_plano(fr, quem, kit, x, yb, esc, flip, blur=12):
+    img = BUSTO[(quem, kit)]['boca']['B01']
+    if flip: img = img.transpose(Image.FLIP_LEFT_RIGHT)
+    f = ilumina(img.resize((int(img.width * esc), int(img.height * esc)), Image.LANCZOS)).filter(ImageFilter.GaussianBlur(blur))
+    fr.paste(f, (int(x - f.width / 2), int(yb - f.height)), f)
+
 # ------------------------------------------------------------------ câmera, gradação, efeitos
 def camera(fr, z=1.0, cx=960, cy=540, dx=0, dy=0):
     z = max(1.0, z); w, h = 1920 / z, 1080 / z
@@ -185,6 +327,13 @@ def vinheta(forca):
 def gradua(fr, chave):
     mul, add, vin = GRADE[chave]
     a = np.asarray(fr).astype(np.float32) * np.array(mul, np.float32) + np.array(add, np.float32)
+    if chave != 'logo':
+        x = np.clip(a / 255, 0, 1); x = x + 0.10 * x * (1 - x) * (2 * x - 1) * -1 * -1   # curva S suave
+        x = 0.5 + (x - 0.5) * 1.05
+        g = x.mean(axis=2, keepdims=True); x = g + (x - g) * 1.12                       # mais cor
+        lum = x.max(axis=2); hl = np.clip((lum - 0.88) / 0.12, 0, 1)[..., None]
+        bloom = cv2.GaussianBlur((x * hl).astype(np.float32), (0, 0), 16)
+        a = (x + bloom * 0.12) * 255
     if vin: a *= vinheta(vin)
     return Image.fromarray(np.clip(a, 0, 255).astype(np.uint8))
 
@@ -253,9 +402,11 @@ def flashes_foto(fr, T, dens=1.0):
     r = random.Random(k // 2)
     for _ in range(int(3 * dens)):
         if r.random() < 0.5:
-            x, y = r.uniform(80, 1840), r.uniform(500, 1000); rr = r.uniform(30, 70)
-            for s, a in ((rr * 3, 60), (rr * 1.6, 120), (rr * 0.6, 255)):
+            x, y = r.uniform(80, 1840), r.uniform(760, 1000); rr = r.uniform(10, 22)
+            for s, a in ((rr * 2.2, 70), (rr, 255)):
                 d.ellipse([x - s, y - s, x + s, y + s], fill=(255, 255, 255, a))
+            d.line([(x - rr * 5, y), (x + rr * 5, y)], fill=(255, 255, 255, 200), width=3)
+            d.line([(x, y - rr * 3), (x, y + rr * 3)], fill=(255, 255, 255, 200), width=3)
 
 # ------------------------------------------------------------------ linha do tempo (decupagem com códigos CH-)
 PLANOS = []; SFX = []; T0 = [0.0]
@@ -336,27 +487,26 @@ def monta():
     # 2 · VESTIÁRIO — CH-CEN novo; dois em médio, Tonho ao fundo
     diz('n2', 0.45)
     def p_vest_dois(t, T, P):
-        fr = fundo('vest', ox=240, blur=5)
-        cola(fr, CORPO['tonho'][1].filter(ImageFilter.GaussianBlur(2)), 1650, 900, 0.62, flip=False, sombra=True)
+        fr = vivo('vest', 240, 5, T)
         busto(fr, 'messi', 'barca', 640, 1110, 1.85, T, flip=True)
         busto(fr, 'ney', 'barca', 1330, 1120, 1.85, T)
         return camera(fr, 1.0 + 0.02 * inout(t / P['dur']))
     plano('vest_dois', 0.45 + D['n2'] + 0.3, 'vest', p_vest_dois)
     diz('m2', 0.2)
     def p_messi_m2(t, T, P):
-        fr = fundo('vest', ox=0, blur=8)
+        fr = vivo('vest', 0, 8, T)
         busto(fr, 'messi', 'barca', 760, 1140, 2.3, T, flip=True)
         return camera(fr, 1.0 + 0.03 * inout(t / P['dur']), 760, 520)
     plano('messi_m2', 0.2 + D['m2'] + 0.25, 'vest', p_messi_m2)
     diz('n3', 0.1)
     def p_ney_n3(t, T, P):
-        fr = fundo('vest', ox=480, blur=8)
+        fr = vivo('vest', 480, 8, T)
         busto(fr, 'ney', 'barca', 1180, 1140, 2.3, T, estado=None if t < 0.1 + D['n3'] else ('expr', 2))
         return camera(fr, 1.0)
     plano('ney_n3', 0.1 + D['n3'] + 0.35, 'vest', p_ney_n3)
     diz('t1', 0.45)
     def p_tonho_t1(t, T, P):                                                # CH-C08 crash zoom na reação
-        fr = fundo('vest', ox=360, blur=8)
+        fr = vivo('vest', 360, 8, T)
         busto(fr, 'tonho', 'barca', 960, 1100, 1.75, T, estado=('boca', 'B04') if t < 0.45 else None)
         z = 1.0 + 0.45 * eout(seg(t, 0.0, 0.3))
         tarja(fr, 'TONHO', 'lateral novato', t - 0.6)
@@ -368,8 +518,9 @@ def monta():
     pal = FALAS['m3']['palavras']; corte = next(p['s'] for p in pal if p['w'].lower().startswith('entonces'))
     diz('m3', 0.3)
     def p_messi_m3(t, T, P):
-        fr = fundo('vest', ox=0, blur=8)
+        fr = vivo('vest', 0, 8, T)
         busto(fr, 'messi', 'barca', 760, 1140, 2.3, T, flip=True)
+        primeiro_plano(fr, 'ney', 'barca', 1840, 1300, 2.7, False)
         return camera(fr, 1.0 + 0.06 * inout(t / P['dur']), 760, 500)
     plano('messi_m3', 0.3 + corte, 'vest', p_messi_m3)
     def p_guard(t, T, P):
@@ -378,25 +529,26 @@ def monta():
     som('whoosh', -0.1)
     diz('m4', 0.2)
     def p_messi_m4(t, T, P):
-        fr = fundo('vest', ox=0, blur=8)
+        fr = vivo('vest', 0, 8, T)
         busto(fr, 'messi', 'barca', 760, 1140, 2.3, T, flip=True)
         return camera(fr, 1.04 - 0.04 * inout(t / P['dur']), 760, 500)
     plano('messi_m4', 0.2 + D['m4'] + 0.3, 'vest', p_messi_m4, entrada='chicote')
     som('whoosh', -0.1)
     diz('n4', 0.15)
     def p_ney_n4(t, T, P):
-        fr = fundo('vest', ox=480, blur=8)
+        fr = vivo('vest', 480, 8, T)
         busto(fr, 'ney', 'barca', 1180, 1140, 2.3, T)
+        primeiro_plano(fr, 'messi', 'barca', 90, 1300, 2.7, True)
         return camera(fr, 1.0)
     plano('ney_n4', 0.15 + D['n4'] + 0.35, 'vest', p_ney_n4)
     diz('m5', 0.2)
     def p_messi_m5(t, T, P):
-        fr = fundo('vest', ox=0, blur=8)
+        fr = vivo('vest', 0, 8, T)
         busto(fr, 'messi', 'barca', 760, 1140, 2.3, T, flip=True, estado=None if t < 0.2 + D['m5'] else ('expr', 5))
         return camera(fr, 1.0 + 0.04 * inout(t / P['dur']), 760, 500)
     plano('messi_m5', 0.2 + D['m5'] + 0.5, 'vest', p_messi_m5)
     def p_ney_olhos(t, T, P):                                               # reação (CH-E surpresa) + crash zoom
-        fr = fundo('vest', ox=480, blur=8)
+        fr = vivo('vest', 480, 8, T)
         busto(fr, 'ney', 'barca', 1180, 1140, 2.3, T, estado=('expr', 3))
         return camera(fr, 1.0 + 0.35 * eout(seg(t, 0.05, 0.35)), 1180, 420)
     plano('ney_olhos', 1.3, 'vest', p_ney_olhos)
@@ -446,6 +598,7 @@ def monta():
     def p_messi_m7(t, T, P):
         fr = fundo('casa', ox=0, blur=8)
         busto(fr, 'messi', 'casual', 760, 1140, 2.3, T, flip=True)
+        primeiro_plano(fr, 'ney', 'casual', 1840, 1300, 2.7, False)
         return camera(fr, 1.0 + 0.04 * inout(t / P['dur']), 760, 500)
     plano('messi_m7', 0.2 + D['m7'] + 0.4, 'casa', p_messi_m7)
     def p_tv(t, T, P):                                                       # inserto da TV
@@ -469,12 +622,12 @@ def monta():
 
     # 4 · TREINO — estabelecimento; travelling lateral (CH-C07, V17) e os colegas virando a cara
     def p_treino(t, T, P):
-        fr = fundo('treino', ox=200 + 120 * inout(t / P['dur'])); return fr
+        fr = vivo('treino', 200 + 120 * inout(t / P['dur']), 0, T); return fr
     plano('treino', 2.0, 'treino', p_treino, entrada='chicote')
     som('whoosh', -0.1); som('apito_curto', 0.6)
     def p_travel(t, T, P):
         u = inout(t / P['dur']); ox = 200 + 700 * u
-        fr = fundo('treino', ox=ox)
+        fr = vivo('treino', ox, 0, T)
         nx = 520 + 1250 * u                                                  # Neymar anda para a direita
         for nome, wx, vista0 in (('tonho', 1150, 0), ('messi', 1600, 0), ('clovis', 2200, 0)):
             passou = nx > wx - 120
@@ -486,19 +639,19 @@ def monta():
     plano('travelling', 3.6, 'treino', p_travel)
     diz('t2', 0.3); diz('t3', 0.3 + D['t2'] + 0.45)
     def p_cochicho(t, T, P):
-        fr = fundo('treino', ox=700, blur=6)
+        fr = vivo('treino', 700, 6, T)
         busto(fr, 'messi', 'barca', 640, 1110, 1.85, T, flip=True, estado=('expr', 5))
         busto(fr, 'tonho', 'barca', 1300, 1100, 1.6, T)
         return camera(fr, 1.0 + 0.03 * inout(t / P['dur']))
     plano('cochicho', 0.3 + D['t2'] + 0.45 + D['t3'] + 0.35, 'treino', p_cochicho)
     def p_messi_olha(t, T, P):
-        fr = fundo('treino', ox=300, blur=8)
+        fr = vivo('treino', 300, 8, T)
         busto(fr, 'messi', 'barca', 760, 1140, 2.3, T, flip=True, estado=('expr', 5))
         return camera(fr, 1.0 + 0.03 * inout(t / P['dur']), 760, 500)
     plano('messi_olha', 1.2, 'treino', p_messi_olha)
     diz('r1', 0.55)
     def p_clovis(t, T, P):                                                  # técnico de cara feia, apito (CH-C02)
-        fr = fundo('treino', ox=1000, blur=6)
+        fr = vivo('treino', 1000, 6, T)
         fig = clovis_fala(T).crop((0, 0, CORPO['clovis'][0].width, 560))
         cola(fr, nit(fig), 960, 1110, 2.0, rot=0.5 * math.sin(dois(t) * 2.4))
         tarja(fr, 'SEU CLÓVIS', 'técnico', t - 0.7)
@@ -510,14 +663,14 @@ def monta():
         k = seg(t, 0.0, 0.45)
         fr.paste(fundo('pr0').resize((1920, 1080)).filter(ImageFilter.GaussianBlur(40)) if False else bg)
         if t < 0.45:
-            g = bg.resize((1920, 1080)); fr = fundo('treino', ox=400, blur=10)
+            g = bg.resize((1920, 1080)); fr = vivo('treino', 400, 10, T)
             lay = bg.crop((640, 100, 1280, 920)).resize((320, 410))
             fr.paste(lay, (800, int(-420 + 700 * eout(k))))
         return camera(fr, 1.0 + 0.04 * inout(t / P['dur']))
     plano('colete', 1.6, 'treino', p_colete)
     som('pano', 0.4)
     def p_carrinho(t, T, P):                                                # CH-M carrinho + rolamento, CH-FX poeira e estrelas
-        fr = fundo('treino', ox=700)
+        fr = vivo('treino', 700, 0, T)
         imp = 0.55
         if t < imp:
             tx = -300 + (980 - -300) * ein(t / imp)
@@ -537,7 +690,7 @@ def monta():
     som('carrinho', 0.0); som('pancada', 0.55); som('pancada', 1.35)
     diz('n8', 0.25); diz('t4', 0.25 + D['n8'] + 0.25)
     def p_treta(t, T, P):
-        fr = fundo('treino', ox=900, blur=6)
+        fr = vivo('treino', 900, 6, T)
         empurra = 18 * math.sin(t * 9) * (t < 0.25 + D['n8'] + 0.3)
         busto(fr, 'ney', 'barca', 640 + empurra, 1120, 1.9, T, flip=True, estado=None if falando('neymar', T) else ('expr', 2))
         busto(fr, 'tonho', 'barca', 1300 - empurra, 1100, 1.65, T)
@@ -546,7 +699,7 @@ def monta():
     plano('treta', 0.25 + D['n8'] + 0.25 + D['t4'] + 0.35, 'treino', p_treta)
     diz('m9', 0.3)
     def p_tres(t, T, P):                                                     # Messi separa (CH-G mão em cada peito)
-        fr = fundo('treino', ox=900, blur=6)
+        fr = vivo('treino', 900, 6, T)
         busto(fr, 'ney', 'barca', 430, 1130, 1.75, T, flip=True, estado=('expr', 2))
         busto(fr, 'tonho', 'barca', 1520, 1110, 1.55, T)
         busto(fr, 'messi', 'barca', 960, 1100, 1.85, T)
@@ -559,8 +712,11 @@ def monta():
     plano('prancheta', 1.3, 'treino', p_prancheta)
     som('quebra', 0.45)
     def p_clovis_grito(t, T, P):
-        fr = fundo('treino', ox=1000, blur=8)
+        fr = vivo('treino', 1000, 8, T)
         fig = abre_boca(CORPO['clovis'][0], BOCA_CLF, 'B04').crop((0, 0, CORPO['clovis'][0].width, 420))
+        a = np.asarray(fig).astype(np.float32); ver = 0.35 + 0.25 * eout(seg(t, 0, 0.4))      # fica vermelho de raiva
+        a[..., 0] = np.clip(a[..., 0] * (1 + 0.25 * ver), 0, 255); a[..., 1] *= 1 - 0.35 * ver; a[..., 2] *= 1 - 0.35 * ver
+        fig = Image.fromarray(a.astype(np.uint8))
         cola(fr, nit(fig), 960, 1160, 2.6, rot=1.5 * math.sin(t * 30) * (1 - t))
         return camera(fr, 1.0 + 0.4 * eout(seg(t, 0, 0.3)), 960, 420)
     plano('clovis_grito', 1.2, 'treino', p_clovis_grito)
@@ -597,6 +753,12 @@ def monta():
         fr = fundo('colet')
         busto(fr, 'ney', 'psg', 960, 920, 1.25, T, estado=('expr', 4) if t > 0.6 else ('boca', 'SORRI'))
         frente(fr, 'colet_fg')
+        lay = Image.new('RGBA', fr.size, (0, 0, 0, 0)); dl = ImageDraw.Draw(lay)
+        for x, c in ((180, (40, 30, 30)), (560, (80, 56, 40)), (1420, (30, 24, 24)), (1760, (60, 40, 30))):
+            dl.ellipse([x - 130, 900, x + 130, 1200], fill=c + (255,))
+            dl.rounded_rectangle([x - 70 + (40 if x < 960 else -40), 860, x + 70 + (40 if x < 960 else -40), 950], 14, fill=(28, 28, 32, 255))
+            dl.ellipse([x - 26 + (40 if x < 960 else -40), 880, x + 26 + (40 if x < 960 else -40), 932], fill=(70, 80, 110, 255))
+        lay = lay.filter(ImageFilter.GaussianBlur(6)); fr.paste(lay, (0, 0), lay)
         flashes_foto(fr, T, 1.4)
         tarja(fr, 'NEYMAR JR', 'Paris', t - 0.8)
         return camera(fr, 1.0 + 0.05 * inout(t / P['dur']), 960, 600)
@@ -646,13 +808,28 @@ def monta():
     som('logo', 0.0)
 monta()
 DUR = T0[0]
+GDEF = [('m1', 'tranquilo', 'palma', 1.5), ('n1', 'você', 'palma', 1.2), ('n1', 'sombra', 'aponta', 1.3), ('m2', 'andá', 'palma', 1.3),
+        ('n3', 'clube', 'aponta', 1.1), ('m3', 'trece', 'aponta', 1.4), ('m4', 'cada', 'palma', 1.8), ('m5', 'cheque', 'aponta', 1.7),
+        ('n5', 'protagonista', 'aponta', 1.6), ('n5', 'dourada', 'palma', 1.8), ('n6', 'vou', 'aponta', 1.2), ('m7', 'estoy', 'palma', 1.6),
+        ('m8', 'viste', 'aponta', 1.5), ('n8', 'maluco', 'palma', 0.9), ('m9', 'basta', 'palma', 2.0), ('n9', 'claro', 'palma', 1.2),
+        ('n9', 'projeto', 'aponta', 1.3)]
+for cod, pref, pose, dur in GDEF:
+    f = next(x for x in FALANDO if x.cod == cod)
+    pal = FALAS[cod]['palavras']
+    i = next(k for k, p in enumerate(pal) if p['w'].lower().strip('¿?¡!.,').startswith(pref))
+    t0 = f.t0 + pal[i]['s'] - 0.15
+    GESTOS.append((f.quem, t0, t0 + dur, pose))
 
 # ------------------------------------------------------------------ quadro
 def quadro(fi):
     T = fi / FPS
     P = next(p for p in PLANOS if p['ini'] <= T < p['ini'] + p['dur'] - 1e-9) if T < DUR else PLANOS[-1]
     t = T - P['ini']
+    CENA['k'] = P['grade']; CENA['T'] = T
     fr = P['fn'](t, T, P)
+    if P['nome'] != 'logo':                                                      # câmera na mão, bem sutil
+        dx = 3.2 * math.sin(T * 0.83) + 1.6 * math.sin(T * 2.1 + 1); dy = 2.2 * math.sin(T * 1.07 + 2) + 1.2 * math.sin(T * 2.7)
+        fr = camera(fr, 1.012, 960 + dx, 540 + dy)
     if P['nome'] not in ('logo',): fr = fr.filter(ImageFilter.UnsharpMask(radius=1.0, percent=35, threshold=2))
     fr = gradua(fr, P['grade'])
     ent, sai = P.get('entrada'), P.get('saida')
@@ -728,23 +905,14 @@ def audio():
             m = int(2.5 * SR); x = sum(tom(f, m) for f in (523, 659, 784, 1047)) * env(m, 0.01, 1.4) * 0.05
         else: continue
         mix[i:i + len(x)] += x[:n - i]
-    # trilha leve de comédia (pizzicato, -24 dB), abaixa sob as falas
-    bpm = 116; beat = 60 / bpm; mus = np.zeros(n)
-    prog = [(53, [65, 69, 72]), (50, [62, 65, 69]), (46, [58, 62, 65]), (48, [60, 64, 67])]
-    def nota(m_, d, amp, dec):
-        k = int(d * SR); tt = np.arange(k) / SR; f = 440 * 2 ** ((m_ - 69) / 12)
-        return amp * np.exp(-tt * dec) * (np.sin(2 * np.pi * f * tt) + 0.3 * np.sin(4 * np.pi * f * tt))
-    b = int(10 / beat)
-    while b * beat < DUR - 4:
-        root, ch = prog[(b // 4) % 4]; i = int(b * beat * SR)
-        s_ = nota(root - 12 if b % 2 == 0 else root, beat, 0.5, 5); mus[i:i + len(s_)] += s_[:n - i]
-        for k, m_ in enumerate(ch if b % 2 else ch[::-1]):
-            j = int((b * beat + k * beat / 3) * SR)
-            if j < n: s2 = nota(m_, beat / 2, 0.22, 14); mus[j:j + len(s2)] += s2[:n - j]
-        b += 1
-    mus *= 10 ** (-22 / 20) / max(1e-6, np.abs(mus).max())
+    # trilha por cena + ambientes (trilha.py); música a -20 dB e ambiente a -26 dB, abaixam sob as falas
+    import trilha
+    mus, amb = trilha.gera(PLANOS, DUR)
+    pad_ = lambda x: np.r_[x, np.zeros(n - len(x))]
+    mus = pad_(mus) * 10 ** (-20 / 20) / max(1e-6, np.abs(mus).max())
+    amb = pad_(amb) * 10 ** (-26 / 20) / max(1e-6, np.abs(amb).max())
     lvl = filtro(np.abs(voz), 4800); duck = 1 - 0.45 * np.clip(lvl / 0.05, 0, 1)
-    mix += mus * duck
+    mix += mus * duck + amb * (0.5 + 0.5 * duck)
     mix = mix[:int(DUR * SR)]; mix *= 0.89 / max(1e-6, np.abs(mix).max())
     w = wave.open(os.path.join(AUD, 'mix.wav'), 'wb'); w.setnchannels(1); w.setsampwidth(2); w.setframerate(SR)
     w.writeframes((mix * 32767).astype(np.int16).tobytes()); w.close()

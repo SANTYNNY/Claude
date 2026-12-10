@@ -52,6 +52,14 @@ def brilho(im, centro, raio, cor, forca=0.6):
     from PIL import ImageChops
     return ImageChops.add(im, g)
 
+def raios(im, origem, alvos, cor, forca=0.35, blur=40):
+    """Feixes de luz (god rays) aditivos, saindo de 'origem' para cada par de pontos em 'alvos'."""
+    from PIL import ImageChops
+    g = Image.new('RGB', im.size, (0, 0, 0)); dg = ImageDraw.Draw(g)
+    for a, b in alvos:
+        dg.polygon(PP([origem, a, b]), fill=tuple(int(c * forca) for c in cor))
+    return ImageChops.add(im, g.filter(ImageFilter.GaussianBlur(blur * K)))
+
 def png(n): return Image.open(os.path.join(ARTE, n + '.png')).convert('RGBA')
 
 # ------------------------------------------------------------------ 0. estádio à noite (CH-CEN-01 variação)
@@ -128,6 +136,8 @@ def tunel():
     grad(im, (fx0, fy0, fx1, fy1), (236, 240, 220), (180, 214, 170)); d = ImageDraw.Draw(im)
     ret(d, (fx0, fy0, fx1, fy1), None, w=S(3))
     im = brilho(im, (cx, 500), 330, (255, 250, 220), 0.6); d = ImageDraw.Draw(im)
+    im = raios(im, (960, 470), [((0, 1080), (420, 1080)), ((1500, 1080), (1920, 1080)), ((700, 1080), (1150, 1080))], (255, 250, 215), 0.22, 30)
+    d = ImageDraw.Draw(im)
     # lâmpadas no teto
     for t in (0.25, 0.55, 0.8):
         y = fy0 * t; hw = 360 * (1 - t) + 70
@@ -188,6 +198,8 @@ def vestiario():
     # toalhas e chuteiras no banco
     ret(d, (700, 862, 820, 884), (236, 236, 236), r=6)
     elip(d, (1500, 856, 1560, 884), (30, 30, 34)); elip(d, (1566, 858, 1626, 884), (30, 30, 34))
+    im = raios(im, (1200, -400), [((300, 1080), (700, 1080)), ((1500, 1080), (1900, 1080))], (230, 240, 255), 0.15, 30)
+    d = ImageDraw.Draw(im)
     for x in (300, 900, 1500, 2100):                                             # luminárias
         ret(d, (x - 90, 10, x + 90, 26), (250, 252, 255), w=K)
         im = brilho(im, (x, 30), 160, (230, 240, 255), 0.25); d = ImageDraw.Draw(im)
@@ -263,6 +275,8 @@ def confessionario():
     linha(d, [(320, 740), (320, 520)], (60, 50, 40), w=S(4))
     poli(d, [(230, 520), (410, 520), (380, 400), (260, 400)], (250, 250, 246))
     im = brilho(im, (320, 470), 300, (255, 230, 170), 0.35); d = ImageDraw.Draw(im)
+    im = raios(im, (-300, -200), [((500, 1080), (1150, 1080)), ((1350, 1080), (1700, 1080))], (255, 236, 190), 0.22, 30)
+    d = ImageDraw.Draw(im)
     # malas e bola na estante
     ret(d, (1640, 640, 1900, 760), (150, 40, 70), r=10); ret(d, (1660, 560, 1880, 640), (52, 64, 136), r=10)
     elip(d, (1720, 470, 1810, 560), (250, 250, 250))
