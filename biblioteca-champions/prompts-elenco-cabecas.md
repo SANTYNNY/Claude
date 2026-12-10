@@ -298,3 +298,24 @@ Same character and same style, full body turnaround sheet: front view, 3/4 view 
 ```
 Same character, same style and same pose as the previous full body sheet, only change the clothes: football shirt with vertical garnet and blue stripes, yellow number 14 on the chest and on the back, no logos, no sponsors, no crests, blue shorts, blue high socks, keep the black football boots, the forearm tattoos and the wristwatch. Four views side by side: front, 3/4 facing right, side (profile facing right), back. Plain white background, 16:9, no text.
 ```
+
+### Bocas e expressões de todo o elenco (modelo único)
+Em cada conversa, anexe a folha da cabeça do jogador (`elenco/<nome>/folha_cabeca.jpg`). O prompt é o mesmo para todos. Troque só `[VIEW]` por uma das 3 vistas:
+- `front view`
+- `3/4 view facing right`
+- `side view (profile facing right)`
+
+As costas não precisam (não aparece boca).
+
+**Bocas (uma imagem por vista)**
+```
+Using the attached head sheet as the exact character and style reference, draw the same man, head and neck only, [VIEW], 10 versions in a 5x2 grid, all with exactly the same head position, size, hair and eyes; only the mouth changes: 1 closed relaxed, 2 teeth together, 3 mid open, 4 wide open, 5 small O, 6 tongue between teeth, 7 upper teeth only, 8 smile to one side, 9 sad closed, 10 slightly open. Same flat colors, soft shading and dark brown-black outline. Plain white background, 16:9, no text, no numbers.
+```
+**Expressões (uma imagem por vista)**
+```
+Using the attached head sheet as the exact character and style reference, draw the same man, head and neck only, [VIEW], 8 versions in a 4x2 grid, all with exactly the same head position, size and hair; the eyes, eyebrows and mouth change: 1 eyes closed (blink), 2 eyes half closed, 3 happy laughing, 4 angry shouting, 5 sad with eyebrows up, 6 surprised with wide eyes and open mouth, 7 suspicious side glance, 8 smug confident smirk. Same flat colors, soft shading and dark brown-black outline. Plain white background, 16:9, no text, no numbers.
+```
+**Neymar, número na camisa** (na conversa do corpo dele)
+```
+Same character, same style and same pose as the previous full body sheet, only add a yellow number 11 on the chest and a big yellow number 11 on the back of the shirt, no logos. Four views side by side: front, 3/4 facing right, side (profile facing right), back. Plain white background, 16:9, no text.
+```
