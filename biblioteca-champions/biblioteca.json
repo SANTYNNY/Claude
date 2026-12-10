@@ -1169,5 +1169,49 @@
   "03-t2e3-concurso-de-bolos",
   "04-t5e4-fliperama",
   "05-especial-copa"
- ]
+ ],
+ "som": {
+  "doc": "12-som-efeitos-e-musica.md",
+  "kit": "som/",
+  "gerador": "ferramentas/kit_som.py",
+  "analise": "ferramentas/analisar_som.py",
+  "mix_dbfs": {
+   "voz": -22,
+   "trilha_sob_voz": -31,
+   "trilha_sem_fala": -25,
+   "abertura_creditos": -18,
+   "efeito": [
+    -22,
+    -19
+   ],
+   "pico": -1
+  },
+  "trilhas": {
+   "CH-SOM-M01": "tema abertura/créditos 91 BPM Si maior",
+   "CH-SOM-M02": "batida fria 91 BPM",
+   "CH-SOM-M03": "cama cômica marimba/pizzicato 107-156 BPM",
+   "CH-SOM-M04": "groove hip hop/reggae 85-117 BPM",
+   "CH-SOM-M05": "drama falso piano/cordas 71-104 BPM",
+   "CH-SOM-M06": "orquestra épica 134-139 BPM",
+   "CH-SOM-M07": "rock de ação",
+   "CH-SOM-M08": "eletrônica/disco 129-156 BPM",
+   "CH-SOM-M09": "sting curto"
+  },
+  "efeitos": {
+   "CH-SOM-FX01": "vidro quebrando",
+   "CH-SOM-FX02": "talheres",
+   "CH-SOM-FX03": "bip de censura",
+   "CH-SOM-FX04": "telefone",
+   "CH-SOM-FX05": "passarinhos",
+   "CH-SOM-FX06": "derrapagem",
+   "CH-SOM-FX07": "relincho",
+   "CH-SOM-FX08": "rajada",
+   "CH-SOM-FX09": "pancada surda",
+   "CH-SOM-FX10": "risadinha",
+   "CH-SOM-FX11": "faca",
+   "CH-SOM-FX12": "plop",
+   "CH-SOM-FX13": "líquido",
+   "CH-SOM-FX14": "chicote de transição"
+  }
+ }
 }

@@ -1,0 +1,2550 @@
+{
+ "video": "04-t5e4-fliperama",
+ "dur_s": 402.7,
+ "fala_frac": 0.51,
+ "musica_frac": 0.784,
+ "musica_e_fala_juntas_frac": 0.366,
+ "silencio_frac": 0.015,
+ "db_fala_mediana": -20.9,
+ "db_so_musica_mediana": -21.3,
+ "n_trechos_musica": 17,
+ "n_efeitos": 21,
+ "musicas": [
+  {
+   "t0": 0.07,
+   "t1": 7.82,
+   "dur": 7.75,
+   "bpm": 91,
+   "tom": "Mi menor",
+   "inicio_perto_de_corte_s": 1.72,
+   "fim_perto_de_corte_s": 0.93,
+   "fala_por_cima": 0.98,
+   "db_sem_fala": null,
+   "db_com_fala": -24.6,
+   "instrumentos": [
+    [
+     "Electronic music",
+     0.003
+    ],
+    [
+     "Dubstep",
+     0.002
+    ],
+    [
+     "Drum",
+     0.002
+    ],
+    [
+     "Hip hop music",
+     0.002
+    ],
+    [
+     "Drum kit",
+     0.001
+    ]
+   ],
+   "humor": [
+    [
+     "Exciting music",
+     0.001
+    ],
+    [
+     "Funny music",
+     0.0
+    ],
+    [
+     "Tender music",
+     0.0
+    ]
+   ]
+  },
+  {
+   "t0": 10.94,
+   "t1": 49.12,
+   "dur": 38.18,
+   "bpm": 91,
+   "tom": "Mi maior",
+   "inicio_perto_de_corte_s": 0.15,
+   "fim_perto_de_corte_s": 2.21,
+   "fala_por_cima": 0.7,
+   "db_sem_fala": -21.1,
+   "db_com_fala": -20.1,
+   "instrumentos": [
+    [
+     "Hip hop music",
+     0.022
+    ],
+    [
+     "Singing",
+     0.006
+    ],
+    [
+     "Reggae",
+     0.005
+    ],
+    [
+     "Pop music",
+     0.005
+    ],
+    [
+     "Electronic music",
+     0.005
+    ]
+   ],
+   "humor": [
+    [
+     "Exciting music",
+     0.007
+    ],
+    [
+     "Funny music",
+     0.002
+    ],
+    [
+     "Happy music",
+     0.002
+    ]
+   ]
+  },
+  {
+   "t0": 61.05,
+   "t1": 65.7,
+   "dur": 4.65,
+   "bpm": 85,
+   "tom": "Ré# maior",
+   "inicio_perto_de_corte_s": 1.41,
+   "fim_perto_de_corte_s": 0.66,
+   "fala_por_cima": 0.22,
+   "db_sem_fala": -28.5,
+   "db_com_fala": -24.4,
+   "instrumentos": [
+    [
+     "Hip hop music",
+     0.015
+    ],
+    [
+     "Electronic music",
+     0.004
+    ],
+    [
+     "Singing",
+     0.003
+    ],
+    [
+     "Soundtrack music",
+     0.002
+    ],
+    [
+     "Pop music",
+     0.002
+    ]
+   ],
+   "humor": [
+    [
+     "Exciting music",
+     0.001
+    ],
+    [
+     "Tender music",
+     0.001
+    ],
+    [
+     "Funny music",
+     0.001
+    ]
+   ]
+  },
+  {
+   "t0": 67.63,
+   "t1": 82.76,
+   "dur": 15.13,
+   "bpm": 110,
+   "tom": "Fá menor",
+   "inicio_perto_de_corte_s": 1.09,
+   "fim_perto_de_corte_s": 0.38,
+   "fala_por_cima": 0.34,
+   "db_sem_fala": -31.5,
+   "db_com_fala": -21.6,
+   "instrumentos": [
+    [
+     "Hip hop music",
+     0.004
+    ],
+    [
+     "Music for children",
+     0.002
+    ],
+    [
+     "Background music",
+     0.001
+    ],
+    [
+     "Soundtrack music",
+     0.001
+    ],
+    [
+     "Singing",
+     0.001
+    ]
+   ],
+   "humor": [
+    [
+     "Tender music",
+     0.001
+    ],
+    [
+     "Exciting music",
+     0.001
+    ],
+    [
+     "Funny music",
+     0.001
+    ]
+   ]
+  },
+  {
+   "t0": 84.25,
+   "t1": 125.49,
+   "dur": 41.24,
+   "bpm": 110,
+   "tom": "Ré menor",
+   "inicio_perto_de_corte_s": 1.87,
+   "fim_perto_de_corte_s": 0.13,
+   "fala_por_cima": 0.74,
+   "db_sem_fala": -21.7,
+   "db_com_fala": -20.7,
+   "instrumentos": [
+    [
+     "Hip hop music",
+     0.005
+    ],
+    [
+     "Electronic music",
+     0.003
+    ],
+    [
+     "Soundtrack music",
+     0.002
+    ],
+    [
+     "Background music",
+     0.002
+    ],
+    [
+     "Singing",
+     0.002
+    ]
+   ],
+   "humor": [
+    [
+     "Exciting music",
+     0.003
+    ],
+    [
+     "Tender music",
+     0.001
+    ],
+    [
+     "Funny music",
+     0.001
+    ]
+   ]
+  },
+  {
+   "t0": 132.35,
+   "t1": 137.73,
+   "dur": 5.38,
+   "bpm": 150,
+   "tom": "Dó menor",
+   "inicio_perto_de_corte_s": 0.32,
+   "fim_perto_de_corte_s": 5.06,
+   "fala_por_cima": 0.9,
+   "db_sem_fala": -41.3,
+   "db_com_fala": -23.7,
+   "instrumentos": [
+    [
+     "Music for children",
+     0.015
+    ],
+    [
+     "Singing",
+     0.001
+    ],
+    [
+     "Background music",
+     0.001
+    ],
+    [
+     "Marimba, xylophone",
+     0.001
+    ],
+    [
+     "Soundtrack music",
+     0.001
+    ]
+   ],
+   "humor": [
+    [
+     "Funny music",
+     0.002
+    ],
+    [
+     "Tender music",
+     0.001
+    ],
+    [
+     "Happy music",
+     0.0
+    ]
+   ]
+  },
+  {
+   "t0": 142.27,
+   "t1": 147.43,
+   "dur": 5.16,
+   "bpm": 156,
+   "tom": "Sol menor",
+   "inicio_perto_de_corte_s": 1.44,
+   "fim_perto_de_corte_s": 1.69,
+   "fala_por_cima": 0.71,
+   "db_sem_fala": -20.3,
+   "db_com_fala": -18.8,
+   "instrumentos": [
+    [
+     "Music for children",
+     0.006
+    ],
+    [
+     "Singing",
+     0.004
+    ],
+    [
+     "Marimba, xylophone",
+     0.003
+    ],
+    [
+     "Glockenspiel",
+     0.003
+    ],
+    [
+     "Vibraphone",
+     0.003
+    ]
+   ],
+   "humor": [
+    [
+     "Tender music",
+     0.001
+    ],
+    [
+     "Funny music",
+     0.001
+    ],
+    [
+     "Happy music",
+     0.0
+    ]
+   ]
+  },
+  {
+   "t0": 151.63,
+   "t1": 189.86,
+   "dur": 38.23,
+   "bpm": 117,
+   "tom": "Ré maior",
+   "inicio_perto_de_corte_s": 1.12,
+   "fim_perto_de_corte_s": 1.03,
+   "fala_por_cima": 0.64,
+   "db_sem_fala": -27.2,
+   "db_com_fala": -20.9,
+   "instrumentos": [
+    [
+     "Background music",
+     0.005
+    ],
+    [
+     "Soundtrack music",
+     0.003
+    ],
+    [
+     "Theme music",
+     0.003
+    ],
+    [
+     "Singing",
+     0.002
+    ],
+    [
+     "Electronic music",
+     0.002
+    ]
+   ],
+   "humor": [
+    [
+     "Tender music",
+     0.007
+    ],
+    [
+     "Sad music",
+     0.004
+    ],
+    [
+     "Exciting music",
+     0.002
+    ]
+   ]
+  },
+  {
+   "t0": 194.37,
+   "t1": 195.49,
+   "dur": 1.12,
+   "bpm": null,
+   "tom": null,
+   "inicio_perto_de_corte_s": 0.37,
+   "fim_perto_de_corte_s": 1.49,
+   "fala_por_cima": 0.79,
+   "db_sem_fala": null,
+   "db_com_fala": -19.0,
+   "instrumentos": [
+    [
+     "Singing",
+     0.001
+    ],
+    [
+     "Guitar",
+     0.001
+    ],
+    [
+     "Drum",
+     0.0
+    ],
+    [
+     "Percussion",
+     0.0
+    ],
+    [
+     "Jazz",
+     0.0
+    ]
+   ],
+   "humor": [
+    [
+     "Exciting music",
+     0.0
+    ],
+    [
+     "Funny music",
+     0.0
+    ],
+    [
+     "Tender music",
+     0.0
+    ]
+   ]
+  },
+  {
+   "t0": 197.27,
+   "t1": 200.11,
+   "dur": 2.84,
+   "bpm": null,
+   "tom": null,
+   "inicio_perto_de_corte_s": 0.06,
+   "fim_perto_de_corte_s": 0.61,
+   "fala_por_cima": 0.61,
+   "db_sem_fala": -19.9,
+   "db_com_fala": -18.4,
+   "instrumentos": [
+    [
+     "Music for children",
+     0.001
+    ],
+    [
+     "Soundtrack music",
+     0.0
+    ],
+    [
+     "Electronic music",
+     0.0
+    ],
+    [
+     "Theme music",
+     0.0
+    ],
+    [
+     "Background music",
+     0.0
+    ]
+   ],
+   "humor": [
+    [
+     "Funny music",
+     0.0
+    ],
+    [
+     "Exciting music",
+     0.0
+    ],
+    [
+     "Tender music",
+     0.0
+    ]
+   ]
+  },
+  {
+   "t0": 202.07,
+   "t1": 203.21,
+   "dur": 1.14,
+   "bpm": null,
+   "tom": null,
+   "inicio_perto_de_corte_s": 0.39,
+   "fim_perto_de_corte_s": 0.75,
+   "fala_por_cima": 0.93,
+   "db_sem_fala": null,
+   "db_com_fala": -23.4,
+   "instrumentos": [
+    [
+     "Guitar",
+     0.003
+    ],
+    [
+     "Acoustic guitar",
+     0.002
+    ],
+    [
+     "Electronic music",
+     0.002
+    ],
+    [
+     "Background music",
+     0.001
+    ],
+    [
+     "Singing",
+     0.001
+    ]
+   ],
+   "humor": [
+    [
+     "Tender music",
+     0.001
+    ],
+    [
+     "Exciting music",
+     0.001
+    ],
+    [
+     "Happy music",
+     0.0
+    ]
+   ]
+  },
+  {
+   "t0": 210.38,
+   "t1": 247.62,
+   "dur": 37.24,
+   "bpm": 156,
+   "tom": "Dó maior",
+   "inicio_perto_de_corte_s": 0.88,
+   "fim_perto_de_corte_s": 0.33,
+   "fala_por_cima": 0.26,
+   "db_sem_fala": -17.4,
+   "db_com_fala": -22.8,
+   "instrumentos": [
+    [
+     "Hip hop music",
+     0.014
+    ],
+    [
+     "Electronic music",
+     0.011
+    ],
+    [
+     "Disco",
+     0.006
+    ],
+    [
+     "Soundtrack music",
+     0.005
+    ],
+    [
+     "Funk",
+     0.005
+    ]
+   ],
+   "humor": [
+    [
+     "Exciting music",
+     0.006
+    ],
+    [
+     "Funny music",
+     0.002
+    ],
+    [
+     "Tender music",
+     0.001
+    ]
+   ]
+  },
+  {
+   "t0": 250.78,
+   "t1": 260.48,
+   "dur": 9.7,
+   "bpm": 156,
+   "tom": "Sol maior",
+   "inicio_perto_de_corte_s": 0.03,
+   "fim_perto_de_corte_s": 0.94,
+   "fala_por_cima": 0.0,
+   "db_sem_fala": -16.5,
+   "db_com_fala": null,
+   "instrumentos": [
+    [
+     "Hip hop music",
+     0.036
+    ],
+    [
+     "Electronic music",
+     0.03
+    ],
+    [
+     "Disco",
+     0.011
+    ],
+    [
+     "Dance music",
+     0.011
+    ],
+    [
+     "Pop music",
+     0.01
+    ]
+   ],
+   "humor": [
+    [
+     "Exciting music",
+     0.017
+    ],
+    [
+     "Funny music",
+     0.005
+    ],
+    [
+     "Happy music",
+     0.001
+    ]
+   ]
+  },
+  {
+   "t0": 261.75,
+   "t1": 280.18,
+   "dur": 18.43,
+   "bpm": 156,
+   "tom": "Dó# menor",
+   "inicio_perto_de_corte_s": 0.33,
+   "fim_perto_de_corte_s": 2.64,
+   "fala_por_cima": 0.11,
+   "db_sem_fala": -15.9,
+   "db_com_fala": -17.0,
+   "instrumentos": [
+    [
+     "Hip hop music",
+     0.032
+    ],
+    [
+     "Singing",
+     0.005
+    ],
+    [
+     "Pop music",
+     0.005
+    ],
+    [
+     "Electronic music",
+     0.003
+    ],
+    [
+     "Soundtrack music",
+     0.003
+    ]
+   ],
+   "humor": [
+    [
+     "Exciting music",
+     0.007
+    ],
+    [
+     "Funny music",
+     0.002
+    ],
+    [
+     "Happy music",
+     0.001
+    ]
+   ]
+  },
+  {
+   "t0": 291.27,
+   "t1": 322.15,
+   "dur": 30.88,
+   "bpm": 89,
+   "tom": "Fá# menor",
+   "inicio_perto_de_corte_s": 0.06,
+   "fim_perto_de_corte_s": 0.31,
+   "fala_por_cima": 0.27,
+   "db_sem_fala": -21.2,
+   "db_com_fala": -19.1,
+   "instrumentos": [
+    [
+     "Guitar",
+     0.02
+    ],
+    [
+     "Electric guitar",
+     0.013
+    ],
+    [
+     "Rock music",
+     0.005
+    ],
+    [
+     "Bass guitar",
+     0.004
+    ],
+    [
+     "Electronic music",
+     0.003
+    ]
+   ],
+   "humor": [
+    [
+     "Exciting music",
+     0.003
+    ],
+    [
+     "Angry music",
+     0.002
+    ],
+    [
+     "Funny music",
+     0.001
+    ]
+   ]
+  },
+  {
+   "t0": 325.96,
+   "t1": 327.57,
+   "dur": 1.61,
+   "bpm": null,
+   "tom": null,
+   "inicio_perto_de_corte_s": 0.0,
+   "fim_perto_de_corte_s": 0.35,
+   "fala_por_cima": 0.0,
+   "db_sem_fala": -13.6,
+   "db_com_fala": null,
+   "instrumentos": [
+    [
+     "Singing",
+     0.001
+    ],
+    [
+     "Pop music",
+     0.001
+    ],
+    [
+     "Rock music",
+     0.001
+    ],
+    [
+     "Soundtrack music",
+     0.0
+    ],
+    [
+     "Electronic music",
+     0.0
+    ]
+   ],
+   "humor": [
+    [
+     "Angry music",
+     0.001
+    ],
+    [
+     "Scary music",
+     0.0
+    ],
+    [
+     "Exciting music",
+     0.0
+    ]
+   ]
+  },
+  {
+   "t0": 330.86,
+   "t1": 397.47,
+   "dur": 66.61,
+   "bpm": 91,
+   "tom": "Mi maior",
+   "inicio_perto_de_corte_s": 0.64,
+   "fim_perto_de_corte_s": 0.41,
+   "fala_por_cima": 0.44,
+   "db_sem_fala": -22.5,
+   "db_com_fala": -21.2,
+   "instrumentos": [
+    [
+     "Singing",
+     0.033
+    ],
+    [
+     "Pop music",
+     0.022
+    ],
+    [
+     "Hip hop music",
+     0.013
+    ],
+    [
+     "Christmas music",
+     0.006
+    ],
+    [
+     "Funk",
+     0.003
+    ]
+   ],
+   "humor": [
+    [
+     "Exciting music",
+     0.007
+    ],
+    [
+     "Happy music",
+     0.004
+    ],
+    [
+     "Funny music",
+     0.002
+    ]
+   ]
+  }
+ ],
+ "efeitos": [
+  {
+   "t": 48.75,
+   "dur": 1.5,
+   "classe": "Telephone",
+   "prob": 0.25,
+   "durante_fala": false,
+   "corte_perto_s": 2.58
+  },
+  {
+   "t": 48.75,
+   "dur": 1.5,
+   "classe": "Telephone bell ringing",
+   "prob": 0.37,
+   "durante_fala": false,
+   "corte_perto_s": 2.58
+  },
+  {
+   "t": 48.75,
+   "dur": 1.5,
+   "classe": "Ringtone",
+   "prob": 0.22,
+   "durante_fala": false,
+   "corte_perto_s": 2.58
+  },
+  {
+   "t": 53.25,
+   "dur": 1.25,
+   "classe": "Bird",
+   "prob": 0.22,
+   "durante_fala": true,
+   "corte_perto_s": 0.75
+  },
+  {
+   "t": 53.25,
+   "dur": 1.25,
+   "classe": "Chirp, tweet",
+   "prob": 0.19,
+   "durante_fala": true,
+   "corte_perto_s": 0.75
+  },
+  {
+   "t": 53.75,
+   "dur": 0.75,
+   "classe": "Bird vocalization, bird call, bird song",
+   "prob": 0.16,
+   "durante_fala": false,
+   "corte_perto_s": 0.25
+  },
+  {
+   "t": 57.5,
+   "dur": 1.75,
+   "classe": "Chopping (food)",
+   "prob": 0.59,
+   "durante_fala": true,
+   "corte_perto_s": 1.75
+  },
+  {
+   "t": 66.0,
+   "dur": 0.75,
+   "classe": "Groan",
+   "prob": 0.18,
+   "durante_fala": true,
+   "corte_perto_s": 0.54
+  },
+  {
+   "t": 125.25,
+   "dur": 1.0,
+   "classe": "Vehicle",
+   "prob": 0.23,
+   "durante_fala": true,
+   "corte_perto_s": 0.37
+  },
+  {
+   "t": 125.25,
+   "dur": 1.0,
+   "classe": "Car",
+   "prob": 0.23,
+   "durante_fala": true,
+   "corte_perto_s": 0.37
+  },
+  {
+   "t": 125.25,
+   "dur": 1.25,
+   "classe": "Skidding",
+   "prob": 0.49,
+   "durante_fala": true,
+   "corte_perto_s": 0.37
+  },
+  {
+   "t": 125.25,
+   "dur": 1.0,
+   "classe": "Race car, auto racing",
+   "prob": 0.19,
+   "durante_fala": true,
+   "corte_perto_s": 0.37
+  },
+  {
+   "t": 125.75,
+   "dur": 0.5,
+   "classe": "Tire squeal",
+   "prob": 0.13,
+   "durante_fala": true,
+   "corte_perto_s": 0.04
+  },
+  {
+   "t": 206.0,
+   "dur": 0.75,
+   "classe": "Vehicle",
+   "prob": 0.14,
+   "durante_fala": true,
+   "corte_perto_s": 0.38
+  },
+  {
+   "t": 208.0,
+   "dur": 0.5,
+   "classe": "Groan",
+   "prob": 0.17,
+   "durante_fala": false,
+   "corte_perto_s": 0.5
+  },
+  {
+   "t": 260.75,
+   "dur": 1.0,
+   "classe": "Fusillade",
+   "prob": 0.14,
+   "durante_fala": false,
+   "corte_perto_s": 0.67
+  },
+  {
+   "t": 266.5,
+   "dur": 1.0,
+   "classe": "Vehicle",
+   "prob": 0.13,
+   "durante_fala": false,
+   "corte_perto_s": 0.79
+  },
+  {
+   "t": 272.0,
+   "dur": 1.0,
+   "classe": "Smash, crash",
+   "prob": 0.14,
+   "durante_fala": false,
+   "corte_perto_s": 0.04
+  },
+  {
+   "t": 280.75,
+   "dur": 2.5,
+   "classe": "Groan",
+   "prob": 0.35,
+   "durante_fala": false,
+   "corte_perto_s": 3.21
+  },
+  {
+   "t": 307.25,
+   "dur": 2.25,
+   "classe": "Plucked string instrument",
+   "prob": 0.27,
+   "durante_fala": false,
+   "corte_perto_s": 0.5
+  },
+  {
+   "t": 400.0,
+   "dur": 2.5,
+   "classe": "Plop",
+   "prob": 0.61,
+   "durante_fala": true,
+   "corte_perto_s": 2.12
+  }
+ ],
+ "cortes": [
+  {
+   "t": 1.79,
+   "pico_fluxo": 4.2,
+   "centroide_hz": 4174,
+   "fala": true,
+   "musica_muda": false,
+   "db_antes": -22.7,
+   "db_depois": -20.3
+  },
+  {
+   "t": 2.96,
+   "pico_fluxo": 4.1,
+   "centroide_hz": 5767,
+   "fala": true,
+   "musica_muda": false,
+   "db_antes": -31.3,
+   "db_depois": -23.9
+  },
+  {
+   "t": 4.29,
+   "pico_fluxo": 5.4,
+   "centroide_hz": 4747,
+   "fala": true,
+   "musica_muda": false,
+   "db_antes": -22.6,
+   "db_depois": -24.7
+  },
+  {
+   "t": 5.12,
+   "pico_fluxo": 2.5,
+   "centroide_hz": 2955,
+   "fala": true,
+   "musica_muda": false,
+   "db_antes": -26.2,
+   "db_depois": -24.4
+  },
+  {
+   "t": 6.25,
+   "pico_fluxo": 2.4,
+   "centroide_hz": 5319,
+   "fala": true,
+   "musica_muda": false,
+   "db_antes": -24.9,
+   "db_depois": -21.8
+  },
+  {
+   "t": 8.75,
+   "pico_fluxo": 6.8,
+   "centroide_hz": 5682,
+   "fala": true,
+   "musica_muda": false,
+   "db_antes": -22.5,
+   "db_depois": -25.0
+  },
+  {
+   "t": 8.92,
+   "pico_fluxo": 3.7,
+   "centroide_hz": 3502,
+   "fala": true,
+   "musica_muda": false,
+   "db_antes": -23.1,
+   "db_depois": -21.3
+  },
+  {
+   "t": 9.88,
+   "pico_fluxo": 4.3,
+   "centroide_hz": 6089,
+   "fala": true,
+   "musica_muda": false,
+   "db_antes": -26.5,
+   "db_depois": -22.2
+  },
+  {
+   "t": 10.46,
+   "pico_fluxo": 4.3,
+   "centroide_hz": 6089,
+   "fala": true,
+   "musica_muda": true,
+   "db_antes": -20.0,
+   "db_depois": -23.5
+  },
+  {
+   "t": 10.62,
+   "pico_fluxo": 4.3,
+   "centroide_hz": 6089,
+   "fala": true,
+   "musica_muda": true,
+   "db_antes": -19.5,
+   "db_depois": -23.3
+  },
+  {
+   "t": 10.79,
+   "pico_fluxo": 2.6,
+   "centroide_hz": 2254,
+   "fala": true,
+   "musica_muda": true,
+   "db_antes": -22.6,
+   "db_depois": -22.6
+  },
+  {
+   "t": 11.83,
+   "pico_fluxo": 6.8,
+   "centroide_hz": 5061,
+   "fala": true,
+   "musica_muda": false,
+   "db_antes": -25.0,
+   "db_depois": -22.9
+  },
+  {
+   "t": 14.12,
+   "pico_fluxo": 3.4,
+   "centroide_hz": 4407,
+   "fala": true,
+   "musica_muda": false,
+   "db_antes": -26.5,
+   "db_depois": -23.9
+  },
+  {
+   "t": 14.29,
+   "pico_fluxo": 3.4,
+   "centroide_hz": 4407,
+   "fala": true,
+   "musica_muda": false,
+   "db_antes": -27.9,
+   "db_depois": -20.0
+  },
+  {
+   "t": 16.75,
+   "pico_fluxo": 4.1,
+   "centroide_hz": 5042,
+   "fala": true,
+   "musica_muda": false,
+   "db_antes": -23.2,
+   "db_depois": -24.0
+  },
+  {
+   "t": 18.71,
+   "pico_fluxo": 4.8,
+   "centroide_hz": 6109,
+   "fala": true,
+   "musica_muda": false,
+   "db_antes": -20.7,
+   "db_depois": -23.6
+  },
+  {
+   "t": 18.88,
+   "pico_fluxo": 4.8,
+   "centroide_hz": 6109,
+   "fala": true,
+   "musica_muda": false,
+   "db_antes": -24.7,
+   "db_depois": -22.2
+  },
+  {
+   "t": 19.21,
+   "pico_fluxo": 4.8,
+   "centroide_hz": 6109,
+   "fala": true,
+   "musica_muda": false,
+   "db_antes": -23.6,
+   "db_depois": -19.8
+  },
+  {
+   "t": 22.17,
+   "pico_fluxo": 2.9,
+   "centroide_hz": 4877,
+   "fala": true,
+   "musica_muda": false,
+   "db_antes": -23.0,
+   "db_depois": -20.9
+  },
+  {
+   "t": 22.33,
+   "pico_fluxo": 2.9,
+   "centroide_hz": 4877,
+   "fala": true,
+   "musica_muda": false,
+   "db_antes": -23.0,
+   "db_depois": -18.7
+  },
+  {
+   "t": 24.92,
+   "pico_fluxo": 3.8,
+   "centroide_hz": 4935,
+   "fala": true,
+   "musica_muda": false,
+   "db_antes": -26.0,
+   "db_depois": -26.3
+  },
+  {
+   "t": 27.46,
+   "pico_fluxo": 2.3,
+   "centroide_hz": 3937,
+   "fala": true,
+   "musica_muda": false,
+   "db_antes": -18.2,
+   "db_depois": -24.1
+  },
+  {
+   "t": 31.42,
+   "pico_fluxo": 3.0,
+   "centroide_hz": 4077,
+   "fala": true,
+   "musica_muda": false,
+   "db_antes": -25.8,
+   "db_depois": -20.6
+  },
+  {
+   "t": 31.58,
+   "pico_fluxo": 5.3,
+   "centroide_hz": 6002,
+   "fala": true,
+   "musica_muda": false,
+   "db_antes": -26.9,
+   "db_depois": -19.0
+  },
+  {
+   "t": 31.75,
+   "pico_fluxo": 5.3,
+   "centroide_hz": 6002,
+   "fala": false,
+   "musica_muda": false,
+   "db_antes": -26.0,
+   "db_depois": -18.7
+  },
+  {
+   "t": 35.5,
+   "pico_fluxo": 4.3,
+   "centroide_hz": 7230,
+   "fala": true,
+   "musica_muda": false,
+   "db_antes": -42.4,
+   "db_depois": -34.9
+  },
+  {
+   "t": 35.79,
+   "pico_fluxo": 4.3,
+   "centroide_hz": 7230,
+   "fala": true,
+   "musica_muda": false,
+   "db_antes": -37.8,
+   "db_depois": -19.5
+  },
+  {
+   "t": 51.33,
+   "pico_fluxo": 4.5,
+   "centroide_hz": 5724,
+   "fala": true,
+   "musica_muda": false,
+   "db_antes": -42.0,
+   "db_depois": -14.6
+  },
+  {
+   "t": 54.0,
+   "pico_fluxo": 2.3,
+   "centroide_hz": 2731,
+   "fala": true,
+   "musica_muda": false,
+   "db_antes": -48.3,
+   "db_depois": -24.0
+  },
+  {
+   "t": 59.25,
+   "pico_fluxo": 2.3,
+   "centroide_hz": 4898,
+   "fala": true,
+   "musica_muda": false,
+   "db_antes": -35.3,
+   "db_depois": -35.3
+  },
+  {
+   "t": 62.46,
+   "pico_fluxo": 2.8,
+   "centroide_hz": 2418,
+   "fala": true,
+   "musica_muda": false,
+   "db_antes": -25.5,
+   "db_depois": -30.1
+  },
+  {
+   "t": 65.04,
+   "pico_fluxo": 0.8,
+   "centroide_hz": 7586,
+   "fala": false,
+   "musica_muda": false,
+   "db_antes": -26.1,
+   "db_depois": -30.1
+  },
+  {
+   "t": 66.54,
+   "pico_fluxo": 1.0,
+   "centroide_hz": 2573,
+   "fala": true,
+   "musica_muda": false,
+   "db_antes": -18.2,
+   "db_depois": -20.2
+  },
+  {
+   "t": 74.25,
+   "pico_fluxo": -0.7,
+   "centroide_hz": 920,
+   "fala": true,
+   "musica_muda": false,
+   "db_antes": -30.2,
+   "db_depois": -33.8
+  },
+  {
+   "t": 74.67,
+   "pico_fluxo": 5.4,
+   "centroide_hz": 5741,
+   "fala": false,
+   "musica_muda": false,
+   "db_antes": -33.4,
+   "db_depois": -31.1
+  },
+  {
+   "t": 75.79,
+   "pico_fluxo": -0.4,
+   "centroide_hz": 2733,
+   "fala": false,
+   "musica_muda": false,
+   "db_antes": -32.8,
+   "db_depois": -30.9
+  },
+  {
+   "t": 77.96,
+   "pico_fluxo": 5.4,
+   "centroide_hz": 5804,
+   "fala": false,
+   "musica_muda": false,
+   "db_antes": -34.3,
+   "db_depois": -30.2
+  },
+  {
+   "t": 82.38,
+   "pico_fluxo": 2.0,
+   "centroide_hz": 2785,
+   "fala": false,
+   "musica_muda": true,
+   "db_antes": -32.3,
+   "db_depois": -14.2
+  },
+  {
+   "t": 89.67,
+   "pico_fluxo": 2.8,
+   "centroide_hz": 2614,
+   "fala": true,
+   "musica_muda": false,
+   "db_antes": -23.8,
+   "db_depois": -30.8
+  },
+  {
+   "t": 91.71,
+   "pico_fluxo": 4.5,
+   "centroide_hz": 3613,
+   "fala": true,
+   "musica_muda": false,
+   "db_antes": -42.7,
+   "db_depois": -18.2
+  },
+  {
+   "t": 94.79,
+   "pico_fluxo": 4.7,
+   "centroide_hz": 4050,
+   "fala": false,
+   "musica_muda": false,
+   "db_antes": -21.2,
+   "db_depois": -19.9
+  },
+  {
+   "t": 98.12,
+   "pico_fluxo": 4.0,
+   "centroide_hz": 3623,
+   "fala": true,
+   "musica_muda": false,
+   "db_antes": -28.6,
+   "db_depois": -22.4
+  },
+  {
+   "t": 125.62,
+   "pico_fluxo": 4.0,
+   "centroide_hz": 2758,
+   "fala": true,
+   "musica_muda": true,
+   "db_antes": -21.3,
+   "db_depois": -16.3
+  },
+  {
+   "t": 125.79,
+   "pico_fluxo": 4.0,
+   "centroide_hz": 2758,
+   "fala": true,
+   "musica_muda": true,
+   "db_antes": -22.1,
+   "db_depois": -16.5
+  },
+  {
+   "t": 125.96,
+   "pico_fluxo": 2.4,
+   "centroide_hz": 3621,
+   "fala": true,
+   "musica_muda": true,
+   "db_antes": -18.4,
+   "db_depois": -16.3
+  },
+  {
+   "t": 132.67,
+   "pico_fluxo": 1.5,
+   "centroide_hz": 6512,
+   "fala": true,
+   "musica_muda": true,
+   "db_antes": -41.7,
+   "db_depois": -30.7
+  },
+  {
+   "t": 143.71,
+   "pico_fluxo": 2.5,
+   "centroide_hz": 5692,
+   "fala": true,
+   "musica_muda": false,
+   "db_antes": -26.0,
+   "db_depois": -19.0
+  },
+  {
+   "t": 149.12,
+   "pico_fluxo": 6.6,
+   "centroide_hz": 4818,
+   "fala": true,
+   "musica_muda": false,
+   "db_antes": -19.1,
+   "db_depois": -36.2
+  },
+  {
+   "t": 152.75,
+   "pico_fluxo": 1.0,
+   "centroide_hz": 2093,
+   "fala": true,
+   "musica_muda": false,
+   "db_antes": -19.8,
+   "db_depois": -22.2
+  },
+  {
+   "t": 156.5,
+   "pico_fluxo": 2.1,
+   "centroide_hz": 2766,
+   "fala": true,
+   "musica_muda": false,
+   "db_antes": -17.8,
+   "db_depois": -19.2
+  },
+  {
+   "t": 161.12,
+   "pico_fluxo": 0.8,
+   "centroide_hz": 2016,
+   "fala": true,
+   "musica_muda": false,
+   "db_antes": -19.4,
+   "db_depois": -28.5
+  },
+  {
+   "t": 165.5,
+   "pico_fluxo": 2.3,
+   "centroide_hz": 2026,
+   "fala": true,
+   "musica_muda": false,
+   "db_antes": -23.1,
+   "db_depois": -24.3
+  },
+  {
+   "t": 169.04,
+   "pico_fluxo": 0.1,
+   "centroide_hz": 2923,
+   "fala": false,
+   "musica_muda": false,
+   "db_antes": -32.9,
+   "db_depois": -27.0
+  },
+  {
+   "t": 171.67,
+   "pico_fluxo": 1.2,
+   "centroide_hz": 3442,
+   "fala": false,
+   "musica_muda": false,
+   "db_antes": -30.5,
+   "db_depois": -25.9
+  },
+  {
+   "t": 173.38,
+   "pico_fluxo": 2.0,
+   "centroide_hz": 3398,
+   "fala": false,
+   "musica_muda": false,
+   "db_antes": -28.3,
+   "db_depois": -22.3
+  },
+  {
+   "t": 179.83,
+   "pico_fluxo": 0.4,
+   "centroide_hz": 2748,
+   "fala": true,
+   "musica_muda": false,
+   "db_antes": -21.3,
+   "db_depois": -29.5
+  },
+  {
+   "t": 188.67,
+   "pico_fluxo": 2.7,
+   "centroide_hz": 2916,
+   "fala": true,
+   "musica_muda": false,
+   "db_antes": -23.7,
+   "db_depois": -25.2
+  },
+  {
+   "t": 188.83,
+   "pico_fluxo": 2.7,
+   "centroide_hz": 2916,
+   "fala": true,
+   "musica_muda": false,
+   "db_antes": -24.0,
+   "db_depois": -27.0
+  },
+  {
+   "t": 191.79,
+   "pico_fluxo": 2.0,
+   "centroide_hz": 3168,
+   "fala": true,
+   "musica_muda": false,
+   "db_antes": -21.6,
+   "db_depois": -26.4
+  },
+  {
+   "t": 194.0,
+   "pico_fluxo": 3.2,
+   "centroide_hz": 4987,
+   "fala": true,
+   "musica_muda": true,
+   "db_antes": -31.3,
+   "db_depois": -24.0
+  },
+  {
+   "t": 197.33,
+   "pico_fluxo": 2.5,
+   "centroide_hz": 3313,
+   "fala": true,
+   "musica_muda": true,
+   "db_antes": -16.5,
+   "db_depois": -19.9
+  },
+  {
+   "t": 197.5,
+   "pico_fluxo": 2.5,
+   "centroide_hz": 3313,
+   "fala": true,
+   "musica_muda": true,
+   "db_antes": -16.8,
+   "db_depois": -19.2
+  },
+  {
+   "t": 199.5,
+   "pico_fluxo": 2.4,
+   "centroide_hz": 3749,
+   "fala": true,
+   "musica_muda": false,
+   "db_antes": -19.9,
+   "db_depois": -22.4
+  },
+  {
+   "t": 202.46,
+   "pico_fluxo": 2.2,
+   "centroide_hz": 4354,
+   "fala": true,
+   "musica_muda": true,
+   "db_antes": -23.4,
+   "db_depois": -26.6
+  },
+  {
+   "t": 204.46,
+   "pico_fluxo": 1.5,
+   "centroide_hz": 2686,
+   "fala": true,
+   "musica_muda": false,
+   "db_antes": -20.1,
+   "db_depois": -22.5
+  },
+  {
+   "t": 206.38,
+   "pico_fluxo": 1.4,
+   "centroide_hz": 2490,
+   "fala": true,
+   "musica_muda": true,
+   "db_antes": -21.3,
+   "db_depois": -24.9
+  },
+  {
+   "t": 206.54,
+   "pico_fluxo": 3.0,
+   "centroide_hz": 2575,
+   "fala": true,
+   "musica_muda": false,
+   "db_antes": -22.9,
+   "db_depois": -23.6
+  },
+  {
+   "t": 207.5,
+   "pico_fluxo": 3.6,
+   "centroide_hz": 5950,
+   "fala": true,
+   "musica_muda": false,
+   "db_antes": -22.5,
+   "db_depois": -21.4
+  },
+  {
+   "t": 209.5,
+   "pico_fluxo": 3.2,
+   "centroide_hz": 4694,
+   "fala": true,
+   "musica_muda": false,
+   "db_antes": -18.7,
+   "db_depois": -17.1
+  },
+  {
+   "t": 212.42,
+   "pico_fluxo": 0.3,
+   "centroide_hz": 6552,
+   "fala": true,
+   "musica_muda": false,
+   "db_antes": -24.7,
+   "db_depois": -29.3
+  },
+  {
+   "t": 216.46,
+   "pico_fluxo": -0.2,
+   "centroide_hz": 2049,
+   "fala": false,
+   "musica_muda": false,
+   "db_antes": -27.1,
+   "db_depois": -25.7
+  },
+  {
+   "t": 219.71,
+   "pico_fluxo": 0.1,
+   "centroide_hz": 1693,
+   "fala": true,
+   "musica_muda": false,
+   "db_antes": -22.9,
+   "db_depois": -24.6
+  },
+  {
+   "t": 224.58,
+   "pico_fluxo": 9.8,
+   "centroide_hz": 4737,
+   "fala": true,
+   "musica_muda": false,
+   "db_antes": -22.7,
+   "db_depois": -16.4
+  },
+  {
+   "t": 225.92,
+   "pico_fluxo": 11.5,
+   "centroide_hz": 5336,
+   "fala": false,
+   "musica_muda": false,
+   "db_antes": -16.6,
+   "db_depois": -15.5
+  },
+  {
+   "t": 227.83,
+   "pico_fluxo": 11.2,
+   "centroide_hz": 5521,
+   "fala": false,
+   "musica_muda": false,
+   "db_antes": -17.6,
+   "db_depois": -14.3
+  },
+  {
+   "t": 228.96,
+   "pico_fluxo": 8.6,
+   "centroide_hz": 4771,
+   "fala": false,
+   "musica_muda": false,
+   "db_antes": -17.5,
+   "db_depois": -16.1
+  },
+  {
+   "t": 229.12,
+   "pico_fluxo": 8.1,
+   "centroide_hz": 5177,
+   "fala": false,
+   "musica_muda": false,
+   "db_antes": -17.0,
+   "db_depois": -14.1
+  },
+  {
+   "t": 231.25,
+   "pico_fluxo": 11.3,
+   "centroide_hz": 5400,
+   "fala": false,
+   "musica_muda": false,
+   "db_antes": -17.0,
+   "db_depois": -18.1
+  },
+  {
+   "t": 232.75,
+   "pico_fluxo": 9.7,
+   "centroide_hz": 5522,
+   "fala": false,
+   "musica_muda": false,
+   "db_antes": -16.9,
+   "db_depois": -17.2
+  },
+  {
+   "t": 233.71,
+   "pico_fluxo": 10.6,
+   "centroide_hz": 5197,
+   "fala": false,
+   "musica_muda": false,
+   "db_antes": -18.4,
+   "db_depois": -16.1
+  },
+  {
+   "t": 233.88,
+   "pico_fluxo": 10.6,
+   "centroide_hz": 5197,
+   "fala": false,
+   "musica_muda": false,
+   "db_antes": -14.7,
+   "db_depois": -16.3
+  },
+  {
+   "t": 234.21,
+   "pico_fluxo": 8.5,
+   "centroide_hz": 4909,
+   "fala": false,
+   "musica_muda": false,
+   "db_antes": -16.1,
+   "db_depois": -14.6
+  },
+  {
+   "t": 234.88,
+   "pico_fluxo": 9.9,
+   "centroide_hz": 5634,
+   "fala": false,
+   "musica_muda": false,
+   "db_antes": -14.0,
+   "db_depois": -13.8
+  },
+  {
+   "t": 235.58,
+   "pico_fluxo": 9.9,
+   "centroide_hz": 5634,
+   "fala": false,
+   "musica_muda": false,
+   "db_antes": -20.1,
+   "db_depois": -15.7
+  },
+  {
+   "t": 236.58,
+   "pico_fluxo": 8.9,
+   "centroide_hz": 4879,
+   "fala": false,
+   "musica_muda": false,
+   "db_antes": -15.3,
+   "db_depois": -13.4
+  },
+  {
+   "t": 237.71,
+   "pico_fluxo": 4.9,
+   "centroide_hz": 5424,
+   "fala": false,
+   "musica_muda": false,
+   "db_antes": -16.0,
+   "db_depois": -15.4
+  },
+  {
+   "t": 239.75,
+   "pico_fluxo": 4.3,
+   "centroide_hz": 3686,
+   "fala": false,
+   "musica_muda": false,
+   "db_antes": -16.5,
+   "db_depois": -16.8
+  },
+  {
+   "t": 241.17,
+   "pico_fluxo": 8.7,
+   "centroide_hz": 4949,
+   "fala": false,
+   "musica_muda": false,
+   "db_antes": -17.7,
+   "db_depois": -15.9
+  },
+  {
+   "t": 243.25,
+   "pico_fluxo": 9.0,
+   "centroide_hz": 3716,
+   "fala": false,
+   "musica_muda": false,
+   "db_antes": -17.1,
+   "db_depois": -17.7
+  },
+  {
+   "t": 245.38,
+   "pico_fluxo": 8.4,
+   "centroide_hz": 2999,
+   "fala": false,
+   "musica_muda": false,
+   "db_antes": -18.4,
+   "db_depois": -12.9
+  },
+  {
+   "t": 245.54,
+   "pico_fluxo": 7.2,
+   "centroide_hz": 4210,
+   "fala": false,
+   "musica_muda": false,
+   "db_antes": -18.2,
+   "db_depois": -12.9
+  },
+  {
+   "t": 246.04,
+   "pico_fluxo": 10.3,
+   "centroide_hz": 5739,
+   "fala": false,
+   "musica_muda": false,
+   "db_antes": -12.9,
+   "db_depois": -18.4
+  },
+  {
+   "t": 247.29,
+   "pico_fluxo": 9.2,
+   "centroide_hz": 5232,
+   "fala": false,
+   "musica_muda": true,
+   "db_antes": -19.7,
+   "db_depois": -12.7
+  },
+  {
+   "t": 248.62,
+   "pico_fluxo": 14.2,
+   "centroide_hz": 4412,
+   "fala": false,
+   "musica_muda": false,
+   "db_antes": -10.6,
+   "db_depois": -11.4
+  },
+  {
+   "t": 250.75,
+   "pico_fluxo": 6.7,
+   "centroide_hz": 3009,
+   "fala": false,
+   "musica_muda": true,
+   "db_antes": -12.0,
+   "db_depois": -11.4
+  },
+  {
+   "t": 250.92,
+   "pico_fluxo": 6.7,
+   "centroide_hz": 3009,
+   "fala": false,
+   "musica_muda": true,
+   "db_antes": -11.4,
+   "db_depois": -13.2
+  },
+  {
+   "t": 251.58,
+   "pico_fluxo": 2.9,
+   "centroide_hz": 6074,
+   "fala": false,
+   "musica_muda": false,
+   "db_antes": -14.2,
+   "db_depois": -15.5
+  },
+  {
+   "t": 253.75,
+   "pico_fluxo": 5.0,
+   "centroide_hz": 4076,
+   "fala": false,
+   "musica_muda": false,
+   "db_antes": -16.8,
+   "db_depois": -16.9
+  },
+  {
+   "t": 255.08,
+   "pico_fluxo": 8.6,
+   "centroide_hz": 5387,
+   "fala": false,
+   "musica_muda": false,
+   "db_antes": -17.4,
+   "db_depois": -16.3
+  },
+  {
+   "t": 256.58,
+   "pico_fluxo": 8.4,
+   "centroide_hz": 5265,
+   "fala": false,
+   "musica_muda": false,
+   "db_antes": -20.4,
+   "db_depois": -16.2
+  },
+  {
+   "t": 261.42,
+   "pico_fluxo": 6.9,
+   "centroide_hz": 4198,
+   "fala": false,
+   "musica_muda": true,
+   "db_antes": -11.9,
+   "db_depois": -12.9
+  },
+  {
+   "t": 263.25,
+   "pico_fluxo": 4.9,
+   "centroide_hz": 4145,
+   "fala": false,
+   "musica_muda": false,
+   "db_antes": -15.4,
+   "db_depois": -16.1
+  },
+  {
+   "t": 265.71,
+   "pico_fluxo": 7.2,
+   "centroide_hz": 3994,
+   "fala": false,
+   "musica_muda": false,
+   "db_antes": -15.7,
+   "db_depois": -17.2
+  },
+  {
+   "t": 268.08,
+   "pico_fluxo": 6.6,
+   "centroide_hz": 3814,
+   "fala": false,
+   "musica_muda": false,
+   "db_antes": -16.6,
+   "db_depois": -14.8
+  },
+  {
+   "t": 269.42,
+   "pico_fluxo": 2.8,
+   "centroide_hz": 2408,
+   "fala": false,
+   "musica_muda": false,
+   "db_antes": -15.5,
+   "db_depois": -17.1
+  },
+  {
+   "t": 271.71,
+   "pico_fluxo": 8.3,
+   "centroide_hz": 5296,
+   "fala": false,
+   "musica_muda": false,
+   "db_antes": -13.7,
+   "db_depois": -15.7
+  },
+  {
+   "t": 271.88,
+   "pico_fluxo": 8.3,
+   "centroide_hz": 5296,
+   "fala": false,
+   "musica_muda": false,
+   "db_antes": -13.4,
+   "db_depois": -17.3
+  },
+  {
+   "t": 272.04,
+   "pico_fluxo": 8.3,
+   "centroide_hz": 5296,
+   "fala": false,
+   "musica_muda": false,
+   "db_antes": -16.6,
+   "db_depois": -15.1
+  },
+  {
+   "t": 272.62,
+   "pico_fluxo": 7.3,
+   "centroide_hz": 5184,
+   "fala": false,
+   "musica_muda": false,
+   "db_antes": -14.7,
+   "db_depois": -18.4
+  },
+  {
+   "t": 272.79,
+   "pico_fluxo": 7.3,
+   "centroide_hz": 5184,
+   "fala": false,
+   "musica_muda": false,
+   "db_antes": -18.7,
+   "db_depois": -16.6
+  },
+  {
+   "t": 273.5,
+   "pico_fluxo": 7.4,
+   "centroide_hz": 4924,
+   "fala": false,
+   "musica_muda": false,
+   "db_antes": -16.8,
+   "db_depois": -18.8
+  },
+  {
+   "t": 273.67,
+   "pico_fluxo": 4.4,
+   "centroide_hz": 4781,
+   "fala": false,
+   "musica_muda": false,
+   "db_antes": -16.6,
+   "db_depois": -17.6
+  },
+  {
+   "t": 273.83,
+   "pico_fluxo": 4.4,
+   "centroide_hz": 4595,
+   "fala": false,
+   "musica_muda": false,
+   "db_antes": -17.6,
+   "db_depois": -15.5
+  },
+  {
+   "t": 275.25,
+   "pico_fluxo": 2.4,
+   "centroide_hz": 3834,
+   "fala": false,
+   "musica_muda": false,
+   "db_antes": -16.5,
+   "db_depois": -15.0
+  },
+  {
+   "t": 277.54,
+   "pico_fluxo": 3.1,
+   "centroide_hz": 5460,
+   "fala": true,
+   "musica_muda": false,
+   "db_antes": -15.8,
+   "db_depois": -17.5
+  },
+  {
+   "t": 284.17,
+   "pico_fluxo": 2.7,
+   "centroide_hz": 3844,
+   "fala": true,
+   "musica_muda": false,
+   "db_antes": -19.8,
+   "db_depois": -25.5
+  },
+  {
+   "t": 289.12,
+   "pico_fluxo": 0.9,
+   "centroide_hz": 2629,
+   "fala": true,
+   "musica_muda": false,
+   "db_antes": -22.4,
+   "db_depois": -33.7
+  },
+  {
+   "t": 291.33,
+   "pico_fluxo": 4.1,
+   "centroide_hz": 3260,
+   "fala": true,
+   "musica_muda": true,
+   "db_antes": -21.1,
+   "db_depois": -28.0
+  },
+  {
+   "t": 291.5,
+   "pico_fluxo": 4.1,
+   "centroide_hz": 3260,
+   "fala": true,
+   "musica_muda": true,
+   "db_antes": -26.2,
+   "db_depois": -25.7
+  },
+  {
+   "t": 295.0,
+   "pico_fluxo": 1.3,
+   "centroide_hz": 7004,
+   "fala": true,
+   "musica_muda": false,
+   "db_antes": -18.6,
+   "db_depois": -26.1
+  },
+  {
+   "t": 296.0,
+   "pico_fluxo": 0.6,
+   "centroide_hz": 3604,
+   "fala": false,
+   "musica_muda": false,
+   "db_antes": -25.2,
+   "db_depois": -35.9
+  },
+  {
+   "t": 299.29,
+   "pico_fluxo": 1.2,
+   "centroide_hz": 2144,
+   "fala": false,
+   "musica_muda": false,
+   "db_antes": -35.8,
+   "db_depois": -22.6
+  },
+  {
+   "t": 301.79,
+   "pico_fluxo": 2.0,
+   "centroide_hz": 4880,
+   "fala": true,
+   "musica_muda": false,
+   "db_antes": -27.6,
+   "db_depois": -21.0
+  },
+  {
+   "t": 304.58,
+   "pico_fluxo": 1.8,
+   "centroide_hz": 2642,
+   "fala": true,
+   "musica_muda": false,
+   "db_antes": -21.3,
+   "db_depois": -24.4
+  },
+  {
+   "t": 305.88,
+   "pico_fluxo": 5.8,
+   "centroide_hz": 6204,
+   "fala": false,
+   "musica_muda": false,
+   "db_antes": -23.2,
+   "db_depois": -21.7
+  },
+  {
+   "t": 307.75,
+   "pico_fluxo": 2.9,
+   "centroide_hz": 3866,
+   "fala": false,
+   "musica_muda": false,
+   "db_antes": -26.0,
+   "db_depois": -23.3
+  },
+  {
+   "t": 309.54,
+   "pico_fluxo": 4.6,
+   "centroide_hz": 3421,
+   "fala": false,
+   "musica_muda": false,
+   "db_antes": -20.9,
+   "db_depois": -12.7
+  },
+  {
+   "t": 310.33,
+   "pico_fluxo": 2.3,
+   "centroide_hz": 2686,
+   "fala": false,
+   "musica_muda": false,
+   "db_antes": -13.5,
+   "db_depois": -18.7
+  },
+  {
+   "t": 311.67,
+   "pico_fluxo": 3.1,
+   "centroide_hz": 3949,
+   "fala": false,
+   "musica_muda": false,
+   "db_antes": -21.5,
+   "db_depois": -21.2
+  },
+  {
+   "t": 312.92,
+   "pico_fluxo": 2.1,
+   "centroide_hz": 3931,
+   "fala": false,
+   "musica_muda": false,
+   "db_antes": -19.4,
+   "db_depois": -18.9
+  },
+  {
+   "t": 314.04,
+   "pico_fluxo": 3.5,
+   "centroide_hz": 3622,
+   "fala": false,
+   "musica_muda": false,
+   "db_antes": -18.3,
+   "db_depois": -18.9
+  },
+  {
+   "t": 314.92,
+   "pico_fluxo": 3.1,
+   "centroide_hz": 3506,
+   "fala": false,
+   "musica_muda": false,
+   "db_antes": -18.3,
+   "db_depois": -17.7
+  },
+  {
+   "t": 315.08,
+   "pico_fluxo": 3.1,
+   "centroide_hz": 3506,
+   "fala": false,
+   "musica_muda": false,
+   "db_antes": -18.3,
+   "db_depois": -18.4
+  },
+  {
+   "t": 315.5,
+   "pico_fluxo": 2.4,
+   "centroide_hz": 2989,
+   "fala": false,
+   "musica_muda": false,
+   "db_antes": -18.1,
+   "db_depois": -17.6
+  },
+  {
+   "t": 316.33,
+   "pico_fluxo": 2.6,
+   "centroide_hz": 3509,
+   "fala": false,
+   "musica_muda": false,
+   "db_antes": -19.4,
+   "db_depois": -18.4
+  },
+  {
+   "t": 316.54,
+   "pico_fluxo": 2.6,
+   "centroide_hz": 3509,
+   "fala": false,
+   "musica_muda": false,
+   "db_antes": -19.5,
+   "db_depois": -18.2
+  },
+  {
+   "t": 316.92,
+   "pico_fluxo": 2.3,
+   "centroide_hz": 3365,
+   "fala": false,
+   "musica_muda": false,
+   "db_antes": -18.6,
+   "db_depois": -18.9
+  },
+  {
+   "t": 318.46,
+   "pico_fluxo": 5.9,
+   "centroide_hz": 5360,
+   "fala": true,
+   "musica_muda": false,
+   "db_antes": -20.1,
+   "db_depois": -15.2
+  },
+  {
+   "t": 321.25,
+   "pico_fluxo": 6.1,
+   "centroide_hz": 5162,
+   "fala": true,
+   "musica_muda": false,
+   "db_antes": -13.8,
+   "db_depois": -17.8
+  },
+  {
+   "t": 322.46,
+   "pico_fluxo": 5.9,
+   "centroide_hz": 4678,
+   "fala": true,
+   "musica_muda": true,
+   "db_antes": -14.2,
+   "db_depois": -15.4
+  },
+  {
+   "t": 323.79,
+   "pico_fluxo": 5.0,
+   "centroide_hz": 4646,
+   "fala": false,
+   "musica_muda": false,
+   "db_antes": -15.0,
+   "db_depois": -13.5
+  },
+  {
+   "t": 323.96,
+   "pico_fluxo": 3.9,
+   "centroide_hz": 4517,
+   "fala": false,
+   "musica_muda": false,
+   "db_antes": -14.4,
+   "db_depois": -13.3
+  },
+  {
+   "t": 324.12,
+   "pico_fluxo": 3.9,
+   "centroide_hz": 4517,
+   "fala": false,
+   "musica_muda": false,
+   "db_antes": -14.0,
+   "db_depois": -13.3
+  },
+  {
+   "t": 324.33,
+   "pico_fluxo": 3.5,
+   "centroide_hz": 4364,
+   "fala": false,
+   "musica_muda": false,
+   "db_antes": -13.5,
+   "db_depois": -13.3
+  },
+  {
+   "t": 324.5,
+   "pico_fluxo": 3.3,
+   "centroide_hz": 4315,
+   "fala": false,
+   "musica_muda": false,
+   "db_antes": -13.3,
+   "db_depois": -13.7
+  },
+  {
+   "t": 324.67,
+   "pico_fluxo": 3.3,
+   "centroide_hz": 4315,
+   "fala": false,
+   "musica_muda": false,
+   "db_antes": -13.3,
+   "db_depois": -14.1
+  },
+  {
+   "t": 324.83,
+   "pico_fluxo": 3.3,
+   "centroide_hz": 4315,
+   "fala": false,
+   "musica_muda": false,
+   "db_antes": -13.3,
+   "db_depois": -14.2
+  },
+  {
+   "t": 325.0,
+   "pico_fluxo": 3.0,
+   "centroide_hz": 4430,
+   "fala": false,
+   "musica_muda": false,
+   "db_antes": -13.7,
+   "db_depois": -14.7
+  },
+  {
+   "t": 325.17,
+   "pico_fluxo": 3.0,
+   "centroide_hz": 4430,
+   "fala": false,
+   "musica_muda": false,
+   "db_antes": -14.1,
+   "db_depois": -14.9
+  },
+  {
+   "t": 325.33,
+   "pico_fluxo": 3.0,
+   "centroide_hz": 4430,
+   "fala": false,
+   "musica_muda": false,
+   "db_antes": -14.2,
+   "db_depois": -14.9
+  },
+  {
+   "t": 325.5,
+   "pico_fluxo": 3.8,
+   "centroide_hz": 4757,
+   "fala": false,
+   "musica_muda": true,
+   "db_antes": -14.7,
+   "db_depois": -14.7
+  },
+  {
+   "t": 325.71,
+   "pico_fluxo": 3.8,
+   "centroide_hz": 4757,
+   "fala": false,
+   "musica_muda": true,
+   "db_antes": -15.0,
+   "db_depois": -13.7
+  },
+  {
+   "t": 325.96,
+   "pico_fluxo": 3.8,
+   "centroide_hz": 4757,
+   "fala": false,
+   "musica_muda": true,
+   "db_antes": -14.7,
+   "db_depois": -13.5
+  },
+  {
+   "t": 326.21,
+   "pico_fluxo": 3.8,
+   "centroide_hz": 4757,
+   "fala": false,
+   "musica_muda": true,
+   "db_antes": -13.7,
+   "db_depois": -11.7
+  },
+  {
+   "t": 326.54,
+   "pico_fluxo": 3.4,
+   "centroide_hz": 3407,
+   "fala": false,
+   "musica_muda": false,
+   "db_antes": -13.2,
+   "db_depois": -12.2
+  },
+  {
+   "t": 327.92,
+   "pico_fluxo": 2.0,
+   "centroide_hz": 4163,
+   "fala": false,
+   "musica_muda": true,
+   "db_antes": -22.0,
+   "db_depois": -21.4
+  },
+  {
+   "t": 329.5,
+   "pico_fluxo": 1.7,
+   "centroide_hz": 6732,
+   "fala": true,
+   "musica_muda": false,
+   "db_antes": -16.0,
+   "db_depois": -26.3
+  },
+  {
+   "t": 331.5,
+   "pico_fluxo": 3.7,
+   "centroide_hz": 2675,
+   "fala": true,
+   "musica_muda": false,
+   "db_antes": -24.8,
+   "db_depois": -26.4
+  },
+  {
+   "t": 333.75,
+   "pico_fluxo": 0.8,
+   "centroide_hz": 7232,
+   "fala": true,
+   "musica_muda": false,
+   "db_antes": -27.7,
+   "db_depois": -42.1
+  },
+  {
+   "t": 335.88,
+   "pico_fluxo": 3.9,
+   "centroide_hz": 2695,
+   "fala": true,
+   "musica_muda": false,
+   "db_antes": -35.6,
+   "db_depois": -29.2
+  },
+  {
+   "t": 338.46,
+   "pico_fluxo": 2.8,
+   "centroide_hz": 8202,
+   "fala": true,
+   "musica_muda": false,
+   "db_antes": -25.0,
+   "db_depois": -30.8
+  },
+  {
+   "t": 340.83,
+   "pico_fluxo": 3.6,
+   "centroide_hz": 5983,
+   "fala": true,
+   "musica_muda": false,
+   "db_antes": -23.0,
+   "db_depois": -32.3
+  },
+  {
+   "t": 344.88,
+   "pico_fluxo": 1.9,
+   "centroide_hz": 2308,
+   "fala": true,
+   "musica_muda": false,
+   "db_antes": -24.0,
+   "db_depois": -25.4
+  },
+  {
+   "t": 349.88,
+   "pico_fluxo": 3.6,
+   "centroide_hz": 3739,
+   "fala": true,
+   "musica_muda": false,
+   "db_antes": -25.7,
+   "db_depois": -18.0
+  },
+  {
+   "t": 357.54,
+   "pico_fluxo": 2.9,
+   "centroide_hz": 3807,
+   "fala": true,
+   "musica_muda": false,
+   "db_antes": -21.8,
+   "db_depois": -27.6
+  },
+  {
+   "t": 358.88,
+   "pico_fluxo": 3.1,
+   "centroide_hz": 3476,
+   "fala": true,
+   "musica_muda": false,
+   "db_antes": -27.1,
+   "db_depois": -22.7
+  },
+  {
+   "t": 369.25,
+   "pico_fluxo": 3.9,
+   "centroide_hz": 5292,
+   "fala": true,
+   "musica_muda": false,
+   "db_antes": -23.6,
+   "db_depois": -20.4
+  },
+  {
+   "t": 369.42,
+   "pico_fluxo": 3.9,
+   "centroide_hz": 5292,
+   "fala": true,
+   "musica_muda": false,
+   "db_antes": -27.4,
+   "db_depois": -20.5
+  },
+  {
+   "t": 373.0,
+   "pico_fluxo": 9.0,
+   "centroide_hz": 6216,
+   "fala": false,
+   "musica_muda": false,
+   "db_antes": -54.8,
+   "db_depois": -20.8
+  },
+  {
+   "t": 395.29,
+   "pico_fluxo": 2.7,
+   "centroide_hz": 6305,
+   "fala": false,
+   "musica_muda": false,
+   "db_antes": -22.7,
+   "db_depois": -23.9
+  },
+  {
+   "t": 395.54,
+   "pico_fluxo": 3.0,
+   "centroide_hz": 5688,
+   "fala": false,
+   "musica_muda": false,
+   "db_antes": -23.6,
+   "db_depois": -24.8
+  },
+  {
+   "t": 397.88,
+   "pico_fluxo": 0.6,
+   "centroide_hz": 1938,
+   "fala": false,
+   "musica_muda": true,
+   "db_antes": -94.8,
+   "db_depois": -20.4
+  }
+ ]
+}

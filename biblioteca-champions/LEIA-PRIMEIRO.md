@@ -46,6 +46,7 @@ Limitação honesta: a descrição escrita é por cena, por plano e por mudança
 | [08-objetos-e-efeitos.md](08-objetos-e-efeitos.md) | Objetos e efeitos CH-FX |
 | [09-paleta-luz-texturas.md](09-paleta-luz-texturas.md) | Paleta (hex), luz, sombra, desfoque, texturas |
 | [10-roteiro.md](10-roteiro.md) | Estrutura do episódio, fórmulas de piada, cena a cena dos 5 vídeos e **modelo para o nosso roteiro** |
+| [12-som-efeitos-e-musica.md](12-som-efeitos-e-musica.md) | Som dos episódios: tipos de trilha CH-SOM-M01–M09 (BPM, tom, instrumentos, onde entram), efeitos CH-SOM-FX01–FX14, mixagem e receita; kit de sons próprio em `som/` |
 | [biblioteca.json](biblioteca.json) | Os mesmos códigos em formato para código |
 | `decupagem/` | Plano a plano de cada vídeo: tempo, câmera, fala e link do quadro |
 | `transcricoes/` | Falas com tempo (`.md` legível e `.json` com tempo por palavra) |
