@@ -8,7 +8,7 @@ Uso:
   python3 guardar.py animacao <arquivo> <nome>             -> 6-acervo/animacoes/
   python3 guardar.py capa   <arquivo> <projeto> [nome]     -> 6-acervo/capas/<projeto>/
   python3 guardar.py roteiro <arquivo> <projeto> [nome]    -> 6-acervo/roteiros/<projeto>/
-Vídeos não se guardam (cada vídeo fala de um assunto); só a animação de inscreva-se fica em animacoes/.
+Vídeos de ilustração (lances, entrevistas de outros canais) não se guardam. Nossas animações vão em animacoes/; nossos vídeos prontos ficam no projeto (saida/).
 Nomes: minúsculas, sem acento, palavras com hífen (ex.: vinicius-junior, real-madrid)."""
 import os, sys, shutil, subprocess, unicodedata, re
 A = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..', '6-acervo'))

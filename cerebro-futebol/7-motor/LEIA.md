@@ -16,7 +16,7 @@ O comando cria `videos-futebol/<nome>/` já com o motor. Depois:
 6. **Render** em 4 partes: `python3 video.py recortes saida/p0.mp4 parte:0:3630` (e assim por diante), depois `concat`.
 7. **Som:** `python3 video.py recortes saida/eventos.json eventos` → `python3 audio_completo.py saida/eventos.json saida/audio.wav`. Ajuste antes `BLOCOS`, `CORTES`, `IMPACTOS` e `DUR`. Rode da pasta do projeto.
 8. **Junção** com `-af volume=-3dB`, crf 23, `+faststart`. Confira com `ebur128` (−14 LUFS) e uma folha de contato.
-9. **Guarde no acervo** as imagens, PNGs, escudos, capas e o roteiro (ver `6-acervo/LEIA.md`). Vídeos não se guardam.
+9. **Guarde no acervo** as imagens, PNGs, escudos, capas e o roteiro (ver `6-acervo/LEIA.md`). Vídeos de ilustração não se guardam; os nossos vídeos prontos ficam em `saida/`, em partes de até 95 MB.
 
 ## Arquivos
 | Arquivo | O que tem |

@@ -111,8 +111,8 @@ Cada cena ocupa o mundo `BW=W+900 × BH=H+600`, e a câmera percorre keyframes c
 
 ## 9. Depois de cada vídeo (obrigatório)
 
-Guarde no acervo com `7-motor/ferramentas/guardar.py`: fotos, PNGs, escudos, logos, objetos, capas, roteiro e narração.
-**Vídeos não se guardam** (lances, entrevistas, render final): cada vídeo fala de um assunto, então eles não se reaproveitam. A exceção é a animação de inscreva-se, que entra em todo vídeo.
+Guarde tudo o que foi feito: fotos, PNGs, escudos, logos, objetos, animações, capas, roteiro, narração, código e os nossos vídeos prontos (prévias e final, em `videos-futebol/<projeto>/saida/`, em partes de até 95 MB).
+**Só os vídeos de ilustração não se guardam** (lances, entrevistas e compilações de outros canais): cada vídeo fala de um assunto.
 Depois rode `gerar_acervo.py` e registre neste documento o que o usuário aprovou ou reprovou.
 
 ### Registro de aprovações

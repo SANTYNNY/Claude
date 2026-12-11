@@ -49,12 +49,13 @@ Este processo vale acima do plugin `edicao-video-futebol-canal` quando houver co
 - Nunca remova, corte ou tape marca d'água de outro canal (tela cheia sem zoom, ou card).
 - Não invente fatos nem citações. Use "segundo a imprensa..." no que não está confirmado.
 - Avise uma vez sobre risco de Content ID em trechos de transmissão.
-- Commit e push no branch de trabalho; vídeos (fontes, trechos, render final) não vão para o git.
+- Commit e push no branch de trabalho; vídeos de ilustração (fontes de outros canais) não vão para o git; nossos vídeos prontos vão, em partes de até 95 MB.
 
 ## 4. Depois de cada entrega (obrigatório, sem o usuário pedir)
 1. Guarde tudo com `python3 cerebro-futebol/7-motor/ferramentas/guardar.py <tipo> <arquivo> ...`:
    - fotos → `foto <arq> <pessoa>`; recortes → `png <arq> <pessoa>`; escudos → `escudo <arq> <clube>`;
-   - **não guarde vídeos** (lances, entrevistas, render final): cada vídeo fala de um assunto;
+   - **não guarde vídeos de ilustração** (lances, entrevistas de outros canais): cada vídeo fala de um assunto;
+   - guarde os nossos vídeos prontos (prévias e final) em `videos-futebol/<projeto>/saida/`, em partes de até 95 MB (`ffmpeg -c copy -f segment -segment_time 125`);
    - capas → `capa <arq> <projeto>`; narração e MATERIAIS → `roteiro <arq> <projeto>`.
 2. Rode `gerar_acervo.py` (o `guardar.py` já roda).
 3. Se o usuário aprovou ou reprovou algo novo, acrescente ao "Registro de aprovações" em `ESTILO-CANETANDO.md`, à seção certa de `CAPAS.md` e, se for técnica nova, ao motor (`7-motor/`).

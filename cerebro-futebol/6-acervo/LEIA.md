@@ -1,6 +1,6 @@
 # Acervo do Canetando
 
-Todo material visual já usado nos vídeos e nas capas (sem os vídeos), organizado para reaproveitar. **Antes de pedir material ao usuário, procure aqui.**
+Todo material visual já usado nos vídeos e nas capas (sem os vídeos de ilustração), organizado para reaproveitar. **Antes de pedir material ao usuário, procure aqui.**
 
 - Índice para código e busca: `acervo.json` (arquivo, categoria, pessoa ou projeto, dimensão, se é transparente, duração).
 - Miniaturas: `folhas/*.jpg` (uma folha por categoria).
@@ -22,5 +22,6 @@ Todo material visual já usado nos vídeos e nas capas (sem os vídeos), organiz
 
 ## Regras
 - Nomes em minúsculas, sem acento, com hífen: `pessoas/vinicius-junior/`, `escudos/real-madrid.png`.
-- **Vídeos não vão para o acervo** (nem fontes, nem trechos, nem o render final): cada vídeo fala de um assunto. Os links de onde baixar ficam no `MATERIAIS.md` do projeto, em `roteiros/`. A única exceção é a animação de inscreva-se (`animacoes/`), que entra em todo vídeo.
+- **Vídeos de ilustração não vão para o acervo** (lances, entrevistas e compilações de outros canais): cada vídeo fala de um assunto. Os links de onde baixar ficam no `MATERIAIS.md` do projeto, em `roteiros/`.
+- Nossos vídeos prontos (prévias e final) ficam no projeto, em `videos-futebol/<projeto>/saida/`, divididos em partes de até 95 MB (limite do GitHub).
 - Recorte novo: `python3 -I <script rembg> u2net_human_seg entrada.jpg saida.png` (exemplo em `7-motor/LEIA.md`).

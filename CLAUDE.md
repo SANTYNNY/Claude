@@ -15,7 +15,7 @@ Tudo para recriar o estilo com **qualquer tema** (futebol, agricultura, Bíblia,
 - **Procure o material no acervo** (`cerebro-futebol/6-acervo/`, índice `acervo.json`, miniaturas em `folhas/`) antes de pedir ao usuário.
 - Vídeo novo: `python3 cerebro-futebol/7-motor/novo_projeto.py <nome>` (motor em `cerebro-futebol/7-motor/`).
 - **Depois de cada vídeo ou capa, guarde tudo no acervo**:
-  - o quê: fotos, PNGs, escudos, logos, objetos, capas, roteiro e narração (vídeos não: cada vídeo fala de um assunto);
+  - o quê: fotos, PNGs, escudos, logos, objetos, capas, roteiro e narração e os nossos vídeos prontos; só os vídeos de ilustração (lances e entrevistas de outros canais) não se guardam;
   - como: `python3 cerebro-futebol/7-motor/ferramentas/guardar.py`;
   - registre o que foi aprovado ou reprovado em `ESTILO-CANETANDO.md`.
 
