@@ -35,19 +35,19 @@ Salve cada arquivo com o nome do código (ex.: `V03_dortmund.mp4`, `F05_raiola.j
 | V01 | 3 | Gols pelo Salzburg | https://www.youtube.com/watch?v=VpAiyRh2ybU (ou https://www.youtube.com/watch?v=crvm6VjWWcY) |
 | V02 | 4 | Todos os 86 gols pelo Dortmund | https://www.youtube.com/watch?v=IHXXU4L6el8 |
 | V03 | 6 | Os 36 gols da Premier 22/23 (recorde) | https://www.youtube.com/watch?v=e8xi7H82lyI (ou https://www.youtube.com/watch?v=pP8r4yDPnyE) |
-| V04 | 6 | Final da Champions 2023 (City x Inter), troféu e comemoração | buscar: "City Inter final 2023 celebration fan cam" |
-| V05 | 6 | Bola de Ouro 2023 (Haaland 2º, Messi) | buscar: "Ballon d'Or 2023 Haaland second" |
-| V06 | 8 | Anúncio da renovação até 2034 (jan/2025, vídeo do City assinando) | buscar: "Haaland signs contract 2034" |
-| V07 | 8 | Guardiola contando que pediu pra repetirem a notícia | buscar: "Guardiola Haaland contract reaction press conference" |
+| V04 | 6 | Final da Champions 2023 (City x Inter), troféu e comemoração | https://www.youtube.com/watch?v=X89S-tM2eQI (ou https://www.youtube.com/watch?v=Vj5RYj3sjZw) |
+| V05 | 6 | Bola de Ouro 2023 (Haaland 2º, Messi) | https://www.youtube.com/watch?v=C60vhWDUYGA (ou https://www.youtube.com/watch?v=JIZEOqMkT0E) |
+| V06 | 8 | Anúncio da renovação até 2034 (jan/2025, vídeo do City assinando) | https://www.youtube.com/watch?v=1qFREEIRQcg (ou https://www.youtube.com/watch?v=t_aXTyuZcgg) |
+| V07 | 8 | Guardiola contando que pediu pra repetirem a notícia | https://www.youtube.com/watch?v=cfj9sUO5t0g (Sky: use pouco) |
 | V08 | 9 | Real Madrid x City (playoff Champions fev/2025) | buscar: "Real Madrid 3-1 Man City 2025 highlights" |
-| V09 | 9 | Final Copa da Inglaterra 2025, Crystal Palace 1x0 City | buscar: "Crystal Palace FA Cup final 2025 fans" |
-| V10 | 9 | Despedida do Guardiola (mai/2026) | buscar: "Guardiola farewell Etihad" |
+| V09 | 9 | Final Copa da Inglaterra 2025, Crystal Palace 1x0 City | https://www.youtube.com/watch?v=O8YJHTv5yyA (ou https://www.youtube.com/watch?v=zS7ESlE_d_w) |
+| V10 | 9 | Despedida do Guardiola (mai/2026) | https://www.youtube.com/watch?v=ISvgw8hsVg8 (ou https://www.youtube.com/watch?v=Dpr_A71lS9k) |
 | V11 | 10 | Noruega 2x1 Brasil, os 2 gols do Haaland | https://www.youtube.com/shorts/n1eMS6yJbbE ou https://www.youtube.com/shorts/waoUfRfwlHU |
-| V12 | 12 | City x Arsenal: lance do VAR no fim + Haaland "vai filmar o juiz" | buscar: "Haaland go film the ref cameraman" |
+| V12 | 12 | City x Arsenal: lance do VAR no fim + Haaland "vai filmar o juiz" | https://www.youtube.com/shorts/EqCvye3L78Q (ou https://www.youtube.com/shorts/Hjkp0XJWxC0) |
 | V13 | 12 | City x Napoli (empate) + Haaland falando "quando você não vence..." | buscar: "Haaland Napoli interview when you don't win" |
 | V14 | 12 | Gol do Haaland contra o Leeds | buscar: "Haaland goal Leeds 2026" |
 | V15 | 13 | Riquelme no El Hormiguero anunciando o Haaland | https://www.youtube.com/watch?v=OHNn408qPh0 (ou https://www.youtube.com/watch?v=ZPmbrXA-aAU) |
-| V16 | 7/13 | Rafaela Pimenta dando entrevista (qualquer uma) | buscar: "Rafaela Pimenta entrevista Haaland" |
+| V16 | 7/13 | Rafaela Pimenta dando entrevista (qualquer uma) | https://www.youtube.com/watch?v=eyRlN-UzTG0 (ou https://www.youtube.com/watch?v=s5-q5KiZ6lM) |
 
 ## Fotos (alta resolução; não precisa ser PNG, eu recorto)
 
