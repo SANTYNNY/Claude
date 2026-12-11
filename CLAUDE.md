@@ -9,6 +9,9 @@ Tudo para recriar o estilo com **qualquer tema** (futebol, agricultura, Bíblia,
 - **Para tema novo:** `cerebro/6-temas/temas.md`. **Projeto novo:** `python3 cerebro/7-motor/novo_projeto.py <nome>`.
 - **Depois de acrescentar algo** (personagem, cenário, ficha, miniatura), rode `python3 cerebro/7-motor/ferramentas/gerar_biblioteca_visual.py`.
 
+## Edição de vídeos de futebol (canal): `cerebro-futebol/`
+Biblioteca separada, montada a partir dos 5 vídeos de referência de edição de futebol (lances, tática, documentário, vídeos longos com apresentador). Comece por `cerebro-futebol/LEIA-PRIMEIRO.md` e `cerebro-futebol/regra-do-estilo.md`. Roteiro: `cerebro-futebol/4-roteiro/` (gancho, storytelling, modelo). Códigos FMT/TXT/COR/GFX/CENA/MOV/TR/EXP/SOM/SFX/GAN/EST/RET em `cerebro-futebol/indice.json`. As regras do cartoon 2D/3D acima não se aplicam a esses vídeos.
+
 ## Referência principal (obrigatório)
 - O padrão de qualidade são **sempre os vídeos de inspiração originais** (`cerebro/5-referencias/`). **Nunca use um vídeo nosso como referência visual.** Os vídeos já feitos servem só como código reutilizável. Assim a qualidade não cai a cada vídeo.
 - O processo completo está na skill `video-cartoon-2d-3d` (`.claude/skills/video-cartoon-2d-3d/SKILL.md`). Use-a para todo vídeo novo ou refino.

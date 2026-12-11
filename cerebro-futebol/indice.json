@@ -1,0 +1,2297 @@
+{
+ "sobre": "Índice da biblioteca de edição de futebol (cerebro-futebol). Cada código citado nos documentos, com nome, documento, campos da tabela e uma imagem de exemplo (quadro-chave mais próximo do tempo citado, ou a pasta de folhas de contato do vídeo).",
+ "prefixos": {
+  "FMT": "formato e layout",
+  "TXT": "letra e legenda",
+  "COR": "token de cor",
+  "PAL": "paleta",
+  "FLT": "filtro/acabamento",
+  "GFX": "elemento gráfico",
+  "CENA": "tipo de cena/ambiente",
+  "MOV": "movimento/animação",
+  "TR": "transição",
+  "PES": "personagem",
+  "EXP": "expressão/gesto",
+  "SOM": "trilha",
+  "SFX": "efeito sonoro",
+  "VOZ": "voz",
+  "GAN": "gancho",
+  "EST": "estrutura de roteiro",
+  "RET": "recurso de retenção"
+ },
+ "total": 272,
+ "codigos": {
+  "CENA-01": {
+   "codigo": "CENA-01",
+   "nome": "Apresentador no cenário (facecam)",
+   "documento": "2-cenas/05-tipos-de-cena-e-ambientes.md",
+   "descricao": "Enquadramento: plano médio-próximo, do peito para cima, centralizado; olhos no terço superior. Microfone de braço preto entrando pela direita na frente da boca. L2: boné verde, camiseta branca, cadeira de escritório cinza. Fundo claro e muito colorido: parede branca com desenhos/letreiro (\"Deixa o like\"), placas do YouTube, camisas de futebol penduradas, troféus e luzinhas quentes. L1: sem boné, camiseta preta, mesma cadeira e microfone. Fundo de \"sala temática da Champions\" (aparenta ser virtual): pôsteres com a taça e a bola estrelada, flâmulas, estante de livros, televisão, abajur e janela grande com vista de cidade. Ele comenta no vídeo que \"voltou com um fundo diferente\". Tempo de tela: 46% (L2) e 46,8% (L1) do vídeo. Cada bloco do apresentador dura mediana de 5,75 s (L2) / 5,25 s (L1); dentro do bloco há cortes secos (jump cuts) a cada ~4–5 s para tirar pausas e erros. Variações dentro do bloco: corte para enquadramento mais fechado (zoom digital de 10–25%) na frase forte; apresentador chega perto da câmera no fim do bloco (L2 1:04); legenda de palavra-chave sobre ele. Gestos: ver 07-personagens-e-expressoes.md (PES-01).",
+   "imagem": "5-referencias/quadros-chave/L2_igor_q004080.jpg"
+  },
+  "CENA-02": {
+   "codigo": "CENA-02",
+   "nome": "Lembrete de inscrição sobre o apresentador",
+   "documento": "2-cenas/05-tipos-de-cena-e-ambientes.md",
+   "descricao": "Logo depois do gancho (L2 0:51–1:04, L1 ~0:52–1:05). Botão vermelho \"INSCREVA-SE\" no centro de baixo, que vira \"INSCRITO\" branco com o clique do cursor (GFX-46), e às vezes um sino. Fala típica: \"se inscreve, a gente está rumo a 2 milhões\", \"prepara o café\".",
+   "imagem": "5-referencias/folhas-de-contato/L2_igor/"
+  },
+  "CENA-03": {
+   "codigo": "CENA-03",
+   "nome": "Tela de capítulo",
+   "documento": "2-cenas/05-tipos-de-cena-e-ambientes.md",
+   "descricao": "Fundo preto com grade fina (FLT-10), título branco grande + subtítulo amarelo (TXT-11). Ex.: \"O INÍCIO / A ASCENSÃO DE IGOR THIAGO\" (L2 1:08), \"CAPÍTULO 2 / A TEMPORADA QUE MUDOU TUDO\" (L2 3:22). Em L1 a mesma ideia com \"GRUPO 1 … GRUPO 7\". Dura 2–3 s, entra depois de um flash/luz vazada e sai com corte seco para o primeiro lance do capítulo.",
+   "imagem": "5-referencias/quadros-chave/L2_igor_q004080.jpg"
+  },
+  "CENA-04": {
+   "codigo": "CENA-04",
+   "nome": "Mensagens da comunidade",
+   "documento": "2-cenas/05-tipos-de-cena-e-ambientes.md",
+   "descricao": "Celular com DMs e mensagem de voz, prints de comentários. O apresentador lê e comenta as sugestões (L2 2:27–3:17).",
+   "imagem": "5-referencias/folhas-de-contato/L2_igor/"
+  },
+  "CENA-05": {
+   "codigo": "CENA-05",
+   "nome": "Patrocínio",
+   "documento": "2-cenas/05-tipos-de-cena-e-ambientes.md",
+   "descricao": "Bloco de ~30 s no meio do vídeo (L1 8:04–8:36): apresentador fala do produto (curso de edição de vídeos de futebol) com inserções de telas do produto, valores em dinheiro e \"LINK NA DESCRIÇÃO\". Entra antes de um grupo forte do ranking, para segurar quem quer ver o final.",
+   "imagem": "5-referencias/quadros-chave/L1_champions_q029000.jpg"
+  },
+  "CENA-06": {
+   "codigo": "CENA-06",
+   "nome": "Tela final",
+   "documento": "2-cenas/05-tipos-de-cena-e-ambientes.md",
+   "descricao": "Últimos ~20 s: fundo vermelho/cinza com espaços para vídeos sugeridos, apresentador fala \"Valeu. Fui. Tchau.\" antes.",
+   "imagem": null
+  },
+  "CENA-07": {
+   "codigo": "CENA-07",
+   "nome": "Lance de transmissão",
+   "documento": "2-cenas/05-tipos-de-cena-e-ambientes.md",
+   "descricao": "Imagem de TV do jogo: plano aberto do campo, câmera seguindo a bola. Aparece com contraste e saturação altos (FLT-01), às vezes desacelerado. Em E3 dura 1–2 s antes do gol; nos longos, 0,4–1,5 s por plano.",
+   "imagem": null
+  },
+  "CENA-08": {
+   "codigo": "CENA-08",
+   "nome": "Foto em alta com empurrão de câmera",
+   "documento": "2-cenas/05-tipos-de-cena-e-ambientes.md",
+   "descricao": "Foto de agência (comemoração, rosto, momento exato do chute) parada por 1,5–2,5 s com zoom-in lento ou tremor (MOV-03, MOV-06). Entra depois de flash branco. Ex.: Ronaldinho batendo a falta (E3 0:02), Igor Thiago comemorando sob refletores (L2 0:01).",
+   "imagem": "5-referencias/quadros-chave/E3_lances_q000061.jpg"
+  },
+  "CENA-09": {
+   "codigo": "CENA-09",
+   "nome": "Reação",
+   "documento": "2-cenas/05-tipos-de-cena-e-ambientes.md",
+   "descricao": "Plano do goleiro batido, torcida, banco, técnico, jogador comemorando, muitas vezes em câmera lenta. Fecha cada lance. Ex.: Seaman olhando a bola entrar (E3 0:08), Cafu comemorando (E3 0:10).",
+   "imagem": "5-referencias/quadros-chave/E3_lances_q000200.jpg"
+  },
+  "CENA-10": {
+   "codigo": "CENA-10",
+   "nome": "Retrato dramático",
+   "documento": "2-cenas/05-tipos-de-cena-e-ambientes.md",
+   "descricao": "Rosto de perfil em contraluz, fundo preto, número/ano grande ao lado (\"2031\", L2 0:12). Serve para promessa, ameaça, futuro.",
+   "imagem": "5-referencias/quadros-chave/L2_igor_q000720.jpg"
+  },
+  "CENA-11": {
+   "codigo": "CENA-11",
+   "nome": "Entrevista / coletiva / apresentação de contratação",
+   "documento": "2-cenas/05-tipos-de-cena-e-ambientes.md",
+   "descricao": "Jogador em sala de imprensa, na apresentação segurando a camisa (\"LUDOGORETS / Bulgária - 2022\", L2 1:46), técnico falando ao microfone. Recebe barra de nome/lugar (TXT-09).",
+   "imagem": "5-referencias/quadros-chave/L2_igor_q006370.jpg"
+  },
+  "CENA-12": {
+   "codigo": "CENA-12",
+   "nome": "Bastidor / treino / vestiário",
+   "documento": "2-cenas/05-tipos-de-cena-e-ambientes.md",
+   "descricao": "Jogador no CT, no túnel, no vestiário, no ônibus. Ritmo mais calmo (1,5–3 s por plano). Usado em fala sobre história pessoal.",
+   "imagem": null
+  },
+  "CENA-13": {
+   "codigo": "CENA-13",
+   "nome": "Print de notícia, estatística ou rede social",
+   "documento": "2-cenas/05-tipos-de-cena-e-ambientes.md",
+   "descricao": "Ver GFX-10, GFX-11. Fundo escuro com grade, print inclinado entrando com zoom, trecho grifado. 2–4 s.",
+   "imagem": null
+  },
+  "CENA-14": {
+   "codigo": "CENA-14",
+   "nome": "Escalação / gráfico de TV",
+   "documento": "2-cenas/05-tipos-de-cena-e-ambientes.md",
+   "descricao": "Gráfico oficial de escalação ou tabela vindo da transmissão (Málaga CF, L1 0:10), com profundidade de campo (bordas desfocadas).",
+   "imagem": "5-referencias/quadros-chave/L1_champions_q000600.jpg"
+  },
+  "CENA-15": {
+   "codigo": "CENA-15",
+   "nome": "Citação sobre fundo escuro",
+   "documento": "2-cenas/05-tipos-de-cena-e-ambientes.md",
+   "descricao": "Frase entre aspas em papel rasgado ou texto branco sobre preto com poeira (E1 0:00–0:05). Abre o vídeo no meio da ação (in medias res).",
+   "imagem": "5-referencias/quadros-chave/E1_estilo_q000030.jpg"
+  },
+  "CENA-16": {
+   "codigo": "CENA-16",
+   "nome": "Recorte do protagonista sobre fundo P&B",
+   "documento": "2-cenas/05-tipos-de-cena-e-ambientes.md",
+   "descricao": "Personagem recortado e colorido (GFX-01), fundo de vestiário/estádio dessaturado (FLT-03), fotos polaroid em volta (E1 0:05–0:09).",
+   "imagem": "5-referencias/quadros-chave/E1_estilo_q000130.jpg"
+  },
+  "CENA-17": {
+   "codigo": "CENA-17",
+   "nome": "Estádio dramático",
+   "documento": "2-cenas/05-tipos-de-cena-e-ambientes.md",
+   "descricao": "Estádio P&B com céu escuro, raios, escudos flutuando, palavra-chave grande (E1 0:22–0:35, \"CONFIANTE\").",
+   "imagem": "5-referencias/quadros-chave/E1_estilo_q000610.jpg"
+  },
+  "CENA-18": {
+   "codigo": "CENA-18",
+   "nome": "Sala do técnico (piso de grade)",
+   "documento": "2-cenas/05-tipos-de-cena-e-ambientes.md",
+   "descricao": "Técnico recortado sentado à mesa, piso de grade 3D, fundo vermelho escuro (E1 0:57–1:13). Relógio vermelho, computador antigo com tática.",
+   "imagem": "5-referencias/quadros-chave/E1_estilo_q001300.jpg"
+  },
+  "CENA-19": {
+   "codigo": "CENA-19",
+   "nome": "Quadro tático 2D/3D",
+   "documento": "2-cenas/05-tipos-de-cena-e-ambientes.md",
+   "descricao": "Campo azul-marinho ou vinho, jogadores como rostos em círculo, setas curvas 3D, cones e áreas (E2 0:00–0:53, 1:19–2:19). Câmera virtual voa sobre o campo com zooms de até ~250% num mesmo plano. Planos longos: 5–53 s sem corte, com a câmera virtual mudando o enquadramento.",
+   "imagem": "5-referencias/quadros-chave/E2_formacao_q000000.jpg"
+  },
+  "CENA-20": {
+   "codigo": "CENA-20",
+   "nome": "Transmissão com telestração",
+   "documento": "2-cenas/05-tipos-de-cena-e-ambientes.md",
+   "descricao": "Lance real escurecido com holofote, corrida tracejada, área translúcida, elipse à mão, etiquetas vermelhas (E2 0:36–0:50, 1:08–1:18).",
+   "imagem": "5-referencias/quadros-chave/E2_formacao_q000800.jpg"
+  },
+  "CENA-21": {
+   "codigo": "CENA-21",
+   "nome": "Cena 3D de silhuetas",
+   "documento": "2-cenas/05-tipos-de-cena-e-ambientes.md",
+   "descricao": "Bonecos 3D cinza num espaço escuro, protagonista dourado num círculo de luz, \"?\" azul, texto 3D (E2 0:53–1:08).",
+   "imagem": "5-referencias/quadros-chave/E2_formacao_q001300.jpg"
+  },
+  "CENA-22": {
+   "codigo": "CENA-22",
+   "nome": "Estúdio bege com palavra gigante",
+   "documento": "2-cenas/05-tipos-de-cena-e-ambientes.md",
+   "descricao": "Técnico de terno recortado contra parede bege, palavra azul gigante (\"SEM TÁTICA\", E1 1:52).",
+   "imagem": "5-referencias/quadros-chave/E1_estilo_q002700.jpg"
+  },
+  "CENA-23": {
+   "codigo": "CENA-23",
+   "nome": "Mesa de trabalho",
+   "documento": "2-cenas/05-tipos-de-cena-e-ambientes.md",
+   "descricao": "Prancheta, polaroids presas, papéis com X, quadro branco de vestiário (E1 2:12, 2:38).",
+   "imagem": "5-referencias/folhas-de-contato/E1_estilo/"
+  },
+  "CENA-24": {
+   "codigo": "CENA-24",
+   "nome": "Composição de troféus e números",
+   "documento": "2-cenas/05-tipos-de-cena-e-ambientes.md",
+   "descricao": "Troféus enfileirados, contagem de títulos, recorde (E1 2:44–2:53).",
+   "imagem": "5-referencias/quadros-chave/E1_estilo_q003900.jpg"
+  },
+  "CENA-25": {
+   "codigo": "CENA-25",
+   "nome": "Rede de cards",
+   "documento": "2-cenas/05-tipos-de-cena-e-ambientes.md",
+   "descricao": "Cards hexagonais e círculos ligados por linhas (E1 3:05–3:15), para comparar jogadores.",
+   "imagem": "5-referencias/quadros-chave/E1_estilo_q004460.jpg"
+  },
+  "CENA-26": {
+   "codigo": "CENA-26",
+   "nome": "Fechamento em foto",
+   "documento": "2-cenas/05-tipos-de-cena-e-ambientes.md",
+   "descricao": "Foto final com borda branca (polaroid) sobre fundo P&B (E2 2:28), ou card de vídeo emoldurado (E1). Fecha com a imagem mais icônica.",
+   "imagem": "5-referencias/quadros-chave/E2_formacao_q003600.jpg"
+  },
+  "COR-AMARELO": {
+   "codigo": "COR-AMARELO",
+   "nome": "amarelo",
+   "documento": "1-visual/03-paleta-luz-filtro.md",
+   "onde foi medido": "caixa \"EXPULSO POR AGRESSÃO\" (L2 0:28)",
+   "uso": "Caixa de fato TXT-07, barra de nome, \"LINK NA DESCRIÇÃO\"",
+   "hex": "#F9E70E",
+   "imagem": "5-referencias/quadros-chave/L2_igor_q001700.jpg"
+  },
+  "COR-AMARELO-CAPITULO": {
+   "codigo": "COR-AMARELO-CAPITULO",
+   "nome": "amarelo capitulo",
+   "documento": "1-visual/03-paleta-luz-filtro.md",
+   "onde foi medido": "subtítulo de capítulo (L2 1:08)",
+   "uso": "Subtítulos TXT-11",
+   "hex": "#E1D124",
+   "imagem": "5-referencias/quadros-chave/L2_igor_q004080.jpg"
+  },
+  "COR-AMARELO-CARD": {
+   "codigo": "COR-AMARELO-CARD",
+   "nome": "amarelo card",
+   "documento": "1-visual/03-paleta-luz-filtro.md",
+   "onde foi medido": "card hexagonal (E1 3:11)",
+   "uso": "Fundo de card de jogador do Brasil",
+   "hex": "#FCF60B",
+   "imagem": "5-referencias/quadros-chave/E1_estilo_q004600.jpg"
+  },
+  "COR-AMARELO-OURO": {
+   "codigo": "COR-AMARELO-OURO",
+   "nome": "amarelo ouro",
+   "documento": "1-visual/03-paleta-luz-filtro.md",
+   "onde foi medido": "\"SERÁ\" (E1 2:20), \"ESCONDE\" (E1 2:25) #FDD20A",
+   "uso": "Palavra gigante, pergunta",
+   "hex": "#FCD20C",
+   "imagem": "5-referencias/quadros-chave/E1_estilo_q003380.jpg"
+  },
+  "COR-AMARELO-STAT": {
+   "codigo": "COR-AMARELO-STAT",
+   "nome": "amarelo stat",
+   "documento": "1-visual/03-paleta-luz-filtro.md",
+   "onde foi medido": "faixa do card de estatística (L2 9:28)",
+   "uso": "Faixa TXT-23",
+   "hex": "#E7B306",
+   "imagem": "5-referencias/quadros-chave/L2_igor_q034100.jpg"
+  },
+  "COR-AMARELO-TATICO": {
+   "codigo": "COR-AMARELO-TATICO",
+   "nome": "amarelo tatico",
+   "documento": "1-visual/03-paleta-luz-filtro.md",
+   "onde foi medido": "tracejados e \"ESPAÇO\" (E2)",
+   "uso": "Linhas tracejadas, bordas de área, holofote #F0EF39",
+   "hex": "#E1DC0F / #E9BC14",
+   "imagem": null
+  },
+  "COR-AZUL-3D": {
+   "codigo": "COR-AZUL-3D",
+   "nome": "azul 3d",
+   "documento": "1-visual/03-paleta-luz-filtro.md",
+   "onde foi medido": "\"CUSTOU\" (E2 0:56)",
+   "uso": "Texto 3D",
+   "hex": "#115CCB",
+   "imagem": "5-referencias/quadros-chave/E2_formacao_q001360.jpg"
+  },
+  "COR-AZUL-AREA": {
+   "codigo": "COR-AZUL-AREA",
+   "nome": "azul area",
+   "documento": "1-visual/03-paleta-luz-filtro.md",
+   "onde foi medido": "área azul no campo real (E2 0:40)",
+   "uso": "Área de espaço em vídeo real",
+   "hex": "#2A5765 (translúcido ~60%)",
+   "imagem": "5-referencias/quadros-chave/E2_formacao_q000960.jpg"
+  },
+  "COR-AZUL-FORTE": {
+   "codigo": "COR-AZUL-FORTE",
+   "nome": "azul forte",
+   "documento": "1-visual/03-paleta-luz-filtro.md",
+   "onde foi medido": "\"SEM TÁTICA\" (E1 1:52); \"ESTRATÉGIA?\" #0346F2",
+   "uso": "Palavra gigante, faixa de pergunta",
+   "hex": "#012DF1",
+   "imagem": "5-referencias/quadros-chave/E1_estilo_q002700.jpg"
+  },
+  "COR-AZUL-INTERROGACAO": {
+   "codigo": "COR-AZUL-INTERROGACAO",
+   "nome": "azul interrogacao",
+   "documento": "1-visual/03-paleta-luz-filtro.md",
+   "onde foi medido": "\"?\" sobre silhuetas (E2 0:54)",
+   "uso": "Dúvida",
+   "hex": "#0492C8",
+   "imagem": "5-referencias/quadros-chave/E2_formacao_q001300.jpg"
+  },
+  "COR-AZUL-MARINHO-CARD": {
+   "codigo": "COR-AZUL-MARINHO-CARD",
+   "nome": "azul marinho card",
+   "documento": "1-visual/03-paleta-luz-filtro.md",
+   "onde foi medido": "caixa do nome no card (E1 3:11)",
+   "uso": "Card de jogador",
+   "hex": "#040E5D",
+   "imagem": "5-referencias/quadros-chave/E1_estilo_q004600.jpg"
+  },
+  "COR-BRANCO": {
+   "codigo": "COR-BRANCO",
+   "nome": "branco",
+   "documento": "1-visual/03-paleta-luz-filtro.md",
+   "onde foi medido": "contornos, texto base",
+   "uso": "Contorno de recorte, molduras, linhas do campo",
+   "hex": "#FFFFFF",
+   "imagem": null
+  },
+  "COR-CAMPO-AZUL": {
+   "codigo": "COR-CAMPO-AZUL",
+   "nome": "campo azul",
+   "documento": "1-visual/03-paleta-luz-filtro.md",
+   "onde": "quadro tático azul (E2 0:00)",
+   "uso": "Campo tático azul-marinho, com grade #093057",
+   "hex": "#052C53",
+   "imagem": "5-referencias/quadros-chave/E2_formacao_q000000.jpg"
+  },
+  "COR-CAMPO-VINHO": {
+   "codigo": "COR-CAMPO-VINHO",
+   "nome": "campo vinho",
+   "documento": "1-visual/03-paleta-luz-filtro.md",
+   "onde": "quadro tático vinho (E2 0:03)",
+   "uso": "Campo tático vinho escuro",
+   "hex": "#380607",
+   "imagem": "5-referencias/quadros-chave/E2_formacao_q000110.jpg"
+  },
+  "COR-CORREDOR": {
+   "codigo": "COR-CORREDOR",
+   "nome": "corredor",
+   "documento": "1-visual/03-paleta-luz-filtro.md",
+   "onde": "faixas laterais do campo preto (E2 1:27)",
+   "uso": "Corredores com grade vermelha",
+   "hex": "#410000",
+   "imagem": "5-referencias/quadros-chave/E2_formacao_q001990.jpg"
+  },
+  "COR-DOURADO": {
+   "codigo": "COR-DOURADO",
+   "nome": "dourado",
+   "documento": "1-visual/03-paleta-luz-filtro.md",
+   "onde foi medido": "silhueta do protagonista (E2), borda de destaque",
+   "uso": "Protagonista na cena 3D",
+   "hex": "#BC9C32 / borda #C9B12A",
+   "imagem": null
+  },
+  "COR-GRAFITE": {
+   "codigo": "COR-GRAFITE",
+   "nome": "grafite",
+   "documento": "1-visual/03-paleta-luz-filtro.md",
+   "onde": "citação (E1), quadro tático preto (E2)",
+   "uso": "Fundo de citação e de tática",
+   "hex": "#090909 – #0C100A",
+   "imagem": null
+  },
+  "COR-GRAMADO-REAL": {
+   "codigo": "COR-GRAMADO-REAL",
+   "nome": "gramado real",
+   "documento": "1-visual/03-paleta-luz-filtro.md",
+   "onde": "vídeo tático saturado (E2 0:36)",
+   "uso": "Gramado da transmissão com saturação alta",
+   "hex": "#4D9711",
+   "imagem": "5-referencias/quadros-chave/E2_formacao_q000800.jpg"
+  },
+  "COR-LARANJA": {
+   "codigo": "COR-LARANJA",
+   "nome": "laranja",
+   "documento": "1-visual/03-paleta-luz-filtro.md",
+   "onde foi medido": "caixa \"O PLANO\" (E1 0:47)",
+   "uso": "Título de seção TXT-05",
+   "hex": "#FBB05C",
+   "imagem": "5-referencias/quadros-chave/E1_estilo_q001135.jpg"
+  },
+  "COR-LARANJA-OURO": {
+   "codigo": "COR-LARANJA-OURO",
+   "nome": "laranja ouro",
+   "documento": "1-visual/03-paleta-luz-filtro.md",
+   "onde foi medido": "\"ESPAÇO\" no fundo preto (E2 1:22)",
+   "uso": "Texto de destaque tático",
+   "hex": "#F9960E",
+   "imagem": "5-referencias/quadros-chave/E2_formacao_q001990.jpg"
+  },
+  "COR-PRETO": {
+   "codigo": "COR-PRETO",
+   "nome": "preto",
+   "documento": "1-visual/03-paleta-luz-filtro.md",
+   "onde": "tela de capítulo (L2), \"O PLANO\" (E1)",
+   "uso": "Telas de título",
+   "hex": "#000000",
+   "imagem": null
+  },
+  "COR-VERDE-CAIXA": {
+   "codigo": "COR-VERDE-CAIXA",
+   "nome": "verde caixa",
+   "documento": "1-visual/03-paleta-luz-filtro.md",
+   "onde foi medido": "lista neon, \"PRIORIZA\" (E1)",
+   "uso": "Caixas de lista TXT-14, TXT-26",
+   "hex": "#0B940E / #0F9816",
+   "imagem": null
+  },
+  "COR-VERDE-CONE": {
+   "codigo": "COR-VERDE-CONE",
+   "nome": "verde cone",
+   "documento": "1-visual/03-paleta-luz-filtro.md",
+   "onde foi medido": "cone de visão (E2 0:08)",
+   "uso": "Áreas, cones, \"ESPAÇO\" #3EBA07",
+   "hex": "#4DF610",
+   "imagem": "5-referencias/quadros-chave/E2_formacao_q000200.jpg"
+  },
+  "COR-VERDE-DINHEIRO": {
+   "codigo": "COR-VERDE-DINHEIRO",
+   "nome": "verde dinheiro",
+   "documento": "1-visual/03-paleta-luz-filtro.md",
+   "onde foi medido": "\"£30 MILHÕES\" (L2 1:56)",
+   "uso": "Valores em dinheiro TXT-21",
+   "hex": "#71AB53",
+   "imagem": "5-referencias/quadros-chave/L2_igor_q006960.jpg"
+  },
+  "COR-VERDE-GLOW": {
+   "codigo": "COR-VERDE-GLOW",
+   "nome": "verde glow",
+   "documento": "1-visual/03-paleta-luz-filtro.md",
+   "onde foi medido": "brilho no jogador-chave e cruz (E2)",
+   "uso": "Destaque de jogador, conexões",
+   "hex": "#15D90E / #11C64C",
+   "imagem": null
+  },
+  "COR-VERDE-NEON": {
+   "codigo": "COR-VERDE-NEON",
+   "nome": "verde neon",
+   "documento": "1-visual/03-paleta-luz-filtro.md",
+   "onde foi medido": "\"CONFIANTE\" (E1 0:25)",
+   "uso": "Palavra gigante positiva",
+   "hex": "#1FFD0D",
+   "imagem": "5-referencias/quadros-chave/E1_estilo_q000610.jpg"
+  },
+  "COR-VERMELHO": {
+   "codigo": "COR-VERMELHO",
+   "nome": "vermelho",
+   "documento": "1-visual/03-paleta-luz-filtro.md",
+   "onde foi medido": "\"acaso\" (E1 0:15); X pintado #F00204; \"22 HORAS\" #F6041E",
+   "uso": "Palavra-chave, erro, X",
+   "hex": "#F3040A",
+   "imagem": "5-referencias/quadros-chave/E1_estilo_q000360.jpg"
+  },
+  "COR-VERMELHO-ETIQUETA": {
+   "codigo": "COR-VERMELHO-ETIQUETA",
+   "nome": "vermelho etiqueta",
+   "documento": "1-visual/03-paleta-luz-filtro.md",
+   "onde foi medido": "etiquetas \"Messi\", \"Busquets\"",
+   "uso": "Etiqueta de nome TXT-16, setas vermelhas #FB0A0F",
+   "hex": "#E2181D / #DB1710",
+   "imagem": null
+  },
+  "COR-VERMELHO-FUNDO": {
+   "codigo": "COR-VERMELHO-FUNDO",
+   "nome": "vermelho fundo",
+   "documento": "1-visual/03-paleta-luz-filtro.md",
+   "onde": "relógio/estádio vermelho (E1 1:00, 1:24)",
+   "uso": "Cenas dramáticas em vermelho escuro",
+   "hex": "#2B1313 → #82080B",
+   "imagem": "5-referencias/quadros-chave/E1_estilo_q001440.jpg"
+  },
+  "EST-01": {
+   "codigo": "EST-01",
+   "nome": "Subida e queda em capítulos",
+   "documento": "4-roteiro/10-storytelling-e-estrutura.md",
+   "vídeo": "L2",
+   "duração": "8–12 min",
+   "molde": "gancho com o fim → origem → obstáculo → auge → teste → queda → causa → veredito → pergunta",
+   "imagem": null
+  },
+  "EST-02": {
+   "codigo": "EST-02",
+   "nome": "Ranking crescente em grupos",
+   "documento": "4-roteiro/10-storytelling-e-estrutura.md",
+   "vídeo": "L1",
+   "duração": "12–18 min",
+   "molde": "gancho → grupo mais fraco → … → patrocínio → … → o grande favorito → pergunta",
+   "imagem": null
+  },
+  "EST-03": {
+   "codigo": "EST-03",
+   "nome": "Documentário em mini-histórias",
+   "documento": "4-roteiro/10-storytelling-e-estrutura.md",
+   "vídeo": "E1",
+   "duração": "3–5 min",
+   "molde": "citação → resultado → \"não foi por acaso\" → segredo → explicação → consequência; mito x realidade; contraste",
+   "imagem": null
+  },
+  "EST-04": {
+   "codigo": "EST-04",
+   "nome": "Explicação tática",
+   "documento": "4-roteiro/10-storytelling-e-estrutura.md",
+   "vídeo": "E2",
+   "duração": "2–3 min",
+   "molde": "problema → decisão → mecanismo → dilema do rival → espaço criado → resultado → foto final",
+   "imagem": null
+  },
+  "EST-05": {
+   "codigo": "EST-05",
+   "nome": "Sequência de lances",
+   "documento": "4-roteiro/10-storytelling-e-estrutura.md",
+   "vídeo": "E3",
+   "duração": "30–60 s",
+   "molde": "(contexto → lance → número → curiosidade) × 3",
+   "imagem": null
+  },
+  "EXP-01": {
+   "codigo": "EXP-01",
+   "nome": "Mãos abertas explicando (palmas para cima/para dentro)",
+   "documento": "2-cenas/07-personagens-e-expressoes.md",
+   "quando usa": "Explicação, contexto, números",
+   "exemplo": "L1 0:17",
+   "imagem": "5-referencias/quadros-chave/L1_champions_q001050.jpg"
+  },
+  "EXP-02": {
+   "codigo": "EXP-02",
+   "nome": "Dedo apontando para a câmera",
+   "documento": "2-cenas/07-personagens-e-expressoes.md",
+   "quando usa": "Fala direta com o público (\"você\", \"olha isso\")",
+   "exemplo": "L1 0:29–0:31",
+   "imagem": "5-referencias/folhas-de-contato/L1_champions/"
+  },
+  "EXP-03": {
+   "codigo": "EXP-03",
+   "nome": "Dedo levantado (um momento / ponto importante)",
+   "documento": "2-cenas/07-personagens-e-expressoes.md",
+   "quando usa": "Antes de uma informação-chave",
+   "exemplo": "L2 0:55",
+   "imagem": "5-referencias/folhas-de-contato/L2_igor/"
+  },
+  "EXP-04": {
+   "codigo": "EXP-04",
+   "nome": "Sorriso largo / riso com olhos fechados",
+   "documento": "2-cenas/07-personagens-e-expressoes.md",
+   "quando usa": "Brincadeira, ironia, lembrança boa",
+   "exemplo": "L1 0:17",
+   "imagem": "5-referencias/quadros-chave/L1_champions_q001050.jpg"
+  },
+  "EXP-05": {
+   "codigo": "EXP-05",
+   "nome": "Polegar para cima",
+   "documento": "2-cenas/07-personagens-e-expressoes.md",
+   "quando usa": "Pedido de like/inscrição",
+   "exemplo": "L2 1:03",
+   "imagem": "5-referencias/quadros-chave/L2_igor_q004080.jpg"
+  },
+  "EXP-06": {
+   "codigo": "EXP-06",
+   "nome": "Contar nos dedos",
+   "documento": "2-cenas/07-personagens-e-expressoes.md",
+   "quando usa": "Lista de times/motivos",
+   "exemplo": "L1 (grupos)",
+   "imagem": null
+  },
+  "EXP-07": {
+   "codigo": "EXP-07",
+   "nome": "Sobrancelha levantada / cara de dúvida",
+   "documento": "2-cenas/07-personagens-e-expressoes.md",
+   "quando usa": "Pergunta retórica, \"será?\"",
+   "exemplo": "L2",
+   "imagem": null
+  },
+  "EXP-08": {
+   "codigo": "EXP-08",
+   "nome": "Inclinar para a câmera",
+   "documento": "2-cenas/07-personagens-e-expressoes.md",
+   "quando usa": "Fim do bloco, frase final, segredo",
+   "exemplo": "L2 1:04",
+   "imagem": "5-referencias/quadros-chave/L2_igor_q004080.jpg"
+  },
+  "EXP-09": {
+   "codigo": "EXP-09",
+   "nome": "Rosto sério, olhos fixos",
+   "documento": "2-cenas/07-personagens-e-expressoes.md",
+   "quando usa": "Verdito, crítica, \"isso é grave\"",
+   "exemplo": "L2 (veredito)",
+   "imagem": null
+  },
+  "EXP-10": {
+   "codigo": "EXP-10",
+   "nome": "Euforia / grito de gol",
+   "documento": "2-cenas/07-personagens-e-expressoes.md",
+   "como é": "Boca aberta, braços erguidos, punho cerrado",
+   "usada quando a narração fala de…": "Gol, auge, \"temporada histórica\"",
+   "exemplo": "L2 0:01, L1 0:25",
+   "imagem": "5-referencias/quadros-chave/L2_igor_q000060.jpg"
+  },
+  "EXP-11": {
+   "codigo": "EXP-11",
+   "nome": "Sorriso confiante",
+   "documento": "2-cenas/07-personagens-e-expressoes.md",
+   "como é": "Sorriso de lado, olhar para cima",
+   "usada quando a narração fala de…": "Contratação, promessa, ascensão",
+   "exemplo": "L2 1:56",
+   "imagem": "5-referencias/quadros-chave/L2_igor_q006960.jpg"
+  },
+  "EXP-12": {
+   "codigo": "EXP-12",
+   "nome": "Concentração",
+   "documento": "2-cenas/07-personagens-e-expressoes.md",
+   "como é": "Olhar fixo, testa franzida, sem sorriso",
+   "usada quando a narração fala de…": "Antes do lance, plano, \"ele sabia\"",
+   "exemplo": "E1 0:05 (Messi), E3 0:02",
+   "imagem": "5-referencias/quadros-chave/E1_estilo_q000130.jpg"
+  },
+  "EXP-13": {
+   "codigo": "EXP-13",
+   "nome": "Frustração",
+   "documento": "2-cenas/07-personagens-e-expressoes.md",
+   "como é": "Mãos na cabeça, olhar para baixo",
+   "usada quando a narração fala de…": "Erro, derrota, queda",
+   "exemplo": "L1 0:37, L2 (queda)",
+   "imagem": "5-referencias/folhas-de-contato/L1_champions/"
+  },
+  "EXP-14": {
+   "codigo": "EXP-14",
+   "nome": "Raiva / agressão",
+   "documento": "2-cenas/07-personagens-e-expressoes.md",
+   "como é": "Empurrão, cara fechada",
+   "usada quando a narração fala de…": "Expulsão, briga",
+   "exemplo": "L2 0:28",
+   "imagem": "5-referencias/quadros-chave/L2_igor_q001700.jpg"
+  },
+  "EXP-15": {
+   "codigo": "EXP-15",
+   "nome": "Pensativo / triste",
+   "documento": "2-cenas/07-personagens-e-expressoes.md",
+   "como é": "Mão no queixo, cabeça baixa, sozinho",
+   "usada quando a narração fala de…": "Pressão, noite de estudo, dúvida",
+   "exemplo": "E1 0:57 (Guardiola na mesa)",
+   "imagem": "5-referencias/quadros-chave/E1_estilo_q001300.jpg"
+  },
+  "EXP-16": {
+   "codigo": "EXP-16",
+   "nome": "Silêncio / segredo",
+   "documento": "2-cenas/07-personagens-e-expressoes.md",
+   "como é": "Dedo nos lábios",
+   "usada quando a narração fala de…": "Algo escondido, revelação",
+   "exemplo": "E1 2:25",
+   "imagem": "5-referencias/quadros-chave/E1_estilo_q003490.jpg"
+  },
+  "EXP-17": {
+   "codigo": "EXP-17",
+   "nome": "Contraluz misterioso",
+   "documento": "2-cenas/07-personagens-e-expressoes.md",
+   "como é": "Perfil escuro, rosto quase sem luz",
+   "usada quando a narração fala de…": "Futuro, ameaça, promessa (\"2031\")",
+   "exemplo": "L2 0:12",
+   "imagem": "5-referencias/quadros-chave/L2_igor_q000720.jpg"
+  },
+  "EXP-18": {
+   "codigo": "EXP-18",
+   "nome": "Impassível / derrotado (rival)",
+   "documento": "2-cenas/07-personagens-e-expressoes.md",
+   "como é": "Goleiro olhando a bola entrar, zagueiro parado",
+   "usada quando a narração fala de…": "Momento em que o protagonista vence",
+   "exemplo": "E3 0:08 (Seaman)",
+   "imagem": "5-referencias/quadros-chave/E3_lances_q000200.jpg"
+  },
+  "FLT-01": {
+   "codigo": "FLT-01",
+   "nome": "Contraste e saturação altos",
+   "documento": "1-visual/03-paleta-luz-filtro.md",
+   "como fazer": "Curva em S (+15–25% de contraste), saturação +20–40%",
+   "onde": "E2, E3, inserções de L1/L2",
+   "imagem": null
+  },
+  "FLT-02": {
+   "codigo": "FLT-02",
+   "nome": "Vinheta escura",
+   "documento": "1-visual/03-paleta-luz-filtro.md",
+   "como fazer": "Escurecer as bordas a ~40–65% do brilho do centro, transição larga",
+   "onde": "E1 (forte), E2",
+   "imagem": null
+  },
+  "FLT-03": {
+   "codigo": "FLT-03",
+   "nome": "Fundo P&B + protagonista em cor",
+   "documento": "1-visual/03-paleta-luz-filtro.md",
+   "como fazer": "Dessaturar o fundo (saturação <15%), manter cor só no recorte; às vezes desfocar o fundo",
+   "onde": "E1 0:09, 0:22, 2:20; E2 2:28 (moldura sobre P&B)",
+   "imagem": "5-referencias/quadros-chave/E1_estilo_q000240.jpg"
+  },
+  "FLT-04": {
+   "codigo": "FLT-04",
+   "nome": "Grão de filme",
+   "documento": "1-visual/03-paleta-luz-filtro.md",
+   "como fazer": "Ruído monocromático fino, intensidade baixa (desvio ~1–2 níveis em 255)",
+   "onde": "E3, L1",
+   "imagem": null
+  },
+  "FLT-05": {
+   "codigo": "FLT-05",
+   "nome": "Brilho/glow em elementos",
+   "documento": "1-visual/03-paleta-luz-filtro.md",
+   "como fazer": "Cópia desfocada da camada somada por cima (raio 1–3% da altura)",
+   "onde": "Contornos brancos, textos coloridos, setas, cones",
+   "imagem": null
+  },
+  "FLT-06": {
+   "codigo": "FLT-06",
+   "nome": "Partículas de poeira",
+   "documento": "1-visual/03-paleta-luz-filtro.md",
+   "como fazer": "Pontos e riscos brancos pequenos flutuando sobre fundo preto",
+   "onde": "E1 (\"O PLANO\", citações, cards)",
+   "imagem": null
+  },
+  "FLT-07": {
+   "codigo": "FLT-07",
+   "nome": "Aberração cromática / RGB split leve",
+   "documento": "1-visual/03-paleta-luz-filtro.md",
+   "como fazer": "Separar canais 2–4 px nas bordas, sobretudo em transições",
+   "onde": "E1 (transições), L2 (\"2031\")",
+   "imagem": null
+  },
+  "FLT-08": {
+   "codigo": "FLT-08",
+   "nome": "Desfoque de movimento",
+   "documento": "1-visual/03-paleta-luz-filtro.md",
+   "como fazer": "Desfoque direcional em pans rápidos e zooms",
+   "onde": "E3, L1 inserções",
+   "imagem": null
+  },
+  "FLT-09": {
+   "codigo": "FLT-09",
+   "nome": "Escurecer imagem sob texto",
+   "documento": "1-visual/03-paleta-luz-filtro.md",
+   "como fazer": "Reduzir o brilho da imagem de fundo para ~25–35% quando entra texto central",
+   "onde": "E1 \"não foi obra do acaso\", citação",
+   "imagem": null
+  },
+  "FLT-10": {
+   "codigo": "FLT-10",
+   "nome": "Grade fina sobre preto",
+   "documento": "1-visual/03-paleta-luz-filtro.md",
+   "como fazer": "Linhas cinza-escuras de 1 px a cada ~5% da largura",
+   "onde": "Telas de capítulo (L1/L2), quadro tático preto (E2), cards de estatística",
+   "imagem": null
+  },
+  "FMT-01": {
+   "codigo": "FMT-01",
+   "nome": "Tela cheia de transmissão",
+   "documento": "1-visual/01-formato-e-proporcoes.md",
+   "onde aparece": "E3, L1, L2",
+   "descrição": "O vídeo do jogo ocupa 100% da tela. Recorte e zoom para tirar placar e logos quando possível",
+   "imagem": null
+  },
+  "FMT-02": {
+   "codigo": "FMT-02",
+   "nome": "Apresentador centralizado (facecam)",
+   "documento": "1-visual/01-formato-e-proporcoes.md",
+   "onde aparece": "L1, L2",
+   "descrição": "Apresentador no centro, microfone de braço entrando pela direita, cenário cheio de objetos de futebol atrás. Dois enquadramentos: médio (ombros e mãos) e close (rosto e microfone)",
+   "imagem": null
+  },
+  "FMT-03": {
+   "codigo": "FMT-03",
+   "nome": "Card de vídeo com borda branca arredondada sobre fundo preto",
+   "documento": "1-visual/01-formato-e-proporcoes.md",
+   "onde aparece": "E1 (3:31–3:43), E2 (2:28)",
+   "descrição": "Vídeo ou foto em moldura branca de cantos arredondados, com sombra/brilho branco, sobre fundo preto/cinza escuro com partículas. Às vezes dois cards lado a lado ligados por linha branca",
+   "imagem": "5-referencias/folhas-de-contato/E1_estilo/"
+  },
+  "FMT-04": {
+   "codigo": "FMT-04",
+   "nome": "Marca d'água do canal",
+   "documento": "1-visual/01-formato-e-proporcoes.md",
+   "onde aparece": "todos",
+   "descrição": "Texto branco pequeno no canto superior direito (~6–8% da largura), sempre presente nas peças editadas. Nos longos, a marca não aparece; o apresentador é a marca",
+   "imagem": null
+  },
+  "FMT-05": {
+   "codigo": "FMT-05",
+   "nome": "Tela preta de título de capítulo",
+   "documento": "1-visual/01-formato-e-proporcoes.md",
+   "onde aparece": "L1, L2, E1",
+   "descrição": "Fundo preto com grade fina cinza; título branco grande centralizado + subtítulo amarelo menor embaixo",
+   "imagem": null
+  },
+  "FMT-06": {
+   "codigo": "FMT-06",
+   "nome": "Composição em camadas (motion graphics)",
+   "documento": "1-visual/01-formato-e-proporcoes.md",
+   "onde aparece": "E1",
+   "descrição": "Fundo (estádio P&B/escuro) + palavra gigante + recorte do personagem + elementos (escudos, troféus, fotos) + marca",
+   "imagem": null
+  },
+  "FMT-07": {
+   "codigo": "FMT-07",
+   "nome": "Quadro tático em perspectiva",
+   "documento": "1-visual/01-formato-e-proporcoes.md",
+   "onde aparece": "E2",
+   "descrição": "Campo desenhado em vista de cima inclinada, câmera virtual se movendo",
+   "imagem": null
+  },
+  "FMT-08": {
+   "codigo": "FMT-08",
+   "nome": "Tela de encerramento (end screen)",
+   "documento": "1-visual/01-formato-e-proporcoes.md",
+   "onde aparece": "L1, L2",
+   "descrição": "Últimos ~20 s: fundo cinza-escuro com área vermelha à direita, \"INSCREVA-SE AGORA!\", círculo para o botão do canal, retângulo \"VÍDEO NOVO\" e \"@canal\" com ícones de redes",
+   "imagem": null
+  },
+  "FMT-09": {
+   "codigo": "FMT-09",
+   "nome": "Captura de tela (print)",
+   "documento": "1-visual/01-formato-e-proporcoes.md",
+   "onde aparece": "L1, L2",
+   "descrição": "Print de notícia, de mensagem no celular, de placar do Google, de página do YouTube, sobre fundo escuro com grade ou sobre o próprio jogo desfocado",
+   "imagem": null
+  },
+  "GAN-01": {
+   "codigo": "GAN-01",
+   "nome": "Antes x depois (auge → queda)",
+   "documento": "4-roteiro/09-gancho.md",
+   "fórmula": "\"Há X tempo ele era [conquista enorme]… mas hoje [queda concreta]\"",
+   "exemplo dos vídeos": "L2 0:00–0:35",
+   "imagem": "5-referencias/quadros-chave/L2_igor_q000060.jpg"
+  },
+  "GAN-02": {
+   "codigo": "GAN-02",
+   "nome": "Superlativo",
+   "documento": "4-roteiro/09-gancho.md",
+   "fórmula": "\"Isso é um dos [mais extraordinários / maiores] dos últimos anos\"",
+   "exemplo dos vídeos": "L1 0:00",
+   "imagem": "5-referencias/quadros-chave/L1_champions_q000030.jpg"
+  },
+  "GAN-03": {
+   "codigo": "GAN-03",
+   "nome": "Nostalgia",
+   "documento": "4-roteiro/09-gancho.md",
+   "fórmula": "\"Quem não lembra de [momento marcante]?\"",
+   "exemplo dos vídeos": "L1 0:10",
+   "imagem": "5-referencias/quadros-chave/L1_champions_q000600.jpg"
+  },
+  "GAN-04": {
+   "codigo": "GAN-04",
+   "nome": "Prova externa",
+   "documento": "4-roteiro/09-gancho.md",
+   "fórmula": "\"O jornal [X] chegou a chamar isso de [palavra forte]\"",
+   "exemplo dos vídeos": "L2 0:35",
+   "imagem": "5-referencias/quadros-chave/L2_igor_q001940.jpg"
+  },
+  "GAN-05": {
+   "codigo": "GAN-05",
+   "nome": "Pergunta central",
+   "documento": "4-roteiro/09-gancho.md",
+   "fórmula": "\"O que aconteceu com [X]?\" / \"Por quê?\"",
+   "exemplo dos vídeos": "L2 0:44",
+   "imagem": "5-referencias/folhas-de-contato/L2_igor/"
+  },
+  "GAN-06": {
+   "codigo": "GAN-06",
+   "nome": "Promessa de revelação",
+   "documento": "4-roteiro/09-gancho.md",
+   "fórmula": "\"Os números que eu vou te mostrar contam uma história diferente\"",
+   "exemplo dos vídeos": "L2 0:47",
+   "imagem": "5-referencias/folhas-de-contato/L2_igor/"
+  },
+  "GAN-07": {
+   "codigo": "GAN-07",
+   "nome": "Final guardado",
+   "documento": "4-roteiro/09-gancho.md",
+   "fórmula": "\"No fim, a gente vai trazer [o maior/o favorito]\"",
+   "exemplo dos vídeos": "L1 1:00",
+   "imagem": "5-referencias/folhas-de-contato/L1_champions/"
+  },
+  "GAN-08": {
+   "codigo": "GAN-08",
+   "nome": "Citação no meio da ação",
+   "documento": "4-roteiro/09-gancho.md",
+   "fórmula": "Começar com a frase dita no momento decisivo, sem explicar",
+   "exemplo dos vídeos": "E1 0:00",
+   "imagem": "5-referencias/quadros-chave/E1_estilo_q000030.jpg"
+  },
+  "GAN-09": {
+   "codigo": "GAN-09",
+   "nome": "Não foi por acaso",
+   "documento": "4-roteiro/09-gancho.md",
+   "fórmula": "\"[Resultado enorme]. Isso não foi obra do acaso.\"",
+   "exemplo dos vídeos": "E1 0:14",
+   "imagem": "5-referencias/quadros-chave/E1_estilo_q000360.jpg"
+  },
+  "GAN-10": {
+   "codigo": "GAN-10",
+   "nome": "Tudo mudaria",
+   "documento": "4-roteiro/09-gancho.md",
+   "fórmula": "\"[Situação]… só que naquela noite tudo mudaria\"",
+   "exemplo dos vídeos": "E2 0:00",
+   "imagem": "5-referencias/quadros-chave/E2_formacao_q000000.jpg"
+  },
+  "GAN-11": {
+   "codigo": "GAN-11",
+   "nome": "Lance que todo mundo lembra",
+   "documento": "4-roteiro/09-gancho.md",
+   "fórmula": "\"A jogada que todo mundo lembra: [detalhe concreto]\"",
+   "exemplo dos vídeos": "E3 0:00",
+   "imagem": "5-referencias/quadros-chave/E3_lances_q000061.jpg"
+  },
+  "GAN-12": {
+   "codigo": "GAN-12",
+   "nome": "Problema sem resposta",
+   "documento": "4-roteiro/09-gancho.md",
+   "fórmula": "\"Hoje é muito difícil apontar [X], porque [motivo]\"",
+   "exemplo dos vídeos": "L1 0:35",
+   "imagem": "5-referencias/folhas-de-contato/L1_champions/"
+  },
+  "GFX-01": {
+   "codigo": "GFX-01",
+   "nome": "Recorte com contorno branco",
+   "documento": "1-visual/04-elementos-graficos.md",
+   "como é": "Jogador/técnico recortado do fundo, contorno branco de ~0,5–1% da altura + brilho branco leve; normalmente colorido sobre fundo P&B",
+   "exemplo": "E1 0:09, 0:40, 2:04; E2 0:54",
+   "imagem": "5-referencias/quadros-chave/E1_estilo_q000240.jpg"
+  },
+  "GFX-02": {
+   "codigo": "GFX-02",
+   "nome": "Cabeça gigante",
+   "documento": "1-visual/04-elementos-graficos.md",
+   "como é": "Só a cabeça/rosto recortado ocupando 50–70% da altura, encostado num lado, ao lado de texto ou objeto",
+   "exemplo": "E1 2:25 (gesto de silêncio), 2:44 (ANCELOTTI)",
+   "imagem": "5-referencias/quadros-chave/E1_estilo_q003490.jpg"
+  },
+  "GFX-03": {
+   "codigo": "GFX-03",
+   "nome": "Rosto em círculo",
+   "documento": "1-visual/04-elementos-graficos.md",
+   "como é": "Rosto do jogador dentro de círculo com borda branca (2–3 px) e brilho colorido em volta (verde = chave, vermelho = falha); fica no lugar do jogador no quadro tático",
+   "exemplo": "E2 0:00–0:53",
+   "imagem": "5-referencias/quadros-chave/E2_formacao_q000000.jpg"
+  },
+  "GFX-04": {
+   "codigo": "GFX-04",
+   "nome": "Silhuetas 3D",
+   "documento": "1-visual/04-elementos-graficos.md",
+   "como é": "Bonecos 3D cinza lisos sem rosto; o protagonista em dourado sobre círculo de luz",
+   "exemplo": "E2 0:53–1:08",
+   "imagem": "5-referencias/quadros-chave/E2_formacao_q001300.jpg"
+  },
+  "GFX-05": {
+   "codigo": "GFX-05",
+   "nome": "Apresentador recortado no canto",
+   "documento": "1-visual/04-elementos-graficos.md",
+   "como é": "O apresentador (ou o narrador) recortado no canto inferior sobre o lance desenhado",
+   "exemplo": "E1 0:44",
+   "imagem": "5-referencias/quadros-chave/E1_estilo_q001135.jpg"
+  },
+  "GFX-06": {
+   "codigo": "GFX-06",
+   "nome": "Polaroid / foto com borda branca",
+   "documento": "1-visual/04-elementos-graficos.md",
+   "como é": "Foto com borda branca larga (maior embaixo), levemente girada (−8° a +8°), sombra suave; várias espalhadas",
+   "exemplo": "E1 0:05, 2:12; E2 2:28 (final)",
+   "imagem": "5-referencias/quadros-chave/E1_estilo_q000130.jpg"
+  },
+  "GFX-07": {
+   "codigo": "GFX-07",
+   "nome": "Card de vídeo",
+   "documento": "1-visual/04-elementos-graficos.md",
+   "como é": "Trecho de vídeo dentro de retângulo com borda branca/colorida e sombra, sobre fundo escuro ou desfocado",
+   "exemplo": "E1 2:31, 3:02",
+   "imagem": "5-referencias/quadros-chave/E1_estilo_q003700.jpg"
+  },
+  "GFX-08": {
+   "codigo": "GFX-08",
+   "nome": "Card hexagonal de jogador",
+   "documento": "1-visual/04-elementos-graficos.md",
+   "como é": "Hexágono amarelo #FCF60B com foto, faixa azul-marinho #040E5D com o nome; vários ligados por linha tracejada",
+   "exemplo": "E1 3:11 (Makélélé, Gattuso, Casemiro)",
+   "imagem": "5-referencias/quadros-chave/E1_estilo_q004600.jpg"
+  },
+  "GFX-09": {
+   "codigo": "GFX-09",
+   "nome": "Rede de círculos e cards",
+   "documento": "1-visual/04-elementos-graficos.md",
+   "como é": "Círculos de foto ligados por linhas finas brancas a cards de texto",
+   "exemplo": "E1 3:05",
+   "imagem": "5-referencias/quadros-chave/E1_estilo_q004460.jpg"
+  },
+  "GFX-10": {
+   "codigo": "GFX-10",
+   "nome": "Card de estatística",
+   "documento": "1-visual/04-elementos-graficos.md",
+   "como é": "Fundo escuro com grade, faixa amarela #E7B306 com o título, números grandes brancos",
+   "exemplo": "L2 9:28; L1 (tabelas)",
+   "imagem": "5-referencias/quadros-chave/L2_igor_q034100.jpg"
+  },
+  "GFX-11": {
+   "codigo": "GFX-11",
+   "nome": "Print de notícia / rede social",
+   "documento": "1-visual/04-elementos-graficos.md",
+   "como é": "Captura de matéria, tuíte ou post colocada em cima de fundo com grade, às vezes com trecho grifado",
+   "exemplo": "L2 0:30–0:45, 2:27–3:17; L1",
+   "imagem": "5-referencias/quadros-chave/L2_igor_q001700.jpg"
+  },
+  "GFX-12": {
+   "codigo": "GFX-12",
+   "nome": "Celular com DM",
+   "documento": "1-visual/04-elementos-graficos.md",
+   "como é": "Celular mostrando conversa e onda de mensagem de voz",
+   "exemplo": "L2 2:30–3:10",
+   "imagem": "5-referencias/folhas-de-contato/L2_igor/"
+  },
+  "GFX-13": {
+   "codigo": "GFX-13",
+   "nome": "Tabela 3D de liga",
+   "documento": "1-visual/04-elementos-graficos.md",
+   "como é": "Tabela de classificação em 3D, inclinada, com destaque numa linha",
+   "exemplo": "E1 0:50",
+   "imagem": "5-referencias/quadros-chave/E1_estilo_q001200.jpg"
+  },
+  "GFX-14": {
+   "codigo": "GFX-14",
+   "nome": "Escudos flutuantes",
+   "documento": "1-visual/04-elementos-graficos.md",
+   "como é": "Escudos de clubes soltos no ar sobre estádio P&B, girando devagar",
+   "exemplo": "E1 0:22–0:35",
+   "imagem": "5-referencias/quadros-chave/E1_estilo_q000610.jpg"
+  },
+  "GFX-15": {
+   "codigo": "GFX-15",
+   "nome": "Explosão de escudo",
+   "documento": "1-visual/04-elementos-graficos.md",
+   "como é": "Escudo vermelho brilhando atrás do retrato, com raios",
+   "exemplo": "E1 0:38",
+   "imagem": "5-referencias/quadros-chave/E1_estilo_q000820.jpg"
+  },
+  "GFX-16": {
+   "codigo": "GFX-16",
+   "nome": "Carta de baralho",
+   "documento": "1-visual/04-elementos-graficos.md",
+   "como é": "Retrato segurando/ao lado de carta (curinga)",
+   "exemplo": "E1 0:38",
+   "imagem": "5-referencias/quadros-chave/E1_estilo_q000820.jpg"
+  },
+  "GFX-17": {
+   "codigo": "GFX-17",
+   "nome": "Placar grande",
+   "documento": "1-visual/04-elementos-graficos.md",
+   "como é": "Escudo sobre gramado + placar (\"2-6\") em letras grandes",
+   "exemplo": "E1 1:30",
+   "imagem": "5-referencias/quadros-chave/E1_estilo_q002020.jpg"
+  },
+  "GFX-18": {
+   "codigo": "GFX-18",
+   "nome": "Prancheta / papel tático",
+   "documento": "1-visual/04-elementos-graficos.md",
+   "como é": "Prancheta com desenho tático, polaroids presas, papel com X",
+   "exemplo": "E1 2:12, 2:25",
+   "imagem": "5-referencias/folhas-de-contato/E1_estilo/"
+  },
+  "GFX-19": {
+   "codigo": "GFX-19",
+   "nome": "Quadro branco de vestiário",
+   "documento": "1-visual/04-elementos-graficos.md",
+   "como é": "Quadro com X vermelho pintado #F00204 e palavra em caixa verde",
+   "exemplo": "E1 2:38",
+   "imagem": "5-referencias/quadros-chave/E1_estilo_q003700.jpg"
+  },
+  "GFX-20": {
+   "codigo": "GFX-20",
+   "nome": "Troféus em fila / contagem",
+   "documento": "1-visual/04-elementos-graficos.md",
+   "como é": "Troféus lado a lado com número de títulos",
+   "exemplo": "E1 2:48, 1:46",
+   "imagem": "5-referencias/quadros-chave/E1_estilo_q004050.jpg"
+  },
+  "GFX-21": {
+   "codigo": "GFX-21",
+   "nome": "Computador antigo",
+   "documento": "1-visual/04-elementos-graficos.md",
+   "como é": "Monitor de tubo mostrando o quadro tático",
+   "exemplo": "E1 1:05",
+   "imagem": "5-referencias/quadros-chave/E1_estilo_q001440.jpg"
+  },
+  "GFX-22": {
+   "codigo": "GFX-22",
+   "nome": "Relógio vermelho",
+   "documento": "1-visual/04-elementos-graficos.md",
+   "como é": "Relógio de parede sobre papel amassado vermelho + \"22 HORAS\"",
+   "exemplo": "E1 1:00",
+   "imagem": "5-referencias/quadros-chave/E1_estilo_q001440.jpg"
+  },
+  "GFX-23": {
+   "codigo": "GFX-23",
+   "nome": "Campo tático 2D",
+   "documento": "1-visual/04-elementos-graficos.md",
+   "como é": "Campo azul-marinho #052C53 ou vinho #380607 com linhas brancas e grade fina, visto de cima ou em perspectiva",
+   "exemplo": "E2 0:00–0:53",
+   "imagem": "5-referencias/quadros-chave/E2_formacao_q000000.jpg"
+  },
+  "GFX-24": {
+   "codigo": "GFX-24",
+   "nome": "Seta curva 3D",
+   "documento": "1-visual/04-elementos-graficos.md",
+   "como é": "Seta grossa curva com volume, verde #52B12D (passe/movimento certo) ou vermelha #FB0A0F (erro/ameaça); cresce do início ao fim",
+   "exemplo": "E2 0:05–0:30",
+   "imagem": "5-referencias/quadros-chave/E2_formacao_q000110.jpg"
+  },
+  "GFX-25": {
+   "codigo": "GFX-25",
+   "nome": "Linha de passe brilhante",
+   "documento": "1-visual/04-elementos-graficos.md",
+   "como é": "Linha amarela com brilho #DDC514 ligando jogadores",
+   "exemplo": "E2 0:08",
+   "imagem": "5-referencias/quadros-chave/E2_formacao_q000200.jpg"
+  },
+  "GFX-26": {
+   "codigo": "GFX-26",
+   "nome": "Cone de visão",
+   "documento": "1-visual/04-elementos-graficos.md",
+   "como é": "Triângulo verde translúcido #4DF610 saindo do jogador",
+   "exemplo": "E2 0:08",
+   "imagem": "5-referencias/quadros-chave/E2_formacao_q000200.jpg"
+  },
+  "GFX-27": {
+   "codigo": "GFX-27",
+   "nome": "Retângulo tracejado + rótulo",
+   "documento": "1-visual/04-elementos-graficos.md",
+   "como é": "Área marcada com tracejado amarelo e palavra (\"ESPAÇO\")",
+   "exemplo": "E2 0:20, 1:22",
+   "imagem": "5-referencias/folhas-de-contato/E2_formacao/"
+  },
+  "GFX-28": {
+   "codigo": "GFX-28",
+   "nome": "Holofote",
+   "documento": "1-visual/04-elementos-graficos.md",
+   "como é": "Círculo de luz amarela #F0EF39 ou verde no chão, em volta do jogador, sobre vídeo real escurecido",
+   "exemplo": "E2 0:36–0:50; E2 1:10",
+   "imagem": "5-referencias/quadros-chave/E2_formacao_q000800.jpg"
+  },
+  "GFX-29": {
+   "codigo": "GFX-29",
+   "nome": "Corrida tracejada",
+   "documento": "1-visual/04-elementos-graficos.md",
+   "como é": "Linha tracejada vermelha mostrando a corrida de um jogador",
+   "exemplo": "E2 0:38",
+   "imagem": "5-referencias/quadros-chave/E2_formacao_q000960.jpg"
+  },
+  "GFX-30": {
+   "codigo": "GFX-30",
+   "nome": "Área translúcida",
+   "documento": "1-visual/04-elementos-graficos.md",
+   "como é": "Polígono azul #2A5765 (~60%) sobre o gramado real",
+   "exemplo": "E2 0:40",
+   "imagem": "5-referencias/quadros-chave/E2_formacao_q000960.jpg"
+  },
+  "GFX-31": {
+   "codigo": "GFX-31",
+   "nome": "Elipse à mão",
+   "documento": "1-visual/04-elementos-graficos.md",
+   "como é": "Elipse verde #0AF012 \"desenhada à mão\" em volta do jogador",
+   "exemplo": "E2 0:45, 2:10",
+   "imagem": "5-referencias/quadros-chave/E2_formacao_q001100.jpg"
+  },
+  "GFX-32": {
+   "codigo": "GFX-32",
+   "nome": "Zigue-zague / brilho",
+   "documento": "1-visual/04-elementos-graficos.md",
+   "como é": "Linha branca em zigue-zague (drible) e estrela de brilho no ponto do toque",
+   "exemplo": "E2 0:46",
+   "imagem": "5-referencias/quadros-chave/E2_formacao_q001100.jpg"
+  },
+  "GFX-33": {
+   "codigo": "GFX-33",
+   "nome": "Corredores",
+   "documento": "1-visual/04-elementos-graficos.md",
+   "como é": "Faixas vermelhas escuras #410000 nas laterais, com bordas tracejadas amarelas #E9BC14",
+   "exemplo": "E2 1:27",
+   "imagem": "5-referencias/quadros-chave/E2_formacao_q001990.jpg"
+  },
+  "GFX-34": {
+   "codigo": "GFX-34",
+   "nome": "Radar",
+   "documento": "1-visual/04-elementos-graficos.md",
+   "como é": "Anéis verdes concêntricos pulsando em volta do jogador",
+   "exemplo": "E2 1:35",
+   "imagem": "5-referencias/quadros-chave/E2_formacao_q002300.jpg"
+  },
+  "GFX-35": {
+   "codigo": "GFX-35",
+   "nome": "Cruz de ligação",
+   "documento": "1-visual/04-elementos-graficos.md",
+   "como é": "Linhas verdes brilhantes ligando 4 jogadores em cruz",
+   "exemplo": "E2 1:40",
+   "imagem": "5-referencias/quadros-chave/E2_formacao_q002420.jpg"
+  },
+  "GFX-36": {
+   "codigo": "GFX-36",
+   "nome": "Setas laterais",
+   "documento": "1-visual/04-elementos-graficos.md",
+   "como é": "Setas amarelas pequenas mostrando para onde a linha se abre",
+   "exemplo": "E2 1:50",
+   "imagem": "5-referencias/folhas-de-contato/E2_formacao/"
+  },
+  "GFX-37": {
+   "codigo": "GFX-37",
+   "nome": "Etiqueta de nome tática",
+   "documento": "1-visual/04-elementos-graficos.md",
+   "como é": "Caixinha vermelha com nome branco presa ao jogador",
+   "exemplo": "E2 1:10; E2 0:56",
+   "imagem": "5-referencias/quadros-chave/E2_formacao_q001700.jpg"
+  },
+  "GFX-38": {
+   "codigo": "GFX-38",
+   "nome": "Bola 3D",
+   "documento": "1-visual/04-elementos-graficos.md",
+   "como é": "Bola com volume e sombra, se move com o passe",
+   "exemplo": "E2 0:10",
+   "imagem": "5-referencias/quadros-chave/E2_formacao_q000200.jpg"
+  },
+  "GFX-39": {
+   "codigo": "GFX-39",
+   "nome": "Piso de grade 3D",
+   "documento": "1-visual/04-elementos-graficos.md",
+   "como é": "Chão de grade em perspectiva, escuro com linhas brilhantes, onde os recortes ficam em pé",
+   "exemplo": "E1 0:57 (Guardiola na mesa), 1:10 (camisas 9 e 10)",
+   "imagem": "5-referencias/quadros-chave/E1_estilo_q001300.jpg"
+  },
+  "GFX-40": {
+   "codigo": "GFX-40",
+   "nome": "Estádio P&B dramático",
+   "documento": "1-visual/04-elementos-graficos.md",
+   "como é": "Foto/3D de estádio dessaturado com céu escuro, raios e luz",
+   "exemplo": "E1 0:22–0:35",
+   "imagem": "5-referencias/quadros-chave/E1_estilo_q000610.jpg"
+  },
+  "GFX-41": {
+   "codigo": "GFX-41",
+   "nome": "Estádio wireframe",
+   "documento": "1-visual/04-elementos-graficos.md",
+   "como é": "Estrutura de estádio em linhas vermelhas brilhantes #82080B",
+   "exemplo": "E1 1:21–1:29",
+   "imagem": "5-referencias/quadros-chave/E1_estilo_q002020.jpg"
+  },
+  "GFX-42": {
+   "codigo": "GFX-42",
+   "nome": "Troféu com anel de luz",
+   "documento": "1-visual/04-elementos-graficos.md",
+   "como é": "Troféu sobre base, com anel de luz girando",
+   "exemplo": "E1 0:55",
+   "imagem": "5-referencias/quadros-chave/E1_estilo_q001300.jpg"
+  },
+  "GFX-43": {
+   "codigo": "GFX-43",
+   "nome": "Parede bege de estúdio",
+   "documento": "1-visual/04-elementos-graficos.md",
+   "como é": "Fundo liso claro para o recorte de técnico + palavra gigante",
+   "exemplo": "E1 1:52",
+   "imagem": "5-referencias/quadros-chave/E1_estilo_q002700.jpg"
+  },
+  "GFX-44": {
+   "codigo": "GFX-44",
+   "nome": "Texto 3D",
+   "documento": "1-visual/04-elementos-graficos.md",
+   "como é": "Palavra com volume, cor sólida, rodando para entrar",
+   "exemplo": "E2 0:56 (\"CUSTOU CARO!\")",
+   "imagem": "5-referencias/quadros-chave/E2_formacao_q001360.jpg"
+  },
+  "GFX-45": {
+   "codigo": "GFX-45",
+   "nome": "Marca d'água",
+   "documento": "1-visual/04-elementos-graficos.md",
+   "como é": "Nome do canal no canto superior direito, branco a ~50–70%",
+   "exemplo": "E1 (\"MUNIZ FUT\"), E3 (\"Canetando\")",
+   "imagem": null
+  },
+  "GFX-46": {
+   "codigo": "GFX-46",
+   "nome": "Lembrete de inscrição",
+   "documento": "1-visual/04-elementos-graficos.md",
+   "como é": "Botão/animação de inscrever-se e sino, entra perto do minuto 1",
+   "exemplo": "L1 0:55, L2 0:50",
+   "imagem": "5-referencias/folhas-de-contato/L1_champions/"
+  },
+  "GFX-47": {
+   "codigo": "GFX-47",
+   "nome": "Caixa de @ do Instagram",
+   "documento": "1-visual/04-elementos-graficos.md",
+   "como é": "Caixinha no terço inferior com @ do apresentador",
+   "exemplo": "L2",
+   "imagem": null
+  },
+  "GFX-48": {
+   "codigo": "GFX-48",
+   "nome": "Tela final",
+   "documento": "1-visual/04-elementos-graficos.md",
+   "como é": "~20 s com fundo vermelho/cinza e espaços para vídeos sugeridos",
+   "exemplo": "L1 fim, L2 fim",
+   "imagem": null
+  },
+  "GFX-49": {
+   "codigo": "GFX-49",
+   "nome": "Partículas e fumaça",
+   "documento": "1-visual/04-elementos-graficos.md",
+   "como é": "Poeira branca e faíscas flutuando, fumaça em cenas de ação",
+   "exemplo": "E1 0:47, 0:54",
+   "imagem": "5-referencias/quadros-chave/E1_estilo_q001135.jpg"
+  },
+  "GFX-50": {
+   "codigo": "GFX-50",
+   "nome": "Barra de patrocínio",
+   "documento": "1-visual/04-elementos-graficos.md",
+   "como é": "Bloco do anúncio com valores, preços e \"LINK NA DESCRIÇÃO\"",
+   "exemplo": "L1 8:04–8:36",
+   "imagem": "5-referencias/quadros-chave/L1_champions_q029000.jpg"
+  },
+  "GFX-51": {
+   "codigo": "GFX-51",
+   "nome": "Fila de comparação",
+   "documento": "1-visual/04-elementos-graficos.md",
+   "como é": "Recortes de jogadores entrando um a um, lado a lado, sobre fundo de retícula (meio-tom) com faixas diagonais; o protagonista entra por último, na frente",
+   "exemplo": "L2 0:05–0:07 (Firmino, Martinelli, Cunha → Igor)",
+   "imagem": "5-referencias/quadros-chave/L2_igor_q000250.jpg"
+  },
+  "GFX-52": {
+   "codigo": "GFX-52",
+   "nome": "Revelação por máscara de silhueta",
+   "documento": "1-visual/04-elementos-graficos.md",
+   "como é": "Silhueta branca do jogador sobre preto vira o retrato em contraluz, número grande ao lado",
+   "exemplo": "L2 0:10,5–0:13 (\"2031\")",
+   "imagem": "5-referencias/quadros-chave/L2_igor_q000720.jpg"
+  },
+  "GFX-53": {
+   "codigo": "GFX-53",
+   "nome": "Lance dentro de TV na parede",
+   "documento": "1-visual/04-elementos-graficos.md",
+   "como é": "O lance passa numa TV sobre um móvel, numa parede verde com camisas penduradas em volta (10, 7, 17…)",
+   "exemplo": "L1 2:23",
+   "imagem": "5-referencias/quadros-chave/L1_champions_q008580.jpg"
+  },
+  "GFX-54": {
+   "codigo": "GFX-54",
+   "nome": "Tela de vídeo do YouTube",
+   "documento": "1-visual/04-elementos-graficos.md",
+   "como é": "Print da página do YouTube com o vídeo tocando, sobre fundo escuro com grade",
+   "exemplo": "L1 8:15 (patrocínio)",
+   "imagem": "5-referencias/quadros-chave/L1_champions_q029700.jpg"
+  },
+  "MOV-01": {
+   "codigo": "MOV-01",
+   "nome": "Zoom-in lento (empurrão)",
+   "documento": "2-cenas/06-movimento-animacao-transicoes.md",
+   "como é": "Aproxima devagar, constante, durante o plano inteiro",
+   "medido": "E1 mediana +3%/s; L2 +6,5%/s",
+   "onde": "Recortes, retratos, citações, fala dramática",
+   "imagem": null
+  },
+  "MOV-02": {
+   "codigo": "MOV-02",
+   "nome": "Zoom-in rápido (soco)",
+   "documento": "2-cenas/06-movimento-animacao-transicoes.md",
+   "como é": "Aproxima 15–40% em 4–8 quadros, com freada no fim",
+   "medido": "E3 +18%/s; L1 +13,5%/s",
+   "onde": "Palavra forte, momento do chute, legenda grande",
+   "imagem": null
+  },
+  "MOV-03": {
+   "codigo": "MOV-03",
+   "nome": "Zoom-out lento (revelar)",
+   "documento": "2-cenas/06-movimento-animacao-transicoes.md",
+   "como é": "Afasta mostrando o contexto",
+   "medido": "E1 −7%/s",
+   "onde": "Começo de cena montada, estádio, tabela",
+   "imagem": null
+  },
+  "MOV-04": {
+   "codigo": "MOV-04",
+   "nome": "Zoom-out rápido",
+   "documento": "2-cenas/06-movimento-animacao-transicoes.md",
+   "como é": "Afasta de golpe, depois de flash",
+   "medido": "L1 −16%/s; L2 −12%/s",
+   "onde": "Entrada de plano depois de transição",
+   "imagem": null
+  },
+  "MOV-05": {
+   "codigo": "MOV-05",
+   "nome": "Pan/tilt seguindo a bola",
+   "documento": "2-cenas/06-movimento-animacao-transicoes.md",
+   "como é": "Movimento da própria transmissão",
+   "medido": "60–1300 px por plano",
+   "onde": "Lances (CENA-07)",
+   "imagem": null
+  },
+  "MOV-06": {
+   "codigo": "MOV-06",
+   "nome": "Tremor de câmera (shake)",
+   "documento": "2-cenas/06-movimento-animacao-transicoes.md",
+   "como é": "Sacudida curta, 3–10 px, 4–12 quadros",
+   "medido": "Planos com \"agitação alta\"",
+   "onde": "Impacto, gol, palavra-chave, batida da música",
+   "imagem": null
+  },
+  "MOV-07": {
+   "codigo": "MOV-07",
+   "nome": "Câmera virtual sobre o campo",
+   "documento": "2-cenas/06-movimento-animacao-transicoes.md",
+   "como é": "Voa sobre o quadro tático: zoom até ~250%, pan de mais de 1000 px, rotação leve (até ~5°) num só plano",
+   "medido": "E2 plano 2: +249% de zoom, 5,5°",
+   "onde": "Quadro tático (CENA-19)",
+   "imagem": null
+  },
+  "MOV-08": {
+   "codigo": "MOV-08",
+   "nome": "Paralaxe em camadas",
+   "documento": "2-cenas/06-movimento-animacao-transicoes.md",
+   "como é": "Fundo, recorte e texto andam em velocidades diferentes (2,5D)",
+   "medido": "Folhas de E1",
+   "onde": "Recortes sobre fundo (CENA-16, 17)",
+   "imagem": null
+  },
+  "MOV-09": {
+   "codigo": "MOV-09",
+   "nome": "Câmera lenta",
+   "documento": "2-cenas/06-movimento-animacao-transicoes.md",
+   "como é": "Lance desacelerado (≈25–50%) no gol ou na reação",
+   "medido": "E3, L2",
+   "onde": "Gol, reação, momento icônico",
+   "imagem": null
+  },
+  "MOV-10": {
+   "codigo": "MOV-10",
+   "nome": "Jump cut do apresentador",
+   "documento": "2-cenas/06-movimento-animacao-transicoes.md",
+   "como é": "Corte seco no mesmo enquadramento, às vezes com zoom digital de 10–25% para disfarçar",
+   "medido": "A cada ~4,4–5,2 s",
+   "onde": "CENA-01",
+   "imagem": null
+  },
+  "MOV-11": {
+   "codigo": "MOV-11",
+   "nome": "Apresentador se aproxima",
+   "documento": "2-cenas/06-movimento-animacao-transicoes.md",
+   "como é": "O próprio apresentador se inclina para a câmera no fim do bloco",
+   "medido": "L2 1:04",
+   "onde": "Fim de bloco, antes de capítulo",
+   "imagem": "5-referencias/quadros-chave/L2_igor_q004080.jpg"
+  },
+  "MOV-12": {
+   "codigo": "MOV-12",
+   "nome": "Pop com rebote",
+   "documento": "2-cenas/06-movimento-animacao-transicoes.md",
+   "como é": "Elemento cresce de 0 a ~110% e volta a 100%",
+   "duração": "4–6 quadros (0,15–0,25 s)",
+   "imagem": null
+  },
+  "MOV-13": {
+   "codigo": "MOV-13",
+   "nome": "Palavra por palavra",
+   "documento": "2-cenas/06-movimento-animacao-transicoes.md",
+   "como é": "Cada palavra da legenda aparece no exato momento em que é dita, a anterior some",
+   "duração": "Segue a fala (≈3,5 palavras/s)",
+   "imagem": null
+  },
+  "MOV-14": {
+   "codigo": "MOV-14",
+   "nome": "Barra que cresce",
+   "documento": "2-cenas/06-movimento-animacao-transicoes.md",
+   "como é": "A caixa amarela de nome se estica da esquerda para a direita e o texto aparece depois",
+   "duração": "6–10 quadros",
+   "imagem": null
+  },
+  "MOV-15": {
+   "codigo": "MOV-15",
+   "nome": "Deslizar com desfoque",
+   "documento": "2-cenas/06-movimento-animacao-transicoes.md",
+   "como é": "Card ou print entra de fora da tela com desfoque de movimento e freia",
+   "duração": "6–10 quadros",
+   "imagem": null
+  },
+  "MOV-16": {
+   "codigo": "MOV-16",
+   "nome": "Seta que se desenha",
+   "documento": "2-cenas/06-movimento-animacao-transicoes.md",
+   "como é": "A seta ou linha cresce do início até a ponta (efeito \"traçar\")",
+   "duração": "10–20 quadros",
+   "imagem": null
+  },
+  "MOV-17": {
+   "codigo": "MOV-17",
+   "nome": "Pulso de brilho",
+   "documento": "2-cenas/06-movimento-animacao-transicoes.md",
+   "como é": "O brilho em volta do rosto/círculo pulsa (verde ou vermelho)",
+   "duração": "ciclo de ~1 s",
+   "imagem": null
+  },
+  "MOV-18": {
+   "codigo": "MOV-18",
+   "nome": "Radar",
+   "documento": "2-cenas/06-movimento-animacao-transicoes.md",
+   "como é": "Anéis saem do jogador e somem",
+   "duração": "ciclo de ~1 s",
+   "imagem": null
+  },
+  "MOV-19": {
+   "codigo": "MOV-19",
+   "nome": "Flutuar",
+   "documento": "2-cenas/06-movimento-animacao-transicoes.md",
+   "como é": "Escudos, fotos e partículas sobem e giram bem devagar",
+   "duração": "contínuo",
+   "imagem": null
+  },
+  "MOV-20": {
+   "codigo": "MOV-20",
+   "nome": "Texto 3D girando",
+   "documento": "2-cenas/06-movimento-animacao-transicoes.md",
+   "como é": "Texto com volume gira no eixo vertical até ficar de frente",
+   "duração": "10–15 quadros",
+   "imagem": null
+  },
+  "MOV-21": {
+   "codigo": "MOV-21",
+   "nome": "Letra de impacto",
+   "documento": "2-cenas/06-movimento-animacao-transicoes.md",
+   "como é": "Palavra gigante entra muito grande (150–200%) e \"bate\" no tamanho final com tremor",
+   "duração": "3–5 quadros + tremor",
+   "imagem": null
+  },
+  "PAL-01": {
+   "codigo": "PAL-01",
+   "nome": "Noite de estádio, protagonista em cor",
+   "documento": "1-visual/03-paleta-luz-filtro.md",
+   "cores dominantes": "Fundo P&B escuro (cinza 20–40%), protagonista saturado, contorno branco",
+   "onde": "E1 0:09–0:35, 2:04–2:20",
+   "imagem": "5-referencias/quadros-chave/E1_estilo_q000240.jpg"
+  },
+  "PAL-02": {
+   "codigo": "PAL-02",
+   "nome": "Vermelho dramático",
+   "documento": "1-visual/03-paleta-luz-filtro.md",
+   "cores dominantes": "Vermelho escuro #2B1313–#410000 + vermelho brilhante + preto",
+   "onde": "E1 0:57–1:29 (relógio, sala, estádio)",
+   "imagem": "5-referencias/quadros-chave/E1_estilo_q001300.jpg"
+  },
+  "PAL-03": {
+   "codigo": "PAL-03",
+   "nome": "Quadro azul-marinho",
+   "documento": "1-visual/03-paleta-luz-filtro.md",
+   "cores dominantes": "#052C53 + branco + verde glow + amarelo",
+   "onde": "E2 0:00, 0:10–0:53",
+   "imagem": "5-referencias/quadros-chave/E2_formacao_q000000.jpg"
+  },
+  "PAL-04": {
+   "codigo": "PAL-04",
+   "nome": "Quadro vinho",
+   "documento": "1-visual/03-paleta-luz-filtro.md",
+   "cores dominantes": "#380607 + branco + verde + amarelo",
+   "onde": "E2 0:03–0:09",
+   "imagem": "5-referencias/quadros-chave/E2_formacao_q000110.jpg"
+  },
+  "PAL-05": {
+   "codigo": "PAL-05",
+   "nome": "Quadro preto com corredores",
+   "documento": "1-visual/03-paleta-luz-filtro.md",
+   "cores dominantes": "#0B0F09 + vermelho #410000 + amarelo tracejado + verde",
+   "onde": "E2 1:19–2:19",
+   "imagem": "5-referencias/quadros-chave/E2_formacao_q001910.jpg"
+  },
+  "PAL-06": {
+   "codigo": "PAL-06",
+   "nome": "Cena 3D noturna",
+   "documento": "1-visual/03-paleta-luz-filtro.md",
+   "cores dominantes": "Azul-marinho quase preto + silhuetas cinza + dourado + azul \"?\"",
+   "onde": "E2 0:53–1:08",
+   "imagem": "5-referencias/quadros-chave/E2_formacao_q001300.jpg"
+  },
+  "PAL-07": {
+   "codigo": "PAL-07",
+   "nome": "Transmissão \"quente\"",
+   "documento": "1-visual/03-paleta-luz-filtro.md",
+   "cores dominantes": "Verde saturado, pele quente, brancos estourando levemente",
+   "onde": "E3, L1, L2 inserções",
+   "imagem": null
+  },
+  "PAL-08": {
+   "codigo": "PAL-08",
+   "nome": "Bege de estúdio",
+   "documento": "1-visual/03-paleta-luz-filtro.md",
+   "cores dominantes": "Bege claro #E0C7B1 + azul forte + preto (terno)",
+   "onde": "E1 1:52–2:04 (\"SEM TÁTICA\")",
+   "imagem": "5-referencias/quadros-chave/E1_estilo_q002700.jpg"
+  },
+  "PAL-09": {
+   "codigo": "PAL-09",
+   "nome": "Cenário do apresentador",
+   "documento": "1-visual/03-paleta-luz-filtro.md",
+   "cores dominantes": "Claro, quente, muitos objetos coloridos (camisas, troféus, pôsteres)",
+   "onde": "L1, L2",
+   "imagem": null
+  },
+  "PES-01": {
+   "codigo": "PES-01",
+   "nome": "Apresentador (facecam)",
+   "documento": "2-cenas/07-personagens-e-expressoes.md",
+   "como aparece": "Plano médio-próximo, olhando para a lente, microfone de braço à frente; fala com as mãos o tempo todo",
+   "onde": "L1, L2 (CENA-01)",
+   "imagem": null
+  },
+  "PES-02": {
+   "codigo": "PES-02",
+   "nome": "Protagonista da história",
+   "documento": "2-cenas/07-personagens-e-expressoes.md",
+   "como aparece": "O jogador/técnico do tema. Aparece mais que todos, sempre em cor, recortado com contorno branco ou em foto em alta",
+   "onde": "Igor Thiago (L2), Guardiola/Messi/Ancelotti/Busquets (E1), Messi (E2), Ronaldinho/Ronaldo/Henry (E3)",
+   "imagem": null
+  },
+  "PES-03": {
+   "codigo": "PES-03",
+   "nome": "Antagonista / rival",
+   "documento": "2-cenas/07-personagens-e-expressoes.md",
+   "como aparece": "Time ou jogador do outro lado; aparece em P&B, menor ou com brilho vermelho",
+   "onde": "Real Madrid e zagueiros (E1/E2), Seaman (E3)",
+   "imagem": null
+  },
+  "PES-04": {
+   "codigo": "PES-04",
+   "nome": "Comparação / referência",
+   "documento": "2-cenas/07-personagens-e-expressoes.md",
+   "como aparece": "Jogador usado para comparar (Harry Kane, Firmino, Makélélé, Gattuso, Casemiro)",
+   "onde": "L2, E1 3:06 (cards)",
+   "imagem": "5-referencias/folhas-de-contato/L2_igor/"
+  },
+  "PES-05": {
+   "codigo": "PES-05",
+   "nome": "Coadjuvantes da tática",
+   "documento": "2-cenas/07-personagens-e-expressoes.md",
+   "como aparece": "Jogadores como rostos em círculo no quadro tático, ou silhuetas 3D sem rosto",
+   "onde": "E2",
+   "imagem": null
+  },
+  "PES-06": {
+   "codigo": "PES-06",
+   "nome": "Torcida / banco",
+   "documento": "2-cenas/07-personagens-e-expressoes.md",
+   "como aparece": "Rostos na arquibancada e reações do banco, sempre em reação",
+   "onde": "E3, L1, L2",
+   "imagem": null
+  },
+  "PES-07": {
+   "codigo": "PES-07",
+   "nome": "Narrador oculto",
+   "documento": "2-cenas/07-personagens-e-expressoes.md",
+   "como aparece": "Só a voz (sem rosto): em E1, E2, E3",
+   "onde": "E1–E3",
+   "imagem": null
+  },
+  "RET-01": {
+   "codigo": "RET-01",
+   "nome": "Capítulos com título na tela",
+   "documento": "4-roteiro/10-storytelling-e-estrutura.md",
+   "como aparece": "Tela preta \"CAPÍTULO 2 / A TEMPORADA QUE MUDOU TUDO\" a cada 2–3 min",
+   "onde": "L2 (1:08, 3:19, 4:40, 5:55)",
+   "imagem": "5-referencias/quadros-chave/L2_igor_q004080.jpg"
+  },
+  "RET-02": {
+   "codigo": "RET-02",
+   "nome": "Ranking crescente",
+   "documento": "4-roteiro/10-storytelling-e-estrutura.md",
+   "como aparece": "O melhor no fim",
+   "onde": "L1",
+   "imagem": null
+  },
+  "RET-03": {
+   "codigo": "RET-03",
+   "nome": "\"Mas\"/virada",
+   "documento": "4-roteiro/10-storytelling-e-estrutura.md",
+   "como aparece": "Virada a cada 30–60 s: \"mas hoje\", \"só que\", \"mas será mesmo?\", \"e aí veio o primeiro azar\"",
+   "onde": "Todos",
+   "imagem": null
+  },
+  "RET-04": {
+   "codigo": "RET-04",
+   "nome": "Números concretos",
+   "documento": "4-roteiro/10-storytelling-e-estrutura.md",
+   "como aparece": "Gols, jogos, datas, valores, xG, nota; comparados com algo conhecido (\"o Firmino fez 15, ele fez 22\")",
+   "onde": "L1, L2",
+   "imagem": null
+  },
+  "RET-05": {
+   "codigo": "RET-05",
+   "nome": "Anedota de jogo",
+   "documento": "4-roteiro/10-storytelling-e-estrutura.md",
+   "como aparece": "Um jogo contado minuto a minuto por personagem/bloco",
+   "onde": "L1 (cada time), L2 (Brighton)",
+   "imagem": null
+  },
+  "RET-06": {
+   "codigo": "RET-06",
+   "nome": "Opinião pessoal",
+   "documento": "4-roteiro/10-storytelling-e-estrutura.md",
+   "como aparece": "\"Eu mesmo fiz campanha\", \"vamos ser sinceros\"",
+   "onde": "L1, L2",
+   "imagem": null
+  },
+  "RET-07": {
+   "codigo": "RET-07",
+   "nome": "Paralelo com estrela",
+   "documento": "4-roteiro/10-storytelling-e-estrutura.md",
+   "como aparece": "Comparar com Harry Kane, Firmino, Romário, Ronaldo",
+   "onde": "L2",
+   "imagem": null
+  },
+  "RET-08": {
+   "codigo": "RET-08",
+   "nome": "Comunidade no meio",
+   "documento": "4-roteiro/10-storytelling-e-estrutura.md",
+   "como aparece": "Ler DMs, citar nomes de seguidores",
+   "onde": "L2 2:27",
+   "imagem": "5-referencias/folhas-de-contato/L2_igor/"
+  },
+  "RET-09": {
+   "codigo": "RET-09",
+   "nome": "Pergunta no meio e no fim",
+   "documento": "4-roteiro/10-storytelling-e-estrutura.md",
+   "como aparece": "\"Comenta aí o que você acha\" (no meio do Grupo 6 e no fim)",
+   "onde": "L1, L2",
+   "imagem": null
+  },
+  "RET-10": {
+   "codigo": "RET-10",
+   "nome": "Humor e erros mantidos",
+   "documento": "4-roteiro/10-storytelling-e-estrutura.md",
+   "como aparece": "Piada do fundo, erro \"XG, XG\" deixado no vídeo",
+   "onde": "L1 1:11, L2 6:56",
+   "imagem": "5-referencias/quadros-chave/L1_champions_q004380.jpg"
+  },
+  "RET-11": {
+   "codigo": "RET-11",
+   "nome": "Patrocínio antes da parte forte",
+   "documento": "4-roteiro/10-storytelling-e-estrutura.md",
+   "como aparece": "Anúncio entre o Grupo 3 e o Grupo 4",
+   "onde": "L1 8:04",
+   "imagem": "5-referencias/quadros-chave/L1_champions_q029000.jpg"
+  },
+  "RET-12": {
+   "codigo": "RET-12",
+   "nome": "Segredo/bastidor",
+   "documento": "4-roteiro/10-storytelling-e-estrutura.md",
+   "como aparece": "\"Às dez horas da noite, trancado na sala…\"",
+   "onde": "E1",
+   "imagem": null
+  },
+  "RET-13": {
+   "codigo": "RET-13",
+   "nome": "Mito x realidade",
+   "documento": "4-roteiro/10-storytelling-e-estrutura.md",
+   "como aparece": "\"Parece justo, não? … Mas será mesmo?\"",
+   "onde": "E1",
+   "imagem": null
+  },
+  "RET-14": {
+   "codigo": "RET-14",
+   "nome": "Promessa cumprida no fim",
+   "documento": "4-roteiro/10-storytelling-e-estrutura.md",
+   "como aparece": "A pergunta do gancho é respondida no veredito",
+   "onde": "L1, L2",
+   "imagem": null
+  },
+  "RET-15": {
+   "codigo": "RET-15",
+   "nome": "Troca de estímulo a cada ~5–8 s",
+   "documento": "4-roteiro/10-storytelling-e-estrutura.md",
+   "como aparece": "Apresentador ↔ inserção (blocos medianos de 5,75 s e 8,25 s em L2)",
+   "onde": "L1, L2",
+   "imagem": null
+  },
+  "SFX-01": {
+   "codigo": "SFX-01",
+   "nome": "Whoosh (ar passando)",
+   "documento": "3-som/08-trilha-efeitos-voz.md",
+   "medida": "Ruído largo de 0,2–0,5 s. Cortes com whoosh: E1 21/67, E2 15/27, E3 14/40, L2 153/422, L1 175/1124",
+   "quando": "Transições, entrada de texto, zoom rápido. Volume baixo (preferência do usuário: whoosh discreto)",
+   "imagem": null
+  },
+  "SFX-02": {
+   "codigo": "SFX-02",
+   "nome": "Impacto grave (boom/soco)",
+   "documento": "3-som/08-trilha-efeitos-voz.md",
+   "medida": "Salto de energia grave >12 dB. L2: 86 cortes com impacto; L1: 110; E1: 47 eventos",
+   "quando": "Palavra-chave gigante, revelação, capítulo, placar",
+   "imagem": null
+  },
+  "SFX-03": {
+   "codigo": "SFX-03",
+   "nome": "Riser (subida)",
+   "documento": "3-som/08-trilha-efeitos-voz.md",
+   "medida": "Ruído/tom que sobe antes da revelação, 1–2 s",
+   "quando": "Antes de \"mas…\", antes do gol, antes do capítulo",
+   "imagem": null
+  },
+  "SFX-04": {
+   "codigo": "SFX-04",
+   "nome": "Flash/estalo",
+   "documento": "3-som/08-trilha-efeitos-voz.md",
+   "medida": "Clique/estalo curto junto do flash branco",
+   "quando": "TR-02",
+   "imagem": null
+  },
+  "SFX-05": {
+   "codigo": "SFX-05",
+   "nome": "Glitch digital",
+   "documento": "3-som/08-trilha-efeitos-voz.md",
+   "medida": "Chiado picotado de 0,1–0,3 s",
+   "quando": "TR-04",
+   "imagem": null
+  },
+  "SFX-06": {
+   "codigo": "SFX-06",
+   "nome": "Clique de mouse",
+   "documento": "3-som/08-trilha-efeitos-voz.md",
+   "medida": "Clique no botão de inscrição",
+   "quando": "CENA-02",
+   "imagem": null
+  },
+  "SFX-07": {
+   "codigo": "SFX-07",
+   "nome": "Som de notificação/mensagem",
+   "documento": "3-som/08-trilha-efeitos-voz.md",
+   "medida": "Ping de celular",
+   "quando": "CENA-04 (DMs)",
+   "imagem": null
+  },
+  "SFX-08": {
+   "codigo": "SFX-08",
+   "nome": "Torcida / narração original",
+   "documento": "3-som/08-trilha-efeitos-voz.md",
+   "medida": "Grito da torcida e som do estádio do lance por baixo da trilha",
+   "quando": "Gol e reação (E3, L1, L2)",
+   "imagem": null
+  },
+  "SFX-09": {
+   "codigo": "SFX-09",
+   "nome": "Caixa registradora / moedas",
+   "documento": "3-som/08-trilha-efeitos-voz.md",
+   "medida": "Som de dinheiro",
+   "quando": "Valor de contratação, patrocínio",
+   "imagem": null
+  },
+  "SOM-01": {
+   "codigo": "SOM-01",
+   "nome": "Cama contínua sob a voz",
+   "documento": "3-som/08-trilha-efeitos-voz.md",
+   "características medidas": "Música do começo ao fim, 6–7 dB abaixo da voz (pausas da fala ficam em −13 a −15 dB contra −7,5 dB na fala). Praticamente sem silêncio: 0 silêncios de mais de 0,3 s em E1–E3, 2 em cada longo",
+   "onde": "Todos",
+   "imagem": null
+  },
+  "SOM-02": {
+   "codigo": "SOM-02",
+   "nome": "Troca de faixa a cada 20–35 s",
+   "documento": "3-som/08-trilha-efeitos-voz.md",
+   "características medidas": "Trechos de trilha com mediana de 22 s (E1), 37 s (E2), 16 s (E3), 20 s (L2), 22 s (L1). A troca acompanha mudança de assunto/capítulo",
+   "onde": "Todos",
+   "imagem": null
+  },
+  "SOM-03": {
+   "codigo": "SOM-03",
+   "nome": "Tom menor (tensão)",
+   "documento": "3-som/08-trilha-efeitos-voz.md",
+   "características medidas": "L2: 21 de 21 trechos em tom menor; L1: 26 de 32; E1: 6 de 9",
+   "onde": "Narrativa dramática, queda, mistério",
+   "imagem": null
+  },
+  "SOM-04": {
+   "codigo": "SOM-04",
+   "nome": "Tom maior (alegria/epicidade)",
+   "documento": "3-som/08-trilha-efeitos-voz.md",
+   "características medidas": "E3: 2 de 3; L1 abre em Lá maior",
+   "onde": "Gol, festa, abertura empolgante",
+   "imagem": null
+  },
+  "SOM-05": {
+   "codigo": "SOM-05",
+   "nome": "Andamento médio-rápido",
+   "documento": "3-som/08-trilha-efeitos-voz.md",
+   "características medidas": "Maioria entre 108 e 144 BPM (L1: 117 e 129 dominam; L2: 144 é o mais comum)",
+   "onde": "Cortes caem na batida",
+   "imagem": null
+  },
+  "SOM-06": {
+   "codigo": "SOM-06",
+   "nome": "Trilha cinematográfica/épica",
+   "documento": "3-som/08-trilha-efeitos-voz.md",
+   "características medidas": "Faixas com mais parte harmônica (cordas, pads), andamento lento (86–99 BPM)",
+   "onde": "Momentos de reflexão, veredito, final",
+   "imagem": null
+  },
+  "SOM-07": {
+   "codigo": "SOM-07",
+   "nome": "Batida tipo trap/hip-hop escura",
+   "documento": "3-som/08-trilha-efeitos-voz.md",
+   "características medidas": "Grave forte, caixa marcada, 129–144 BPM, tom menor",
+   "onde": "Ascensão, lances, ritmo de lista",
+   "imagem": null
+  },
+  "TR-01": {
+   "codigo": "TR-01",
+   "nome": "Corte seco",
+   "documento": "2-cenas/06-movimento-animacao-transicoes.md",
+   "como é": "Troca direta, quase sempre na batida ou no início de uma palavra",
+   "duração": "0",
+   "onde": "A maioria de todos os vídeos",
+   "imagem": null
+  },
+  "TR-02": {
+   "codigo": "TR-02",
+   "nome": "Flash branco",
+   "documento": "2-cenas/06-movimento-animacao-transicoes.md",
+   "como é": "2–4 quadros (24 q/s) ou 3–6 (60 q/s) de branco estourado, a nova imagem entra clareando",
+   "duração": "0,08–0,15 s",
+   "onde": "Antes de foto parada, gol, palavra-chave; E3 em 2,46 · 7,12 · 9,54 · 30,62 · 39,58 s",
+   "imagem": null
+  },
+  "TR-03": {
+   "codigo": "TR-03",
+   "nome": "Luz vazada (light leak)",
+   "documento": "2-cenas/06-movimento-animacao-transicoes.md",
+   "como é": "Mancha de luz quente/branca atravessa a tela e cobre a troca",
+   "duração": "0,3–0,6 s",
+   "onde": "Entre apresentador e inserção (L1/L2)",
+   "imagem": null
+  },
+  "TR-04": {
+   "codigo": "TR-04",
+   "nome": "Glitch / datamosh",
+   "documento": "2-cenas/06-movimento-animacao-transicoes.md",
+   "como é": "Imagem se quebra em blocos e cores, 3–8 quadros",
+   "duração": "0,1–0,3 s",
+   "onde": "Entrada do apresentador depois do gancho (L2 0:51)",
+   "imagem": "5-referencias/folhas-de-contato/L2_igor/"
+  },
+  "TR-05": {
+   "codigo": "TR-05",
+   "nome": "Brilho vermelho/laranja",
+   "documento": "2-cenas/06-movimento-animacao-transicoes.md",
+   "como é": "Clarão quente de cor (#F82835 → #FCA960)",
+   "duração": "2–4 quadros",
+   "onde": "E1 2:28, 0:46",
+   "imagem": "5-referencias/quadros-chave/E1_estilo_q003490.jpg"
+  },
+  "TR-06": {
+   "codigo": "TR-06",
+   "nome": "Zoom com desfoque (whip zoom)",
+   "documento": "2-cenas/06-movimento-animacao-transicoes.md",
+   "como é": "O plano que sai acelera para dentro com desfoque e o próximo continua o movimento",
+   "duração": "4–8 quadros",
+   "onde": "Lances encadeados (E3, L1)",
+   "imagem": null
+  },
+  "TR-07": {
+   "codigo": "TR-07",
+   "nome": "Mergulho no preto",
+   "documento": "2-cenas/06-movimento-animacao-transicoes.md",
+   "como é": "A imagem escurece rápido antes de capítulo ou de frase pesada",
+   "duração": "4–10 quadros",
+   "onde": "Antes de CENA-03, citação",
+   "imagem": null
+  },
+  "TR-08": {
+   "codigo": "TR-08",
+   "nome": "Corte no impacto",
+   "documento": "2-cenas/06-movimento-animacao-transicoes.md",
+   "como é": "Corte bem no som de impacto grave (soco/boom)",
+   "duração": "0",
+   "onde": "L2: 86 cortes com impacto; L1: 110",
+   "imagem": null
+  },
+  "TXT-01": {
+   "codigo": "TXT-01",
+   "nome": "Legenda do gancho, palavra a palavra",
+   "documento": "1-visual/02-letras-e-legendas.md",
+   "exemplo (vídeo · tempo)": "L2 0:00–0:07 (\"HÁ 6 MESES\", \"O IGOR THIAGO\", \"DA HISTÓRIA\"); L1 0:00–0:04 (\"O INÍCIO\", \"EXTRAORDINÁRIOS\")",
+   "como é": "Itálico, branco, muito pesado, contorno preto grosso (~12% da altura da letra) + sombra preta. 1 a 3 palavras por vez, centralizada a ~88% da altura",
+   "fonte parecida": "Bangers, Komika Axis",
+   "como entra / sai": "Troca seca a cada 0,4–0,8 s, no ritmo da fala; acompanha cada palavra dita",
+   "imagem": "5-referencias/quadros-chave/L2_igor_q000060.jpg"
+  },
+  "TXT-02": {
+   "codigo": "TXT-02",
+   "nome": "Frase com palavra-chave vermelha",
+   "documento": "1-visual/02-letras-e-legendas.md",
+   "exemplo (vídeo · tempo)": "E1 0:14,7–0:15,9 (\"não foi obra do acaso\")",
+   "como é": "Minúsculas, sem serifa geométrica arredondada e pesada, branca com sombra; a palavra-chave em vermelho #F3040A. Sobre a imagem escurecida (~30% de brilho)",
+   "fonte parecida": "Poppins ExtraBold",
+   "como entra / sai": "Surge após flash; a imagem atrás escurece",
+   "imagem": "5-referencias/quadros-chave/E1_estilo_q000360.jpg"
+  },
+  "TXT-03": {
+   "codigo": "TXT-03",
+   "nome": "Palavra gigante atrás do personagem",
+   "documento": "1-visual/02-letras-e-legendas.md",
+   "exemplo (vídeo · tempo)": "E1 \"DESFILA\" (0:09), \"CONFIANTE\" (0:25), \"FORMULA\" (0:30), \"PRECISÃO\" (1:23), \"SEM TÁTICA\" (1:52), \"ESCONDE\" (2:24), \"NEUTRALIZAR\" (1:43)",
+   "como é": "Caixa alta extra-larga e pesada, de 80 a 100% da largura, no terço superior. O recorte do personagem fica na frente e corta as letras. Preenchimento com textura (fogo/dourado em DESFILA), cor chapada com brilho (verde neon CONFIANTE, azul SEM TÁTICA, vermelho PRECISÃO, amarelo ESCONDE)",
+   "fonte parecida": "Archivo Black, Montserrat Black (larga)",
+   "como entra / sai": "Revelada da esquerda para a direita por máscara (0,3–0,5 s), ou letra a letra empilhada (ES / CON / DE). Sai com desfoque/dissolução",
+   "imagem": "5-referencias/quadros-chave/E1_estilo_q000240.jpg"
+  },
+  "TXT-04": {
+   "codigo": "TXT-04",
+   "nome": "Pergunta amarelo + branco",
+   "documento": "1-visual/02-letras-e-legendas.md",
+   "exemplo (vídeo · tempo)": "E1 2:20 (\"SERÁ MESMO?\"); E1 2:02 (\"ESTRATÉGIA?\")",
+   "como é": "Caixa alta larga e pesada; primeira palavra amarela #FCD20C, resto branco. Sobre foto P&B escura. Variante: palavra branca com brilho azul forte sobre faixa azul (ESTRATÉGIA?)",
+   "fonte parecida": "Montserrat Black",
+   "como entra / sai": "Pop de escala crescente (cresce ~10% enquanto está na tela)",
+   "imagem": "5-referencias/quadros-chave/E1_estilo_q003380.jpg"
+  },
+  "TXT-05": {
+   "codigo": "TXT-05",
+   "nome": "Título de seção \"O\" + palavra em caixa laranja",
+   "documento": "1-visual/02-letras-e-legendas.md",
+   "exemplo (vídeo · tempo)": "E1 0:47 (\"O PLANO\")",
+   "como é": "\"O\" branco com brilho branco + palavra branca dentro de caixa laranja #FBB05C com brilho laranja. Fundo preto com partículas de poeira",
+   "fonte parecida": "Montserrat Black",
+   "como entra / sai": "Corte seco a partir de flash; fica ~1 s",
+   "imagem": "5-referencias/quadros-chave/E1_estilo_q001135.jpg"
+  },
+  "TXT-06": {
+   "codigo": "TXT-06",
+   "nome": "Citação em papel rasgado com marca-texto",
+   "documento": "1-visual/02-letras-e-legendas.md",
+   "exemplo (vídeo · tempo)": "E1 0:00–0:05 (\"A PARTIR DE HOJE, VOCÊ NÃO É PONTA NEM ATACANTE.\")",
+   "como é": "Tira de papel branco rasgado no topo da tela; texto preto condensado em caixa alta; faixas de marca-texto amarelo #BFAA11 atrás de palavras",
+   "fonte parecida": "Oswald SemiBold, Roboto Condensed Bold",
+   "como entra / sai": "O papel desce/entra com leve rotação; o texto troca de frase por corte",
+   "imagem": "5-referencias/quadros-chave/E1_estilo_q000030.jpg"
+  },
+  "TXT-07": {
+   "codigo": "TXT-07",
+   "nome": "Caixa amarela com texto preto (fato/número)",
+   "documento": "1-visual/02-letras-e-legendas.md",
+   "exemplo (vídeo · tempo)": "L2 0:27–0:35 (\"2 GOLS NA PL 26/27\", \"EXPULSO POR AGRESSÃO\", \"3 JOGOS DE SUSPENSÃO\", \"SUMIU DA LISTA DO ANCELOTTI\"); L1 2:18 (\"1º VITÓRIA EM 54 DIAS\")",
+   "como é": "Caixa amarela #F9E70E com texto preto, grotesca muito pesada com letras coladas. Linha única no terço de baixo",
+   "fonte parecida": "Inter Tight Black (−4%), Archivo Black",
+   "como entra / sai": "Pop rápido (3–4 quadros); fica enquanto durar a frase; sai com o corte",
+   "imagem": "5-referencias/quadros-chave/L2_igor_q001700.jpg"
+  },
+  "TXT-08": {
+   "codigo": "TXT-08",
+   "nome": "Caixa amarela + sub-linha preta",
+   "documento": "1-visual/02-letras-e-legendas.md",
+   "exemplo (vídeo · tempo)": "L2 3:38 (\"15 GOLS / Desde 1992\"); 3:28 (\"22 GOLS \\",
+   "como é": "38 JOGOS / Premier League\"); L1 9:20 (\"PREMIER LEAGUE / VICE LÍDER\"), 12:00 (\"18 PONTOS \\",
+   "fonte parecida": "27 GOLS / BUNDESLIGA\")",
+   "como entra / sai": "Igual ao TXT-07, com uma segunda linha pequena em branco sobre caixa preta logo abaixo (contexto: competição, ano)",
+   "col6": "Inter Tight Black + Inter Medium",
+   "col7": "Pop",
+   "imagem": "5-referencias/quadros-chave/L2_igor_q013090.jpg"
+  },
+  "TXT-09": {
+   "codigo": "TXT-09",
+   "nome": "Barra de nome (lower third)",
+   "documento": "1-visual/02-letras-e-legendas.md",
+   "exemplo (vídeo · tempo)": "L2 1:28 (\"Igor Thiago Nascimento Rodrigues / Gama/DF \\",
+   "como é": "26 de junho de 2001\"), 1:46 (\"LUDOGORETS / Bulgária - 2022\"), L1 4:12 (\"CRISTIAN CHIVU / Ex-jogador e técnico da Inter\")",
+   "fonte parecida": "Nome em caixa amarela, texto preto pesado; sub-linha branca em caixa preta",
+   "como entra / sai": "Inter Tight Black + Inter Regular",
+   "col6": "Pop/estica da esquerda para a direita",
+   "imagem": "5-referencias/quadros-chave/L2_igor_q005300.jpg"
+  },
+  "TXT-10": {
+   "codigo": "TXT-10",
+   "nome": "Nome estilo documentário (preferência já registrada na skill do canal)",
+   "documento": "1-visual/02-letras-e-legendas.md",
+   "exemplo (vídeo · tempo)": "— (não aparece nos 5 vídeos)",
+   "como é": "Barra de cor que cresce, texto revelado, linha fina",
+   "fonte parecida": "—",
+   "como entra / sai": "Barra cresce → texto revela → linha",
+   "imagem": null
+  },
+  "TXT-11": {
+   "codigo": "TXT-11",
+   "nome": "Título de capítulo",
+   "documento": "1-visual/02-letras-e-legendas.md",
+   "exemplo (vídeo · tempo)": "L2 1:06 (\"O INÍCIO / A ASCENSÃO DE IGOR THIAGO\"), 3:20 (\"CAPÍTULO 2 / A TEMPORADA QUE MUDOU TUDO\"), 4:42 (\"CAPÍTULO 3 / 13/06/2026\"), 5:56 (\"A QUEDA DE DESEMPENHO / TEMPORADA 2026-2027\"); L1 1:24 (\"GRUPO 1 / OS ESTRAGA-FESTAS\") … (\"GRUPO 7 / O GRANDE FAVORITO\")",
+   "como é": "Fundo preto com grade fina cinza; título branco muito pesado centralizado (~9% da altura); subtítulo amarelo #E1D124 menor (~4%) logo abaixo",
+   "fonte parecida": "Inter Tight Black",
+   "como entra / sai": "O título monta piscando letra por letra (~0,3 s), depois entra o subtítulo; fica 2–3 s; sai por corte ou flash",
+   "imagem": "5-referencias/quadros-chave/L2_igor_q004080.jpg"
+  },
+  "TXT-12": {
+   "codigo": "TXT-12",
+   "nome": "Citação com aspas vermelhas",
+   "documento": "1-visual/02-letras-e-legendas.md",
+   "exemplo (vídeo · tempo)": "E1 2:40–2:44 (\"NÃO GOSTO DE FAZER MEUS JOGADORES FICAREM OBCECADOS COM FORMAS PREDEFINIDAS.\" – Ancelotti)",
+   "como é": "Aspas vermelhas grandes no topo; texto branco, caixa alta larga, centralizado em 4 linhas; assinatura em serifa cinza pequena. Fundo: foto da pessoa escurecida a ~10%",
+   "fonte parecida": "Montserrat Black + Playfair Display (assinatura)",
+   "como entra / sai": "Linha a linha, no tempo da narração",
+   "imagem": "5-referencias/quadros-chave/E1_estilo_q003900.jpg"
+  },
+  "TXT-13": {
+   "codigo": "TXT-13",
+   "nome": "Nome gigante serifado vazado como textura",
+   "documento": "1-visual/02-letras-e-legendas.md",
+   "exemplo (vídeo · tempo)": "E1 2:54–3:01 (\"ANCELOTTI\" repetido em 3 linhas)",
+   "como é": "Serifa decorativa (estilo faroeste) só com contorno branco, repetida em linhas sobre fundo grafite. O \"cabeção\" do personagem fica na frente",
+   "fonte parecida": "Rye",
+   "como entra / sai": "As linhas deslizam devagar; o rosto e as fotos entram por cima",
+   "imagem": "5-referencias/quadros-chave/E1_estilo_q004230.jpg"
+  },
+  "TXT-14": {
+   "codigo": "TXT-14",
+   "nome": "Lista neon verde que cresce",
+   "documento": "1-visual/02-letras-e-legendas.md",
+   "exemplo (vídeo · tempo)": "E1 3:48–4:00 (\"PRÉ ASSISTÊNCIA / FALTA INTELIGENTE / CRIAR ESPAÇO\")",
+   "como é": "Texto branco condensado em caixas verdes #0B940E com brilho verde, ligadas por linha branca vertical; seta curva tracejada branca apontando para o 1º item",
+   "fonte parecida": "Bebas Neue, Anton",
+   "como entra / sai": "Um item por vez, no tempo da fala; depois aparece um colchete branco agrupando",
+   "imagem": "5-referencias/quadros-chave/E1_estilo_q005580.jpg"
+  },
+  "TXT-15": {
+   "codigo": "TXT-15",
+   "nome": "Número + troféu + legenda fina",
+   "documento": "1-visual/02-letras-e-legendas.md",
+   "exemplo (vídeo · tempo)": "E1 2:45–2:53 (\"1 CAMP. ITALIANO\", \"10 CAMP. FRANCÊS\", \"5 CHAMPIONS LEAGUE\")",
+   "como é": "Número gigante cinza-escuro, ícone de troféu cinza colado ao número, legenda em caixa alta fina cinza",
+   "fonte parecida": "Montserrat Black + Montserrat Light",
+   "como entra / sai": "Um bloco por vez em volta do personagem central",
+   "imagem": "5-referencias/quadros-chave/E1_estilo_q003900.jpg"
+  },
+  "TXT-16": {
+   "codigo": "TXT-16",
+   "nome": "Etiqueta vermelha de nome com seta",
+   "documento": "1-visual/02-letras-e-legendas.md",
+   "exemplo (vídeo · tempo)": "E1 3:28 (\"Busquets\"); E2 0:54, 1:10 (\"Messi\", \"Xavi\", \"Iniesta\")",
+   "como é": "Caixa vermelha #E2181D arredondada, texto branco pesado, triângulo branco apontando para o jogador",
+   "fonte parecida": "Poppins Bold",
+   "como entra / sai": "Acompanha o jogador (rastreamento); entra com pop",
+   "imagem": "5-referencias/folhas-de-contato/E1_estilo/"
+  },
+  "TXT-17": {
+   "codigo": "TXT-17",
+   "nome": "Nome no card de jogador",
+   "documento": "1-visual/02-letras-e-legendas.md",
+   "exemplo (vídeo · tempo)": "E1 3:07–3:15 (\"Makélélé\", \"Gatuso\", \"Casemiro\")",
+   "como é": "Texto branco pesado arredondado em caixa azul-marinho #040E5D com borda e brilho; bandeira do país embaixo",
+   "fonte parecida": "Nunito Black",
+   "como entra / sai": "Desliza com o card",
+   "imagem": "5-referencias/quadros-chave/E1_estilo_q004460.jpg"
+  },
+  "TXT-18": {
+   "codigo": "TXT-18",
+   "nome": "Tabela/placar 3D",
+   "documento": "1-visual/02-letras-e-legendas.md",
+   "exemplo (vídeo · tempo)": "E1 0:48–0:51 (La Liga: \"1 BARCELONA / 2 REAL MADRID / VANTAGEM +4 PTS\")",
+   "como é": "Linhas em barras pretas brilhantes 3D; nomes brancos pesados; \"+4 PTS\" em verde com brilho",
+   "fonte parecida": "Montserrat ExtraBold",
+   "como entra / sai": "Câmera desliza sobre a tabela; o número verde pisca",
+   "imagem": "5-referencias/quadros-chave/E1_estilo_q001135.jpg"
+  },
+  "TXT-19": {
+   "codigo": "TXT-19",
+   "nome": "\"ESPAÇO\" no quadro tático",
+   "documento": "1-visual/02-letras-e-legendas.md",
+   "exemplo (vídeo · tempo)": "E2 0:32–0:35, 0:45–0:47, 1:21–1:25",
+   "como é": "Caixa alta larga e pesada, amarela/verde (#E1DC0F) ou laranja-ouro (#F9960E) com brilho, dentro de retângulo tracejado amarelo",
+   "fonte parecida": "Archivo Black",
+   "como entra / sai": "O retângulo se desenha, a área enche de verde, a palavra surge com brilho; sai com dissolução",
+   "imagem": "5-referencias/quadros-chave/E2_formacao_q000800.jpg"
+  },
+  "TXT-20": {
+   "codigo": "TXT-20",
+   "nome": "Texto 3D deitado no campo",
+   "documento": "1-visual/02-letras-e-legendas.md",
+   "exemplo (vídeo · tempo)": "E2 0:56–0:57 (\"CUSTOU CARO!\")",
+   "como é": "Duas linhas em perspectiva no chão do campo 3D: \"CUSTOU\" azul #115CCB, \"CARO!\" verde escuro, com brilho",
+   "fonte parecida": "Archivo Black",
+   "como entra / sai": "Sobe do chão / revela; a câmera passa por cima",
+   "imagem": "5-referencias/quadros-chave/E2_formacao_q001360.jpg"
+  },
+  "TXT-21": {
+   "codigo": "TXT-21",
+   "nome": "Valor em dinheiro verde",
+   "documento": "1-visual/02-letras-e-legendas.md",
+   "exemplo (vídeo · tempo)": "L2 1:56 (\"£30 MILHÕES\"); L1 8:04–8:08 (\"$600\", \"R$4500\", \"$800\")",
+   "como é": "Verde #71AB53–#3FB84A com contorno branco e brilho, caixa alta pesada",
+   "fonte parecida": "Montserrat Black",
+   "como entra / sai": "Pop com leve balanço",
+   "imagem": "5-referencias/quadros-chave/L2_igor_q006960.jpg"
+  },
+  "TXT-22": {
+   "codigo": "TXT-22",
+   "nome": "Botão INSCREVA-SE / INSCRITO",
+   "documento": "1-visual/02-letras-e-legendas.md",
+   "exemplo (vídeo · tempo)": "L2 0:58–1:00, 10:30–10:34; L1 1:12–1:14, 17:02–17:06",
+   "como é": "Caixa branca com borda rasgada (papel), texto preto itálico pesado (\"INSCRITO\"); versão vermelha \"INSCREVA-SE\". Sino amarelo pode aparecer no canto superior esquerdo",
+   "fonte parecida": "Bangers ou Montserrat Black Italic",
+   "como entra / sai": "\"INSCREVA-SE\" vermelho → clique → vira \"INSCRITO\" branco; na parte de baixo, na frente do apresentador",
+   "imagem": "5-referencias/folhas-de-contato/L2_igor/"
+  },
+  "TXT-23": {
+   "codigo": "TXT-23",
+   "nome": "Card de estatística",
+   "documento": "1-visual/02-letras-e-legendas.md",
+   "exemplo (vídeo · tempo)": "L2 9:28–9:30 (\"PELA SELEÇÃO BRASILEIRA / JOGOS 05 \\",
+   "como é": "GOLS 02\")",
+   "fonte parecida": "Faixa amarela #E7B306 com texto preto no topo; rótulos amarelos pequenos; números brancos enormes com brilho, separados por barra branca; foto do rosto à esquerda; fundo preto com grade",
+   "como entra / sai": "Inter Tight Black",
+   "col6": "Os números contam/entram com pop",
+   "imagem": "5-referencias/quadros-chave/L2_igor_q034100.jpg"
+  },
+  "TXT-24": {
+   "codigo": "TXT-24",
+   "nome": "Placar estilo busca (card branco)",
+   "documento": "1-visual/02-letras-e-legendas.md",
+   "exemplo (vídeo · tempo)": "L1 2:38–2:40 (Sporting 3-1 Galatasaray)",
+   "como é": "Card branco com escudos, placar grande cinza e autores dos gols em cinza pequeno, sobre o lance desfocado",
+   "fonte parecida": "Roboto",
+   "como entra / sai": "Pop",
+   "imagem": "5-referencias/quadros-chave/L1_champions_q009500.jpg"
+  },
+  "TXT-25": {
+   "codigo": "TXT-25",
+   "nome": "Número com relógio",
+   "documento": "1-visual/02-letras-e-legendas.md",
+   "exemplo (vídeo · tempo)": "E1 0:58–1:01 (\"22 HORAS\")",
+   "como é": "Vermelho #F6041E muito pesado e largo com brilho vermelho, embaixo de um relógio vermelho brilhante",
+   "fonte parecida": "Archivo Black",
+   "como entra / sai": "O relógio entra girando; o texto sobe com brilho",
+   "imagem": "5-referencias/quadros-chave/E1_estilo_q001440.jpg"
+  },
+  "TXT-26": {
+   "codigo": "TXT-26",
+   "nome": "Palavra em caixa verde com seta",
+   "documento": "1-visual/02-letras-e-legendas.md",
+   "exemplo (vídeo · tempo)": "E1 2:32–2:38 (\"PRIORIZA\")",
+   "como é": "Texto branco condensado em caixa verde #0F9816 com brilho verde; seta curva tracejada branca ligando ao personagem",
+   "fonte parecida": "Bebas Neue",
+   "como entra / sai": "Pop, seta desenhada",
+   "imagem": "5-referencias/quadros-chave/E1_estilo_q003700.jpg"
+  },
+  "TXT-27": {
+   "codigo": "TXT-27",
+   "nome": "Número gigante sobre silhueta",
+   "documento": "1-visual/02-letras-e-legendas.md",
+   "exemplo (vídeo · tempo)": "L2 0:11–0:12 (\"2031\")",
+   "como é": "Número branco condensado muito alto (~25% da altura) ao lado do perfil escuro do jogador",
+   "fonte parecida": "Bebas Neue, Oswald Bold",
+   "como entra / sai": "Conta/monta logo após flash branco → preto",
+   "imagem": "5-referencias/quadros-chave/L2_igor_q000720.jpg"
+  },
+  "TXT-28": {
+   "codigo": "TXT-28",
+   "nome": "\"LINK NA DESCRIÇÃO\"",
+   "documento": "1-visual/02-letras-e-legendas.md",
+   "exemplo (vídeo · tempo)": "L1 8:34–8:36",
+   "como é": "Amarelo #F9E70E com contorno preto, sem caixa",
+   "fonte parecida": "Inter Tight Black",
+   "como entra / sai": "Pop",
+   "imagem": "5-referencias/quadros-chave/L1_champions_q030900.jpg"
+  },
+  "VOZ-01": {
+   "codigo": "VOZ-01",
+   "nome": "Narração de documentário",
+   "documento": "3-som/08-trilha-efeitos-voz.md",
+   "como é": "Voz grave e firme, ritmo constante (~140–170 palavras/min), frases curtas, pausas dramáticas antes da revelação (\"Mas será mesmo?\")",
+   "onde": "E1, E2, E3",
+   "imagem": null
+  },
+  "VOZ-02": {
+   "codigo": "VOZ-02",
+   "nome": "Apresentador conversando",
+   "documento": "3-som/08-trilha-efeitos-voz.md",
+   "como é": "Rápido (~210 palavras/min), informal, primeira pessoa, gírias (\"Valeu. Fui. Tchau.\", \"prepara o café\"), humor, deixa erros e risadas",
+   "onde": "L1, L2",
+   "imagem": null
+  },
+  "VOZ-03": {
+   "codigo": "VOZ-03",
+   "nome": "Leitura de número",
+   "documento": "3-som/08-trilha-efeitos-voz.md",
+   "como é": "Diminui a velocidade e marca cada número (\"vinte e dois gols\")",
+   "onde": "L2 capítulo 2, L1 estatísticas",
+   "imagem": null
+  },
+  "VOZ-04": {
+   "codigo": "VOZ-04",
+   "nome": "Pergunta ao público",
+   "documento": "3-som/08-trilha-efeitos-voz.md",
+   "como é": "Tom sobe no fim, pausa curta depois",
+   "onde": "Ganchos e finais",
+   "imagem": null
+  },
+  "VOZ-05": {
+   "codigo": "VOZ-05",
+   "nome": "Citação dramatizada",
+   "documento": "3-som/08-trilha-efeitos-voz.md",
+   "como é": "Lê a frase de outra pessoa como se fosse ela",
+   "onde": "E1 0:00, 2:38",
+   "imagem": "5-referencias/quadros-chave/E1_estilo_q000030.jpg"
+  }
+ }
+}

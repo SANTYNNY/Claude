@@ -1,0 +1,823 @@
+{
+ "sobre": "Números medidos nos 5 vídeos de referência + tokens para a edição. Documentos em cerebro-futebol/*.md; códigos em indice.json.",
+ "videos": {
+  "E1": {
+   "arquivo_dados": "E1_estilo",
+   "fps": 24,
+   "quadros": 5784,
+   "duracao_s": 241.0,
+   "ritmo": {
+    "cortes": 67,
+    "cortes_por_min": 16.7,
+    "plano_medio_s": 3.54,
+    "plano_mediano_s": 1.29,
+    "p10_s": 0.08,
+    "p90_s": 10.52
+   },
+   "flashes_brancos": 6,
+   "audio": {
+    "lufs": -7.7,
+    "lra": 7.0,
+    "bpm_estimado": 125,
+    "palavras_por_min": 155,
+    "cortes_com_whoosh": [
+     21,
+     67
+    ],
+    "trilha_trechos": 9,
+    "trilha": [
+     {
+      "ini_s": 0.0,
+      "fim_s": 22.3,
+      "tom": "Mi menor",
+      "bpm": 129
+     },
+     {
+      "ini_s": 22.3,
+      "fim_s": 36.2,
+      "tom": "Fá menor",
+      "bpm": 108
+     },
+     {
+      "ini_s": 36.2,
+      "fim_s": 47.4,
+      "tom": "Mi maior",
+      "bpm": 185
+     },
+     {
+      "ini_s": 47.4,
+      "fim_s": 77.1,
+      "tom": "Ré# menor",
+      "bpm": 117
+     },
+     {
+      "ini_s": 77.1,
+      "fim_s": 111.5,
+      "tom": "Ré menor",
+      "bpm": 108
+     },
+     {
+      "ini_s": 111.5,
+      "fim_s": 165.3,
+      "tom": "Dó menor",
+      "bpm": 117
+     },
+     {
+      "ini_s": 165.3,
+      "fim_s": 187.6,
+      "tom": "Dó menor",
+      "bpm": 144
+     },
+     {
+      "ini_s": 187.6,
+      "fim_s": 208.1,
+      "tom": "Dó maior",
+      "bpm": 99
+     },
+     {
+      "ini_s": 208.1,
+      "fim_s": 240.6,
+      "tom": "Dó maior",
+      "bpm": 117
+     }
+    ]
+   },
+   "acabamento": {
+    "brilho": 75,
+    "saturacao": 101,
+    "vinheta_borda_centro": 0.39,
+    "grao": 0.4,
+    "quase_pb_%": 16
+   }
+  },
+  "E2": {
+   "arquivo_dados": "E2_formacao",
+   "fps": 24,
+   "quadros": 3645,
+   "duracao_s": 151.88,
+   "ritmo": {
+    "cortes": 27,
+    "cortes_por_min": 10.7,
+    "plano_medio_s": 5.42,
+    "plano_mediano_s": 1.38,
+    "p10_s": 0.08,
+    "p90_s": 11.28
+   },
+   "flashes_brancos": 2,
+   "audio": {
+    "lufs": -12.3,
+    "lra": 3.2,
+    "bpm_estimado": 125,
+    "palavras_por_min": 141,
+    "cortes_com_whoosh": [
+     15,
+     27
+    ],
+    "trilha_trechos": 4,
+    "trilha": [
+     {
+      "ini_s": 0.0,
+      "fim_s": 10.2,
+      "tom": "Mi menor",
+      "bpm": 117
+     },
+     {
+      "ini_s": 10.2,
+      "fim_s": 78.0,
+      "tom": "Dó maior",
+      "bpm": 144
+     },
+     {
+      "ini_s": 78.0,
+      "fim_s": 139.3,
+      "tom": "Fá menor",
+      "bpm": 108
+     },
+     {
+      "ini_s": 139.3,
+      "fim_s": 151.4,
+      "tom": "Ré# maior",
+      "bpm": 129
+     }
+    ]
+   },
+   "acabamento": {
+    "brilho": 54,
+    "saturacao": 160,
+    "vinheta_borda_centro": 0.67,
+    "grao": 0.4,
+    "quase_pb_%": 0
+   }
+  },
+  "E3": {
+   "arquivo_dados": "E3_lances",
+   "fps": 24,
+   "quadros": 1070,
+   "duracao_s": 44.58,
+   "ritmo": {
+    "cortes": 40,
+    "cortes_por_min": 53.8,
+    "plano_medio_s": 1.09,
+    "plano_mediano_s": 1.04,
+    "p10_s": 0.08,
+    "p90_s": 2.12
+   },
+   "flashes_brancos": 5,
+   "audio": {
+    "lufs": -13.7,
+    "lra": 2.1,
+    "bpm_estimado": 104,
+    "palavras_por_min": 167,
+    "cortes_com_whoosh": [
+     14,
+     40
+    ],
+    "trilha_trechos": 3,
+    "trilha": [
+     {
+      "ini_s": 0.0,
+      "fim_s": 15.8,
+      "tom": "Dó# menor",
+      "bpm": 99
+     },
+     {
+      "ini_s": 15.8,
+      "fim_s": 27.9,
+      "tom": "Lá maior",
+      "bpm": 108
+     },
+     {
+      "ini_s": 27.9,
+      "fim_s": 44.6,
+      "tom": "Mi maior",
+      "bpm": 108
+     }
+    ]
+   },
+   "acabamento": {
+    "brilho": 114,
+    "saturacao": 99,
+    "vinheta_borda_centro": 1.0,
+    "grao": 1.2,
+    "quase_pb_%": 1
+   }
+  },
+  "L2": {
+   "arquivo_dados": "L2_igor",
+   "fps": 60,
+   "quadros": 39348,
+   "duracao_s": 655.8,
+   "ritmo": {
+    "cortes": 422,
+    "cortes_por_min": 38.6,
+    "plano_medio_s": 1.55,
+    "plano_mediano_s": 0.68,
+    "p10_s": 0.08,
+    "p90_s": 3.46
+   },
+   "flashes_brancos": 29,
+   "audio": {
+    "lufs": -14.0,
+    "lra": 2.2,
+    "bpm_estimado": 144,
+    "palavras_por_min": 207,
+    "cortes_com_whoosh": [
+     153,
+     422
+    ],
+    "trilha_trechos": 21,
+    "trilha": [
+     {
+      "ini_s": 0.0,
+      "fim_s": 39.0,
+      "tom": "Sol menor",
+      "bpm": 99
+     },
+     {
+      "ini_s": 39.0,
+      "fim_s": 59.4,
+      "tom": "Ré# menor",
+      "bpm": 129
+     },
+     {
+      "ini_s": 59.4,
+      "fim_s": 147.7,
+      "tom": "Sol menor",
+      "bpm": 108
+     },
+     {
+      "ini_s": 147.7,
+      "fim_s": 157.0,
+      "tom": "Ré# menor",
+      "bpm": 129
+     },
+     {
+      "ini_s": 157.0,
+      "fim_s": 183.0,
+      "tom": "Dó menor",
+      "bpm": 144
+     },
+     {
+      "ini_s": 183.0,
+      "fim_s": 195.0,
+      "tom": "Ré# menor",
+      "bpm": 144
+     },
+     {
+      "ini_s": 195.0,
+      "fim_s": 233.1,
+      "tom": "Sol menor",
+      "bpm": 144
+     },
+     {
+      "ini_s": 233.1,
+      "fim_s": 258.2,
+      "tom": "Mi menor",
+      "bpm": 129
+     },
+     {
+      "ini_s": 258.2,
+      "fim_s": 272.1,
+      "tom": "Lá menor",
+      "bpm": 117
+     },
+     {
+      "ini_s": 272.1,
+      "fim_s": 288.9,
+      "tom": "Ré# menor",
+      "bpm": 144
+     },
+     {
+      "ini_s": 288.9,
+      "fim_s": 378.0,
+      "tom": "Fá menor",
+      "bpm": 129
+     },
+     {
+      "ini_s": 378.0,
+      "fim_s": 389.2,
+      "tom": "Ré menor",
+      "bpm": 92
+     },
+     {
+      "ini_s": 389.2,
+      "fim_s": 412.4,
+      "tom": "Ré menor",
+      "bpm": 117
+     },
+     {
+      "ini_s": 412.4,
+      "fim_s": 522.9,
+      "tom": "Ré menor",
+      "bpm": 117
+     },
+     {
+      "ini_s": 522.9,
+      "fim_s": 543.3,
+      "tom": "Dó# menor",
+      "bpm": 161
+     },
+     {
+      "ini_s": 543.3,
+      "fim_s": 553.6,
+      "tom": "Lá menor",
+      "bpm": 144
+     },
+     {
+      "ini_s": 553.6,
+      "fim_s": 566.6,
+      "tom": "Si menor",
+      "bpm": 144
+     },
+     {
+      "ini_s": 566.6,
+      "fim_s": 607.4,
+      "tom": "Si menor",
+      "bpm": 86
+     },
+     {
+      "ini_s": 607.4,
+      "fim_s": 617.7,
+      "tom": "Mi menor",
+      "bpm": 108
+     },
+     {
+      "ini_s": 617.7,
+      "fim_s": 637.2,
+      "tom": "Lá menor",
+      "bpm": 99
+     },
+     {
+      "ini_s": 637.2,
+      "fim_s": 655.7,
+      "tom": "Ré menor",
+      "bpm": 144
+     }
+    ]
+   },
+   "acabamento": {
+    "brilho": 127,
+    "saturacao": 94,
+    "grao": 1.0,
+    "quase_pb_%": 5
+   },
+   "apresentador": {
+    "tela_apresentador_%": 46.0,
+    "blocos_apresentador": 41,
+    "apresentador_bloco_mediano_s": 5.75,
+    "apresentador_bloco_medio_s": 7.4,
+    "insercoes": 42,
+    "insercao_mediana_s": 8.25,
+    "insercao_media_s": 8.4
+   }
+  },
+  "L1": {
+   "arquivo_dados": "L1_champions",
+   "fps": 60,
+   "quadros": 62820,
+   "duracao_s": 1047.0,
+   "ritmo": {
+    "cortes": 1124,
+    "cortes_por_min": 64.4,
+    "plano_medio_s": 0.93,
+    "plano_mediano_s": 0.35,
+    "p10_s": 0.07,
+    "p90_s": 1.67
+   },
+   "flashes_brancos": 211,
+   "audio": {
+    "lufs": -19.9,
+    "lra": 6.0,
+    "bpm_estimado": 125,
+    "palavras_por_min": 212,
+    "cortes_com_whoosh": [
+     175,
+     1124
+    ],
+    "trilha_trechos": 32,
+    "trilha": [
+     {
+      "ini_s": 0.0,
+      "fim_s": 80.8,
+      "tom": "Lá maior",
+      "bpm": 129
+     },
+     {
+      "ini_s": 80.8,
+      "fim_s": 115.2,
+      "tom": "Mi menor",
+      "bpm": 129
+     },
+     {
+      "ini_s": 115.2,
+      "fim_s": 140.2,
+      "tom": "Sol maior",
+      "bpm": 129
+     },
+     {
+      "ini_s": 140.2,
+      "fim_s": 157.9,
+      "tom": "Mi menor",
+      "bpm": 117
+     },
+     {
+      "ini_s": 157.9,
+      "fim_s": 189.5,
+      "tom": "Mi menor",
+      "bpm": 129
+     },
+     {
+      "ini_s": 189.5,
+      "fim_s": 202.5,
+      "tom": "Dó maior",
+      "bpm": 117
+     },
+     {
+      "ini_s": 202.5,
+      "fim_s": 275.9,
+      "tom": "Ré menor",
+      "bpm": 129
+     },
+     {
+      "ini_s": 275.9,
+      "fim_s": 352.0,
+      "tom": "Mi menor",
+      "bpm": 117
+     },
+     {
+      "ini_s": 352.0,
+      "fim_s": 413.3,
+      "tom": "Ré menor",
+      "bpm": 117
+     },
+     {
+      "ini_s": 413.3,
+      "fim_s": 443.0,
+      "tom": "Mi menor",
+      "bpm": 129
+     },
+     {
+      "ini_s": 443.0,
+      "fim_s": 470.0,
+      "tom": "Mi menor",
+      "bpm": 108
+     },
+     {
+      "ini_s": 470.0,
+      "fim_s": 642.7,
+      "tom": "Ré maior",
+      "bpm": 129
+     },
+     {
+      "ini_s": 642.7,
+      "fim_s": 690.1,
+      "tom": "Ré menor",
+      "bpm": 129
+     },
+     {
+      "ini_s": 690.1,
+      "fim_s": 700.3,
+      "tom": "Ré menor",
+      "bpm": 117
+     },
+     {
+      "ini_s": 700.3,
+      "fim_s": 748.6,
+      "tom": "Ré menor",
+      "bpm": 117
+     },
+     {
+      "ini_s": 748.6,
+      "fim_s": 768.1,
+      "tom": "Dó# menor",
+      "bpm": 129
+     },
+     {
+      "ini_s": 768.1,
+      "fim_s": 785.8,
+      "tom": "Fá# menor",
+      "bpm": 117
+     },
+     {
+      "ini_s": 785.8,
+      "fim_s": 809.0,
+      "tom": "Dó# menor",
+      "bpm": 108
+     },
+     {
+      "ini_s": 809.0,
+      "fim_s": 841.5,
+      "tom": "Dó# menor",
+      "bpm": 144
+     },
+     {
+      "ini_s": 841.5,
+      "fim_s": 887.9,
+      "tom": "Ré menor",
+      "bpm": 129
+     },
+     {
+      "ini_s": 887.9,
+      "fim_s": 911.2,
+      "tom": "Ré maior",
+      "bpm": 99
+     },
+     {
+      "ini_s": 911.2,
+      "fim_s": 920.4,
+      "tom": "Mi menor",
+      "bpm": 117
+     },
+     {
+      "ini_s": 920.4,
+      "fim_s": 932.5,
+      "tom": "Ré menor",
+      "bpm": 117
+     },
+     {
+      "ini_s": 932.5,
+      "fim_s": 943.7,
+      "tom": "Mi menor",
+      "bpm": 117
+     },
+     {
+      "ini_s": 943.7,
+      "fim_s": 955.7,
+      "tom": "Ré menor",
+      "bpm": 92
+     },
+     {
+      "ini_s": 955.7,
+      "fim_s": 967.8,
+      "tom": "Mi menor",
+      "bpm": 117
+     },
+     {
+      "ini_s": 967.8,
+      "fim_s": 979.9,
+      "tom": "Ré menor",
+      "bpm": 161
+     },
+     {
+      "ini_s": 979.9,
+      "fim_s": 991.0,
+      "tom": "Mi maior",
+      "bpm": 117
+     },
+     {
+      "ini_s": 991.0,
+      "fim_s": 1003.1,
+      "tom": "Ré menor",
+      "bpm": 86
+     },
+     {
+      "ini_s": 1003.1,
+      "fim_s": 1012.4,
+      "tom": "Mi menor",
+      "bpm": 185
+     },
+     {
+      "ini_s": 1012.4,
+      "fim_s": 1026.3,
+      "tom": "Dó# menor",
+      "bpm": 99
+     },
+     {
+      "ini_s": 1026.3,
+      "fim_s": 1046.8,
+      "tom": "Mi menor",
+      "bpm": 99
+     }
+    ]
+   },
+   "acabamento": {
+    "brilho": 86,
+    "saturacao": 119,
+    "vinheta_borda_centro": 1.05,
+    "grao": 2.1,
+    "quase_pb_%": 6
+   },
+   "apresentador": {
+    "tela_apresentador_%": 46.8,
+    "blocos_apresentador": 67,
+    "apresentador_bloco_mediano_s": 5.25,
+    "apresentador_bloco_medio_s": 7.3,
+    "insercoes": 68,
+    "insercao_mediana_s": 7.375,
+    "insercao_media_s": 8.2
+   }
+  }
+ },
+ "cores": {
+  "AMARELO": {
+   "hex": "#F9E70E",
+   "uso": "Caixa de fato TXT-07, barra de nome, \"LINK NA DESCRIÇÃO\""
+  },
+  "AMARELO-CAPITULO": {
+   "hex": "#E1D124",
+   "uso": "Subtítulos TXT-11"
+  },
+  "AMARELO-CARD": {
+   "hex": "#FCF60B",
+   "uso": "Fundo de card de jogador do Brasil"
+  },
+  "AMARELO-OURO": {
+   "hex": "#FCD20C",
+   "uso": "Palavra gigante, pergunta"
+  },
+  "AMARELO-STAT": {
+   "hex": "#E7B306",
+   "uso": "Faixa TXT-23"
+  },
+  "AMARELO-TATICO": {
+   "hex": "#E1DC0F / #E9BC14",
+   "uso": "Linhas tracejadas, bordas de área, holofote #F0EF39"
+  },
+  "AZUL-3D": {
+   "hex": "#115CCB",
+   "uso": "Texto 3D"
+  },
+  "AZUL-AREA": {
+   "hex": "#2A5765 (translúcido ~60%)",
+   "uso": "Área de espaço em vídeo real"
+  },
+  "AZUL-FORTE": {
+   "hex": "#012DF1",
+   "uso": "Palavra gigante, faixa de pergunta"
+  },
+  "AZUL-INTERROGACAO": {
+   "hex": "#0492C8",
+   "uso": "Dúvida"
+  },
+  "AZUL-MARINHO-CARD": {
+   "hex": "#040E5D",
+   "uso": "Card de jogador"
+  },
+  "BRANCO": {
+   "hex": "#FFFFFF",
+   "uso": "Contorno de recorte, molduras, linhas do campo"
+  },
+  "CAMPO-AZUL": {
+   "hex": "#052C53",
+   "uso": "Campo tático azul-marinho, com grade #093057"
+  },
+  "CAMPO-VINHO": {
+   "hex": "#380607",
+   "uso": "Campo tático vinho escuro"
+  },
+  "CORREDOR": {
+   "hex": "#410000",
+   "uso": "Corredores com grade vermelha"
+  },
+  "DOURADO": {
+   "hex": "#BC9C32 / borda #C9B12A",
+   "uso": "Protagonista na cena 3D"
+  },
+  "GRAFITE": {
+   "hex": "#090909 – #0C100A",
+   "uso": "Fundo de citação e de tática"
+  },
+  "GRAMADO-REAL": {
+   "hex": "#4D9711",
+   "uso": "Gramado da transmissão com saturação alta"
+  },
+  "LARANJA": {
+   "hex": "#FBB05C",
+   "uso": "Título de seção TXT-05"
+  },
+  "LARANJA-OURO": {
+   "hex": "#F9960E",
+   "uso": "Texto de destaque tático"
+  },
+  "PRETO": {
+   "hex": "#000000",
+   "uso": "Telas de título"
+  },
+  "VERDE-CAIXA": {
+   "hex": "#0B940E / #0F9816",
+   "uso": "Caixas de lista TXT-14, TXT-26"
+  },
+  "VERDE-CONE": {
+   "hex": "#4DF610",
+   "uso": "Áreas, cones, \"ESPAÇO\" #3EBA07"
+  },
+  "VERDE-DINHEIRO": {
+   "hex": "#71AB53",
+   "uso": "Valores em dinheiro TXT-21"
+  },
+  "VERDE-GLOW": {
+   "hex": "#15D90E / #11C64C",
+   "uso": "Destaque de jogador, conexões"
+  },
+  "VERDE-NEON": {
+   "hex": "#1FFD0D",
+   "uso": "Palavra gigante positiva"
+  },
+  "VERMELHO": {
+   "hex": "#F3040A",
+   "uso": "Palavra-chave, erro, X"
+  },
+  "VERMELHO-ETIQUETA": {
+   "hex": "#E2181D / #DB1710",
+   "uso": "Etiqueta de nome TXT-16, setas vermelhas #FB0A0F"
+  },
+  "VERMELHO-FUNDO": {
+   "hex": "#2B1313 → #82080B",
+   "uso": "Cenas dramáticas em vermelho escuro"
+  }
+ },
+ "significado_das_cores": {
+  "verde": "certo, chave, espaço, dinheiro",
+  "vermelho": "erro, perigo, drama, rival",
+  "amarelo": "informação, fato, número, atenção",
+  "azul": "dúvida, pergunta",
+  "dourado": "protagonista"
+ },
+ "fontes_sugeridas": {
+  "TXT-01 legenda do gancho": "Bangers / Komika Axis",
+  "TXT-02 frase com palavra vermelha": "Poppins ExtraBold",
+  "TXT-03 palavra gigante": "Archivo Black / Montserrat Black",
+  "TXT-06 citação em papel": "Oswald SemiBold",
+  "TXT-07 a TXT-11 caixas, nomes e capítulos": "Inter Tight Black + Inter",
+  "TXT-13 nome serifado": "Playfair Display",
+  "números e placares": "Bebas Neue"
+ },
+ "tamanhos_em_1080p_px": {
+  "TXT-03": [
+   120,
+   200
+  ],
+  "TXT-11 titulo": 95,
+  "TXT-11 subtitulo": 45,
+  "TXT-01": 85,
+  "TXT-07": 55
+ },
+ "animacao_quadros_24fps": {
+  "MOV-12 pop": [
+   4,
+   6
+  ],
+  "MOV-14 barra": [
+   6,
+   10
+  ],
+  "MOV-15 deslizar": [
+   6,
+   10
+  ],
+  "MOV-16 seta": [
+   10,
+   20
+  ],
+  "TR-02 flash": [
+   2,
+   4
+  ],
+  "TR-04 glitch": [
+   3,
+   8
+  ]
+ },
+ "regras_de_ritmo": {
+  "gancho_longo_s": [
+   45,
+   60
+  ],
+  "plano_gancho_s": [
+   0.7,
+   1.05
+  ],
+  "bloco_apresentador_mediano_s": [
+   5.25,
+   5.75
+  ],
+  "insercao_mediana_s": [
+   7.4,
+   8.25
+  ],
+  "capitulo_a_cada_min": [
+   1.5,
+   3
+  ],
+  "troca_de_trilha_s": [
+   16,
+   37
+  ],
+  "virada_mas_a_cada_s": [
+   30,
+   60
+  ]
+ },
+ "mixagem": {
+  "lufs_alvo": -14,
+  "trilha_abaixo_da_voz_db": [
+   6,
+   7
+  ],
+  "whoosh_abaixo_da_voz_db": [
+   10,
+   15
+  ],
+  "silencio_total": "nunca"
+ }
+}
