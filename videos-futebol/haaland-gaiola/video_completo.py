@@ -439,6 +439,7 @@ def C_palace(t, tl):  # 255.48-259.28
 def C_arsenal(t, tl):  # 259.28-265.20
     f = cena(tl, 'papel', [(0, -60, 0, 1.0), (5.9, 60, 0, 1.04)])
     f = maquina(f, t, 259.3, 'TEMPORADA 2025/26')
+    f = gigante(f, t, 259.46, 'NO ANO SEGUINTE', -380, -300, 110, PRETO, 0.03)
     f = rotulo_mundo(f, t, 261.22, tarja('AS DUAS COPAS NACIONAIS', 64), -380, -120, -1)
     f = tracar(f, t, 261.9, [(-120, 10), (-80, 50), (0, -40)], 0.25, (40, 160, 70), 10)
     f = cair(f, t, 263.4, A_ARS, 420, -40, 6)
@@ -447,7 +448,8 @@ def C_arsenal(t, tl):  # 259.28-265.20
 def C_golpe(t, tl):  # 265.20-269.14
     f = cena(tl, 'vermelho', [(0, 0, 0, 1.0), (3.9, 0, 0, 1.04)])
     f = maquina(f, t, 265.22, 'MAIO DE 2026', 60, 30, (255, 225, 220))
-    f = texto_tela(f, t, 267.28, 'O GOLPE MAIOR', H * 0.52, 250)
+    f = texto_tela(f, t, 265.36, 'MAIO DE 2026', H * 0.3, 110, (255, 225, 220))
+    f = texto_tela(f, t, 267.28, 'O GOLPE MAIOR', H * 0.56, 250)
     dx, dy = tremer(t, 267.82, 18); return deslocar(f, dx, dy)
 
 def C_pepsai(t, tl):  # 269.14-273.44
@@ -536,6 +538,8 @@ def C_volta(t, tl):  # 324.10-329.76
 def C_culpado(t, tl):  # 329.76-338.82
     f = cena(tl, 'papel', [(0, -60, 0, 1.0), (4.5, -60, 0, 1.02), (5.0, 120, 0, 1.02), (9.1, 160, 10, 1.06)])
     f = maquina(f, t, 329.78, 'SETEMBRO DE 2026 · COMISSÃO INDEPENDENTE')
+    f = rotulo_mundo(f, t, 329.92, tarja('SETEMBRO DE 2026', 70), -480, -250, -2)
+    f = deslizar(f, t, 332.06, nota([('COMISSÃO', PRETO), ('INDEPENDENTE', PRETO)], 520, 70), 330, -180, 2)
     f = cair(f, t, 333.98, A_CITY_PB, -480, -10, -4)
     f = carimbo(f, t, 334.7, 'CULPADO', -480, 30, -12, 130)
     f = contador(f, t, 335.62, 336.1, 0, 114, 330, -110, 300, PRETO)
@@ -592,12 +596,14 @@ def C_montanha(t, tl):  # 373.36-380.00
     f = cena(tl, 'papel', [(0, -40, 0, 1.0), (6.6, 40, 0, 1.04)])
     f = maquina(f, t, 373.4, 'TEMPORADA 2026/27')
     pts = [(-760, 100), (-560, -160), (-380, 160), (-180, -220), (20, 200), (220, -60), (420, 220), (620, -200), (780, 60)]
+    f = gigante(f, t, 373.74, 'DENTRO DE CAMPO', 0, -330, 110, PRETO, 0.03)
     f = tracar(f, t, 375.0, pts, 3.0, VERM, 8)
     return rotulo_mundo(f, t, 378.46, marca_texto('MONTANHA-RUSSA', 90), 0, 330, -2)
 
 def C_4jogos(t, tl):  # 380.00-383.50
     f = cena(tl, 'papel', [(0, 0, 0, 1.0), (3.5, 0, 0, 1.04)])
     f = maquina(f, t, 380.02, 'NOVEMBRO · MANCHESTER CITY')
+    f = gigante(f, t, 380.12, 'NOVEMBRO', 0, -250, 120, PRETO, 0.04)
     f = caixas(f, t, 381.52, 'EDED', 0, -40, 0.15, 150)
     return rotulo_mundo(f, t, 382.46, marca_texto('4 JOGOS SEM VENCER', 80), 0, 160, -2)
 
@@ -670,7 +676,8 @@ def C_justica(t, tl):  # 432.30-435.00
 def C_brecha(t, tl):  # 435.00-445.06
     f = cena(tl, 'papel', [(0, -60, 0, 1.0), (10.0, 60, 0, 1.05)])
     f = maquina(f, t, 435.02, 'NA ESPANHA, AINDA CIRCULA A VERSÃO')
-    f = gigante(f, t, 437.98, 'UMA BRECHA', 0, -230, 130, PRETO, 0.03)
+    f = gigante(f, t, 435.16, 'NA ESPANHA', 0, -330, 100, PRETO, 0.03)
+    f = rotulo_mundo(f, t, 437.98, marca_texto('UMA BRECHA', 80), 0, -190, -2)
     f = gigante(f, t, 439.22, '2029', -330, 20, 260, PRETO, 0.05)
     f = gigante(f, t, 440.4, 'OU', 0, 20, 110, (120, 110, 100), 0.05)
     f = gigante(f, t, 440.88, '2030', 330, 20, 260, PRETO, 0.05)
