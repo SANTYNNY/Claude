@@ -1,5 +1,12 @@
 # Cérebro da edição de futebol (canal Canetando)
 
+> ## ⚑ Comece pelo estilo validado
+> O estilo que o usuário **aprovou** (vídeo do Haaland, dez/2026) está em **[0-estilo-validado/ESTILO-CANETANDO.md](0-estilo-validado/ESTILO-CANETANDO.md)** e vale acima do resto desta pasta.
+> - Capas: [0-estilo-validado/CAPAS.md](0-estilo-validado/CAPAS.md) · Roteiro: [0-estilo-validado/ROTEIRO.md](0-estilo-validado/ROTEIRO.md)
+> - **Acervo** (fotos, PNGs, escudos, logos, trechos de vídeo, capas, roteiros): [6-acervo/LEIA.md](6-acervo/LEIA.md), índice em `6-acervo/acervo.json`, miniaturas em `6-acervo/folhas/`
+> - **Motor** (código do vídeo e das capas, projeto novo, guardar no acervo): [7-motor/LEIA.md](7-motor/LEIA.md)
+> - Processo completo: skill `edicao-canetando` (`.claude/skills/edicao-canetando/SKILL.md`)
+
 Esta pasta é a **biblioteca do estilo de edição de futebol**, montada a partir dos 5 vídeos de referência que você enviou. Nas próximas edições, use os elementos daqui em vez de criar do zero.
 
 > Esta biblioteca é diferente de `cerebro/` (cartoon 2D em cenário 3D). Aqui o estilo é o de **vídeo de futebol para YouTube**, com transmissão, fotos, recortes, motion graphics, quadro tático e apresentador.

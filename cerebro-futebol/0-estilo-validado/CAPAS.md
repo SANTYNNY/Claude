@@ -1,0 +1,42 @@
+# Capas do Canetando (regras validadas)
+
+Todas as capas feitas estão em `6-acervo/capas/<projeto>/`, e a folha com as miniaturas em `6-acervo/folhas/capas.jpg`.
+O código de cada estilo está em `7-motor/capas/`.
+
+## Regras fixas (do usuário)
+- **1280×720, sem a logo do canal.**
+- A capa **completa o título, não repete**. São de 2 a 4 palavras. Exemplo: título "O City pode cair, e o Haaland vai junto?" com capa "O FIM DO CITY?".
+- Um rosto só, grande (40–60% da altura), com expressão forte; o olhar vai em direção ao texto.
+  - Não espelhe foto com escudo ou letras na roupa: mude o jogador de lado.
+- O jogador com a **roupa do clube do assunto**: o usuário pediu "coloque o Haaland com roupa do City".
+- Foto em alta resolução sempre que houver. Quando a foto for pequena, avise e peça uma maior.
+- Confira sempre a versão de 320 px (como aparece no celular).
+- Não use foto com marca d'água de outro canal (não se corta a marca).
+- Entregue de 2 a 3 versões e indique uma favorita, com o motivo.
+
+## Modelos que o usuário mandou copiar
+
+| Modelo | Como é | Exemplo nosso |
+|---|---|---|
+| **Gustavo Marques: rosto perto** | Rosto ocupando metade da tela, texto grosso (Inter Black comprimida 80%) branco + palavra em vermelho, ou **tarja vermelha** inclinada com texto branco | `haaland-gaiola/capa_K.png` "O FIM DO CITY?" (a mais aprovada), `capa_I2/I3`, `musiala/capa_N1` |
+| **Gustavo Marques: tela dividida** | Duas fotos lado a lado (antes x depois, sorriso x desespero) e **caixa preta** com linha amarela + linha branca | `haaland-gaiola/capa_J`, `musiala/capa_Q1`, `capa_P3` |
+| **Muniz Fut: foto de jogo** | Foto real cheia e escurecida para o azul, **frase minúscula** branca no topo (Nunito 1000, sombra suave), **seta amarela desenhada à mão** apontando o jogador | `haaland-gaiola/capa_G`, `musiala/capa_N2`, `capa_R1` |
+| **Muniz Fut: fundo branco** | Fundo branco, frase **serifada preta** (DM Serif Display) terminando em ponto ou "?", seta vermelha à mão, recortes, escudos com X vermelho e check verde | `haaland-gaiola/capa_H`, `musiala/capa_N4` |
+| **Victorando** | Fundo escuro vermelho com brilho, recorte grande com contorno branco + brilho, 1–2 palavras gigantes, escudo rachado | `haaland-gaiola/capa_A`, `capa_C`, `musiala/capa_P1`, `capa_N3` (com linha de batimento) |
+| **Colagem (igual ao vídeo)** | Kraft, polaroid com fita, escudo adesivo, carimbo vermelho, marca-texto | `haaland-gaiola/capa_E`, `musiala/capa_P2` |
+| **Preto e branco + vermelho** | Foto dramática em P&B, círculo vermelho à mão no jogador, tarja vermelha | `musiala/capa_R2` |
+
+## Peças reutilizáveis (`capa_base.py`, `capa_muniz_gustavo.py`)
+- `texto(txt, alt, cor, comp=0.8, contorno)`: texto grosso comprimido com sombra.
+- `recorte(nome, alt)`: recorte PNG ampliado com nitidez e contraste.
+- `contorno_luz(img, larg, cor, glow)`: contorno branco + brilho colorido.
+- `escudo_rachado` / `rachar`: escudo com rachaduras.
+- `fundo_vermelho`, `vinheta`, `grao`.
+- `seta_mao(c, [p0, p1, p2], cor)`: seta curva desenhada à mão.
+- `circulo_mao`: círculo à mão.
+- `texto_sombra`: frase minúscula do modelo Muniz.
+- `sombra_em(c, img, x, y)`: cola com sombra.
+- `tarja(...)`: caixa vermelha com texto.
+
+## Títulos
+Dê de 6 a 8 opções em 3 grupos (mistério, gancho do tema e polêmica), todas com menos de 60 caracteres. Recomende 1 ou 2 e diga qual capa combina com cada título.

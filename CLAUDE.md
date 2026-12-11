@@ -9,6 +9,16 @@ Tudo para recriar o estilo com **qualquer tema** (futebol, agricultura, Bíblia,
 - **Para tema novo:** `cerebro/6-temas/temas.md`. **Projeto novo:** `python3 cerebro/7-motor/novo_projeto.py <nome>`.
 - **Depois de acrescentar algo** (personagem, cenário, ficha, miniatura), rode `python3 cerebro/7-motor/ferramentas/gerar_biblioteca_visual.py`.
 
+## Canetando: estilo validado e acervo (obrigatório)
+- **Antes de qualquer edição, capa ou título do canal Canetando**, consulte a biblioteca e siga o estilo validado. Use a skill `edicao-canetando` (`.claude/skills/edicao-canetando/SKILL.md`).
+- O estilo aprovado pelo usuário está em `cerebro-futebol/0-estilo-validado/ESTILO-CANETANDO.md`; capas em `CAPAS.md`; roteiro em `ROTEIRO.md`. Eles valem acima do resto de `cerebro-futebol/` e do plugin `edicao-video-futebol-canal`.
+- **Procure o material no acervo** (`cerebro-futebol/6-acervo/`, índice `acervo.json`, miniaturas em `folhas/`) antes de pedir ao usuário.
+- Vídeo novo: `python3 cerebro-futebol/7-motor/novo_projeto.py <nome>` (motor em `cerebro-futebol/7-motor/`).
+- **Depois de cada vídeo ou capa, guarde tudo no acervo**:
+  - o quê: fotos, PNGs, escudos, logos, trechos de vídeo usados, capas, roteiro e narração;
+  - como: `python3 cerebro-futebol/7-motor/ferramentas/guardar.py`;
+  - registre o que foi aprovado ou reprovado em `ESTILO-CANETANDO.md`.
+
 ## Edição de vídeos de futebol (canal): `cerebro-futebol/`
 Biblioteca separada, montada a partir dos 5 vídeos de referência de edição de futebol (lances, tática, documentário, vídeos longos com apresentador). Comece por `cerebro-futebol/LEIA-PRIMEIRO.md` e `cerebro-futebol/regra-do-estilo.md`. Roteiro: `cerebro-futebol/4-roteiro/` (gancho, storytelling, modelo). Códigos FMT/TXT/COR/GFX/CENA/MOV/TR/EXP/SOM/SFX/GAN/EST/RET em `cerebro-futebol/indice.json`. As regras do cartoon 2D/3D acima não se aplicam a esses vídeos.
 
