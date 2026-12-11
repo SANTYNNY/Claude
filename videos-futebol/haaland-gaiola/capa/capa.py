@@ -93,7 +93,7 @@ c.alpha_composite(h2, (W - h2.width + 150, H - h2.height + pad + 70))
 c = vinheta(c)
 t1 = texto('ELE AFUNDA', 120, (255, 255, 255)); t2 = texto('JUNTO?', 175, (255, 212, 0))
 c.alpha_composite(t1, (34, 30)); c.alpha_composite(t2, (40, 30 + t1.height - 28))
-logo(c); c = grao(c, 7); c.convert('RGB').save('capa_A.png')
+c = grao(c, 7); c.convert('RGB').save('capa_A.png')
 
 # ---------- B: estádio escuro, camisa 2034, grades douradas, tarja amarela ----------
 st = Image.open(IMG + 'F24_real_x_city_2025.jpg').convert('RGB').resize((W, H), Image.LANCZOS).filter(ImageFilter.GaussianBlur(9))
@@ -120,7 +120,7 @@ ImageDraw.Draw(tar).text((30 - b[0], 22 - b[1]), tj, font=ft, fill=(0, 0, 0))
 tar = tar.resize((int(tar.width * 0.8), tar.height), Image.LANCZOS).rotate(3, Image.BICUBIC, expand=True)
 shd = Image.new('RGBA', tar.size, (0, 0, 0, 0)); shd.putalpha(tar.getchannel('A').filter(ImageFilter.GaussianBlur(8)))
 c.alpha_composite(shd, (52, 60 + t1.height + 2)); c.alpha_composite(tar, (40, 60 + t1.height - 12))
-logo(c); c = grao(c, 6); c.convert('RGB').save('capa_B.png')
+c = grao(c, 6); c.convert('RGB').save('capa_B.png')
 
 for n in 'AB':
     Image.open(f'capa_{n}.png').resize((320, 180), Image.LANCZOS).save(f'capa_{n}_celular.png')
