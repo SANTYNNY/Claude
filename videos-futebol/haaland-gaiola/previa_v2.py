@@ -107,6 +107,7 @@ def pb(f, k=1.0):
 yy, xx = np.mgrid[0:H, 0:W]
 RAD = ((((xx - W / 2) / (W / 2)) ** 2 + ((yy - H / 2) / (H / 2)) ** 2)).astype(np.float32)
 VIN = (1 - 0.42 * RAD ** 1.3).clip(0.35, 1)[..., None]
+BORDA_DESF = (np.clip((np.sqrt(RAD) - 0.45) / 0.75, 0, 1) ** 1.3 * 0.75)[..., None]
 VIN_PAPEL = (1 - 0.30 * RAD ** 1.6).clip(0.5, 1)[..., None]
 def grade(f, sat=1.32, c=1.10, quente=1.0, bloom=0.32, vin=True):
     x = f.astype(np.float32)
@@ -118,7 +119,12 @@ def grade(f, sat=1.32, c=1.10, quente=1.0, bloom=0.32, vin=True):
         sm = cv2.resize(hi, (W // 8, H // 8), interpolation=cv2.INTER_AREA)
         sm = cv2.GaussianBlur(sm, (0, 0), 4)
         x += cv2.resize(sm, (W, H)) * bloom * 1.6
-    if vin: x *= VIN
+    if vin:
+        x *= VIN
+        # vinheta de desfoque fraco nas bordas (como no modelo): centro nítido, bordas levemente desfocadas
+        sm = cv2.resize(x, (W // 4, H // 4), interpolation=cv2.INTER_AREA)
+        sm = cv2.resize(cv2.GaussianBlur(sm, (0, 0), 1.6), (W, H))
+        x = x * (1 - BORDA_DESF) + sm * BORDA_DESF
     return x.clip(0, 255).astype(np.uint8)
 
 def cobrir(img, s, fx, fy, ox=0, oy=0):
