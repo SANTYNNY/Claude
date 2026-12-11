@@ -3,7 +3,7 @@
 > ## ⚑ Comece pelo estilo validado
 > O estilo que o usuário **aprovou** (vídeo do Haaland, dez/2026) está em **[0-estilo-validado/ESTILO-CANETANDO.md](0-estilo-validado/ESTILO-CANETANDO.md)** e vale acima do resto desta pasta.
 > - Capas: [0-estilo-validado/CAPAS.md](0-estilo-validado/CAPAS.md) · Roteiro: [0-estilo-validado/ROTEIRO.md](0-estilo-validado/ROTEIRO.md)
-> - **Acervo** (fotos, PNGs, escudos, logos, trechos de vídeo, capas, roteiros): [6-acervo/LEIA.md](6-acervo/LEIA.md), índice em `6-acervo/acervo.json`, miniaturas em `6-acervo/folhas/`
+> - **Acervo** (fotos, PNGs, escudos, logos, objetos, capas, roteiros): [6-acervo/LEIA.md](6-acervo/LEIA.md), índice em `6-acervo/acervo.json`, miniaturas em `6-acervo/folhas/`
 > - **Motor** (código do vídeo e das capas, projeto novo, guardar no acervo): [7-motor/LEIA.md](7-motor/LEIA.md)
 > - Processo completo: skill `edicao-canetando` (`.claude/skills/edicao-canetando/SKILL.md`)
 

@@ -1,6 +1,6 @@
 ---
 name: edicao-canetando
-description: Cria vídeos, capas e títulos do canal de futebol Canetando no estilo que o usuário validou (edição híbrida de imagem real + colagem de papel, modelo R3 "A La Liga acabou..."), reaproveitando o acervo local de fotos, PNGs, escudos, trechos de vídeo e capas. Use para todo vídeo, prévia, refino, capa ou título do Canetando, ou quando o usuário mandar narração, roteiro ou material de futebol.
+description: Cria vídeos, capas e títulos do canal de futebol Canetando no estilo que o usuário validou (edição híbrida de imagem real + colagem de papel, modelo R3 "A La Liga acabou..."), reaproveitando o acervo local de fotos, PNGs, escudos, logos, objetos e capas. Use para todo vídeo, prévia, refino, capa ou título do Canetando, ou quando o usuário mandar narração, roteiro ou material de futebol.
 ---
 
 # Edição Canetando (estilo validado)
@@ -11,7 +11,7 @@ Este processo vale acima do plugin `edicao-video-futebol-canal` quando houver co
 ## 0. Leia antes de começar (sempre)
 1. `cerebro-futebol/0-estilo-validado/ESTILO-CANETANDO.md`: o estilo aprovado, as funções do motor e o registro do que foi aprovado ou reprovado.
 2. `cerebro-futebol/0-estilo-validado/CAPAS.md` (se houver capa ou título) e `ROTEIRO.md` (se houver roteiro).
-3. `cerebro-futebol/6-acervo/acervo.json` e `6-acervo/folhas/*.jpg`: o que já existe (pessoas, PNGs, escudos, trechos, capas).
+3. `cerebro-futebol/6-acervo/acervo.json` e `6-acervo/folhas/*.jpg`: o que já existe (pessoas, PNGs, escudos, logos, objetos, capas).
 4. `cerebro-futebol/7-motor/LEIA.md`: como usar o código.
 5. A referência visual é o vídeo R3 (`5-referencias/folhas-de-contato/R3_laliga/`). Nosso vídeo pronto serve só como código reutilizável e lembrete do aprovado.
 
@@ -49,12 +49,12 @@ Este processo vale acima do plugin `edicao-video-futebol-canal` quando houver co
 - Nunca remova, corte ou tape marca d'água de outro canal (tela cheia sem zoom, ou card).
 - Não invente fatos nem citações. Use "segundo a imprensa..." no que não está confirmado.
 - Avise uma vez sobre risco de Content ID em trechos de transmissão.
-- Commit e push no branch de trabalho; arquivos grandes (vídeos de fonte, render final) não vão para o git.
+- Commit e push no branch de trabalho; vídeos (fontes, trechos, render final) não vão para o git.
 
 ## 4. Depois de cada entrega (obrigatório, sem o usuário pedir)
 1. Guarde tudo com `python3 cerebro-futebol/7-motor/ferramentas/guardar.py <tipo> <arquivo> ...`:
    - fotos → `foto <arq> <pessoa>`; recortes → `png <arq> <pessoa>`; escudos → `escudo <arq> <clube>`;
-   - trechos usados (corte de 6,5 s com ffmpeg) → `video`;
+   - **não guarde vídeos** (lances, entrevistas, render final): cada vídeo fala de um assunto;
    - capas → `capa <arq> <projeto>`; narração e MATERIAIS → `roteiro <arq> <projeto>`.
 2. Rode `gerar_acervo.py` (o `guardar.py` já roda).
 3. Se o usuário aprovou ou reprovou algo novo, acrescente ao "Registro de aprovações" em `ESTILO-CANETANDO.md`, à seção certa de `CAPAS.md` e, se for técnica nova, ao motor (`7-motor/`).

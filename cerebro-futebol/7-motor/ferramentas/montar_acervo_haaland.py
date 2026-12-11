@@ -48,17 +48,4 @@ cp(f'{P}/imagens/LOGO_canetando_extraida.png', f'{A}/logos/canetando/logo_caneta
 # animação de inscreva-se do usuário (fundo verde)
 cp(f'{P}/fontes/inscreva.mp4', f'{A}/animacoes/inscreva-se_fundo_verde.mp4')
 
-# trechos de vídeo usados (6 s a partir de cada início usado), 1080p, sem cortar a marca d'água de terceiros
-descr = {'V01': 'haaland_salzburg_gols', 'V02': 'haaland_dortmund_gols', 'V03': 'haaland_city_premier_22-23_gols', 'V04': 'final_champions_2023_city',
- 'V09': 'final_copa_inglaterra_2025_palace_x_city', 'V10': 'guardiola_despedida_2026', 'V11': 'noruega_x_brasil_copa_2026_vertical',
- 'V12': 'city_x_arsenal_var_vertical', 'V13': 'haaland_entrevista_napoli', 'V14': 'haaland_gol_leeds', 'V16': 'rafaela_pimenta_entrevista'}
-src = open(f'{P}/previa_v3.py').read() + open(f'{P}/video_completo.py').read()
-usos = sorted(set((m.group(1), float(m.group(2))) for m in re.finditer(r"'(V\d\d)',\s*([0-9.]+)", src)))
-for v, ini in usos:
-    entrada = f'{P}/fontes/{v}.mp4'
-    saida = f'{A}/videos/trechos/{v}_{descr[v]}_{int(ini):04d}s.mp4'
-    if os.path.exists(saida): continue
-    os.makedirs(os.path.dirname(saida), exist_ok=True)
-    subprocess.run(['ffmpeg', '-v', 'error', '-y', '-ss', str(max(0, ini - 0.5)), '-i', entrada, '-t', '6.5', '-vf', "scale='min(1920,iw)':-2",
-                    '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '22', '-c:a', 'aac', '-b:a', '128k', saida])
-print(len(usos), 'trechos')
+# (vídeos não se guardam no acervo: cada vídeo fala de um assunto)

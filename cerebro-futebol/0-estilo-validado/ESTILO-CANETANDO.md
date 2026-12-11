@@ -111,7 +111,8 @@ Cada cena ocupa o mundo `BW=W+900 × BH=H+600`, e a câmera percorre keyframes c
 
 ## 9. Depois de cada vídeo (obrigatório)
 
-Guarde tudo no acervo com `7-motor/ferramentas/guardar.py`: fotos, PNGs, escudos, trechos usados, capas, roteiro e narração.
+Guarde no acervo com `7-motor/ferramentas/guardar.py`: fotos, PNGs, escudos, logos, objetos, capas, roteiro e narração.
+**Vídeos não se guardam** (lances, entrevistas, render final): cada vídeo fala de um assunto, então eles não se reaproveitam. A exceção é a animação de inscreva-se, que entra em todo vídeo.
 Depois rode `gerar_acervo.py` e registre neste documento o que o usuário aprovou ou reprovou.
 
 ### Registro de aprovações
