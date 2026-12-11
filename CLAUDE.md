@@ -1,6 +1,13 @@
 # Regras do projeto
 
-## O cérebro do estilo: `cerebro/`
+## Dois estilos, dois cérebros (escolha pelo estilo do vídeo e não misture)
+- **Cartoon 2D em cenário 3D** (vídeos curtos 9:16): `cerebro/`. Todas as regras abaixo valem para ele.
+- **Sitcom 2D de futebol / reality show na mansão** (16:9, tudo 2D, caricaturas, confessionários): `cerebro-futebol-2d/`. Comece por `cerebro-futebol-2d/LEIA-PRIMEIRO.md` e siga `cerebro-futebol-2d/regra-do-estilo.md`.
+  - Nesse estilo, as regras de "fundo 3D" e "personagem de cabeça branca" **não se aplicam**.
+  - Valem: referência sempre nos 5 vídeos originais (`cerebro-futebol-2d/5-referencias/`), elenco original, códigos da biblioteca em cada plano e curvas de velocidade em todo movimento.
+  - Fluxo: o usuário gera as imagens com os prompts e o Claude anima (`cerebro-futebol-2d/7-producao/`).
+
+## O cérebro do estilo cartoon 2D em cenário 3D: `cerebro/`
 Tudo para recriar o estilo com **qualquer tema** (futebol, agricultura, Bíblia, história...) fica em `cerebro/`. Comece por `cerebro/LEIA-PRIMEIRO.md`. A regra completa está em `cerebro/regra-do-estilo.md`.
 - **Para achar um elemento:**
   - procure o código ou a palavra em `cerebro/indice.json` (ou em `cerebro/biblioteca-visual.html`)

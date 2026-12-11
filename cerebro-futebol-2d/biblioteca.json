@@ -1,0 +1,1286 @@
+{
+ "estilo": "sitcom 2D de futebol (reality show na mansão)",
+ "referencias": "5-referencias/",
+ "itens": {
+  "TR-CONTORNO": {
+   "doc": "1-estilo/07-paleta-luz-texturas.md",
+   "Token": "TR-CONTORNO",
+   "Hex": "#231608 (de #1F150C a #2E1C13)",
+   "Uso": "contorno e linhas internas. Nunca preto puro"
+  },
+  "ES-BRANCO": {
+   "doc": "1-estilo/07-paleta-luz-texturas.md",
+   "Token": "ES-BRANCO",
+   "Hex": "#F8F6EF",
+   "Uso": "esclera, dentes, camisa branca (branco levemente quente)"
+  },
+  "BO-INTERIOR": {
+   "doc": "1-estilo/07-paleta-luz-texturas.md",
+   "Token": "BO-INTERIOR",
+   "Hex": "#5A1F1F",
+   "Uso": "interior da boca aberta"
+  },
+  "BO-LINGUA": {
+   "doc": "1-estilo/07-paleta-luz-texturas.md",
+   "Token": "BO-LINGUA",
+   "Hex": "#E58A8A",
+   "Uso": "língua"
+  },
+  "PE-CLARA": {
+   "doc": "1-estilo/07-paleta-luz-texturas.md",
+   "Token": "PE-CLARA / sombra",
+   "Hex": "#F4D8C8 / #D0B292",
+   "Uso": "pele clara rosada"
+  },
+  "PE-MEDIA": {
+   "doc": "1-estilo/07-paleta-luz-texturas.md",
+   "Token": "PE-MEDIA / sombra",
+   "Hex": "#DDA281 / #B88365",
+   "Uso": "pele média (bronzeada)"
+  },
+  "PE-MORENA": {
+   "doc": "1-estilo/07-paleta-luz-texturas.md",
+   "Token": "PE-MORENA / sombra",
+   "Hex": "#B18E73 / #765D4C",
+   "Uso": "pele morena"
+  },
+  "PE-ESCURA": {
+   "doc": "1-estilo/07-paleta-luz-texturas.md",
+   "Token": "PE-ESCURA / sombra",
+   "Hex": "#593D3C / #3A2626",
+   "Uso": "pele negra"
+  },
+  "CAB-GRISALHO": {
+   "doc": "1-estilo/07-paleta-luz-texturas.md",
+   "Token": "CAB-GRISALHO",
+   "Hex": "#C9C8C8 com fios #9A9A9A",
+   "Uso": "cabelo grisalho"
+  },
+  "PAL-MANSAO-DIA": {
+   "doc": "1-estilo/07-paleta-luz-texturas.md",
+   "Código": "PAL-MANSAO-DIA",
+   "Ambiente": "salas internas da mansão",
+   "Cores dominantes (ordem de área)": "#F8F2D5 #F4EDC6 (parede creme) · #594D3C (madeira) · #8F2A2A (veludo vinho) · #D7BC79 (dourado)"
+  },
+  "PAL-SALAO-NOITE": {
+   "doc": "1-estilo/07-paleta-luz-texturas.md",
+   "Código": "PAL-SALAO-NOITE",
+   "Ambiente": "jantar, piano",
+   "Cores dominantes (ordem de área)": "#2E3550 (janela noite) · #F0E8D0 (parede) · #7A1E1E (cortina) · #C9A44A (ouro) · luz de vela #FFE7A0"
+  },
+  "PAL-FLORESTA": {
+   "doc": "1-estilo/07-paleta-luz-texturas.md",
+   "Código": "PAL-FLORESTA",
+   "Ambiente": "exterior com mata",
+   "Cores dominantes (ordem de área)": "#0B4509 #0D2208 #392513 · pele #D58863 em destaque"
+  },
+  "PAL-COZINHA-TV": {
+   "doc": "1-estilo/07-paleta-luz-texturas.md",
+   "Código": "PAL-COZINHA-TV",
+   "Ambiente": "estúdio de programa",
+   "Cores dominantes (ordem de área)": "#FEFEFE (branco dominante 60%) · #171D3B (bandeirinhas azul-marinho) · #9EC5E4 · #F5C392"
+  },
+  "PAL-QUARTO-LILAS": {
+   "doc": "1-estilo/07-paleta-luz-texturas.md",
+   "Código": "PAL-QUARTO-LILAS",
+   "Ambiente": "alojamento",
+   "Cores dominantes (ordem de área)": "#F3E9E1 · #B19DAD (lilás acinzentado) · #817058 · #D11220 (acento)"
+  },
+  "PAL-FESTA": {
+   "doc": "1-estilo/07-paleta-luz-texturas.md",
+   "Código": "PAL-FESTA",
+   "Ambiente": "festa à noite",
+   "Cores dominantes (ordem de área)": "#7C5590 (roxo 64%) · #B60C03 · #452029 + lasers e luzes coloridas que piscam a cada ~0,5 s"
+  },
+  "PAL-CARTELA": {
+   "doc": "1-estilo/07-paleta-luz-texturas.md",
+   "Código": "PAL-CARTELA",
+   "Ambiente": "apresentação",
+   "Cores dominantes (ordem de área)": "#6D4F23 #926C32 (fundo marrom dourado) · #EEAF2D #FBEE97 (brilhos)"
+  },
+  "PAL-AEREA": {
+   "doc": "1-estilo/07-paleta-luz-texturas.md",
+   "Código": "PAL-AEREA",
+   "Ambiente": "mansão vista de cima",
+   "Cores dominantes (ordem de área)": "#6E8F2E (gramado) · #8A4E2C (penhasco) · #2BB7C9 (água turquesa) · #E9E2B8 (pedra)"
+  },
+  "TR01": {
+   "doc": "1-estilo/08-edicao-ritmo.md",
+   "Código": "TR01",
+   "Nome": "Corte seco",
+   "Como é": "troca direta de plano",
+   "Quando": "85% das trocas, sempre no diálogo campo-contracampo"
+  },
+  "TR02": {
+   "doc": "1-estilo/08-edicao-ritmo.md",
+   "Código": "TR02",
+   "Nome": "Chicote",
+   "Como é": "whip pan de 4–6 quadros (0,2 s) com borrão de movimento forte na direção do giro. Sai de um plano e chega no outro",
+   "Quando": "mudança de lugar, entrada de gag, troca entre cartelas"
+  },
+  "TR03": {
+   "doc": "1-estilo/08-edicao-ritmo.md",
+   "Código": "TR03",
+   "Nome": "Flash dourado",
+   "Como é": "clarão amarelo-dourado de 4–8 quadros com rosto borrado",
+   "Quando": "abertura e passagem das cartelas para o título"
+  },
+  "TR04": {
+   "doc": "1-estilo/08-edicao-ritmo.md",
+   "Código": "TR04",
+   "Nome": "Corte para confessionário",
+   "Como é": "corte seco para o personagem sentado olhando a câmera, com a placa de nome entrando",
+   "Quando": "comentário sobre a cena anterior"
+  },
+  "TR05": {
+   "doc": "1-estilo/08-edicao-ritmo.md",
+   "Código": "TR05",
+   "Nome": "Corte para inserção gráfica",
+   "Como é": "corte seco para tela cheia de objeto (livro de receitas, celular em ponto de vista, placa) com texto desenhado",
+   "Quando": "explicar plano, receita ou mensagem"
+  },
+  "TR06": {
+   "doc": "1-estilo/08-edicao-ritmo.md",
+   "Código": "TR06",
+   "Nome": "Íris/vinheta de binóculo",
+   "Como é": "máscara preta com 2 círculos",
+   "Quando": "ponto de vista de quem espia"
+  },
+  "TR07": {
+   "doc": "1-estilo/08-edicao-ritmo.md",
+   "Código": "TR07",
+   "Nome": "Fade para preto",
+   "Como é": "12–24 quadros",
+   "Quando": "só antes dos créditos"
+  },
+  "GR01": {
+   "doc": "1-estilo/08-edicao-ritmo.md",
+   "Código": "GR01",
+   "Elemento": "Placa de nome (lower third)",
+   "Especificação": "retângulo marrom-escuro #2A1A0E com borda dourada fina. Nome em CAIXA ALTA, fonte sem serifa fina e dourada; abaixo, clube em fonte cursiva branca entre dois traços. Canto inferior esquerdo (às vezes direito), cerca de 22% da largura. Entra com brilho que varre da esquerda para a direita (6 quadros) e sai igual, depois de ~2,5 s. Só aparece na primeira fala de cada personagem no episódio."
+  },
+  "GR02": {
+   "doc": "1-estilo/08-edicao-ritmo.md",
+   "Código": "GR02",
+   "Elemento": "Cartela de apresentação",
+   "Especificação": "fundo PAL-CARTELA com raios de luz e partículas. Personagem de corpo inteiro num lado, nome em cursiva dourada grande no outro, com traço sublinhado. Antes vem 1 close dele falando a piada, com uma letra gigante dourada do título passando atrás."
+  },
+  "GR03": {
+   "doc": "1-estilo/08-edicao-ritmo.md",
+   "Código": "GR03",
+   "Elemento": "Título",
+   "Especificação": "letras serifadas douradas em caixa alta, com palavra pequena cursiva acima e traços dos lados. Todo o elenco em fila embaixo."
+  },
+  "GR04": {
+   "doc": "1-estilo/08-edicao-ritmo.md",
+   "Código": "GR04",
+   "Elemento": "Logo da emissora",
+   "Especificação": "marca-d'água pequena no canto superior direito, cinza a 50% (opcional no nosso)"
+  },
+  "GR05": {
+   "doc": "1-estilo/08-edicao-ritmo.md",
+   "Código": "GR05",
+   "Elemento": "Inserção de texto desenhado",
+   "Especificação": "letras de mão em placas, cartazes, livros e telas. Faz parte do cenário, nunca legenda por cima."
+  },
+  "GR06": {
+   "doc": "1-estilo/08-edicao-ritmo.md",
+   "Código": "GR06",
+   "Elemento": "Cartela \"inscreva-se\"",
+   "Especificação": "depois dos créditos: palavra cursiva dourada no canto e um personagem fazendo uma última piada"
+  },
+  "AR-01": {
+   "doc": "2-personagens/02-anatomia-e-personagens.md",
+   "Código": "AR-01",
+   "Arquétipo": "Técnico vilão vaidoso",
+   "Visual na referência": "grisalho, olheiras fundas, sobrancelha franzida, agasalho cinza com iniciais ou terno escuro com camisa branca",
+   "Função cômica": "arrogante, ciumento, plano mirabolante que falha, \"eu sou o mais importante\"",
+   "Onde": "c01, c02, c03"
+  },
+  "AR-02": {
+   "doc": "2-personagens/02-anatomia-e-personagens.md",
+   "Código": "AR-02",
+   "Arquétipo": "Capanga fiel",
+   "Visual na referência": "cabelo afro gigante, rosto comprido, olhar perdido",
+   "Função cômica": "obedece cegamente, sempre ao lado do chefe, piadas mudas",
+   "Onde": "c01, c02"
+  },
+  "AR-03": {
+   "doc": "2-personagens/02-anatomia-e-personagens.md",
+   "Código": "AR-03",
+   "Arquétipo": "Técnico estrategista obcecado",
+   "Visual na referência": "careca, barba grisalha curta, suéter cinza",
+   "Função cômica": "fala rápido demais, plano tático para tudo, intensidade",
+   "Onde": "c02, c03"
+  },
+  "AR-04": {
+   "doc": "2-personagens/02-anatomia-e-personagens.md",
+   "Código": "AR-04",
+   "Arquétipo": "Técnico gente boa / bonachão",
+   "Visual na referência": "loiro desgrenhado, óculos, barba, sorriso largo, agasalho do clube",
+   "Função cômica": "simpático e abraçador. Vira rival-amigo do estrategista",
+   "Onde": "c02, c03"
+  },
+  "AR-05": {
+   "doc": "2-personagens/02-anatomia-e-personagens.md",
+   "Código": "AR-05",
+   "Arquétipo": "Técnico otimista azarado",
+   "Visual na referência": "cabelo escuro penteado, cachecol, sorriso nervoso",
+   "Função cômica": "quer ganhar *qualquer* troféu, termina em último",
+   "Onde": "c03"
+  },
+  "AR-06": {
+   "doc": "2-personagens/02-anatomia-e-personagens.md",
+   "Código": "AR-06",
+   "Arquétipo": "Craque ingênuo / bobo",
+   "Visual na referência": "loiro de rosto comprido, olhos azuis grandes, expressão vazia",
+   "Função cômica": "não entende as coisas, repete falas, vira motivo de gag (\"mais uma vez\")",
+   "Onde": "c02, c03, c05"
+  },
+  "AR-07": {
+   "doc": "2-personagens/02-anatomia-e-personagens.md",
+   "Código": "AR-07",
+   "Arquétipo": "Estrela vaidosa",
+   "Visual na referência": "cabelo arrumado, sorriso de comercial, pose de herói, às vezes óculos escuros",
+   "Função cômica": "só pensa na própria imagem, recordes e dinheiro",
+   "Onde": "c01, c04, c05"
+  },
+  "AR-08": {
+   "doc": "2-personagens/02-anatomia-e-personagens.md",
+   "Código": "AR-08",
+   "Arquétipo": "Jovem promessa assediada pelos \"caros\"",
+   "Visual na referência": "loiro de franja com tiara, bochechas rosadas, rosto inexpressivo",
+   "Função cômica": "é seduzido pelo grupo rico e volta para os amigos no fim",
+   "Onde": "c04"
+  },
+  "AR-09": {
+   "doc": "2-personagens/02-anatomia-e-personagens.md",
+   "Código": "AR-09",
+   "Arquétipo": "Grupo dos ricos (\"os caros\")",
+   "Visual na referência": "roupas de grife: jaquetas, boné virado, correntes, óculos de sol, patinete elétrico",
+   "Função cômica": "humilham os outros, compram tudo, fecham o lugar",
+   "Onde": "c04"
+  },
+  "AR-10": {
+   "doc": "2-personagens/02-anatomia-e-personagens.md",
+   "Código": "AR-10",
+   "Arquétipo": "Amigos leais do time pequeno",
+   "Visual na referência": "3–4 jovens de uniforme amarelo e preto",
+   "Função cômica": "o coração da história, sofrem e vencem no fim",
+   "Onde": "c04"
+  },
+  "AR-11": {
+   "doc": "2-personagens/02-anatomia-e-personagens.md",
+   "Código": "AR-11",
+   "Arquétipo": "Cartola corrupto",
+   "Visual na referência": "careca, terno, sorriso falso, mãos juntas",
+   "Função cômica": "só pensa em patrocinador, \"construímos em uma noite\"",
+   "Onde": "c05"
+  },
+  "AR-12": {
+   "doc": "2-personagens/02-anatomia-e-personagens.md",
+   "Código": "AR-12",
+   "Arquétipo": "Sorridente apaixonado",
+   "Visual na referência": "barba cheia, cabelo crespo, sorriso enorme",
+   "Função cômica": "positividade absurda, \"very likeable\"",
+   "Onde": "c01, c02, c03"
+  },
+  "AR-13": {
+   "doc": "2-personagens/02-anatomia-e-personagens.md",
+   "Código": "AR-13",
+   "Arquétipo": "Jurados ranzinzas",
+   "Visual na referência": "dois técnicos velhos, de cardigã e de camisa social",
+   "Função cômica": "julgam com desdém, o \"especial\" fala de si mesmo",
+   "Onde": "c03"
+  },
+  "AR-14": {
+   "doc": "2-personagens/02-anatomia-e-personagens.md",
+   "Código": "AR-14",
+   "Arquétipo": "Mascote-apresentador",
+   "Visual na referência": "bola de futebol com olhos esbugalhados de sapo, boca de lábios enormes, terno",
+   "Função cômica": "apresenta o programa extra depois dos créditos",
+   "Onde": "c05 (e cartela final)"
+  },
+  "AR-15": {
+   "doc": "2-personagens/02-anatomia-e-personagens.md",
+   "Código": "AR-15",
+   "Arquétipo": "Figurantes em fila",
+   "Visual na referência": "elenco inteiro em pé, em fila, uniformes iguais",
+   "Função cômica": "reação em grupo, plano de conjunto",
+   "Onde": "todos"
+  },
+  "EX01": {
+   "doc": "2-personagens/03-expressoes-bocas-olhos.md",
+   "Código": "EX01",
+   "Nome": "Neutro falando",
+   "Sobrancelhas": "relaxadas",
+   "Olhos": "abertos, pupila central",
+   "Boca": "visemas",
+   "Extra": "gesto de mão",
+   "Ref.": "c01 57 s"
+  },
+  "EX02": {
+   "doc": "2-personagens/03-expressoes-bocas-olhos.md",
+   "Código": "EX02",
+   "Nome": "Presunção / olhos fechados",
+   "Sobrancelhas": "erguidas no meio",
+   "Olhos": "fechados, pálpebra curva para baixo",
+   "Boca": "sorriso de canto com dentes",
+   "Extra": "queixo erguido",
+   "Ref.": "c01 57,6 s"
+  },
+  "EX03": {
+   "doc": "2-personagens/03-expressoes-bocas-olhos.md",
+   "Código": "EX03",
+   "Nome": "Raiva contida",
+   "Sobrancelhas": "em V fortíssimo",
+   "Olhos": "semicerrados, olheiras",
+   "Boca": "dentes cerrados à mostra",
+   "Extra": "rugas na testa",
+   "Ref.": "c02 140 s"
+  },
+  "EX04": {
+   "doc": "2-personagens/03-expressoes-bocas-olhos.md",
+   "Código": "EX04",
+   "Nome": "Fúria total",
+   "Sobrancelhas": "V extremo",
+   "Olhos": "arregalados, veias vermelhas, pupila minúscula",
+   "Boca": "boca em arco para baixo e tremendo",
+   "Extra": "pele e fundo vermelhos (FX)",
+   "Ref.": "c01 94 s"
+  },
+  "EX05": {
+   "doc": "2-personagens/03-expressoes-bocas-olhos.md",
+   "Código": "EX05",
+   "Nome": "Grito apontando",
+   "Sobrancelhas": "V",
+   "Olhos": "arregalados",
+   "Boca": "boca em \"O\" ou aberta gritando",
+   "Extra": "dedo apontado para a câmera ou para alguém",
+   "Ref.": "c01 134 s"
+  },
+  "EX06": {
+   "doc": "2-personagens/03-expressoes-bocas-olhos.md",
+   "Código": "EX06",
+   "Nome": "Desdém / encolher de ombros",
+   "Sobrancelhas": "uma erguida",
+   "Olhos": "olhar de lado",
+   "Boca": "sorriso torto com dentes",
+   "Extra": "ombros sobem, palmas para cima",
+   "Ref.": "c01 139 s"
+  },
+  "EX07": {
+   "doc": "2-personagens/03-expressoes-bocas-olhos.md",
+   "Código": "EX07",
+   "Nome": "Tristeza boba",
+   "Sobrancelhas": "caídas para fora (forma de telhado)",
+   "Olhos": "abertos, olhando para cima",
+   "Boca": "boca pequena ondulada",
+   "Extra": "—",
+   "Ref.": "c01 141 s"
+  },
+  "EX08": {
+   "doc": "2-personagens/03-expressoes-bocas-olhos.md",
+   "Código": "EX08",
+   "Nome": "Choque",
+   "Sobrancelhas": "erguidas e curvas",
+   "Olhos": "fechados com força ou arregalados",
+   "Boca": "boca muito aberta, dentes de cima e língua",
+   "Extra": "cabeça para trás",
+   "Ref.": "c01 136 s"
+  },
+  "EX09": {
+   "doc": "2-personagens/03-expressoes-bocas-olhos.md",
+   "Código": "EX09",
+   "Nome": "Sorriso orgulhoso",
+   "Sobrancelhas": "erguidas",
+   "Olhos": "abertos ou fechados",
+   "Boca": "sorriso enorme, duas fileiras de dentes",
+   "Extra": "braços abertos, peito estufado",
+   "Ref.": "c01 28 s"
+  },
+  "EX10": {
+   "doc": "2-personagens/03-expressoes-bocas-olhos.md",
+   "Código": "EX10",
+   "Nome": "Explicando",
+   "Sobrancelhas": "erguidas no meio",
+   "Olhos": "abertos, para o interlocutor",
+   "Boca": "aberta falando",
+   "Extra": "mão no peito ou palma aberta",
+   "Ref.": "c02 56 s"
+  },
+  "EX11": {
+   "doc": "2-personagens/03-expressoes-bocas-olhos.md",
+   "Código": "EX11",
+   "Nome": "Olhar de lado (julgando)",
+   "Sobrancelhas": "uma reta e uma levantada",
+   "Olhos": "pupilas no canto",
+   "Boca": "sorriso fechado ou linha reta",
+   "Extra": "—",
+   "Ref.": "c02 64 s"
+  },
+  "EX12": {
+   "doc": "2-personagens/03-expressoes-bocas-olhos.md",
+   "Código": "EX12",
+   "Nome": "Sorriso cínico",
+   "Sobrancelhas": "baixas",
+   "Olhos": "semicerrados, olhar de lado",
+   "Boca": "sorriso torto com dentes",
+   "Extra": "segura objeto e mostra",
+   "Ref.": "c02 150 s"
+  },
+  "EX13": {
+   "doc": "2-personagens/03-expressoes-bocas-olhos.md",
+   "Código": "EX13",
+   "Nome": "Encantado",
+   "Sobrancelhas": "muito erguidas",
+   "Olhos": "abertos, brilho",
+   "Boca": "boca aberta pequena \"oh\"",
+   "Extra": "mãos no rosto",
+   "Ref.": "c03 152 s"
+  },
+  "EX14": {
+   "doc": "2-personagens/03-expressoes-bocas-olhos.md",
+   "Código": "EX14",
+   "Nome": "Recusa",
+   "Sobrancelhas": "franzidas",
+   "Olhos": "olhar de lado",
+   "Boca": "dentes cerrados",
+   "Extra": "palma erguida para a câmera (\"pare\")",
+   "Ref.": "c03 191 s"
+  },
+  "EX15": {
+   "doc": "2-personagens/03-expressoes-bocas-olhos.md",
+   "Código": "EX15",
+   "Nome": "Pânico",
+   "Sobrancelhas": "erguidas e tortas",
+   "Olhos": "pupilas pequenas",
+   "Boca": "boca torta",
+   "Extra": "mão no peito, corpo curvado",
+   "Ref.": "c05 300 s"
+  },
+  "EX16": {
+   "doc": "2-personagens/03-expressoes-bocas-olhos.md",
+   "Código": "EX16",
+   "Nome": "Fala animada confiante",
+   "Sobrancelhas": "erguidas",
+   "Olhos": "olhar para a lente",
+   "Boca": "aberta com dentes",
+   "Extra": "xícara ou objeto na mão, palma aberta",
+   "Ref.": "c05 158 s"
+  },
+  "EX17": {
+   "doc": "2-personagens/03-expressoes-bocas-olhos.md",
+   "Código": "EX17",
+   "Nome": "Vazio / sem entender",
+   "Sobrancelhas": "neutras e altas",
+   "Olhos": "olhar perdido, pupilas pequenas",
+   "Boca": "boca entreaberta ou lábios grossos",
+   "Extra": "bochecha rosada",
+   "Ref.": "c04 89 s"
+  },
+  "EX18": {
+   "doc": "2-personagens/03-expressoes-bocas-olhos.md",
+   "Código": "EX18",
+   "Nome": "Gargalhada",
+   "Sobrancelhas": "erguidas",
+   "Olhos": "fechados em arco",
+   "Boca": "boca enorme aberta",
+   "Extra": "corpo para trás, mão na barriga",
+   "Ref.": "c04 263 s"
+  },
+  "EX19": {
+   "doc": "2-personagens/03-expressoes-bocas-olhos.md",
+   "Código": "EX19",
+   "Nome": "Eletrocutado",
+   "Sobrancelhas": "arrepiadas",
+   "Olhos": "arregalados",
+   "Boca": "dentes cerrados tremendo",
+   "Extra": "contorno brilhante amarelo, alternando com raio-x de esqueleto (FX)",
+   "Ref.": "c04 325 s"
+  },
+  "EX20": {
+   "doc": "2-personagens/03-expressoes-bocas-olhos.md",
+   "Código": "EX20",
+   "Nome": "Pós-explosão",
+   "Sobrancelhas": "caídas",
+   "Olhos": "piscando lento",
+   "Boca": "boca aberta",
+   "Extra": "cabelo frito arrepiado, fuligem no rosto e na roupa",
+   "Ref.": "c04 340 s"
+  },
+  "BO-X": {
+   "doc": "2-personagens/03-expressoes-bocas-olhos.md",
+   "Código": "BO-X",
+   "Som": "silêncio",
+   "Forma": "boca fechada, linha com cantos neutros (ou o sorriso da expressão)"
+  },
+  "BO-A": {
+   "doc": "2-personagens/03-expressoes-bocas-olhos.md",
+   "Código": "BO-A",
+   "Som": "A, Á",
+   "Forma": "bem aberta, dentes de cima visíveis, língua no fundo"
+  },
+  "BO-E": {
+   "doc": "2-personagens/03-expressoes-bocas-olhos.md",
+   "Código": "BO-E",
+   "Som": "E, É, I",
+   "Forma": "aberta na horizontal, as duas fileiras de dentes juntas (sorriso falado)"
+  },
+  "BO-O": {
+   "doc": "2-personagens/03-expressoes-bocas-olhos.md",
+   "Código": "BO-O",
+   "Som": "O, Ó",
+   "Forma": "oval vertical média, sem dentes ou só um pouco dos de cima"
+  },
+  "BO-U": {
+   "doc": "2-personagens/03-expressoes-bocas-olhos.md",
+   "Código": "BO-U",
+   "Som": "U, W",
+   "Forma": "pequena e redonda, lábios projetados"
+  },
+  "BO-M": {
+   "doc": "2-personagens/03-expressoes-bocas-olhos.md",
+   "Código": "BO-M",
+   "Som": "M, B, P",
+   "Forma": "lábios apertados (um pouco mais fechada que X)"
+  },
+  "BO-F": {
+   "doc": "2-personagens/03-expressoes-bocas-olhos.md",
+   "Código": "BO-F",
+   "Som": "F, V",
+   "Forma": "dentes de cima sobre o lábio de baixo"
+  },
+  "BO-L": {
+   "doc": "2-personagens/03-expressoes-bocas-olhos.md",
+   "Código": "BO-L",
+   "Som": "L, T, D, N, S",
+   "Forma": "entreaberta, ponta da língua visível atrás dos dentes"
+  },
+  "OL-ABERTO": {
+   "doc": "2-personagens/03-expressoes-bocas-olhos.md",
+   "Código": "OL-ABERTO",
+   "Estado": "padrão"
+  },
+  "OL-MEIO": {
+   "doc": "2-personagens/03-expressoes-bocas-olhos.md",
+   "Código": "OL-MEIO",
+   "Estado": "meio fechado: piscada intermediária ou tédio"
+  },
+  "OL-FECHADO": {
+   "doc": "2-personagens/03-expressoes-bocas-olhos.md",
+   "Código": "OL-FECHADO",
+   "Estado": "linha curva para baixo"
+  },
+  "OL-FELIZ": {
+   "doc": "2-personagens/03-expressoes-bocas-olhos.md",
+   "Código": "OL-FELIZ",
+   "Estado": "arco para cima (sorriso de olhos)"
+  },
+  "OL-ARREGALADO": {
+   "doc": "2-personagens/03-expressoes-bocas-olhos.md",
+   "Código": "OL-ARREGALADO",
+   "Estado": "esclera maior, pupila menor"
+  },
+  "OL-LADO-E": {
+   "doc": "2-personagens/03-expressoes-bocas-olhos.md",
+   "Código": "OL-LADO-E / OL-LADO-D",
+   "Estado": "pupilas no canto"
+  },
+  "PER-01": {
+   "doc": "2-personagens/elenco.md",
+   "Código": "PER-01",
+   "Nome": "Professor Tadeu Bigode",
+   "Arquétipo": "técnico vaidoso e ultrapassado (AR-01 + AR-13)",
+   "Obsessão (fonte das piadas)": "diz que já ganhou tudo, \"em 94\""
+  },
+  "PER-02": {
+   "doc": "2-personagens/elenco.md",
+   "Código": "PER-02",
+   "Nome": "Kaique Dourado",
+   "Arquétipo": "estrela vaidosa (AR-07)",
+   "Obsessão (fonte das piadas)": "viralizar nas redes sociais"
+  },
+  "PER-03": {
+   "doc": "2-personagens/elenco.md",
+   "Código": "PER-03",
+   "Nome": "Bené Muralha",
+   "Arquétipo": "goleiro gigante e medroso (AR-06 invertido)",
+   "Obsessão (fonte das piadas)": "medo de tudo, menos de pênalti"
+  },
+  "PER-04": {
+   "doc": "2-personagens/elenco.md",
+   "Código": "PER-04",
+   "Nome": "Juninho Pipoca",
+   "Arquétipo": "jovem promessa ingênua (AR-08 + AR-02)",
+   "Obsessão (fonte das piadas)": "idolatra e copia o Kaique"
+  },
+  "PER-05": {
+   "doc": "2-personagens/elenco.md",
+   "Código": "PER-05",
+   "Nome": "Goleiro rival (figurante)",
+   "Arquétipo": "figurante (AR-15)",
+   "Obsessão (fonte das piadas)": "—"
+  },
+  "GE01": {
+   "doc": "3-movimento/04-movimentos.md",
+   "Código": "GE01",
+   "Gesto": "Dedo em riste",
+   "Detalhes": "indicador para cima na altura do rosto. Marca o ponto da frase"
+  },
+  "GE02": {
+   "doc": "3-movimento/04-movimentos.md",
+   "Código": "GE02",
+   "Gesto": "Palma aberta explicando",
+   "Detalhes": "mão sobe da cintura até o peito, palma para cima e dedos abertos"
+  },
+  "GE03": {
+   "doc": "3-movimento/04-movimentos.md",
+   "Código": "GE03",
+   "Gesto": "Mão no peito",
+   "Detalhes": "\"eu\", sinceridade ou ofensa"
+  },
+  "GE04": {
+   "doc": "3-movimento/04-movimentos.md",
+   "Código": "GE04",
+   "Gesto": "Encolher de ombros",
+   "Detalhes": "ombros sobem, as duas palmas para cima, cabeça inclinada"
+  },
+  "GE05": {
+   "doc": "3-movimento/04-movimentos.md",
+   "Código": "GE05",
+   "Gesto": "Apontar",
+   "Detalhes": "braço esticado para alguém ou para a câmera, em acusação"
+  },
+  "GE06": {
+   "doc": "3-movimento/04-movimentos.md",
+   "Código": "GE06",
+   "Gesto": "Braços cruzados",
+   "Detalhes": "estado de espera, julgamento ou birra"
+  },
+  "GE07": {
+   "doc": "3-movimento/04-movimentos.md",
+   "Código": "GE07",
+   "Gesto": "Mãos juntas (prece)",
+   "Detalhes": "pedido ou falsa humildade (cartola, técnico)"
+  },
+  "GE08": {
+   "doc": "3-movimento/04-movimentos.md",
+   "Código": "GE08",
+   "Gesto": "Mãos no rosto",
+   "Detalhes": "encantamento ou desespero"
+  },
+  "GE09": {
+   "doc": "3-movimento/04-movimentos.md",
+   "Código": "GE09",
+   "Gesto": "Palma \"pare\"",
+   "Detalhes": "recusa"
+  },
+  "GE10": {
+   "doc": "3-movimento/04-movimentos.md",
+   "Código": "GE10",
+   "Gesto": "Punho cerrado",
+   "Detalhes": "determinação ou raiva contida, na altura da cintura"
+  },
+  "GE11": {
+   "doc": "3-movimento/04-movimentos.md",
+   "Código": "GE11",
+   "Gesto": "Mão no ombro do outro",
+   "Detalhes": "cumplicidade (capanga com o chefe)"
+  },
+  "GE12": {
+   "doc": "3-movimento/04-movimentos.md",
+   "Código": "GE12",
+   "Gesto": "Mostrar objeto",
+   "Detalhes": "segura o objeto (livro, celular, jogo) virado para a câmera"
+  },
+  "GE13": {
+   "doc": "3-movimento/04-movimentos.md",
+   "Código": "GE13",
+   "Gesto": "Braços abertos (ta-dá)",
+   "Detalhes": "apresentação e orgulho (cartelas)"
+  },
+  "GE14": {
+   "doc": "3-movimento/04-movimentos.md",
+   "Código": "GE14",
+   "Gesto": "Mão no queixo",
+   "Detalhes": "pensando ou julgando"
+  },
+  "GE15": {
+   "doc": "3-movimento/04-movimentos.md",
+   "Código": "GE15",
+   "Gesto": "Polegar para cima",
+   "Detalhes": "aprovação irônica"
+  },
+  "MV01": {
+   "doc": "3-movimento/04-movimentos.md",
+   "Código": "MV01",
+   "Movimento": "Entrar e sair de quadro andando",
+   "Como é animado na referência": "ciclo de caminhada simples de 8 desenhos em 2s, de perfil ou 3/4"
+  },
+  "MV02": {
+   "doc": "3-movimento/04-movimentos.md",
+   "Código": "MV02",
+   "Movimento": "Virar a cabeça",
+   "Como é animado na referência": "2 desenhos (3/4 → frente), troca seca"
+  },
+  "MV03": {
+   "doc": "3-movimento/04-movimentos.md",
+   "Código": "MV03",
+   "Movimento": "Sentar e levantar",
+   "Como é animado na referência": "3 desenhos"
+  },
+  "MV04": {
+   "doc": "3-movimento/04-movimentos.md",
+   "Código": "MV04",
+   "Movimento": "Reação de susto",
+   "Como é animado na referência": "salto de 1 desenho com o corpo esticado e volta"
+  },
+  "MV05": {
+   "doc": "3-movimento/04-movimentos.md",
+   "Código": "MV05",
+   "Movimento": "Cair ou desmaiar",
+   "Como é animado na referência": "queda rápida de 2–3 desenhos, pernas para cima"
+  },
+  "MV06": {
+   "doc": "3-movimento/04-movimentos.md",
+   "Código": "MV06",
+   "Movimento": "Dança ou comemoração",
+   "Como é animado na referência": "ciclo de 4–6 poses repetidas, 2–3 vezes"
+  },
+  "MV07": {
+   "doc": "3-movimento/04-movimentos.md",
+   "Código": "MV07",
+   "Movimento": "Tremer (raiva ou choque)",
+   "Como é animado na referência": "alterna 2 desenhos deslocados 2–4 px, a cada quadro"
+  },
+  "MV08": {
+   "doc": "3-movimento/04-movimentos.md",
+   "Código": "MV08",
+   "Movimento": "Grupo reage em fila",
+   "Como é animado na referência": "todos trocam de pose no mesmo quadro (economia de animação)"
+  },
+  "MV09": {
+   "doc": "3-movimento/04-movimentos.md",
+   "Código": "MV09",
+   "Movimento": "Segurar ou pegar objeto",
+   "Como é animado na referência": "objeto preso à mão, sem física"
+  },
+  "MV10": {
+   "doc": "3-movimento/04-movimentos.md",
+   "Código": "MV10",
+   "Movimento": "Correr",
+   "Como é animado na referência": "ciclo de 6 desenhos, inclinado para a frente, com linhas de velocidade opcionais"
+  },
+  "CA01": {
+   "doc": "3-movimento/04-movimentos.md",
+   "Código": "CA01",
+   "Movimento": "Parada",
+   "Medida típica": "—",
+   "Uso": "70% dos quadros. Diálogo e reação"
+  },
+  "CA02": {
+   "doc": "3-movimento/04-movimentos.md",
+   "Código": "CA02",
+   "Movimento": "Push-in lento",
+   "Medida típica": "+4% a +10% de zoom em 3–8 s, começo e fim suavizados",
+   "Uso": "confessionário, revelação, tensão"
+  },
+  "CA03": {
+   "doc": "3-movimento/04-movimentos.md",
+   "Código": "CA03",
+   "Movimento": "Pull-out lento",
+   "Medida típica": "−4% a −10% em 3–8 s",
+   "Uso": "revelar o grupo, fim de cena"
+  },
+  "CA04": {
+   "doc": "3-movimento/04-movimentos.md",
+   "Código": "CA04",
+   "Movimento": "Pan lateral",
+   "Medida típica": "5–15% da largura em 2–5 s",
+   "Uso": "acompanhar alguém andando, abrir o cenário"
+  },
+  "CA05": {
+   "doc": "3-movimento/04-movimentos.md",
+   "Código": "CA05",
+   "Movimento": "Chicote (whip pan)",
+   "Medida típica": "0,2 s, borrão de movimento horizontal forte",
+   "Uso": "transição TR02"
+  },
+  "CA06": {
+   "doc": "3-movimento/04-movimentos.md",
+   "Código": "CA06",
+   "Movimento": "Tour aéreo",
+   "Medida típica": "grande movimento de translação sobre a mansão, 2–3 s por trecho",
+   "Uso": "abertura"
+  },
+  "CA07": {
+   "doc": "3-movimento/04-movimentos.md",
+   "Código": "CA07",
+   "Movimento": "Zoom de impacto",
+   "Medida típica": "+20–40% em 3–4 quadros",
+   "Uso": "piada, choque, \"o quê?!\""
+  },
+  "CA08": {
+   "doc": "3-movimento/04-movimentos.md",
+   "Código": "CA08",
+   "Movimento": "Tremor",
+   "Medida típica": "±4–10 px aleatório por 6–12 quadros",
+   "Uso": "explosão, pancada"
+  },
+  "CA09": {
+   "doc": "3-movimento/04-movimentos.md",
+   "Código": "CA09",
+   "Movimento": "Plano sobre o ombro",
+   "Medida típica": "câmera atrás de um personagem desfocado em primeiro plano",
+   "Uso": "conversa a dois, confronto"
+  },
+  "CA10": {
+   "doc": "3-movimento/04-movimentos.md",
+   "Código": "CA10",
+   "Movimento": "Ponto de vista (POV)",
+   "Medida típica": "mão do personagem segurando celular ou objeto",
+   "Uso": "inserção"
+  },
+  "CN-01": {
+   "doc": "4-cenarios/05-cenarios.md",
+   "Código": "CN-01",
+   "Cenário": "Mansão vista do alto",
+   "Elementos": "palácio neoclássico branco num penhasco sobre o mar, heliponto, jardins geométricos, cascata turquesa, coreto, campo",
+   "Paleta": "PAL-AEREA",
+   "Planos típicos": "tour aéreo da abertura",
+   "Ref.": "c01 0–3 s"
+  },
+  "CN-02": {
+   "doc": "4-cenarios/05-cenarios.md",
+   "Código": "CN-02",
+   "Cenário": "Piscina com forma de mapa",
+   "Elementos": "piscina turquesa recortada, piso hexagonal creme, espreguiçadeiras, guarda-sóis listrados vinho e branco, placa \"proibido mergulhar\"",
+   "Paleta": "turquesa, creme",
+   "Planos típicos": "abertura",
+   "Ref.": "c01 3 s"
+  },
+  "CN-03": {
+   "doc": "4-cenarios/05-cenarios.md",
+   "Código": "CN-03",
+   "Cenário": "Lustre com bola de cristal",
+   "Elementos": "lustre de cristal com bola de futebol de cristal, colunas desfocadas",
+   "Paleta": "branco, prata",
+   "Planos típicos": "abertura",
+   "Ref.": "c01 4 s"
+  },
+  "CN-04": {
+   "doc": "4-cenarios/05-cenarios.md",
+   "Código": "CN-04",
+   "Cenário": "Hall com escadaria dupla",
+   "Elementos": "escadas curvas com tapete vermelho, corrimão dourado, taça gigante num pedestal, estrelas, retratos nas paredes",
+   "Paleta": "rosa claro, vermelho, ouro",
+   "Planos típicos": "abertura, chegadas",
+   "Ref.": "c01 5 s"
+  },
+  "CN-05": {
+   "doc": "4-cenarios/05-cenarios.md",
+   "Código": "CN-05",
+   "Cenário": "Jardim com estátuas",
+   "Elementos": "estátua de bicicleta (voleio), estátua de cabeçada, chafariz de 3 andares, sebes, a mansão ao fundo",
+   "Paleta": "verdes, branco, lilás",
+   "Planos típicos": "abertura",
+   "Ref.": "c01 6–9 s"
+  },
+  "CN-06": {
+   "doc": "4-cenarios/05-cenarios.md",
+   "Código": "CN-06",
+   "Cenário": "Portão com estrela",
+   "Elementos": "portão de ferro preto com círculo e estrela dourada, pilares com taças, abre para a alameda",
+   "Paleta": "creme, preto, ouro",
+   "Planos típicos": "abertura (abre) e piada (placa \"FECHADO\")",
+   "Ref.": "c01 10 s"
+  },
+  "CN-07": {
+   "doc": "4-cenarios/05-cenarios.md",
+   "Código": "CN-07",
+   "Cenário": "Fachada no fim da alameda",
+   "Elementos": "palácio iluminado, alameda de terra, ciprestes",
+   "Paleta": "verde, branco, amarelo",
+   "Planos típicos": "abertura",
+   "Ref.": "c01 11 s"
+  },
+  "CN-08": {
+   "doc": "4-cenarios/05-cenarios.md",
+   "Código": "CN-08",
+   "Cenário": "Cartela dourada",
+   "Elementos": "fundo escuro com raios e partículas douradas, letras gigantes do título passando",
+   "Paleta": "PAL-CARTELA",
+   "Planos típicos": "apresentação",
+   "Ref.": "c01 12–33 s"
+  },
+  "CN-09": {
+   "doc": "4-cenarios/05-cenarios.md",
+   "Código": "CN-09",
+   "Cenário": "Quarto do jogador",
+   "Elementos": "papel de parede creme, lambri de madeira, porta de madeira, quadros pop-art, mesa com roupas",
+   "Paleta": "PAL-MANSAO-DIA",
+   "Planos típicos": "diálogo",
+   "Ref.": "c01 41 s"
+  },
+  "CN-10": {
+   "doc": "4-cenarios/05-cenarios.md",
+   "Código": "CN-10",
+   "Cenário": "Sala de estar",
+   "Elementos": "sofás e poltronas xadrez verde e vinho, mesa de centro de madeira, janela de vitral, flâmulas e quadros",
+   "Paleta": "PAL-MANSAO-DIA",
+   "Planos típicos": "grupo, confessionário",
+   "Ref.": "c01 39 s"
+  },
+  "CN-11": {
+   "doc": "4-cenarios/05-cenarios.md",
+   "Código": "CN-11",
+   "Cenário": "Canto do confessionário",
+   "Elementos": "1 poltrona, abajur, parede com objeto pessoal ao fundo (troféu, quadro, malas, contador \"anos sem título\")",
+   "Paleta": "do quarto do personagem",
+   "Planos típicos": "confessionário (GR01)",
+   "Ref.": "c01 54 s"
+  },
+  "CN-12": {
+   "doc": "4-cenarios/05-cenarios.md",
+   "Código": "CN-12",
+   "Cenário": "Sala de jantar de gala",
+   "Elementos": "mesa longa com toalha vermelha, castiçais, taças, cadeira-trono, faixa escrita, cortinas de veludo, painéis dourados",
+   "Paleta": "PAL-SALAO-NOITE",
+   "Planos típicos": "grupo, discurso",
+   "Ref.": "c01 66 s"
+  },
+  "CN-13": {
+   "doc": "4-cenarios/05-cenarios.md",
+   "Código": "CN-13",
+   "Cenário": "Salão de recital",
+   "Elementos": "piano de cauda preto, palco de madeira, cortina vermelha, luz de holofote",
+   "Paleta": "vinho, preto",
+   "Planos típicos": "gag",
+   "Ref.": "c01 87 s"
+  },
+  "CN-14": {
+   "doc": "4-cenarios/05-cenarios.md",
+   "Código": "CN-14",
+   "Cenário": "Sala da lareira",
+   "Elementos": "lareira branca, retrato a óleo acima, troféus, sofás de veludo vinho, tapete",
+   "Paleta": "creme, vinho",
+   "Planos típicos": "reunião",
+   "Ref.": "c01 124 s"
+  },
+  "CN-15": {
+   "doc": "4-cenarios/05-cenarios.md",
+   "Código": "CN-15",
+   "Cenário": "Floresta (paintball)",
+   "Elementos": "árvores escuras em camadas, troncos, pneus empilhados, paletes, quadro tático num cavalete",
+   "Paleta": "PAL-FLORESTA",
+   "Planos típicos": "ação ao ar livre",
+   "Ref.": "c02 34–200 s"
+  },
+  "CN-16": {
+   "doc": "4-cenarios/05-cenarios.md",
+   "Código": "CN-16",
+   "Cenário": "Tenda e cozinha de programa de TV",
+   "Elementos": "tenda branca, bancadas azul-claras, prateleiras coloridas, bandeirinhas azul-marinho, lâmpadas penduradas",
+   "Paleta": "PAL-COZINHA-TV",
+   "Planos típicos": "competição",
+   "Ref.": "c03 70–240 s"
+  },
+  "CN-17": {
+   "doc": "4-cenarios/05-cenarios.md",
+   "Código": "CN-17",
+   "Cenário": "Cidade-sede",
+   "Elementos": "arranha-céus de vidro, troféu gigante como prédio, ônibus das seleções, palmeiras",
+   "Paleta": "azul, verde, dourado",
+   "Planos típicos": "chegada",
+   "Ref.": "c05 66 s"
+  },
+  "CN-18": {
+   "doc": "4-cenarios/05-cenarios.md",
+   "Código": "CN-18",
+   "Cenário": "Praia e avenida",
+   "Elementos": "mar turquesa, palmeiras, mureta, carro",
+   "Paleta": "turquesa, areia",
+   "Planos típicos": "estrada",
+   "Ref.": "c05 55–64 s"
+  },
+  "CN-19": {
+   "doc": "4-cenarios/05-cenarios.md",
+   "Código": "CN-19",
+   "Cenário": "Quarto compartilhado / alojamento",
+   "Elementos": "fileira de camas com colchas das bandeiras, criados-mudos, abajures, pôsteres, janela",
+   "Paleta": "PAL-QUARTO-LILAS",
+   "Planos típicos": "grupo, conflito",
+   "Ref.": "c05 150–287 s"
+  },
+  "CN-20": {
+   "doc": "4-cenarios/05-cenarios.md",
+   "Código": "CN-20",
+   "Cenário": "Refeitório",
+   "Elementos": "mesa comprida, bancada de comida, geladeira, bebedouro",
+   "Paleta": "creme, madeira",
+   "Planos típicos": "gag",
+   "Ref.": "c05 195 s"
+  },
+  "CN-21": {
+   "doc": "4-cenarios/05-cenarios.md",
+   "Código": "CN-21",
+   "Cenário": "Festa à noite",
+   "Elementos": "faixa de boas-vindas, balões, bandeiras, cabine de DJ, luzes coloridas e lasers",
+   "Paleta": "PAL-FESTA",
+   "Planos típicos": "clímax social",
+   "Ref.": "c05 287–337 s"
+  },
+  "CN-22": {
+   "doc": "4-cenarios/05-cenarios.md",
+   "Código": "CN-22",
+   "Cenário": "Shopping",
+   "Elementos": "lojas com letreiros de trocadilho, piso xadrez, claraboia",
+   "Paleta": "claro, cinza",
+   "Planos típicos": "passeio",
+   "Ref.": "c04 92–170 s"
+  },
+  "CN-23": {
+   "doc": "4-cenarios/05-cenarios.md",
+   "Código": "CN-23",
+   "Cenário": "Fliperama",
+   "Elementos": "máquinas neon, carpete com estampa espacial, letreiro neon",
+   "Paleta": "roxo, azul neon",
+   "Planos típicos": "competição",
+   "Ref.": "c04 171–370 s"
+  },
+  "CN-24": {
+   "doc": "4-cenarios/05-cenarios.md",
+   "Código": "CN-24",
+   "Cenário": "Varanda e quintal",
+   "Elementos": "casa de madeira, cerca, céu claro com hexágonos sutis (domo)",
+   "Paleta": "verde, céu",
+   "Planos típicos": "conversa",
+   "Ref.": "c04 54–92 s"
+  },
+  "CN-25": {
+   "doc": "4-cenarios/05-cenarios.md",
+   "Código": "CN-25",
+   "Cenário": "Avião e jatinho",
+   "Elementos": "aviões com as cores das bandeiras, jatinho com nome pintado, pista",
+   "Paleta": "céu, branco",
+   "Planos típicos": "chegada",
+   "Ref.": "c05 12–54 s"
+  },
+  "OB01": {
+   "doc": "4-cenarios/06-objetos-e-fx.md",
+   "Código": "OB01",
+   "Objeto": "Troféus e taças",
+   "Notas": "dourados com brilho em estrela, em pedestais ou lareiras. Símbolo do ego"
+  },
+  "OB02": {
+   "doc": "4-cenarios/06-objetos-e-fx.md",
+   "Código": "OB02",
+   "Objeto": "Quadro-retrato a óleo",
+   "Notas": "moldura dourada com o rosto de um ídolo ou do dono da casa"
+  },
+  "OB03": {
+   "doc": "4-cenarios/06-objetos-e-fx.md",
+   "Código": "OB03",
+   "Objeto": "Contador de vergonha",
+   "Notas": "placa \"05 ANOS sem título\" e similares. Piada fixa na parede"
+  },
+  "OB04": {
+   "doc": "4-cenarios/06-objetos-e-fx.md",
+   "Código": "OB04",
+   "Objeto": "Livro ou jogo de tabuleiro do personagem",
+   "Notas": "capa com o rosto do personagem (autopromoção)"
+  },
+  "OB05": {
+   "doc": "4-cenarios/06-objetos-e-fx.md",
+   "Código": "OB05",
+   "Objeto": "Celular",
+   "Notas": "quase sempre em POV (inserção TR05), com notificação e mensagens desenhadas"
+  },
+  "OB06": {
+   "doc": "4-cenarios/06-objetos-e-fx.md",
+   "Código": "OB06",
+   "Objeto": "Quadro tático",
+   "Notas": "papel quadriculado com bolinhas vermelhas e azuis, setas e rabiscos"
+  },
+  "OB07": {
+   "doc": "4-cenarios/06-objetos-e-fx.md",
+   "Código": "OB07",
+   "Objeto": "Placa ou cartaz escrito à mão",
+   "Notas": "\"FECHADO\", \"Hoje: festa\", faixas de boas-vindas (às vezes com erro de grafia como piada)"
+  },
+  "OB08": {
+   "doc": "4-cenarios/06-objetos-e-fx.md",
+   "Código": "OB08",
+   "Objeto": "Chinelo slide e meia",
+   "Notas": "figurino de casa"
+  },
+  "OB09": {
+   "doc": "4-cenarios/06-objetos-e-fx.md",
+   "Código": "OB09",
+   "Objeto": "Copo vermelho de festa, xícara de chá",
+   "Notas": "adereço de mão para gesto"
+  },
+  "OB10": {
+   "doc": "4-cenarios/06-objetos-e-fx.md",
+   "Código": "OB10",
+   "Objeto": "Malas e bolsas de grife",
+   "Notas": "chegada e viagem"
+  },
+  "OB11": {
+   "doc": "4-cenarios/06-objetos-e-fx.md",
+   "Código": "OB11",
+   "Objeto": "Bola de futebol",
+   "Notas": "em todo lugar: lustre, estátua, criado-mudo"
+  },
+  "OB12": {
+   "doc": "4-cenarios/06-objetos-e-fx.md",
+   "Código": "OB12",
+   "Objeto": "Patinete elétrico",
+   "Notas": "o grupo dos ricos"
+  },
+  "OB13": {
+   "doc": "4-cenarios/06-objetos-e-fx.md",
+   "Código": "OB13",
+   "Objeto": "Muletas e gesso",
+   "Notas": "piada de lesão"
+  },
+  "FX01": {
+   "doc": "4-cenarios/06-objetos-e-fx.md",
+   "Código": "FX01",
+   "Efeito": "Tela vermelha de raiva",
+   "Como é": "close extremo. Pele e fundo tingidos de vermelho (#E07050 sobre degradê #C0392B), veias nos olhos, tremor MV07"
+  },
+  "FX02": {
+   "doc": "4-cenarios/06-objetos-e-fx.md",
+   "Código": "FX02",
+   "Efeito": "Choque elétrico",
+   "Como é": "contorno amarelo brilhante (glow) em volta do corpo, raios em zigue-zague brancos e amarelos. Alterna a cada 2 quadros com FX03"
+  },
+  "FX03": {
+   "doc": "4-cenarios/06-objetos-e-fx.md",
+   "Código": "FX03",
+   "Efeito": "Raio-x de esqueleto",
+   "Como é": "o personagem vira silhueta preta com esqueleto creme desenhado, alternando com o normal"
+  },
+  "FX04": {
+   "doc": "4-cenarios/06-objetos-e-fx.md",
+   "Código": "FX04",
+   "Efeito": "Explosão em nuvem",
+   "Como é": "nuvem amarela e laranja com contorno, 4–6 quadros, depois fumaça cinza"
+  },
+  "FX05": {
+   "doc": "4-cenarios/06-objetos-e-fx.md",
+   "Código": "FX05",
+   "Efeito": "Cabelo frito e fuligem",
+   "Como é": "depois da explosão: cabelo arrepiado em pontas, manchas pretas pontilhadas no rosto e na roupa"
+  },
+  "FX06": {
+   "doc": "4-cenarios/06-objetos-e-fx.md",
+   "Código": "FX06",
+   "Efeito": "Borrão de movimento",
+   "Como é": "listras horizontais no chicote TR02 e em quedas rápidas"
+  },
+  "FX07": {
+   "doc": "4-cenarios/06-objetos-e-fx.md",
+   "Código": "FX07",
+   "Efeito": "Brilho dourado e partículas",
+   "Como é": "cartelas e troféus: estrelas de 4 pontas cintilando"
+  },
+  "FX08": {
+   "doc": "4-cenarios/06-objetos-e-fx.md",
+   "Código": "FX08",
+   "Efeito": "Respingo de tinta",
+   "Como é": "manchas vermelhas ou azuis com gotas (paintball)"
+  },
+  "FX09": {
+   "doc": "4-cenarios/06-objetos-e-fx.md",
+   "Código": "FX09",
+   "Efeito": "Linhas de impacto ou de susto",
+   "Como é": "3–5 riscos curtos ao redor da cabeça"
+  },
+  "FX10": {
+   "doc": "4-cenarios/06-objetos-e-fx.md",
+   "Código": "FX10",
+   "Efeito": "Luzes de festa",
+   "Como é": "flashes de cor sobre a cena inteira a cada ~0,5 s, lasers"
+  },
+  "FX11": {
+   "doc": "4-cenarios/06-objetos-e-fx.md",
+   "Código": "FX11",
+   "Efeito": "Desfoque de profundidade",
+   "Como é": "fundo desfocado em closes e no chicote"
+  },
+  "FX12": {
+   "doc": "4-cenarios/06-objetos-e-fx.md",
+   "Código": "FX12",
+   "Efeito": "Vinheta de binóculo",
+   "Como é": "ver TR06"
+  },
+  "FX13": {
+   "doc": "4-cenarios/06-objetos-e-fx.md",
+   "Código": "FX13",
+   "Efeito": "Gotas de suor ou lágrimas",
+   "Como é": "gota azul-clara com contorno"
+  }
+ },
+ "tokens": {
+  "TR-CONTORNO": "#231608",
+  "ES-BRANCO": "#F8F6EF",
+  "BO-INTERIOR": "#5A1F1F",
+  "BO-LINGUA": "#E58A8A",
+  "PE-CLARA": [
+   "#F4D8C8",
+   "#D0B292"
+  ],
+  "PE-MEDIA": [
+   "#DDA281",
+   "#B88365"
+  ],
+  "PE-MORENA": [
+   "#B18E73",
+   "#765D4C"
+  ],
+  "PE-ESCURA": [
+   "#593D3C",
+   "#3A2626"
+  ],
+  "CAB-GRISALHO": "#C9C8C8",
+  "DOURADO-PLACA": [
+   "#E8C27A",
+   "#8C6A2E",
+   "#2A1A0E"
+  ],
+  "CHROMA": "#00FF00"
+ },
+ "animacao": {
+  "qps": 24,
+  "passo_desenho_quadros": 2,
+  "desenhos_por_s_dialogo": [
+   6,
+   12.5
+  ],
+  "piscada_intervalo_s": [
+   2,
+   5
+  ],
+  "piscada_quadros": [
+   2,
+   4
+  ],
+  "camera_parada_frac": 0.7,
+  "plano_medio_s": [
+   2.5,
+   3.0
+  ],
+  "chicote_quadros": 5
+ },
+ "formato": {
+  "largura": 1920,
+  "altura": 1080,
+  "duracao_episodio_s": [
+   190,
+   405
+  ]
+ }
+}
