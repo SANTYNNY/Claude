@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8">
+<title>lipedema-cartoes</title>
+<style>
+@font-face{font-family:M;font-weight:600;src:url(fonts/montserrat-latin-600-normal.woff2)}
+@font-face{font-family:M;font-weight:700;src:url(fonts/montserrat-latin-700-normal.woff2)}
+@font-face{font-family:M;font-weight:800;src:url(fonts/montserrat-latin-800-normal.woff2)}
+@font-face{font-family:M;font-weight:900;src:url(fonts/montserrat-latin-900-normal.woff2)}
+/* paleta medida no vídeo de referência 07 (analises/07-sindrome-cruzada) */
+:root{--or:#FF7D19;--card:#191919;--pan:#0F0F19;--red:#EB3737;--blue:#2D7DEB;--green:#19A555;--b1:#EBE1D7;--b2:#D7CDB9;--grey:#B4B4BE}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1080px;height:1920px;overflow:hidden;background:#000;font-family:M,"Noto Color Emoji",Inter,sans-serif;color:#fff}
+#vid{position:absolute;inset:0;overflow:hidden}
+#vid img{position:absolute;left:0;top:0;width:1080px;height:1920px;transform-origin:0 0}
+#ov{position:absolute;inset:0}
+.o{position:absolute;opacity:0;will-change:transform,opacity}
+/* G1 adesivo */
+.stk{left:0;width:1080px;text-align:center}
+.stk .ln{display:table;margin:0 auto 8px;padding:6px 22px 8px;border-radius:10px;font-weight:900;font-size:54px;line-height:1.1;color:#fff;box-shadow:0 6px 16px rgba(0,0,0,.35)}
+.stk .k{background:#141414} .stk .o_{background:var(--or)} .stk .r{background:var(--red)}
+.stk .em{position:absolute;font-size:74px;filter:drop-shadow(0 4px 6px rgba(0,0,0,.4))}
+/* G2 cartão escuro */
+.card{left:150px;top:150px;width:780px;background:var(--card);border:3px solid var(--or);border-radius:20px;padding:26px 32px 28px;box-shadow:0 10px 30px rgba(0,0,0,.45)}
+.card.redb{border-color:var(--red)}
+.tag{display:inline-block;background:var(--or);color:#111;font-weight:800;font-size:23px;letter-spacing:.5px;padding:4px 12px 5px;border-radius:6px}
+.card.redb .tag{background:var(--red);color:#fff}
+.card .ti{font-weight:800;font-size:44px;line-height:1.15;margin-top:14px}
+.card .su{font-weight:600;font-size:28px;color:var(--grey);margin-top:8px;line-height:1.3}
+.card .row{display:flex;align-items:center;gap:16px;font-weight:700;font-size:36px;margin-top:16px;opacity:0}
+.card .row .ic{width:46px;text-align:center;font-size:36px;font-family:"Noto Color Emoji",M,Inter}
+.card .row .ic.neq{font-family:Inter;font-weight:900;color:var(--or);font-size:44px}
+/* G3 número */
+.num{left:120px;top:160px;width:500px;background:var(--card);border:3px solid var(--or);border-radius:20px;padding:24px 32px 28px;box-shadow:0 10px 30px rgba(0,0,0,.45)}
+.num .in{will-change:opacity}
+.num .v{font-weight:900;font-size:150px;line-height:1;color:var(--or);margin-top:12px}
+.num .l{font-weight:800;font-size:42px;margin-top:6px}
+.num .s{font-weight:600;font-size:28px;color:var(--grey);margin-top:4px}
+/* G4b resultados */
+.res{left:120px;top:150px;width:840px}
+.res .hd{display:flex;gap:10px;align-items:center;margin-bottom:12px}
+.res .bx{width:50px;height:50px;border-radius:8px;display:flex;align-items:center;justify-content:center;font-size:34px;font-weight:900;color:#fff}
+.res .lb{font-weight:800;font-size:28px;color:#fff;padding:7px 14px;border-radius:8px}
+.res .wh{background:#fff;border-radius:16px;padding:10px 30px 24px;box-shadow:0 10px 30px rgba(0,0,0,.45)}
+.res .row{display:flex;align-items:center;gap:18px;color:#1a1a1a;font-weight:800;font-size:38px;margin-top:16px;opacity:0}
+.res .ck{width:46px;height:46px;border-radius:50%;display:flex;align-items:center;justify-content:center;color:#fff;font-size:28px;font-weight:900;flex:none;font-family:Inter}
+/* G2b passos numerados */
+.steps{left:110px;top:130px;width:860px;background:var(--card);border:3px solid var(--or);border-radius:20px;padding:24px 30px 26px;box-shadow:0 10px 30px rgba(0,0,0,.45)}
+.steps .row{display:flex;align-items:center;gap:22px;margin-top:20px;opacity:0}
+.steps .n{width:74px;height:74px;border-radius:50%;background:var(--or);color:#111;font-weight:900;font-size:42px;display:flex;align-items:center;justify-content:center;flex:none}
+.steps .t{font-weight:800;font-size:42px;line-height:1.05}
+.steps .s{font-weight:600;font-size:27px;color:var(--grey);margin-top:4px}
+/* G5 painel ilustrado */
+.panel{left:40px;top:130px;width:1000px;height:1080px;background:var(--pan);border:4px solid var(--or);border-radius:22px;overflow:hidden;box-shadow:0 12px 34px rgba(0,0,0,.5)}
+.panel .hdr{position:absolute;left:30px;top:26px}
+.panel .su{font-weight:600;font-size:26px;color:#d0d0d8;margin-top:10px}
+.pc{position:absolute;opacity:0}
+.lab{font-weight:800;font-size:27px;color:#fff;background:var(--or);padding:5px 12px 6px;border-radius:6px;white-space:nowrap;line-height:1.15;text-align:center}
+.lab.red{background:var(--red)} .lab.blue{background:var(--blue)}
+.lab.big{font-size:34px;padding:8px 18px 9px}
+.wl{font-weight:700;font-size:31px;color:#fff;white-space:nowrap;transform:translateX(-50%);text-align:center}
+/* G6 selo */
+.badge{left:800px;top:470px;width:220px;text-align:center}
+.badge .c{width:150px;height:150px;margin:0 auto;border-radius:50%;background:var(--or);display:flex;align-items:center;justify-content:center;font-size:80px;box-shadow:0 8px 20px rgba(0,0,0,.4);font-family:"Noto Color Emoji"}
+.badge .t{margin-top:12px;font-weight:900;font-size:27px;color:#fff;-webkit-text-stroke:7px #111;paint-order:stroke fill;white-space:nowrap}
+/* legenda */
+#cap{position:absolute;left:0;top:1365px;width:1080px;text-align:center;font-weight:900;font-size:48px;color:#fff;-webkit-text-stroke:9px #111;paint-order:stroke fill;letter-spacing:.3px;white-space:nowrap;text-shadow:0 3px 8px rgba(0,0,0,.35)}
+#cap .h{color:var(--or)}
+/* final */
+#dark{position:absolute;inset:0;background:#05050F;opacity:0}
+#end{position:absolute;inset:0;display:none;background:radial-gradient(ellipse 70% 45% at 50% 46%,rgba(255,125,25,.30),rgba(255,125,25,.08) 55%,rgba(5,5,15,0) 80%),#05050F;text-align:center}
+#end .o{left:0;width:1080px}
+#end .a{top:640px;font-weight:800;font-size:46px}
+#end .b{top:720px}
+#end .b span{display:inline-block;white-space:nowrap;background:var(--or);color:#111;font-weight:900;font-size:52px;padding:10px 34px 14px;border-radius:14px;box-shadow:0 10px 30px rgba(255,125,25,.35)}
+#end .c{top:870px;font-weight:800;font-size:50px}
+#end .d{top:960px;font-weight:900;font-size:50px;color:var(--or)}
+#flash{position:absolute;inset:0;background:#fff;opacity:0}
+</style></head>
+<body>
+<div id="vid"><img id="img"></div>
+<div id="ov"></div>
+<div id="cap"></div>
+<div id="dark"></div>
+<div id="end">
+  <div class="o a">SE VOCÊ CONHECE ALGUÉM</div>
+  <div class="o b"><span>QUE CONVIVE COM LIPEDEMA</span></div>
+  <div class="o c">manda esse vídeo pra ela 📲</div>
+  <div class="o d">e segue pra mais conteúdo</div>
+</div>
+<div id="flash"></div>
+<script>
+const FPS=30, clamp=(x,a=0,b=1)=>Math.max(a,Math.min(b,x));
+const outC=t=>1-Math.pow(1-t,3);
+const back=t=>{const c1=1.70158,c3=c1+1;return 1+c3*Math.pow(t-1,3)+c1*Math.pow(t-1,2)};
+let TL, OV=[], END=[];
+// enquadramento: normal = quadro inteiro; fechado = 1,25x preso no rosto (585,900)
+const FACE=[585,900], TIGHT=1.25;
+
+function svgBody(){ // silhueta de frente, tom bege do vídeo de referência; pernas e braços grossos (lipedema)
+  return `<svg width="1000" height="1080" viewBox="0 0 1000 1080">
+  <defs><clipPath id="cl"><rect x="0" y="0" width="1000" height="1080"/></clipPath></defs>
+  <g id="sil">
+   <circle cx="500" cy="235" r="62" fill="var(--b1)"/>
+   <path d="M430 315 Q500 300 570 315 L600 330 Q615 420 600 520 Q640 560 640 610 L360 610 Q360 560 400 520 Q385 420 400 330 Z" fill="var(--b1)"/>
+   <path d="M405 330 Q350 345 340 400 Q320 470 318 560 Q316 600 330 610 Q350 606 352 570 Q362 480 395 420 Z" fill="var(--b2)"/>
+   <path d="M595 330 Q650 345 660 400 Q680 470 682 560 Q684 600 670 610 Q650 606 648 570 Q638 480 605 420 Z" fill="var(--b2)"/>
+   <path d="M360 600 Q345 700 380 790 Q400 860 410 950 L408 1000 L470 1000 L478 950 Q490 860 492 760 L498 640 Z" fill="var(--b1)"/>
+   <path d="M640 600 Q655 700 620 790 Q600 860 590 950 L592 1000 L530 1000 L522 950 Q510 860 508 760 L502 640 Z" fill="var(--b2)"/>
+  </g>
+  <g id="legs" opacity="0">
+   <path d="M362 610 Q345 700 382 790 Q398 830 404 860 L486 860 Q492 790 494 720 L498 640 Z" fill="var(--red)" opacity=".78"/>
+   <path d="M638 610 Q655 700 618 790 Q602 830 596 860 L514 860 Q508 790 506 720 L502 640 Z" fill="var(--red)" opacity=".78"/>
+  </g>
+  <g id="arms" opacity="0">
+   <path d="M405 332 Q352 346 342 400 Q330 440 326 480 L372 480 Q380 450 395 420 Z" fill="var(--red)" opacity=".78"/>
+   <path d="M595 332 Q648 346 658 400 Q670 440 674 480 L628 480 Q620 450 605 420 Z" fill="var(--red)" opacity=".78"/>
+  </g>
+  <g id="arr" opacity="0" stroke="var(--or)" stroke-width="7" fill="none" stroke-linecap="round">
+   <path d="M720 575 L660 590"/><path d="M672 572 L655 590 L678 603" stroke-linejoin="round"/>
+  </g></svg>`;
+}
+function svgTwo(){ // músculo (vermelho, aguda) × células de gordura (bege, crônica)
+  let cells=''; const pts=[[0,0],[62,8],[-58,12],[28,54],[-30,60],[90,58],[-88,62],[2,108],[62,112],[-62,114],[30,-50],[-32,-46]];
+  for(const [x,y] of pts) cells+=`<circle cx="${740+x}" cy="${330+y}" r="34" fill="var(--b1)" stroke="var(--b2)" stroke-width="6"/>`;
+  return `<svg width="1000" height="1080" viewBox="0 0 1000 1080">
+   <g id="mus" opacity="0">
+    <path d="M150 340 Q170 250 260 245 Q350 250 370 340 Q350 430 260 435 Q170 430 150 340 Z" fill="var(--red)"/>
+    <path d="M185 300 Q260 285 335 300 M175 340 Q260 330 345 340 M185 380 Q260 395 335 380" stroke="#B42323" stroke-width="7" fill="none" stroke-linecap="round"/>
+    <path d="M120 340 L150 340 M370 340 L400 340" stroke="var(--b2)" stroke-width="22" stroke-linecap="round"/>
+   </g>
+   <g id="spk" opacity="0" fill="#FFD77D">
+    <path d="M300 205 L318 170 L312 196 L332 192 L312 230 L318 204 Z"/><path d="M178 210 L192 180 L188 202 L204 199 L188 232 L192 210 Z"/>
+   </g>
+   <g id="cel" opacity="0">${cells}</g>
+   <line id="div" x1="500" y1="200" x2="500" y2="900" stroke="#2a2a38" stroke-width="4" stroke-dasharray="14 12" opacity="0"/>
+  </svg>`;
+}
+function pieces(o){
+  const P=[]; const pc=(t,html,css)=>P.push({t,html,css});
+  const s=o.steps;
+  if(o.art==='body'){
+    pc(s.cron,`<div class="lab">DOENÇA CRÔNICA</div>`,'left:640px;top:180px');
+    pc(s.adip,`<div class="lab">TECIDO ADIPOSO</div>`,'left:690px;top:520px');
+    pc(s.legs,`<div class="lab red">PERNAS</div>`,'left:110px;top:760px');
+    pc(s.arms,`<div class="lab red">BRAÇOS</div>`,'left:110px;top:420px');
+    pc(s.desp,`<div class="lab big">DISTRIBUIÇÃO DESPROPORCIONAL</div>`,'left:500px;top:975px;transform:translateX(-50%)');
+  } else {
+    pc(s.l,`<div class="lab big" style="background:#2a2a38">💪 EXERCÍCIO</div>`,'left:260px;top:140px;transform:translateX(-50%)');
+    pc(s.aguda,`<div class="lab red big">INFLAMAÇÃO AGUDA</div>`,'left:260px;top:500px;transform:translateX(-50%)');
+    pc(s.musc,`<div class="wl">no músculo</div>`,'left:260px;top:600px');
+    pc(s.sinal,`<div class="wl">sinalização celular</div>`,'left:260px;top:660px');
+    pc(s.imuno,`<div class="wl">efeito metabólico</div>`,'left:260px;top:720px');
+    pc(s.imuno+.35,`<div class="wl">e imunorregulador</div>`,'left:260px;top:770px');
+    pc(s.r,`<div class="lab big" style="background:#2a2a38">LIPEDEMA</div>`,'left:740px;top:140px;transform:translateX(-50%)');
+    pc(s.cron,`<div class="lab blue big">ALTERAÇÃO CRÔNICA</div>`,'left:740px;top:500px;transform:translateX(-50%)');
+    pc(s.estr,`<div class="wl">na estrutura</div>`,'left:740px;top:600px');
+    pc(s.func,`<div class="wl">e no funcionamento</div>`,'left:740px;top:660px');
+    pc(s.func+.3,`<div class="wl">do tecido adiposo</div>`,'left:740px;top:710px');
+    pc(s.neq,`<div style="font-family:Inter;font-weight:900;font-size:120px;color:var(--or);line-height:1">≠</div>`,'left:500px;top:255px;transform:translateX(-50%)');
+    pc(s.neq+.3,`<div class="lab big">CONTEXTOS DIFERENTES</div>`,'left:500px;top:860px;transform:translateX(-50%)');
+  }
+  return P;
+}
+function build(o){
+  const d=document.createElement('div'); d.className='o '+o.kind; o.d=d; o.sub=[]; // sub: [t, el] peças que entram depois
+  const row=(t,html,cls='row')=>{const r=document.createElement('div'); r.className=cls; r.innerHTML=html; o.sub.push([t,r]); return r;};
+  switch(o.kind){
+    case 'stk': {
+      d.style.top=o.y+'px';
+      o.lines.forEach(([tx,c,t],i)=>{const l=document.createElement('div'); l.className='ln '+(c==='o'?'o_':c); l.textContent=tx; d.appendChild(l); if(t!=null) o.sub.push([t,l,'pop']);});
+      if(o.emoji){ const e=document.createElement('div'); e.className='em'; e.textContent=o.emoji; d.appendChild(e); o.em=e; }
+      d.style.transform=`rotate(${o.rot}deg)`; break; }
+    case 'card': {
+      if(o.red) d.classList.add('redb');
+      d.innerHTML=`<div class="tag">${o.tag}</div><div class="ti">${o.title}</div>`+(o.note?`<div class="su">${o.note}</div>`:'');
+      for(const [t,ic,tx] of o.rows) d.appendChild(row(t,`<div class="ic${ic==='≠'?' neq':''}">${ic}</div><div>${tx}</div>`));
+      break; }
+    case 'num': {
+      d.innerHTML=`<div class="tag">${o.tag}</div><div class="in"><div class="v"></div><div class="l"></div><div class="s"></div></div>`; break; }
+    case 'res': {
+      const col=o.ok?'var(--green)':'var(--red)';
+      d.innerHTML=`<div class="hd"><div class="bx" style="background:${col}">${o.ok?'✓':'✕'}</div><div class="lb" style="background:${col}">${o.tag}</div></div><div class="wh"></div>`;
+      const wh=d.querySelector('.wh');
+      for(const [t,tx] of o.rows) wh.appendChild(row(t,`<div class="ck" style="background:${o.ok?'var(--green)':'#9a9aa4'}">${o.ok?'✓':'?'}</div><div>${tx}</div>`));
+      break; }
+    case 'steps': {
+      d.innerHTML=`<div class="tag">${o.tag}</div>`;
+      o.rows.forEach(([t,a,b],i)=>d.appendChild(row(t,`<div class="n">${i+1}</div><div><div class="t">${a}</div><div class="s">${b}</div></div>`)));
+      break; }
+    case 'panel': {
+      d.innerHTML=`<div class="hdr"><div class="tag">${o.tag}</div><div class="su">${o.sub}</div></div>`;
+      const art=document.createElement('div'); art.style.cssText='position:absolute;left:0;top:0'; art.innerHTML=o.art==='body'?svgBody():svgTwo(); d.appendChild(art); o.art_=art; if(o.art==='two') d.style.height='960px';
+      for(const p of pieces(o)){ const e=document.createElement('div'); e.className='pc'; e.style.cssText+=';'+p.css; e.innerHTML=p.html; d.appendChild(e); o.sub.push([p.t,e,'flash']); }
+      break; }
+    case 'badge': d.innerHTML=`<div class="c">${o.emoji}</div><div class="t">${o.label}</div>`; break;
+  }
+  document.getElementById('ov').appendChild(d);
+}
+function placeEmoji(o){ // emoji do adesivo encosta no fim da última linha
+  const ls=o.d.querySelectorAll('.ln'); const l=ls[ls.length-1];
+  o.em.style.left=(l.offsetLeft+l.offsetWidth-34)+'px'; o.em.style.top=(l.offsetTop-30)+'px';
+}
+function animOverlay(o,t,vidEnd){
+  const d=o.d; const p=(t-o.t)*FPS, q=(o.e-t)*FPS;
+  if(p<0||q<-5){ d.style.opacity=0; return; }
+  let op=1, sc=1;
+  if(o.kind==='stk'||o.kind==='badge'){ const a=clamp(p/4); sc=.6+.4*back(a); op=clamp(p/2); }   // A5
+  else { const a=outC(clamp(p/5)); sc=.95+.05*a; op=a; }                                         // A1
+  if(q<0){ const b=clamp(-q/5); op*=1-b; sc*=1-.06*b; }                                           // A2 (5 quadros depois do fim)
+  d.style.opacity=op;
+  d.style.transform=(o.kind==='stk'?`rotate(${o.rot}deg) `:'')+`scale(${sc})`;
+  d.style.transformOrigin=o.kind==='stk'?'50% 30%':o.kind==='badge'?'50% 35%':'50% 50%';
+  // peças internas
+  for(const [ts,el,mode] of o.sub){
+    const pp=(t-ts)*FPS;
+    if(pp<0){ el.style.opacity=0; continue; }
+    if(mode==='flash'){ const a=clamp(pp/3); el.style.opacity=a; el.style.filter=pp<3?`brightness(${1+1.2*(1-a)})`:''; }   // A4
+    else if(mode==='pop'){ const a=clamp(pp/4); el.style.opacity=clamp(pp/2); el.style.transform=`scale(${.6+.4*back(a)})`; }
+    else { const a=outC(clamp(pp/4)); el.style.opacity=a; el.style.transform=`translateY(${(1-a)*14}px)`; }
+  }
+  if(o.kind==='res'){ const r0=o.sub[0][1]; d.querySelector('.wh').style.opacity=r0.style.opacity; }
+  if(o.kind==='num'){ // A3: troca de conteúdo com mergulho
+    let cur=0; o.items.forEach((it,i)=>{ if(t>=it[0]) cur=i; });
+    const it=o.items[cur], inn=d.querySelector('.in');
+    const nx=o.items[cur+1]; let a=1;
+    const since=(t-it[0])*FPS; if(cur>0) a=clamp(since/4);
+    if(nx){ const until=(nx[0]-t)*FPS; if(until<4) a=Math.min(a,clamp(until/4)); }
+    inn.style.opacity=a; inn.style.transform=`scale(${.96+.04*a})`;
+    d.querySelector('.v').textContent=it[1]; d.querySelector('.l').textContent=it[2]; d.querySelector('.s').textContent=it[3];
+  }
+  if(o.kind==='panel'){
+    const g=id=>o.art_.querySelector('#'+id), s=o.steps;
+    const fl=(id,ts,max=1)=>{const e=g(id); if(!e) return; const a=clamp((t-ts)*FPS/3); e.setAttribute('opacity',a*max);};
+    if(o.art==='body'){ fl('sil',s.sil); fl('legs',s.legs); fl('arms',s.arms); fl('arr',s.adip); }
+    else { fl('mus',s.l); fl('spk',s.aguda); fl('cel',s.r); fl('div',s.r); }
+  }
+}
+window.setup=async(tl)=>{
+  TL=tl; OV=tl.overlays;
+  for(const o of OV) build(o);
+  await document.fonts.ready;
+  for(const w of [600,700,800,900]) await document.fonts.load(`${w} 40px M`);
+  await document.fonts.load('40px "Noto Color Emoji"','🤔🧐🎯🪶🚫🧬🩸🛡️🔬✨🏋️🏃🏊😣🔥☝️💪🤨✋📲');
+  for(const o of OV) if(o.em){ o.d.style.opacity=0; placeEmoji(o); }
+  END=[...document.querySelectorAll('#end .o')];
+  return OV.length;
+};
+window.frame=async(k,src)=>{
+  const t=k/FPS, vidEnd=TL.vid_frames/FPS;
+  const img=document.getElementById('img'); let load=null;
+  if(src && img.src!==src){ img.src=src; load=img.decode().catch(()=>{}); }
+  // enquadramento (A6: troca seca no corte)
+  let n=0; for(const z of TL.toggles) if(t>=z) n++;
+  const kz=n%2?TIGHT:1; img.style.transform=`translate(${FACE[0]*(1-kz)}px,${FACE[1]*(1-kz)}px) scale(${kz})`;
+  for(const o of OV) animOverlay(o,t,vidEnd);
+  // legenda
+  const cap=document.getElementById('cap'); const c=TL.captions.find(c=>t>=c.t&&t<c.e);
+  if(c&&t<vidEnd){ cap.innerHTML=c.words.map((w,i)=>i===c.hi?`<span class="h">${w}</span>`:w).join(' ');
+    const a=clamp((t-c.t)*FPS/2); cap.style.opacity=a; cap.style.transform=`scale(${.92+.08*a})`; }
+  else cap.style.opacity=0;
+  // A7: escurece e entra o cartão final
+  const dk=document.getElementById('dark'); dk.style.opacity=clamp((t-(vidEnd-TL.endcard.fade))/TL.endcard.fade);
+  const en=document.getElementById('end');
+  if(t>=vidEnd){ en.style.display='block';
+    END.forEach((e,i)=>{const p=(t-vidEnd)*FPS-3-i*7; const a=outC(clamp(p/6)); e.style.opacity=a; e.style.transform=`scale(${.95+.05*a})${i===1?` rotate(${-2*a}deg)`:''}`;});
+  } else en.style.display='none';
+  // A8: clarão branco no quadro 0
+  document.getElementById('flash').style.opacity=k===0?1:k===1?.45:0;
+  if(load) await load;
+  return true;
+};
+</script></body></html>
