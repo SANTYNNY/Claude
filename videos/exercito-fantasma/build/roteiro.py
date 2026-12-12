@@ -60,7 +60,7 @@ plano(34, env='acampamento', luz='dia', cena='CEN-38 · C04 · M11 · FX15',
       g={'teo': [[2.4, -6.5], [-4.2, -7.2], [6.2, -8.4], [-.8, -12.5]]}, gm={'teo': [.5, 0]},
       cam=dict(p=[0, 9, 11, 0, 3.2, 6], l=[0, .5, -8, 0, 1.2, -6], c='pico'))
 plano(39, env='acampamento', luz='dia', cena='CEN-38 · C07 · FX15',
-      cam=dict(p=[-1.0, 2.4, 3.0, -1.6, 2.45, 2.0], l=[-4.6, 2.5, -3.6], c='pico'))
+      cam=dict(p=[.2, 2.4, 4.6, -.5, 2.45, 3.6], l=[-4.6, 2.5, -3.6], c='pico'))
 plano(42, env='acampamento', luz='dia', cena='CEN-38 · C01 · E03 · M03',
       acoes=[dict(p='teo', vis=True, x=2.55, z=-1.15, exp='feliz', pose='segurando', prop='pincel')],
       cam=dict(p=[.8, 1.6, 1.8, 1.2, 1.6, 1.1], l=[2.8, 1.4, -1.8], c='pico'))
@@ -124,7 +124,7 @@ plano(136, env='arquivo', luz='interior', fx=['secreto'], cena='arquivo · C07 �
 # ---------------- Bloco 8: o final fecha o círculo ----------------
 plano(141, env='normandia', luz='dia', cena='CEN-37 · C04 · E02',
       acoes=[dict(p='teo', vis=True, x=6.6, z=-3.8, exp='deboche', pose='cintura')],
-      cam=dict(p=[1.0, 3.0, 4.0, 1.2, 2.4, 2.4], l=[6.0, 1.2, -4.8], c='pico'))
+      cam=dict(p=[4.1, 2.5, -1.9, 4.4, 2.0, -2.5], l=[6.8, 1.2, -4.4], c='pico'))
 plano(143, env='normandia', luz='dia', fx=['ergue'], cena='CEN-37 · C15 · E11 · FX03 (V04)',
       acoes=[dict(p='teo', vis=True, x=7.2, z=-4.6, exp='descolado', pose='erguendo')],
       cam=dict(CAM_TQ))

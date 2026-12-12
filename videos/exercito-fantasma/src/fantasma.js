@@ -121,7 +121,7 @@ mkEnv('acampamento',gp=>{const ch=plane(200,200,pastoM,gp);ch.rotation.x=-PI/2;c
   const tl=new T.Mesh(new T.PlaneGeometry(.95,1.2),std({map:i?telaPint:TXM.papel,roughness:.8}));tl.position.set(0,1.3,.14);tl.rotation.x=-.12;tl.castShadow=true;e.add(tl);box(1,.04,.12,mad,0,.68,.16,e);e.position.set(x,0,z);e.rotation.y=r;gp.add(e)});
  ['#C8302C','#2F6FD0','#E5B714','#efeee6','#5a6640'].forEach((c,i)=>{const l=cyl(.14,.14,.26,std({color:'#9a9a9a',metalness:.7,roughness:.35}),.9+i*.34,.13,-.6+(i%2)*.3,gp,14);const tn=new T.Mesh(new T.CircleGeometry(.13,14),std({color:c,roughness:.3}));tn.rotation.x=-PI/2;tn.position.set(.9+i*.34,.265,-.6+(i%2)*.3);gp.add(tn)});
  /* placa da unidade */
- placa1100=textPlane('1.100\nHOMENS',3,1.8,{bg:'#3B4626',fg:'#f3ead6',border:'#E5B714',cast:true,fs:150});placa1100.position.set(-4.6,2.6,-3.6);placa1100.rotation.y=.5;gp.add(placa1100);
+ placa1100=textPlane('1.100\nHOMENS',3,1.8,{bg:'#3B4626',fg:'#f3ead6',border:'#E5B714',cast:true,fs:105});placa1100.position.set(-4.6,2.6,-3.6);placa1100.rotation.y=.5;gp.add(placa1100);
  beam(v3(-5.6,0,-3.0),v3(-5.6,2,-3.0),.06,std({color:'#6a5640'}),gp);beam(v3(-3.6,0,-4.2),v3(-3.6,2,-4.2),.06,std({color:'#6a5640'}),gp);
  const hemi=new T.HemisphereLight('#d8ecff','#5a6a3a',.85);gp.add(hemi);const lu=dirL(gp,'#fff1d8',2.1,v3(20,34,16),v3(0,0,-6),24);
  return{nome:'Acampamento do Exército Fantasma',ceu:'dia',fog:['#cfe3f5',40,160],hemi,sol:lu}});

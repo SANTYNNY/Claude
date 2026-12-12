@@ -1624,7 +1624,9 @@
    "docs": [
     "4-cenarios/05-cenarios.md#Acrescentados para novos projetos (não vistos nas referências; seguem as mesmas regras)"
    ],
-   "imagens": []
+   "imagens": [
+    "4-cenarios/miniaturas/CEN-37_estrada-da-normandia.jpg"
+   ]
   },
   {
    "codigo": "CEN-38",
@@ -1634,7 +1636,9 @@
    "docs": [
     "4-cenarios/05-cenarios.md#Acrescentados para novos projetos (não vistos nas referências; seguem as mesmas regras)"
    ],
-   "imagens": []
+   "imagens": [
+    "4-cenarios/miniaturas/CEN-38_acampamento-fantasma.jpg"
+   ]
   },
   {
    "codigo": "CEN-39",
@@ -1644,7 +1648,9 @@
    "docs": [
     "4-cenarios/05-cenarios.md#Acrescentados para novos projetos (não vistos nas referências; seguem as mesmas regras)"
    ],
-   "imagens": []
+   "imagens": [
+    "4-cenarios/miniaturas/CEN-39_caminhao-de-som.jpg"
+   ]
   },
   {
    "codigo": "CEN-40",
@@ -1654,7 +1660,9 @@
    "docs": [
     "4-cenarios/05-cenarios.md#Acrescentados para novos projetos (não vistos nas referências; seguem as mesmas regras)"
    ],
-   "imagens": []
+   "imagens": [
+    "4-cenarios/miniaturas/CEN-40_posto-alemao.jpg"
+   ]
   },
   {
    "codigo": "CEN-41",
@@ -1664,7 +1672,9 @@
    "docs": [
     "4-cenarios/05-cenarios.md#Acrescentados para novos projetos (não vistos nas referências; seguem as mesmas regras)"
    ],
-   "imagens": []
+   "imagens": [
+    "4-cenarios/miniaturas/CEN-41_rio-reno-noite.jpg"
+   ]
   },
   {
    "codigo": "FX01",
