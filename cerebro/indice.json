@@ -1,6 +1,6 @@
 {
  "gerado_por": "7-motor/ferramentas/gerar_biblioteca_visual.py",
- "total": 178,
+ "total": 187,
  "itens": [
   {
    "codigo": "PER-astro-pipo",
@@ -42,6 +42,62 @@
    "imagens": [
     "biblioteca-visual/personagens/astro-balta.png",
     "2-personagens/fichas/astro-balta.png"
+   ]
+  },
+  {
+   "codigo": "PER-fantasma-teo",
+   "tipo": "personagem",
+   "nome": "Teo",
+   "projeto": "fantasma",
+   "descricao": "papel: o soldado-artista · cor: #5C6B3A · esc: #3B4626 · exp: deboche · pose: parado · hair: m1 · peito: tinta",
+   "docs": [
+    "2-personagens/elenco.md"
+   ],
+   "imagens": [
+    "biblioteca-visual/personagens/fantasma-teo.png",
+    "2-personagens/fichas/fantasma-teo.png"
+   ]
+  },
+  {
+   "codigo": "PER-fantasma-sarge",
+   "tipo": "personagem",
+   "nome": "Sargento Nico",
+   "projeto": "fantasma",
+   "descricao": "papel: o sargento do som · cor: #4A5530 · esc: #2F3720 · exp: determinado · pose: parado · hair: fones · peito: cinto",
+   "docs": [
+    "2-personagens/elenco.md"
+   ],
+   "imagens": [
+    "biblioteca-visual/personagens/fantasma-sarge.png",
+    "2-personagens/fichas/fantasma-sarge.png"
+   ]
+  },
+  {
+   "codigo": "PER-fantasma-ciclista",
+   "tipo": "personagem",
+   "nome": "Ciclista",
+   "projeto": "fantasma",
+   "descricao": "papel: francês de bicicleta · cor: #2F5E9E · esc: #1E3F6B · exp: choque · pose: parado · hair: boina · peito: listras · bigode: #3a2a22",
+   "docs": [
+    "2-personagens/elenco.md"
+   ],
+   "imagens": [
+    "biblioteca-visual/personagens/fantasma-ciclista.png",
+    "2-personagens/fichas/fantasma-ciclista.png"
+   ]
+  },
+  {
+   "codigo": "PER-fantasma-vigia",
+   "tipo": "personagem",
+   "nome": "Vigia",
+   "projeto": "fantasma",
+   "descricao": "papel: oficial alemão de binóculo · cor: #6B7563 · esc: #474F42 · exp: desconfiado · pose: parado · hair: stahlhelm · peito: cinto",
+   "docs": [
+    "2-personagens/elenco.md"
+   ],
+   "imagens": [
+    "biblioteca-visual/personagens/fantasma-vigia.png",
+    "2-personagens/fichas/fantasma-vigia.png"
    ]
   },
   {
@@ -1559,6 +1615,56 @@
    "imagens": [
     "4-cenarios/miniaturas/CEN-36_estrada-a-noite.jpg"
    ]
+  },
+  {
+   "codigo": "CEN-37",
+   "tipo": "cenário",
+   "nome": "Estrada da Normandia com cercas vivas",
+   "descricao": "Estrada de terra entre cercas vivas altas (bocage) e pastos verdes, macieiras, casa de pedra com telhado de ardósia, vacas ao longe, poças, bicicletas · Dia de verão (como CEN-22 e paleta dia), sombras nítidas, céu pintado com nuvens fofas",
+   "docs": [
+    "4-cenarios/05-cenarios.md#Acrescentados para novos projetos (não vistos nas referências; seguem as mesmas regras)"
+   ],
+   "imagens": []
+  },
+  {
+   "codigo": "CEN-38",
+   "tipo": "cenário",
+   "nome": "Acampamento do Exército Fantasma",
+   "descricao": "Clareira com barracas de lona oliva, tanques Sherman infláveis (borracha com costura, válvula, remendos), compressor, latas de tinta, cavaletes, rede de camuflagem, marcas de esteira falsas · Dia; verde-oliva #5C6B3A + lona bege; destaque de tinta colorida",
+   "docs": [
+    "4-cenarios/05-cenarios.md#Acrescentados para novos projetos (não vistos nas referências; seguem as mesmas regras)"
+   ],
+   "imagens": []
+  },
+  {
+   "codigo": "CEN-39",
+   "tipo": "cenário",
+   "nome": "Caminhão de som por dentro",
+   "descricao": "Carroceria de madeira com lona, toca-discos de rolo, amplificador de válvulas com luz âmbar, alto-falante gigante (500 lb) apontando para fora, rádio com microfone · Interior escuro + válvulas e mostradores âmbar #FFC86A (bloom quente); feixe de luz pela lona",
+   "docs": [
+    "4-cenarios/05-cenarios.md#Acrescentados para novos projetos (não vistos nas referências; seguem as mesmas regras)"
+   ],
+   "imagens": []
+  },
+  {
+   "codigo": "CEN-40",
+   "tipo": "cenário",
+   "nome": "Posto de observação alemão",
+   "descricao": "Casamata de concreto na colina, fenda horizontal, binóculo de tripé, mapa com alfinetes, telefone de campanha, vista do vale com o \"exército\" ao longe · Concreto cinza frio, contraluz da fenda; paleta institucional",
+   "docs": [
+    "4-cenarios/05-cenarios.md#Acrescentados para novos projetos (não vistos nas referências; seguem as mesmas regras)"
+   ],
+   "imagens": []
+  },
+  {
+   "codigo": "CEN-41",
+   "tipo": "cenário",
+   "nome": "Rio Reno à noite",
+   "descricao": "Margem larga com lama e juncos, fileira de tanques infláveis ao luar, holofotes, névoa sobre a água; ao longe, travessia real com barcos e pontes de pontão · Noite (#141B3A) + lua fria, reflexos na água, pontos quentes de lanternas",
+   "docs": [
+    "4-cenarios/05-cenarios.md#Acrescentados para novos projetos (não vistos nas referências; seguem as mesmas regras)"
+   ],
+   "imagens": []
   },
   {
    "codigo": "FX01",

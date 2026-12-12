@@ -1,0 +1,47 @@
+[
+ {
+  "id": "teo",
+  "nome": "Teo",
+  "papel": "o soldado-artista",
+  "cor": "#5C6B3A",
+  "esc": "#3B4626",
+  "exp": "deboche",
+  "pose": "parado",
+  "hair": "m1",
+  "peito": "tinta"
+ },
+ {
+  "id": "sarge",
+  "nome": "Sargento Nico",
+  "papel": "o sargento do som",
+  "cor": "#4A5530",
+  "esc": "#2F3720",
+  "exp": "determinado",
+  "pose": "parado",
+  "hair": "fones",
+  "peito": "cinto"
+ },
+ {
+  "id": "ciclista",
+  "nome": "Ciclista",
+  "papel": "francês de bicicleta",
+  "cor": "#2F5E9E",
+  "esc": "#1E3F6B",
+  "exp": "choque",
+  "pose": "parado",
+  "hair": "boina",
+  "peito": "listras",
+  "bigode": "#3a2a22"
+ },
+ {
+  "id": "vigia",
+  "nome": "Vigia",
+  "papel": "oficial alemão de binóculo",
+  "cor": "#6B7563",
+  "esc": "#474F42",
+  "exp": "desconfiado",
+  "pose": "parado",
+  "hair": "stahlhelm",
+  "peito": "cinto"
+ }
+]

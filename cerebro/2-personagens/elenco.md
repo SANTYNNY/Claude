@@ -29,6 +29,15 @@ Só mudam **a cor do figurino, um traço marcante e um objeto**. As fichas em `f
 | PER-taxis-alemao | Alemão | soldado alemão | `#6F7C8C` / `#4F5A68` cinza | `pickel` (capacete de ponta) | `peito:'cinto'` | `fichas/taxis-alemao.png` |
 | PER-taxis-ministro | Ministro | o ministro | `#2A2630` / `#17141B` | `cartola` | `peito:'colete'`, bigode escuro | `fichas/taxis-ministro.png` |
 
+### Projeto `fantasma` — O Exército Fantasma (CEN-37…41, CEN-13)
+
+| Código | Nome | Papel | Figurino (`cor` / `esc`) | Traço (`hair`) | Extras | Ficha |
+|---|---|---|---|---|---|---|
+| PER-fantasma-teo | Teo | o soldado-artista | `#5C6B3A` / `#3B4626` oliva | `m1` (capacete M1 com rede) | `peito:'tinta'` (mancha de tinta), pincel na orelha | `fichas/fantasma-teo.png` |
+| PER-fantasma-sarge | Sargento Nico | o sargento do som | `#4A5530` / `#2F3720` | `fones` (capacete com fones) | `peito:'cinto'` | `fichas/fantasma-sarge.png` |
+| PER-fantasma-ciclista | Ciclista | francês de bicicleta | `#2F5E9E` / `#1E3F6B` | `boina` | bigode `#3a2a22`, `peito:'listras'` | `fichas/fantasma-ciclista.png` |
+| PER-fantasma-vigia | Vigia | oficial alemão de binóculo | `#6B7563` / `#474F42` cinza-campo | `stahlhelm` | `peito:'cinto'`, binóculo | `fichas/fantasma-vigia.png` |
+
 Fotos do elenco: `fichas/astro-elenco.png` e `fichas/taxis-elenco.png`.
 
 ## Peças disponíveis no motor (para montar personagens novos)
