@@ -14,6 +14,9 @@ setup = bloco('const T=THREE,PI=Math.PI;', '/* ================= TEXTURAS')
 ruido = bloco('/* ruído de valor', '[[TX.grafite')
 chars = bloco('/* ================= PERSONAGENS 2D', 'function buildWinChars')
 trans = bloco('/* transições guiadas', 'let flashOn')
+# gradação de cor (07-paleta: acabamento) somada ao borrão de movimento
+assert "style.filter=bl>.4?'url(#mb)':'none'" in trans
+trans = trans.replace("style.filter=bl>.4?'url(#mb)':'none'", "style.filter=GRADE+(bl>.4?' url(#mb)':'')")
 
 def troca(s, a, b, n=1):
     assert s.count(a) == n, (a[:60], s.count(a))
@@ -57,7 +60,7 @@ rot = json.loads((AQUI / 'roteiro.json').read_text())
 
 HTML = '''<!DOCTYPE html>
 <html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Os Táxis do Marne</title>
+<title>O Exército Fantasma</title>
 <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Archivo:wght@400;600;700&family=Montserrat:wght@900&display=swap" rel="stylesheet">
 <style>
 body{margin:0;background:#000;overflow:hidden}
@@ -75,7 +78,7 @@ body{margin:0;background:#000;overflow:hidden}
 <script>
 {
 const mon=document.getElementById('mon'),capEl=document.getElementById('cap'),flashEl=document.getElementById('flash');
-''' + setup + (PROJ.parent.parent / 'cerebro' / '7-motor' / 'ferramentas' / 'curvas.js').read_text().replace("if(typeof module!=='undefined')module.exports=globalThis.VEL_CURVAS;",'') + '\naplicaCurvas(CV);\n' + ruido + chars + '\n' + pers + '\n' + src('cenarios.js') + '\n' + trans + '\n' + src('acabamento.js') + '\n' + src('motor.js') + '''
+''' + setup + (PROJ.parent.parent / 'cerebro' / '7-motor' / 'ferramentas' / 'curvas.js').read_text().replace("if(typeof module!=='undefined')module.exports=globalThis.VEL_CURVAS;",'') + '\naplicaCurvas(CV);\n' + ruido + chars + '\n' + pers + '\n' + src('cenarios.js') + '\n' + trans + '\n' + src('acabamento.js') + '\n' + src('motor.js') + '\n' + src('fantasma.js') + '''
 const ROTEIRO=''' + json.dumps(rot, ensure_ascii=False) + ''';
 window.__ROT=ROTEIRO;window.__kit=()=>({CAST,EXPS,POSES,drawChar,CW,CH});
 setEnv('rua','noite');CAMS={p:[0,2,8],l:[0,1.5,0],c:'pico'};loop();

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Trilha dos 'Táxis do Marne': narração (ElevenLabs) + efeitos sintetizados + música em Ré menor a -23 dB da voz
+"""Trilha de 'O Exército Fantasma': narração (ElevenLabs) + efeitos sintetizados + música em Ré menor a -23 dB da voz
 (biblioteca: som.md / 08-edicao). Nada copiado das referências."""
 import json, subprocess, sys, wave, pathlib
 import numpy as np
@@ -8,7 +8,7 @@ NARR = sys.argv[1]
 OUT = AQUI / 'trilha.wav'
 SR = 48000
 ROT = json.loads((AQUI / 'roteiro.json').read_text())
-T = 61.9; N = int(T * SR)
+T = 70.84; N = int(T * SR)
 rng = np.random.default_rng(11); db = lambda x: 10 ** (x / 20)
 
 def load(f):
@@ -67,23 +67,27 @@ for k, s in enumerate(ROT):
     for j, a in enumerate(a for a in s['acoes'] if a.get('t')):
         if 'exp' in a: put(fx, pop(850), t0 + a['t'], db(-17))
     if any(a.get('vis') and 'exp' in a for a in s['acoes']): put(fx, pop(700), t0 + .05, db(-22))
-    if 'taxOn' in fxs: put(fx, tlec(), t0 + .4, db(-10)); put(fx, tique(s['dur'] - .5, 3), t0 + .55, db(-24))
-    if 'bandeiraSobe' in fxs: put(fx, tlec(), t0 + .55, db(-10))
-    if 'taxRapido' in fxs: put(fx, tique(s['dur'], 22), t0, db(-17)); put(fx, brilho(s['dur']), t0, db(-24))
-    if s['env'] == 'taxi' and s.get('tax') and 'taxRapido' not in fxs and 'taxOn' not in fxs and s['tax'][1]: put(fx, tique(s['dur'], 3), t0, db(-22))
-    if 'req' in fxs: put(fx, thud(90), t0 + .27, db(-8))
-    if 'pago' in fxs: put(fx, thud(80), t0 + .6, db(-8))
-    if 'recibos' in fxs: put(fx, thud(55), t0 + .3, db(-9)); put(fx, bp(rng.standard_normal(int(.4 * SR)), 1500, 6000) * np.exp(-np.arange(int(.4 * SR)) / SR * 9), t0 + .3, db(-20))
-    if 'conta' in fxs or 'placa600' in fxs: put(fx, pop(500), t0 + (.25 if 'placa600' in fxs else 0), db(-13))
-    if 'dinheiro' in fxs: put(fx, brilho(1.4), t0, db(-16))
-    if 'calendario' in fxs: put(fx, bp(rng.standard_normal(int(.3 * SR)), 1200, 7000) * np.hanning(int(.3 * SR)), t0 + .15, db(-17))
-    if 'freiam' in fxs: put(fx, buzina(.45, 340), t0 + .15, db(-16)); put(fx, buzina(.35, 290), t0 + .55, db(-19))
-    if 'placa600' in fxs: put(fx, buzina(.3, 360), t0 + .5, db(-22)); put(fx, buzina(.3, 300), t0 + .9, db(-23))
-    if 'minFoge' in fxs or 'carroEstrada' in fxs: put(fx, motor(s['dur']), t0, db(-15))
-    if s['env'] == 'estrada' and s.get('lead', -1) >= 0: put(fx, motor(s['dur'], 32), t0, db(-17))
-    if s['env'] == 'taxi' and s.get('mov'): put(fx, motor(s['dur'], 30), t0, db(-21))
-    if s.get('tremor'): put(fx, thud(60), t0 + s['tremor'][0], db(-16))
-# música: pad em Ré menor (Dm–Bb–F–C), 76 bpm, pulso de marimba; some no plano 'Só que tinha um detalhe'
+    if 'pedala' in fxs and k == 1:  # campainha da bicicleta
+        n = int(.5 * SR); tt = np.arange(n) / SR; c = (np.sin(2 * np.pi * 2350 * tt) + .6 * np.sin(2 * np.pi * 3720 * tt)) * np.exp(-tt * 9)
+        put(fx, c, t0 + .3, db(-16)); put(fx, c, t0 + .45, db(-18))
+    if 'erguido' in fxs and k == 3: put(fx, thud(50), t0 + .05, db(-10))
+    if 'ergue' in fxs: put(fx, whoosh(1.0, 200, 900), t0 + .05, db(-14)); put(fx, thud(45), t0 + 1.25, db(-12))
+    if 'murcha' in fxs:  # ar escapando da borracha
+        n = int(.9 * SR); tt = np.arange(n) / SR; x = bp(rng.standard_normal(n), 1500, 6000) * np.exp(-tt * 3) * np.minimum(1, tt / .03)
+        put(fx, x / np.abs(x).max(), t0 + .35, db(-12)); put(fx, pop(260), t0 + .55, db(-12))
+    if 'enche' in fxs:
+        n = int(1.2 * SR); tt = np.arange(n) / SR; x = bp(rng.standard_normal(n), 400, 2500) * np.minimum(1, tt / .5)
+        put(fx, x / np.abs(x).max(), t0 + .2, db(-17)); put(fx, pop(500), t0 + 1.45, db(-13))
+    if 'som' in fxs:  # barulho de tropa saindo da corneta: passos marchando + motor
+        for b in range(int(s['dur'] * 2.6)): put(fx, thud(70 + 10 * (b % 2)), t0 + .1 + b / 2.6, db(-20))
+        put(fx, motor(s['dur'], 34), t0, db(-22))
+    if 'bino' in fxs: put(fx, tlec(), t0 + .05, db(-14))
+    if 'conta30k' in fxs: put(fx, pop(500), t0, db(-13)); put(fx, tique(1.3, 26), t0 + .5, db(-17)); put(fx, brilho(.9), t0 + 1.6, db(-20))
+    if 'vidas' in fxs: put(fx, pop(520), t0 + .15, db(-12)); put(fx, brilho(1.2), t0 + .3, db(-22))
+    if 'secreto' in fxs: put(fx, thud(85), t0 + 1.39, db(-7))
+    if 'travessia' in fxs: put(fx, bp(rng.standard_normal(int(s['dur'] * SR)), 150, 700) * .5, t0, db(-22))
+    if s['env'] == 'reno': put(fx, bp(rng.standard_normal(int(s['dur'] * SR)), 100, 500), t0, db(-30))
+# música: pad em Ré menor (Dm–Bb–F–C), 76 bpm, pulso de marimba; some no 'Mentira' (a virada)
 bpm = 76; bar = 4 * 60 / bpm; ch = [[62, 65, 69], [58, 62, 65], [57, 60, 65], [55, 60, 64]]
 hz = lambda m: 440 * 2 ** ((m - 69) / 12)
 t = 0; ci = 0
@@ -96,7 +100,7 @@ while t < T:
         if i + len(kk) < n: x[i:i + len(kk)] += .9 * np.sin(2 * np.pi * hz(m) * kk / SR) * np.exp(-kk / SR * 14)
     put(mus, x * e, t); t += bar; ci += 1
 mus /= np.abs(mus).max(); mus *= db(-3 - 23)
-k36 = next(i for i, s in enumerate(ROT) if s['cap'] and s['cap'][0][1].startswith('Só'))
+k36 = next(i for i, s in enumerate(ROT) if s['cap'] and s['cap'][0][1].startswith('Mentira'))
 a, b = ROT[k36]['t0'], ROT[k36]['t0'] + ROT[k36]['dur']
 g = np.ones(N); ia, ib = int(a * SR), int(b * SR); g[ia:ib] = .08; g[ib:ib + int(.4 * SR)] = np.linspace(.08, 1, int(.4 * SR))[:N - ib]
 mus *= g
