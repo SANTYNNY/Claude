@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8">
+<title>lipedema-treino</title>
+<style>
+@font-face{font-family:M;font-weight:600;src:url(fonts/montserrat-latin-600-normal.woff2)}
+@font-face{font-family:M;font-weight:700;src:url(fonts/montserrat-latin-700-normal.woff2)}
+@font-face{font-family:M;font-weight:800;src:url(fonts/montserrat-latin-800-normal.woff2)}
+@font-face{font-family:M;font-weight:900;src:url(fonts/montserrat-latin-900-normal.woff2)}
+:root{--bg:#F4EFEB;--ink:#111;--red:#E1372A;--navy:#1E2A42;--blue:#2D63BC;--green:#2A7E5A;--gray:#7F7C79}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1080px;height:1920px;overflow:hidden;background:#000;font-family:Inter,"Noto Color Emoji",sans-serif;color:var(--ink)}
+#stage{position:absolute;inset:0;overflow:hidden;z-index:0}
+.scene{position:absolute;inset:0;overflow:hidden;display:none;will-change:transform,opacity}
+.vid{position:absolute;overflow:hidden}
+.vid img{position:absolute;transform-origin:0 0}
+.panel{position:absolute;left:0;top:0;width:1080px;background:var(--bg);overflow:hidden}
+.title{position:absolute;left:0;width:1080px;text-align:center;font-family:M;font-weight:900;font-size:54px;letter-spacing:.5px}
+.sub{position:absolute;left:0;width:1080px;text-align:center;font-size:21px;color:#8a8682;font-weight:500}
+.header{position:absolute;left:0;top:34px;width:1080px;text-align:center;font-family:M;font-weight:800;font-size:27px;color:var(--red);letter-spacing:1px}
+.el{position:absolute;opacity:0}
+.card{height:74px;background:#FDFDFD;border-radius:16px;box-shadow:0 5px 18px rgba(0,0,0,.08);display:flex;align-items:center;gap:16px;padding:0 26px;font-weight:700;font-size:28px}
+.card .ic{font-size:30px;width:36px;text-align:center}
+.card.strike .tx{text-decoration:line-through;text-decoration-color:var(--red);text-decoration-thickness:4px}
+.ok,.no{width:34px;height:34px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;color:#fff;font-size:21px;font-weight:900;flex:none}
+.ok{background:var(--green)} .no{background:var(--red)}
+.big{width:960px;height:150px;background:#fff;border-radius:22px;box-shadow:0 8px 26px rgba(0,0,0,.09);display:flex;align-items:center;gap:26px;padding:0 34px}
+.big.compact{height:140px}
+.big .n{width:84px;height:84px;border-radius:50%;background:var(--red);color:#fff;display:flex;align-items:center;justify-content:center;font-family:M;font-weight:900;font-size:44px;flex:none}
+.big .n.emo{background:#F4EFEB;font-size:46px}
+.big .t{font-size:40px;font-weight:800}
+.big .s{font-size:23px;color:#8a8682;margin-top:6px;font-weight:500}
+.pill{transform:translateX(-50%);white-space:nowrap;border-radius:999px;color:#fff;font-weight:700;font-size:24px;padding:9px 22px;font-family:Inter,"Noto Color Emoji"}
+.pill.lg{font-family:M;font-weight:900;font-size:34px;padding:14px 34px}
+.pill.red{background:var(--red)} .pill.navy{background:var(--navy)} .pill.green{background:var(--green)} .pill.gray{background:#8d8a87}
+.note{transform:translateX(-50%);white-space:nowrap;color:#77736f;font-size:24px;font-weight:600}
+.label{font-family:M;font-weight:800;font-size:30px;transform:translate(0,-50%)}
+.label.red{color:var(--red)}
+.glow{border-radius:50%;background:radial-gradient(circle,rgba(225,55,42,.95) 0 22%,rgba(225,55,42,.45) 40%,rgba(225,55,42,0) 70%)}
+.bignum{transform:translateX(-50%);text-align:center;width:420px}
+.bignum .v{font-family:M;font-weight:900;font-size:150px;line-height:1;color:var(--navy)}
+.bignum .l{font-size:28px;font-weight:700;color:#55514d;margin-top:8px}
+.neq{transform:translate(-50%,0);font-family:M;font-weight:900;font-size:64px;line-height:62px;color:var(--ink)}
+.line{transform:translateX(-50%);white-space:nowrap;font-size:30px;font-weight:700;color:#2b2724}
+.pcard{background:#fff;border-radius:26px;box-shadow:0 8px 26px rgba(0,0,0,.08)}
+.pcard .h{position:absolute;top:34px;width:100%;text-align:center;font-family:M;font-weight:900;font-size:36px}
+.arrow{transform-origin:50% 0}
+.hook{left:0;width:1080px;text-align:center;font-family:M;font-weight:900;font-size:80px;line-height:1.08;color:#fff;-webkit-text-stroke:12px #111;paint-order:stroke fill;text-shadow:0 6px 14px rgba(0,0,0,.35)}
+.hook .e{-webkit-text-stroke:0;font-size:84px;margin-left:12px;vertical-align:8px}
+.tag{left:540px;top:70px;transform:translateX(-50%);background:var(--red);color:#fff;border-radius:10px;padding:14px 30px;font-family:M;font-weight:900;font-size:36px;line-height:1.15;text-align:center;box-shadow:0 6px 18px rgba(0,0,0,.3)}
+.emoji{left:885px;top:560px;font-size:110px;width:150px;text-align:center;filter:drop-shadow(0 6px 10px rgba(0,0,0,.35))}
+#cap{position:absolute;left:0;width:1080px;text-align:center;font-family:M;font-weight:900;font-size:52px;color:#fff;-webkit-text-stroke:10px #111;paint-order:stroke fill;letter-spacing:.5px;text-shadow:0 4px 10px rgba(0,0,0,.35);white-space:nowrap;z-index:6}
+#flash{position:absolute;inset:0;background:#fff;opacity:0;pointer-events:none;z-index:5}
+</style></head>
+<body>
+<svg width="0" height="0" style="position:absolute"><defs>
+  <filter id="bx" x="-20%" y="-5%" width="140%" height="110%"><feGaussianBlur id="bxg" stdDeviation="0 0"/></filter>
+  <filter id="by" x="-5%" y="-20%" width="110%" height="140%"><feGaussianBlur id="byg" stdDeviation="0 0"/></filter>
+</defs></svg>
+<div id="stage"></div><div id="flash"></div><div id="cap"></div>
+<script>
+// ---------- curvas (as mesmas do cerebro: V04 chegada/overshoot, V02 entrada suave, V10 troca) ----------
+
+const clamp=(x,a=0,b=1)=>Math.max(a,Math.min(b,x));
+const easeOutCubic=t=>1-Math.pow(1-t,3);
+const easeInOutCubic=t=>t<.5?4*t*t*t:1-Math.pow(-2*t+2,3)/2;
+const easeOutBack=t=>{const c1=1.70158,c3=c1+1;return 1+c3*Math.pow(t-1,3)+c1*Math.pow(t-1,2)};
+const FPS=30;
+let TL=null, SC=[];
+
+const VID={ // posição do vídeo do apresentador por layout (fonte 1080x1920, rosto em ~580,940)
+  A:{top:0,h:1920,s:1.15,fx:540,fy:806},
+  B:{top:900,h:1020,s:1.10,fx:540,fy:370},
+};
+function figureSVG(){
+  return `<svg width="1080" height="1100" viewBox="0 0 1080 1100" style="position:absolute;left:0;top:0">
+   <g stroke="#111" stroke-width="24" stroke-linecap="round" fill="none">
+    <line x1="540" y1="455" x2="540" y2="705"/>
+    <line x1="540" y1="490" x2="420" y2="660"/><line x1="540" y1="490" x2="660" y2="660"/>
+    <line x1="540" y1="700" x2="470" y2="985"/><line x1="540" y1="700" x2="610" y2="985"/>
+   </g>
+   <circle cx="540" cy="395" r="54" fill="#111"/>
+   <rect x="440" y="978" width="44" height="18" rx="4" fill="#111"/><rect x="596" y="978" width="44" height="18" rx="4" fill="#111"/>
+   <line x1="300" y1="1000" x2="780" y2="1000" stroke="#111" stroke-width="3" stroke-dasharray="10 8"/>
+  </svg>`;
+}
+function arrowSVG(len,color,dir){
+  const col={red:'#E1372A',green:'#2A7E5A',blue:'#2D63BC'}[color]||color;
+  return `<svg width="40" height="${len}" viewBox="0 0 40 ${len}" style="display:block;margin-left:-20px"><line x1="20" y1="0" x2="20" y2="${len-16}" stroke="${col}" stroke-width="8" stroke-linecap="round"/><path d="M6 ${len-20} L20 ${len} L34 ${len-20} Z" fill="${col}"/></svg>`;
+}
+function buildEl(e){
+  const d=document.createElement('div'); d.className='el'; d._e=e;
+  const st=(x,y)=>{d.style.left=x+'px';d.style.top=y+'px'};
+  switch(e.type){
+    case 'hook': d.classList.add('hook'); d.style.top=e.y+'px'; d.innerHTML=`${e.text}<span class="e">${e.emoji}</span>`; break;
+    case 'pill': d.className+=` pill ${e.color}${e.big?' lg':''}`; st(e.x,e.y); d.textContent=e.text; break;
+    case 'card': d.classList.add('card'); st(e.x,e.y); d.style.width=e.w+'px'; d.innerHTML=`<span class="ic">${e.icon}</span><span class="tx">${e.text}</span>`; break;
+    case 'check': d.classList.add('card'); st(e.x,e.y); d.style.width=e.w+'px'; d.innerHTML=`<span class="ok">✓</span><span class="tx">${e.text}</span>`; break;
+    case 'cross': d.className+=' card strike'; st(e.x,e.y); d.style.width=e.w+'px'; d.innerHTML=`<span class="no">✕</span><span class="tx">${e.text}</span>`; break;
+    case 'big': d.className+=' big'+(e.compact?' compact':''); st(e.x,e.y); const emo=!/^\d+$/.test(e.n); d.innerHTML=`<div class="n${emo?' emo':''}">${e.n}</div><div><div class="t">${e.text}</div><div class="s">${e.sub}</div></div>`; break;
+    case 'note': d.classList.add('note'); st(e.x,e.y); d.textContent=e.text; break;
+    case 'label': d.className+=` label ${e.color}`; st(e.x,e.y); d.textContent=e.text; break;
+    case 'glow': d.classList.add('glow'); const r=e.r*2.2; d.style.width=d.style.height=r+'px'; st(e.x-r/2,e.y-r/2); break;
+    case 'figure': st(0,0); d.innerHTML=figureSVG(); break;
+    case 'bignum': d.classList.add('bignum'); st(e.x,e.y); d.innerHTML=`<div class="v">0</div><div class="l">${e.label}</div>`; break;
+    case 'neq': d.classList.add('neq'); st(e.x,e.y); d.textContent='≠'; break;
+    case 'line': d.classList.add('line'); st(e.x,e.y); d.textContent=e.text; break;
+    case 'panelcard': d.classList.add('pcard'); st(e.x,e.y); d.style.width=e.w+'px'; d.style.height=e.h+'px'; d.innerHTML=`<div class="h">${e.head}</div>`; break;
+    case 'arrow': d.classList.add('arrow'); st(e.x,e.y); d.innerHTML=arrowSVG(e.len,e.color,e.dir); break;
+    case 'tag': d.classList.add('tag'); d.innerHTML=e.text; break;
+    case 'emoji': d.classList.add('emoji'); d.textContent=e.char; break;
+  }
+  return d;
+}
+function buildScene(s){
+  const el=document.createElement('div'); el.className='scene';
+  const v=document.createElement('div'); v.className='vid'; const img=document.createElement('img'); v.appendChild(img);
+  s._img=img; s._vid=v;
+  const layer=document.createElement('div'); layer.style.cssText='position:absolute;inset:0';
+  if(s.lay!=='C'){ const L=VID[s.lay]; v.style.cssText=`left:0;top:${L.top}px;width:1080px;height:${L.h}px`; el.appendChild(v); }
+  if(s.lay!=='A'){
+    const p=document.createElement('div'); p.className='panel'; p.style.height=(s.lay==='B'?900:1920)+'px';
+    const ty=s.lay==='B'?74:110;
+    if(s.title) p.insertAdjacentHTML('beforeend',`<div class="title" style="top:${ty}px">${s.title}</div><div class="sub" style="top:${ty+66}px">${s.sub||''}</div>`);
+    if(s.header) p.insertAdjacentHTML('beforeend',`<div class="header">${s.header}</div>`);
+    el.appendChild(p); s._layer=p;
+  } else { el.appendChild(layer); s._layer=layer; }
+  s._els=s.els.map(e=>{const d=buildEl(e); s._layer.appendChild(d); return d;});
+  document.getElementById('stage').appendChild(el); s._el=el;
+}
+function placeVideo(s,t){
+  if(s.lay==='C') return;
+  const L=VID[s.lay]; let k=L.s;
+  if(s.lay==='A' && s.zooms){ let n=0; for(const z of s.zooms) if(t>=z) n++; if(n%2) k*=1.11; }
+  const img=s._img; img.style.width=1080*k+'px'; img.style.height=1920*k+'px';
+  img.style.left=(L.fx-580*k)+'px'; img.style.top=(L.fy-940*k)+'px';
+}
+function animEl(d,t){
+  const e=d._e; let p=(t-e.t)*FPS; // quadros desde a entrada
+  if(p<0){d.style.opacity=0;return;}
+  let op=1, tf='', extra='';
+  const pop=()=>{const q=clamp(p/7); const s=.4+.6*easeOutBack(q); op=clamp(p/4); return `scale(${s})`;};
+  const slide=()=>{const q=easeOutCubic(clamp(p/8)); op=q; return `translateY(${(1-q)*34}px)`;};
+  switch(e.type){
+    case 'pill': case 'neq': case 'bignum': case 'note': case 'line':
+      tf=(e.type==='bignum'||e.type==='pill'||e.type==='note'||e.type==='line'||e.type==='neq'?'translateX(-50%) ':'')+(e.type==='line'||e.type==='note'?slide():pop());
+      if(e.type==='bignum'){ const q=easeOutCubic(clamp(p/20)); d.querySelector('.v').textContent=Math.round(e.value*q); }
+      break;
+    case 'hook': case 'tag': tf=(e.type==='tag'?'translateX(-50%) ':'')+pop(); break;
+    case 'label': tf='translate(0,-50%) '+pop(); break;
+    case 'emoji': {tf=pop()+` translateY(${Math.sin(t*3)*6}px) rotate(${Math.sin(t*2.2)*5}deg)`;
+      if(e.until!=null && t>=e.until){const q=clamp((t-e.until)*FPS/4); op=1-q; tf=`scale(${1-q*.6})`;} break;}
+    case 'glow': {const q=clamp(p/6); op=q*.95; tf=`scale(${(.5+.5*easeOutBack(q))*(1+.12*Math.sin((t-e.t)*Math.PI*2*1.2))})`; break;}
+    case 'arrow': {const q=easeOutCubic(clamp(p/7)); op=clamp(p/2); tf=`scaleY(${q})`; break;}
+    case 'figure': op=easeOutCubic(clamp(p/9)); break;
+    default: tf=slide();
+  }
+  d.style.opacity=op; d.style.transform=tf;
+}
+function renderScene(s,t){
+  placeVideo(s,t);
+  for(const d of s._els) animEl(d,t);
+}
+const TRD={T1:9,T2:8,T3:8,T4:5};
+function setBlur(id,x,y){document.getElementById(id).setAttribute('stdDeviation',`${x} ${y}`);}
+window.setup=async(tl)=>{TL=tl; SC=TL.scenes; SC.forEach(buildScene); await document.fonts.ready;
+  for(const w of [600,700,800,900]) await document.fonts.load(`${w} 40px M`); await document.fonts.load('40px "Noto Color Emoji"','🤔✨☝️🏋️🧬'); return SC.length;};
+window.frame=async(k,src)=>{
+  const t=k/FPS;
+  let i=SC.findIndex(s=>t>=s.t0&&t<s.t1); if(i<0) i=SC.length-1;
+  const s=SC[i], prev=SC[i-1];
+  const tr=s.enter&&prev?TRD[s.enter]:0; const pf=(t-s.t0)*FPS; const inTr=tr&&pf<tr;
+  const vis=inTr?[prev,s]:[s];
+  for(const x of SC){ if(!vis.includes(x)){x._el.style.display='none';} }
+  const loads=[];
+  for(const x of vis){ x._el.style.display='block'; x._el.style.transform=''; x._el.style.opacity=1; x._el.style.filter='';
+    if(x.lay!=='C'&&x._img.src!==src){ x._img.src=src; loads.push(x._img.decode().catch(()=>{})); }
+    renderScene(x,t); }
+  const fl=document.getElementById('flash'); fl.style.opacity=0;
+  if(inTr){
+    const p=clamp(pf/tr), e=easeInOutCubic(p), b=Math.sin(Math.PI*p);
+    const out=prev._el, inn=s._el; out.style.zIndex=1; inn.style.zIndex=2;
+    if(s.enter==='T1'){ inn.style.opacity=clamp((p-.25)/.75); fl.style.opacity=.75*b; }
+    else if(s.enter==='T4'){ inn.style.opacity=e; }
+    else if(s.enter==='T2'){ out.style.transform=`translateY(${-1920*e}px)`; inn.style.transform=`translateY(${1920*(1-e)}px)`;
+      setBlur('byg',0,46*b); out.style.filter=inn.style.filter='url(#by)'; }
+    else if(s.enter==='T3'){ out.style.transform=`translateX(${-1080*e}px)`; inn.style.transform=`translateX(${1080*(1-e)}px)`;
+      setBlur('bxg',46*b,0); out.style.filter=inn.style.filter='url(#bx)'; }
+  } else { s._el.style.zIndex=1; }
+  // legenda
+  const cap=document.getElementById('cap'); const c=TL.captions.find(c=>t>=c.t&&t<c.e);
+  if(c){ const lay=(inTr&&pf<tr/2)?prev.lay:s.lay; cap.style.top=({A:1470,B:1720,C:1480})[lay]+'px';
+    cap.textContent=c.text; const q=clamp((t-c.t)*FPS/3); cap.style.opacity=clamp(q*1.5);
+    cap.style.transform=`scale(${.82+.18*easeOutBack(q)})`; cap.style.filter=q<1?`blur(${(1-q)*6}px)`:''; }
+  else cap.style.opacity=0;
+  await Promise.all(loads);
+  return true;
+};
+</script></body></html>

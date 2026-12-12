@@ -1,0 +1,1684 @@
+{
+ "fps": 30,
+ "frames": 3992,
+ "scenes": [
+  {
+   "lay": "A",
+   "t0": 0.0,
+   "enter": null,
+   "title": null,
+   "sub": null,
+   "header": null,
+   "els": [
+    {
+     "type": "hook",
+     "t": 0.15,
+     "text": "TREINO ESPECÍFICO<br>PRA LIPEDEMA?",
+     "emoji": "🤔",
+     "y": 300
+    },
+    {
+     "type": "pill",
+     "t": 2.22,
+     "text": "SERÁ MESMO?",
+     "color": "red",
+     "x": 540,
+     "y": 500,
+     "big": true
+    }
+   ],
+   "t1": 5.22,
+   "zooms": [
+    2.7
+   ]
+  },
+  {
+   "lay": "B",
+   "t0": 5.22,
+   "enter": "T3",
+   "title": "O QUE VOCÊ JÁ OUVIU",
+   "sub": "sobre treino e lipedema",
+   "header": null,
+   "els": [
+    {
+     "type": "card",
+     "t": 7.067,
+     "icon": "🎯",
+     "text": "treino específico",
+     "x": 90,
+     "y": 230,
+     "w": 900
+    },
+    {
+     "type": "card",
+     "t": 8.14,
+     "icon": "🪶",
+     "text": "só cargas leves",
+     "x": 90,
+     "y": 330,
+     "w": 900
+    },
+    {
+     "type": "card",
+     "t": 10.18,
+     "icon": "🚫",
+     "text": "nada de alta intensidade",
+     "x": 90,
+     "y": 430,
+     "w": 900
+    },
+    {
+     "type": "pill",
+     "t": 10.68,
+     "text": "mito ou verdade?",
+     "color": "gray",
+     "x": 540,
+     "y": 560
+    }
+   ],
+   "t1": 10.86
+  },
+  {
+   "lay": "A",
+   "t0": 10.86,
+   "enter": "T2",
+   "title": null,
+   "sub": null,
+   "header": null,
+   "els": [
+    {
+     "type": "tag",
+     "t": 14.12,
+     "text": "O QUE É<br>LIPEDEMA?"
+    }
+   ],
+   "t1": 15.66,
+   "zooms": [
+    13.733
+   ]
+  },
+  {
+   "lay": "C",
+   "t0": 15.66,
+   "enter": "T1",
+   "title": "O QUE É LIPEDEMA",
+   "sub": "doença crônica do tecido adiposo",
+   "header": null,
+   "els": [
+    {
+     "type": "pill",
+     "t": 16.46,
+     "text": "doença crônica",
+     "color": "navy",
+     "x": 540,
+     "y": 250
+    },
+    {
+     "type": "figure",
+     "t": 17.25,
+     "x": 540,
+     "y": 330
+    },
+    {
+     "type": "pill",
+     "t": 19.347,
+     "text": "gordura distribuída de forma desproporcional",
+     "color": "red",
+     "x": 540,
+     "y": 1150
+    },
+    {
+     "type": "glow",
+     "t": 23.14,
+     "x": 505,
+     "y": 835,
+     "r": 62
+    },
+    {
+     "type": "glow",
+     "t": 23.26,
+     "x": 575,
+     "y": 835,
+     "r": 62
+    },
+    {
+     "type": "label",
+     "t": 23.34,
+     "text": "pernas",
+     "x": 740,
+     "y": 835,
+     "color": "red"
+    },
+    {
+     "type": "glow",
+     "t": 25.72,
+     "x": 470,
+     "y": 570,
+     "r": 50
+    },
+    {
+     "type": "glow",
+     "t": 25.84,
+     "x": 610,
+     "y": 570,
+     "r": 50
+    },
+    {
+     "type": "label",
+     "t": 25.92,
+     "text": "braços",
+     "x": 780,
+     "y": 570,
+     "color": "red"
+    }
+   ],
+   "t1": 25.94
+  },
+  {
+   "lay": "B",
+   "t0": 25.94,
+   "enter": "T2",
+   "title": "O QUE MUDA NO CORPO",
+   "sub": "alterações já descritas",
+   "header": null,
+   "els": [
+    {
+     "type": "card",
+     "t": 26.96,
+     "icon": "🔺",
+     "text": "tecido adiposo",
+     "x": 60,
+     "y": 220,
+     "w": 465
+    },
+    {
+     "type": "card",
+     "t": 28.133,
+     "icon": "🧬",
+     "text": "matriz extracelular",
+     "x": 555,
+     "y": 220,
+     "w": 465
+    },
+    {
+     "type": "card",
+     "t": 30.74,
+     "icon": "🩸",
+     "text": "vascular",
+     "x": 60,
+     "y": 320,
+     "w": 465
+    },
+    {
+     "type": "card",
+     "t": 31.5,
+     "icon": "🛡️",
+     "text": "imunológico",
+     "x": 555,
+     "y": 320,
+     "w": 465
+    },
+    {
+     "type": "pill",
+     "t": 33.5,
+     "text": "🔬 ainda em estudo",
+     "color": "gray",
+     "x": 540,
+     "y": 460
+    },
+    {
+     "type": "note",
+     "t": 38.007,
+     "text": "ainda sem uma direção concreta de tratamento",
+     "x": 540,
+     "y": 540
+    }
+   ],
+   "t1": 39.687
+  },
+  {
+   "lay": "A",
+   "t0": 39.687,
+   "enter": "T3",
+   "title": null,
+   "sub": null,
+   "header": null,
+   "els": [
+    {
+     "type": "emoji",
+     "t": 43.753,
+     "char": "✨"
+    }
+   ],
+   "t1": 44.353,
+   "zooms": [
+    43.2
+   ]
+  },
+  {
+   "lay": "C",
+   "t0": 44.353,
+   "enter": "T1",
+   "title": "REVISÃO SISTEMÁTICA",
+   "sub": "o que a ciência já encontrou",
+   "header": null,
+   "els": [
+    {
+     "type": "pill",
+     "t": 46.613,
+     "text": "publicada em 2026",
+     "color": "navy",
+     "x": 540,
+     "y": 250
+    },
+    {
+     "type": "bignum",
+     "t": 48.08,
+     "value": 6,
+     "label": "estudos",
+     "x": 300,
+     "y": 330
+    },
+    {
+     "type": "bignum",
+     "t": 48.96,
+     "value": 115,
+     "label": "mulheres com lipedema",
+     "x": 780,
+     "y": 330
+    },
+    {
+     "type": "pill",
+     "t": 51.573,
+     "text": "resultados positivos",
+     "color": "green",
+     "x": 540,
+     "y": 640
+    },
+    {
+     "type": "check",
+     "t": 52.713,
+     "text": "menos dor",
+     "x": 190,
+     "y": 730,
+     "w": 700
+    },
+    {
+     "type": "check",
+     "t": 53.2,
+     "text": "qualidade de vida",
+     "x": 190,
+     "y": 830,
+     "w": 700
+    },
+    {
+     "type": "check",
+     "t": 54.1,
+     "text": "capacidade funcional",
+     "x": 190,
+     "y": 930,
+     "w": 700
+    }
+   ],
+   "t1": 55.633
+  },
+  {
+   "lay": "C",
+   "t0": 55.633,
+   "enter": "T4",
+   "title": "MODALIDADES ESTUDADAS",
+   "sub": "na revisão",
+   "header": null,
+   "els": [
+    {
+     "type": "big",
+     "t": 56.933,
+     "n": "🏋️",
+     "text": "Musculação",
+     "sub": "treino de força",
+     "x": 60,
+     "y": 250
+    },
+    {
+     "type": "big",
+     "t": 58.24,
+     "n": "🏃",
+     "text": "Exercício aeróbico",
+     "sub": "caminhada, bike, corrida",
+     "x": 60,
+     "y": 430
+    },
+    {
+     "type": "big",
+     "t": 59.573,
+     "n": "🏊",
+     "text": "Atividades aquáticas",
+     "sub": "hidroginástica, natação",
+     "x": 60,
+     "y": 610
+    }
+   ],
+   "t1": 60.393
+  },
+  {
+   "lay": "A",
+   "t0": 60.393,
+   "enter": "T2",
+   "title": null,
+   "sub": null,
+   "header": null,
+   "els": [],
+   "t1": 62.553,
+   "zooms": [
+    61.833
+   ]
+  },
+  {
+   "lay": "B",
+   "t0": 62.553,
+   "enter": "T3",
+   "title": "O MEDO",
+   "sub": "o que muita gente acha",
+   "header": null,
+   "els": [
+    {
+     "type": "card",
+     "t": 63.173,
+     "icon": "🏋️",
+     "text": "treino pesado",
+     "x": 240,
+     "y": 200,
+     "w": 600
+    },
+    {
+     "type": "arrow",
+     "t": 64.183,
+     "x": 540,
+     "y": 290,
+     "len": 60,
+     "dir": "down",
+     "color": "red"
+    },
+    {
+     "type": "card",
+     "t": 64.333,
+     "icon": "😣",
+     "text": "irrita o tecido adiposo",
+     "x": 240,
+     "y": 370,
+     "w": 600
+    },
+    {
+     "type": "arrow",
+     "t": 65.903,
+     "x": 540,
+     "y": 460,
+     "len": 60,
+     "dir": "down",
+     "color": "red"
+    },
+    {
+     "type": "card",
+     "t": 66.053,
+     "icon": "🔥",
+     "text": "mais inflamação",
+     "x": 240,
+     "y": 540,
+     "w": 600
+    },
+    {
+     "type": "pill",
+     "t": 66.653,
+     "text": "será?",
+     "color": "red",
+     "x": 540,
+     "y": 680
+    }
+   ],
+   "t1": 67.16
+  },
+  {
+   "lay": "A",
+   "t0": 67.16,
+   "enter": "T2",
+   "title": null,
+   "sub": null,
+   "header": null,
+   "els": [
+    {
+     "type": "emoji",
+     "t": 67.9,
+     "char": "☝️"
+    }
+   ],
+   "t1": 69.947,
+   "zooms": [
+    68.867
+   ]
+  },
+  {
+   "lay": "C",
+   "t0": 69.947,
+   "enter": "T3",
+   "title": "DOIS PROCESSOS",
+   "sub": "exercício × lipedema",
+   "header": null,
+   "els": [
+    {
+     "type": "panelcard",
+     "t": 76.1,
+     "x": 40,
+     "y": 210,
+     "w": 480,
+     "h": 560,
+     "head": "💪 EXERCÍCIO"
+    },
+    {
+     "type": "pill",
+     "t": 74.207,
+     "text": "inflamação AGUDA",
+     "color": "red",
+     "x": 280,
+     "y": 330
+    },
+    {
+     "type": "line",
+     "t": 75.107,
+     "text": "no músculo",
+     "x": 280,
+     "y": 430
+    },
+    {
+     "type": "line",
+     "t": 76.127,
+     "text": "sinalização celular",
+     "x": 280,
+     "y": 510
+    },
+    {
+     "type": "line",
+     "t": 80.547,
+     "text": "efeito metabólico",
+     "x": 280,
+     "y": 590
+    },
+    {
+     "type": "line",
+     "t": 81.487,
+     "text": "e imunorregulador",
+     "x": 280,
+     "y": 650
+    },
+    {
+     "type": "panelcard",
+     "t": 82.487,
+     "x": 560,
+     "y": 210,
+     "w": 480,
+     "h": 560,
+     "head": "🧈 LIPEDEMA"
+    },
+    {
+     "type": "pill",
+     "t": 84.907,
+     "text": "alteração CRÔNICA",
+     "color": "navy",
+     "x": 800,
+     "y": 330
+    },
+    {
+     "type": "line",
+     "t": 86.04,
+     "text": "estrutura do",
+     "x": 800,
+     "y": 430
+    },
+    {
+     "type": "line",
+     "t": 86.19,
+     "text": "tecido adiposo",
+     "x": 800,
+     "y": 490
+    },
+    {
+     "type": "line",
+     "t": 86.993,
+     "text": "funcionamento",
+     "x": 800,
+     "y": 570
+    },
+    {
+     "type": "line",
+     "t": 87.143,
+     "text": "do tecido",
+     "x": 800,
+     "y": 630
+    }
+   ],
+   "t1": 88.78
+  },
+  {
+   "lay": "B",
+   "t0": 88.78,
+   "enter": "T2",
+   "title": "CONTEXTOS DIFERENTES",
+   "sub": "não dá pra misturar as duas coisas",
+   "header": null,
+   "els": [
+    {
+     "type": "pill",
+     "t": 90.2,
+     "text": "AGUDA",
+     "color": "red",
+     "x": 330,
+     "y": 250,
+     "big": true
+    },
+    {
+     "type": "neq",
+     "t": 90.4,
+     "x": 540,
+     "y": 250
+    },
+    {
+     "type": "pill",
+     "t": 90.6,
+     "text": "CRÔNICA",
+     "color": "navy",
+     "x": 750,
+     "y": 250,
+     "big": true
+    },
+    {
+     "type": "card",
+     "t": 94.273,
+     "icon": "⚡",
+     "text": "inflamação aguda no treino",
+     "x": 140,
+     "y": 380,
+     "w": 800
+    },
+    {
+     "type": "arrow",
+     "t": 98.033,
+     "x": 540,
+     "y": 470,
+     "len": 55,
+     "dir": "down",
+     "color": "green"
+    },
+    {
+     "type": "pill",
+     "t": 98.233,
+     "text": "✅ não piora a doença",
+     "color": "green",
+     "x": 540,
+     "y": 590,
+     "big": true
+    }
+   ],
+   "t1": 99.367
+  },
+  {
+   "lay": "A",
+   "t0": 99.367,
+   "enter": "T2",
+   "title": null,
+   "sub": null,
+   "header": null,
+   "els": [
+    {
+     "type": "emoji",
+     "t": 102.553,
+     "char": "🤨",
+     "until": 103.733
+    },
+    {
+     "type": "emoji",
+     "t": 103.733,
+     "char": "✋"
+    }
+   ],
+   "t1": 105.027,
+   "zooms": [
+    103.667
+   ]
+  },
+  {
+   "lay": "B",
+   "t0": 105.027,
+   "enter": "T3",
+   "title": "FALTA EVIDÊNCIA",
+   "sub": "pra criar regras fixas",
+   "header": null,
+   "els": [
+    {
+     "type": "pill",
+     "t": 106.087,
+     "text": "evidência insuficiente",
+     "color": "gray",
+     "x": 540,
+     "y": 210
+    },
+    {
+     "type": "card",
+     "t": 109.027,
+     "icon": "🚫",
+     "text": "o que é proibido",
+     "x": 140,
+     "y": 290,
+     "w": 800
+    },
+    {
+     "type": "card",
+     "t": 109.647,
+     "icon": "🟢",
+     "text": "o que é liberado",
+     "x": 140,
+     "y": 390,
+     "w": 800
+    },
+    {
+     "type": "card",
+     "t": 111.92,
+     "icon": "🏋️",
+     "text": "como levar pro treino",
+     "x": 140,
+     "y": 490,
+     "w": 800
+    }
+   ],
+   "t1": 112.64
+  },
+  {
+   "lay": "B",
+   "t0": 112.64,
+   "enter": "T4",
+   "title": null,
+   "sub": null,
+   "header": "O CAMINHO",
+   "els": [
+    {
+     "type": "big",
+     "t": 114.74,
+     "n": "1",
+     "text": "Individualizar",
+     "sub": "a prescrição",
+     "x": 60,
+     "y": 180,
+     "compact": true
+    },
+    {
+     "type": "big",
+     "t": 116.04,
+     "n": "2",
+     "text": "Respeitar",
+     "sub": "a tolerância",
+     "x": 60,
+     "y": 355,
+     "compact": true
+    },
+    {
+     "type": "big",
+     "t": 117.1,
+     "n": "3",
+     "text": "Acompanhar",
+     "sub": "os sintomas",
+     "x": 60,
+     "y": 530,
+     "compact": true
+    },
+    {
+     "type": "big",
+     "t": 118.28,
+     "n": "4",
+     "text": "Progredir",
+     "sub": "conforme a resposta",
+     "x": 60,
+     "y": 705,
+     "compact": true
+    }
+   ],
+   "t1": 120.92
+  },
+  {
+   "lay": "C",
+   "t0": 120.92,
+   "enter": "T1",
+   "title": "VEREDITO",
+   "sub": "de modo geral",
+   "header": null,
+   "els": [
+    {
+     "type": "pill",
+     "t": 121.32,
+     "text": "lipedema",
+     "color": "navy",
+     "x": 540,
+     "y": 300,
+     "big": true
+    },
+    {
+     "type": "note",
+     "t": 123.7,
+     "text": "é uma condição que exige:",
+     "x": 540,
+     "y": 410
+    },
+    {
+     "type": "check",
+     "t": 123.96,
+     "text": "individualizar",
+     "x": 190,
+     "y": 470,
+     "w": 700
+    },
+    {
+     "type": "cross",
+     "t": 127.72,
+     "text": "restrição",
+     "x": 190,
+     "y": 570,
+     "w": 700
+    }
+   ],
+   "t1": 128.32
+  },
+  {
+   "lay": "A",
+   "t0": 128.32,
+   "enter": "T3",
+   "title": null,
+   "sub": null,
+   "header": null,
+   "els": [
+    {
+     "type": "emoji",
+     "t": 130.88,
+     "char": "📲"
+    }
+   ],
+   "t1": 133.06666666666666,
+   "zooms": [
+    129.6
+   ]
+  }
+ ],
+ "captions": [
+  {
+   "t": 0.0,
+   "e": 0.78,
+   "text": "EXISTE UMA SEQUÊNCIA"
+  },
+  {
+   "t": 0.78,
+   "e": 1.4,
+   "text": "DE EXERCÍCIO QUE"
+  },
+  {
+   "t": 1.4,
+   "e": 2.1,
+   "text": "VAI MELHORAR O"
+  },
+  {
+   "t": 2.1,
+   "e": 2.827,
+   "text": "SEU LIPEDEMA"
+  },
+  {
+   "t": 2.827,
+   "e": 3.667,
+   "text": "E PROVAVELMENTE FOI"
+  },
+  {
+   "t": 3.667,
+   "e": 4.127,
+   "text": "ISSO QUE VOCÊ"
+  },
+  {
+   "t": 4.127,
+   "e": 4.767,
+   "text": "JÁ ESCUTOU POR"
+  },
+  {
+   "t": 4.767,
+   "e": 5.0,
+   "text": "AÍ"
+  },
+  {
+   "t": 5.0,
+   "e": 5.62,
+   "text": "DE QUE MULHERES"
+  },
+  {
+   "t": 5.62,
+   "e": 6.307,
+   "text": "COM LIPEDEMA"
+  },
+  {
+   "t": 6.307,
+   "e": 7.067,
+   "text": "PRECISAM DE UM"
+  },
+  {
+   "t": 7.067,
+   "e": 8.14,
+   "text": "TREINO ESPECÍFICO"
+  },
+  {
+   "t": 8.14,
+   "e": 8.9,
+   "text": "CARGAS LEVES E"
+  },
+  {
+   "t": 8.9,
+   "e": 9.733,
+   "text": "NÃO PODEM TREINAR"
+  },
+  {
+   "t": 9.733,
+   "e": 10.18,
+   "text": "COM ALTA"
+  },
+  {
+   "t": 10.18,
+   "e": 10.86,
+   "text": "INTENSIDADE"
+  },
+  {
+   "t": 10.86,
+   "e": 11.16,
+   "text": "E É CLARO"
+  },
+  {
+   "t": 11.16,
+   "e": 11.5,
+   "text": "QUE ANTES DE"
+  },
+  {
+   "t": 11.5,
+   "e": 11.9,
+   "text": "MAIS NADA A"
+  },
+  {
+   "t": 11.9,
+   "e": 12.32,
+   "text": "GENTE PRECISA"
+  },
+  {
+   "t": 12.32,
+   "e": 13.14,
+   "text": "ENTENDER ESSAS"
+  },
+  {
+   "t": 13.14,
+   "e": 14.12,
+   "text": "AFIRMAÇÕES E SABER"
+  },
+  {
+   "t": 14.12,
+   "e": 14.947,
+   "text": "PRIMEIRO O QUE"
+  },
+  {
+   "t": 14.947,
+   "e": 15.66,
+   "text": "É O LIPEDEMA"
+  },
+  {
+   "t": 15.66,
+   "e": 16.08,
+   "text": "ELE É UMA"
+  },
+  {
+   "t": 16.08,
+   "e": 17.18,
+   "text": "DOENÇA CRÔNICA QUE"
+  },
+  {
+   "t": 17.18,
+   "e": 17.58,
+   "text": "TEM A SUA"
+  },
+  {
+   "t": 17.58,
+   "e": 18.447,
+   "text": "CARACTERÍSTICA POR"
+  },
+  {
+   "t": 18.447,
+   "e": 19.347,
+   "text": "UMA DISTRIBUIÇÃO"
+  },
+  {
+   "t": 19.347,
+   "e": 20.867,
+   "text": "DESPROPORCIONAL DO"
+  },
+  {
+   "t": 20.867,
+   "e": 21.78,
+   "text": "TECIDO ADIPOSO"
+  },
+  {
+   "t": 21.78,
+   "e": 22.84,
+   "text": "QUE GERALMENTE AFETA"
+  },
+  {
+   "t": 22.84,
+   "e": 23.64,
+   "text": "AS PERNAS"
+  },
+  {
+   "t": 23.64,
+   "e": 24.547,
+   "text": "MAS TAMBÉM ELA"
+  },
+  {
+   "t": 24.547,
+   "e": 25.54,
+   "text": "PODE CHEGAR ALI"
+  },
+  {
+   "t": 25.54,
+   "e": 25.94,
+   "text": "NOS BRAÇOS"
+  },
+  {
+   "t": 25.94,
+   "e": 25.94,
+   "text": "MAS"
+  },
+  {
+   "t": 25.94,
+   "e": 26.84,
+   "text": "SE TEM ALTERAÇÃO"
+  },
+  {
+   "t": 26.84,
+   "e": 27.973,
+   "text": "NO TECIDO ADIPOSO"
+  },
+  {
+   "t": 27.973,
+   "e": 28.513,
+   "text": "NA MATRIZ"
+  },
+  {
+   "t": 28.513,
+   "e": 29.52,
+   "text": "EXTRACELULAR E"
+  },
+  {
+   "t": 29.52,
+   "e": 30.52,
+   "text": "ALGUNS MECANISMOS"
+  },
+  {
+   "t": 30.52,
+   "e": 31.36,
+   "text": "QUE SÃO VASCULARES"
+  },
+  {
+   "t": 31.36,
+   "e": 32.3,
+   "text": "E IMUNOLÓGICOS"
+  },
+  {
+   "t": 32.3,
+   "e": 32.98,
+   "text": "AINDA ESTAMOS"
+  },
+  {
+   "t": 32.98,
+   "e": 34.24,
+   "text": "TENTANDO COMPREENDER"
+  },
+  {
+   "t": 34.24,
+   "e": 35.28,
+   "text": "O QUE REALMENTE"
+  },
+  {
+   "t": 35.28,
+   "e": 36.3,
+   "text": "É NECESSÁRIO PARA"
+  },
+  {
+   "t": 36.3,
+   "e": 37.2,
+   "text": "A GENTE DIRECIONAR"
+  },
+  {
+   "t": 37.2,
+   "e": 38.567,
+   "text": "ALGO MAIS CONCRETO"
+  },
+  {
+   "t": 38.567,
+   "e": 39.047,
+   "text": "PARA QUE TENHA"
+  },
+  {
+   "t": 39.047,
+   "e": 39.687,
+   "text": "ESSA DOENÇA"
+  },
+  {
+   "t": 39.687,
+   "e": 40.147,
+   "text": "E AÍ QUANDO"
+  },
+  {
+   "t": 40.147,
+   "e": 40.747,
+   "text": "A GENTE OLHA"
+  },
+  {
+   "t": 40.747,
+   "e": 41.487,
+   "text": "PARA O EXERCÍCIO"
+  },
+  {
+   "t": 41.487,
+   "e": 41.927,
+   "text": "FÍSICO"
+  },
+  {
+   "t": 41.927,
+   "e": 42.267,
+   "text": "A GENTE JÁ"
+  },
+  {
+   "t": 42.267,
+   "e": 43.2,
+   "text": "TEM ALGUNS ACHADOS"
+  },
+  {
+   "t": 43.2,
+   "e": 43.753,
+   "text": "QUE SÃO BEM"
+  },
+  {
+   "t": 43.753,
+   "e": 44.353,
+   "text": "PROMISSORES"
+  },
+  {
+   "t": 44.353,
+   "e": 44.793,
+   "text": "A GENTE TEM"
+  },
+  {
+   "t": 44.793,
+   "e": 45.433,
+   "text": "UMA REVISÃO"
+  },
+  {
+   "t": 45.433,
+   "e": 45.933,
+   "text": "SISTEMÁTICA"
+  },
+  {
+   "t": 45.933,
+   "e": 47.153,
+   "text": "PUBLICADA EM 2026"
+  },
+  {
+   "t": 47.153,
+   "e": 47.64,
+   "text": "AGORA"
+  },
+  {
+   "t": 47.64,
+   "e": 48.26,
+   "text": "QUE ANALISOU 6"
+  },
+  {
+   "t": 48.26,
+   "e": 48.96,
+   "text": "ESTUDOS"
+  },
+  {
+   "t": 48.96,
+   "e": 49.78,
+   "text": "115 MULHERES COM"
+  },
+  {
+   "t": 49.78,
+   "e": 50.22,
+   "text": "LIPEDEMA"
+  },
+  {
+   "t": 50.22,
+   "e": 50.933,
+   "text": "A GENTE ENCONTROU"
+  },
+  {
+   "t": 50.933,
+   "e": 51.573,
+   "text": "RESULTADOS BEM"
+  },
+  {
+   "t": 51.573,
+   "e": 52.453,
+   "text": "POSITIVOS NA MELHORA"
+  },
+  {
+   "t": 52.453,
+   "e": 53.2,
+   "text": "DE DOR"
+  },
+  {
+   "t": 53.2,
+   "e": 54.1,
+   "text": "QUALIDADE DE VIDA"
+  },
+  {
+   "t": 54.1,
+   "e": 55.067,
+   "text": "CAPACIDADE FUNCIONAL"
+  },
+  {
+   "t": 55.067,
+   "e": 56.093,
+   "text": "E AS MODALIDADES"
+  },
+  {
+   "t": 56.093,
+   "e": 56.693,
+   "text": "QUE FORAM ESTUDADAS"
+  },
+  {
+   "t": 56.693,
+   "e": 57.883,
+   "text": "FOI A MUSCULAÇÃO"
+  },
+  {
+   "t": 58.02,
+   "e": 59.013,
+   "text": "EXERCÍCIO AERÓBICO E"
+  },
+  {
+   "t": 59.013,
+   "e": 59.573,
+   "text": "ATIVIDADES"
+  },
+  {
+   "t": 59.573,
+   "e": 60.393,
+   "text": "AQUÁTICAS"
+  },
+  {
+   "t": 60.393,
+   "e": 60.933,
+   "text": "ACREDITO QUE VOCÊ"
+  },
+  {
+   "t": 60.933,
+   "e": 61.253,
+   "text": "JÁ DEVE TER"
+  },
+  {
+   "t": 61.253,
+   "e": 61.833,
+   "text": "OUVIDO POR AÍ"
+  },
+  {
+   "t": 61.833,
+   "e": 62.553,
+   "text": "QUE A MULHER"
+  },
+  {
+   "t": 62.553,
+   "e": 63.173,
+   "text": "NÃO PODE TREINAR"
+  },
+  {
+   "t": 63.173,
+   "e": 63.993,
+   "text": "PESADO PORQUE SENÃO"
+  },
+  {
+   "t": 63.993,
+   "e": 64.633,
+   "text": "ELA PODE IRRITAR"
+  },
+  {
+   "t": 64.633,
+   "e": 65.393,
+   "text": "O TECIDO ADIPOSO"
+  },
+  {
+   "t": 65.393,
+   "e": 66.053,
+   "text": "E AUMENTAR A"
+  },
+  {
+   "t": 66.053,
+   "e": 66.573,
+   "text": "INFLAMAÇÃO DO"
+  },
+  {
+   "t": 66.573,
+   "e": 67.16,
+   "text": "LIPEDEMA"
+  },
+  {
+   "t": 67.16,
+   "e": 67.46,
+   "text": "A GENTE SÓ"
+  },
+  {
+   "t": 67.46,
+   "e": 67.9,
+   "text": "TEM QUE SABER"
+  },
+  {
+   "t": 67.9,
+   "e": 68.48,
+   "text": "DIFERENCIAR UM"
+  },
+  {
+   "t": 68.48,
+   "e": 69.153,
+   "text": "POUQUINHO ESSES"
+  },
+  {
+   "t": 69.153,
+   "e": 69.947,
+   "text": "PROCESSOS"
+  },
+  {
+   "t": 69.947,
+   "e": 71.207,
+   "text": "DURANTE O EXERCÍCIO"
+  },
+  {
+   "t": 71.207,
+   "e": 72.2,
+   "text": "RESISTIDO A GENTE"
+  },
+  {
+   "t": 72.2,
+   "e": 73.307,
+   "text": "PODE DESENCADEAR UMA"
+  },
+  {
+   "t": 73.307,
+   "e": 73.587,
+   "text": "RESPOSTA"
+  },
+  {
+   "t": 73.587,
+   "e": 74.927,
+   "text": "INFLAMATÓRIA AGUDA"
+  },
+  {
+   "t": 74.927,
+   "e": 75.727,
+   "text": "NO MÚSCULO QUE"
+  },
+  {
+   "t": 75.727,
+   "e": 76.687,
+   "text": "ENVOLVE SINALIZAÇÕES"
+  },
+  {
+   "t": 76.687,
+   "e": 77.853,
+   "text": "CELULARES E"
+  },
+  {
+   "t": 77.853,
+   "e": 78.747,
+   "text": "MOLÉCULAS TAMBÉM"
+  },
+  {
+   "t": 78.747,
+   "e": 79.107,
+   "text": "E AÍ SÃO"
+  },
+  {
+   "t": 79.107,
+   "e": 79.967,
+   "text": "ESSES QUE PARTICIPAM"
+  },
+  {
+   "t": 79.967,
+   "e": 80.547,
+   "text": "DO MECANISMO"
+  },
+  {
+   "t": 80.547,
+   "e": 81.487,
+   "text": "METABÓLICO"
+  },
+  {
+   "t": 81.487,
+   "e": 82.487,
+   "text": "IMUNORREGULADORES"
+  },
+  {
+   "t": 82.487,
+   "e": 83.167,
+   "text": "QUANDO A GENTE"
+  },
+  {
+   "t": 83.167,
+   "e": 83.587,
+   "text": "OLHA PARA O"
+  },
+  {
+   "t": 83.587,
+   "e": 84.347,
+   "text": "LIPEDEMA SÃO"
+  },
+  {
+   "t": 84.347,
+   "e": 85.447,
+   "text": "ALTERAÇÕES CRÔNICAS"
+  },
+  {
+   "t": 85.447,
+   "e": 86.873,
+   "text": "NA ESTRUTURA E"
+  },
+  {
+   "t": 86.873,
+   "e": 87.813,
+   "text": "NO FUNCIONAMENTO DO"
+  },
+  {
+   "t": 87.813,
+   "e": 88.78,
+   "text": "TECIDO ADIPOSO"
+  },
+  {
+   "t": 88.78,
+   "e": 89.7,
+   "text": "ENTÃO SÃO CONTEXTOS"
+  },
+  {
+   "t": 89.7,
+   "e": 90.2,
+   "text": "FISIOLÓGICOS"
+  },
+  {
+   "t": 90.2,
+   "e": 91.573,
+   "text": "DIFERENTES E O"
+  },
+  {
+   "t": 91.573,
+   "e": 92.033,
+   "text": "FATOR DE A"
+  },
+  {
+   "t": 92.033,
+   "e": 92.713,
+   "text": "GENTE TER UMA"
+  },
+  {
+   "t": 92.713,
+   "e": 93.643,
+   "text": "RESPOSTA"
+  },
+  {
+   "t": 94.273,
+   "e": 95.233,
+   "text": "INFLAMATÓRIA AGUDA"
+  },
+  {
+   "t": 95.233,
+   "e": 96.553,
+   "text": "NO EXERCÍCIO NÃO"
+  },
+  {
+   "t": 96.553,
+   "e": 97.673,
+   "text": "SIGNIFICA QUE ISSO"
+  },
+  {
+   "t": 97.673,
+   "e": 99.133,
+   "text": "VÁ PIORAR A"
+  },
+  {
+   "t": 99.133,
+   "e": 99.367,
+   "text": "DOENÇA"
+  },
+  {
+   "t": 99.367,
+   "e": 100.453,
+   "text": "ENTÃO ISSO SIGNIFICA"
+  },
+  {
+   "t": 100.453,
+   "e": 101.193,
+   "text": "QUE A MULHER"
+  },
+  {
+   "t": 101.193,
+   "e": 102.113,
+   "text": "COM LIPEDEMA PODE"
+  },
+  {
+   "t": 102.113,
+   "e": 103.133,
+   "text": "TREINAR PESADO E"
+  },
+  {
+   "t": 103.133,
+   "e": 103.733,
+   "text": "CHEGAR À FALHA"
+  },
+  {
+   "t": 103.733,
+   "e": 104.653,
+   "text": "TAMBÉM NÃO SIGNIFICA"
+  },
+  {
+   "t": 104.653,
+   "e": 105.027,
+   "text": "ISSO"
+  },
+  {
+   "t": 105.027,
+   "e": 105.587,
+   "text": "NÃO TEMOS TANTA"
+  },
+  {
+   "t": 105.587,
+   "e": 106.807,
+   "text": "EVIDÊNCIA SUFICIENTE"
+  },
+  {
+   "t": 106.807,
+   "e": 107.447,
+   "text": "PARA A GENTE"
+  },
+  {
+   "t": 107.447,
+   "e": 107.767,
+   "text": "POR EXEMPLO"
+  },
+  {
+   "t": 107.767,
+   "e": 108.867,
+   "text": "ESTABELECER O QUE"
+  },
+  {
+   "t": 108.867,
+   "e": 109.407,
+   "text": "É PROIBIDO E"
+  },
+  {
+   "t": 109.407,
+   "e": 109.767,
+   "text": "O QUE NÃO"
+  },
+  {
+   "t": 109.767,
+   "e": 110.4,
+   "text": "É E COMO"
+  },
+  {
+   "t": 110.4,
+   "e": 111.1,
+   "text": "ISSO PODE SER"
+  },
+  {
+   "t": 111.1,
+   "e": 111.78,
+   "text": "LEVADO ALI PARA"
+  },
+  {
+   "t": 111.78,
+   "e": 112.64,
+   "text": "O TREINAMENTO"
+  },
+  {
+   "t": 112.64,
+   "e": 113.34,
+   "text": "TODOS OS ACHADOS"
+  },
+  {
+   "t": 113.34,
+   "e": 113.78,
+   "text": "LEVAM PARA O"
+  },
+  {
+   "t": 113.78,
+   "e": 114.56,
+   "text": "MESMO CAMINHO QUE"
+  },
+  {
+   "t": 114.56,
+   "e": 115.46,
+   "text": "É INDIVIDUALIZAR A"
+  },
+  {
+   "t": 115.46,
+   "e": 116.04,
+   "text": "PRESCRIÇÃO"
+  },
+  {
+   "t": 116.04,
+   "e": 116.44,
+   "text": "RESPEITAR A"
+  },
+  {
+   "t": 116.44,
+   "e": 117.1,
+   "text": "TOLERÂNCIA"
+  },
+  {
+   "t": 117.1,
+   "e": 117.46,
+   "text": "ACOMPANHAR OS"
+  },
+  {
+   "t": 117.46,
+   "e": 118.28,
+   "text": "SINTOMAS"
+  },
+  {
+   "t": 118.28,
+   "e": 119.56,
+   "text": "PROGREDIR CONFORME A"
+  },
+  {
+   "t": 119.56,
+   "e": 120.56,
+   "text": "RESPOSTA DE CADA"
+  },
+  {
+   "t": 120.56,
+   "e": 120.92,
+   "text": "PESSOA"
+  },
+  {
+   "t": 120.92,
+   "e": 121.42,
+   "text": "AFINAL A GENTE"
+  },
+  {
+   "t": 121.42,
+   "e": 122.56,
+   "text": "PRECISA ENTENDER QUE"
+  },
+  {
+   "t": 122.56,
+   "e": 123.32,
+   "text": "É UMA CONDIÇÃO"
+  },
+  {
+   "t": 123.32,
+   "e": 123.96,
+   "text": "QUE ELA EXIGE"
+  },
+  {
+   "t": 123.96,
+   "e": 125.4,
+   "text": "INDIVIDUALIZAR E NÃO"
+  },
+  {
+   "t": 125.4,
+   "e": 126.28,
+   "text": "É UMA CONDIÇÃO"
+  },
+  {
+   "t": 126.28,
+   "e": 126.68,
+   "text": "QUE A GENTE"
+  },
+  {
+   "t": 126.68,
+   "e": 127.48,
+   "text": "TEM QUE FAZER"
+  },
+  {
+   "t": 127.48,
+   "e": 128.32,
+   "text": "UMA RESTRIÇÃO"
+  },
+  {
+   "t": 128.32,
+   "e": 129.28,
+   "text": "SE VOCÊ CONHECE"
+  },
+  {
+   "t": 129.28,
+   "e": 130.04,
+   "text": "ALGUÉM QUE TAMBÉM"
+  },
+  {
+   "t": 130.04,
+   "e": 130.88,
+   "text": "CONVIVE COM LIPEDEMA"
+  },
+  {
+   "t": 130.88,
+   "e": 131.62,
+   "text": "MANDA ESSE VÍDEO"
+  },
+  {
+   "t": 131.62,
+   "e": 132.187,
+   "text": "PARA ELA E"
+  },
+  {
+   "t": 132.187,
+   "e": 132.627,
+   "text": "JÁ ME SEGUE"
+  },
+  {
+   "t": 132.627,
+   "e": 133.067,
+   "text": "AQUI TAMBÉM"
+  }
+ ]
+}
