@@ -32,7 +32,7 @@ plano(6, env='normandia', luz='dia', fx=['pedala'], cena='CEN-37 · C07 · E04 �
       acoes=[dict(p='ciclista', vis=True, x=-.6, y=.22, z=-4.2, exp='choque', pose='dirigindo'),
              dict(p='ciclista', kw=9, exp='espanto')],
       g={'ciclista': [[.6, -4.7, .22]]},
-      cam=dict(p=[.4, 1.75, -1.4, .2, 1.75, -1.9], l=[-.2, 1.7, -4.4], c='pico'))
+      cam=dict(p=[.6, 1.7, -.2, .4, 1.7, -.8], l=[0, 1.45, -4.4], c='pico'))
 plano(10, env='normandia', luz='dia', fx=['erguido'], cena='CEN-37 · C15 · E11 · M11 · FX03',
       acoes=[dict(p='teo', vis=True, x=7.0, z=-4.5, exp='descolado', pose='erguendo')],
       g={'teo': TEOS_TQ}, cam=dict(CAM_TQ))
@@ -52,15 +52,15 @@ plano(28, env='normandia', luz='dia', trans='chicote', cena='CHI · CEN-37 · C1
       acoes=[dict(p='teo', vis=True, x=2.0, z=-4.6, exp='malicia', pose='apontando')],
       cam=dict(p=[2.6, 1.75, -2.4, 2.3, 1.72, -2.8], l=[2.0, 1.65, -4.6], c='pico'))
 plano(29, env='normandia', luz='dia', fx=['murcha'], cena='CEN-37 · C07 · FX03 · V08 → V09 · E16',
-      acoes=[dict(p='teo', vis=True, x=5.9, z=-3.6, exp='feliz', pose='apontando'), dict(p='teo', t=.9, exp='espanto')],
-      cam=dict(p=[4.3, 1.3, -1.8, 4.7, 1.3, -2.3], l=[7.2, 1.1, -5.2], c='pico'))
+      acoes=[dict(p='teo', vis=True, x=5.75, z=-4.75, exp='feliz', pose='apontando'), dict(p='teo', t=.9, exp='espanto')],
+      cam=dict(p=[3.9, 1.5, -1.6, 4.2, 1.45, -2.0], l=[7.0, 1.1, -5.2], c='pico'))
 # ---------------- Bloco 3: quem eram (acampamento, CEN-38) ----------------
 plano(34, env='acampamento', luz='dia', cena='CEN-38 · C04 · M11 · FX15',
       acoes=[dict(p='teo', vis=True, x=-1.2, z=-1.2, exp='feliz', pose='parado', walk=True, vx=.4)],
       g={'teo': [[2.4, -6.5], [-4.2, -7.2], [6.2, -8.4], [-.8, -12.5]]}, gm={'teo': [.5, 0]},
       cam=dict(p=[0, 9, 11, 0, 3.2, 6], l=[0, .5, -8, 0, 1.2, -6], c='pico'))
 plano(39, env='acampamento', luz='dia', cena='CEN-38 · C07 · FX15',
-      cam=dict(p=[-3.0, 2.5, -.4, -3.5, 2.55, -1.3], l=[-4.6, 2.55, -3.6], c='pico'))
+      cam=dict(p=[-1.0, 2.4, 3.0, -1.6, 2.45, 2.0], l=[-4.6, 2.5, -3.6], c='pico'))
 plano(42, env='acampamento', luz='dia', cena='CEN-38 · C01 · E03 · M03',
       acoes=[dict(p='teo', vis=True, x=2.55, z=-1.15, exp='feliz', pose='segurando', prop='pincel')],
       cam=dict(p=[.8, 1.6, 1.8, 1.2, 1.6, 1.1], l=[2.8, 1.4, -1.8], c='pico'))
@@ -79,12 +79,12 @@ plano(59, env='acampamento', luz='dia', fx=['enche'], cena='CEN-38 · C07 · E08
       cam=dict(p=[2.4, 1.2, 1.6, 2.0, 1.3, 1.0], l=[-.6, 1.0, -3.0], c='pico'))
 # ---------------- Bloco 4: as armas falsas (caminhão de som, CEN-39) ----------------
 plano(61, env='caminhao', luz='noite', fx=['som'], cena='CEN-39 · C01 · E15 · FX12',
-      acoes=[dict(p='sarge', vis=True, x=-.45, y=1.0, z=.2, s=.9, exp='determinado', pose='botao')],
-      cam=dict(p=[.55, 2.35, -1.0, .4, 2.25, -.5], l=[0, 1.9, 2.4], c='pico', fov=50))
+      acoes=[dict(p='sarge', vis=True, x=-.45, y=1.0, z=0, s=.9, exp='determinado', pose='botao')],
+      cam=dict(p=[.85, 2.55, -2.2, .7, 2.5, -1.9], l=[-.3, 1.9, 1.2], c='pico', fov=55))
 plano(70, env='caminhao', luz='noite', fx=['som'], cena='CEN-39 · C04 · FX12',
-      cam=dict(p=[3.4, 2.6, 10, 2.6, 2.4, 8], l=[0, 1.9, 1.6], c='pico'))
+      cam=dict(p=[7.5, 3.6, 10, 6.2, 3.1, 8], l=[0, 1.6, 0], c='pico'))
 plano(73, env='caminhao', luz='noite', cena='CEN-39 · C07 · FX15',
-      cam=dict(p=[.7, 2.3, -.85, .78, 2.18, -1.05], l=[.82, 2.0, -1.6], c='pico', fov=50))
+      cam=dict(p=[.25, 2.3, -.35, .4, 2.22, -.65], l=[.82, 2.0, -1.6], c='pico', fov=45))
 plano(76, env='caminhao', luz='noite', cena='CEN-39 · C01 · E02 · M03',
       acoes=[dict(p='sarge', vis=True, x=.5, y=1.0, z=-.75, s=.9, exp='deboche', pose='segurando', prop='microfone')],
       cam=dict(p=[-.4, 2.05, 1.0, -.2, 2.0, .55], l=[.45, 1.9, -.9], c='pico', fov=50))
@@ -107,11 +107,11 @@ plano(97, env='reno', luz='noite', cena='CEN-41 · C04 · FX15',
       cam=dict(p=[-7, 7, 12, -3, 4.5, 9], l=[0, 0, -30, 2, 0, -30], c='pico'))
 plano(103, env='reno', luz='noite', fx=['conta30k'], cena='CEN-41 · C01 · FX15 (V11)',
       g={'teo': [[-3.2, 1.0], [3.4, 1.2]]},
-      cam=dict(p=[0, 2.4, 8.2, 0, 2.5, 6.8], l=[0, 2.3, 2], c='pico'))
+      cam=dict(p=[0, 2.4, 9.6, 0, 2.5, 8.4], l=[0, 2.3, 2], c='pico'))
 plano(110, env='reno', luz='noite', cena='CEN-41 · C05 · E18',
       acoes=[dict(p='vigia', vis=True, x=1.2, y=-.1, z=-67, exp='desconfiado', pose='segurando', prop='binoculo')],
       g={'vigia': [[-1.4, -67.6, -.1], [-3.6, -66.8, -.1]]},
-      cam=dict(p=[6.5, 1.7, -71, 4.5, 1.7, -72], l=[0, 1.2, -60, -2, 1.2, -60], c='pico'))
+      cam=dict(p=[4.6, 1.7, -70.4, 3.6, 1.7, -71.0], l=[-1, 1.3, -64, -2, 1.3, -63], c='pico'))
 plano(118, env='reno', luz='noite', fx=['travessia'], cena='CEN-41 · C05 · M11 · FX15',
       g={'teo': [[70, -9, .1], [70, -13.6, .1], [70, -18.2, .1], [70, -22.8, .1], [84, -11, .1], [84, -15.6, .1], [84, -20.2, .1]]},
       gm={'teo': [0, -.9]},
@@ -120,7 +120,7 @@ plano(118, env='reno', luz='noite', fx=['travessia'], cena='CEN-41 · C05 · M11
 plano(128, env='arquivo', luz='interior', fx=['vidas'], cena='arquivo · C01 · FX15 (V11)',
       cam=dict(p=[.2, 2.2, 3.2, .7, 2.35, 2.3], l=[1.4, 2.2, -2.2], c='pico'))
 plano(136, env='arquivo', luz='interior', fx=['secreto'], cena='arquivo · C07 · FX03 · V08 → V09',
-      cam=dict(p=[.1, 2.5, 1.1, .1, 2.15, .75], l=[.1, 1.05, .1], c='pico'))
+      cam=dict(p=[.1, 3.0, 1.3, .1, 2.7, 1.0], l=[.1, 1.05, .1], c='pico'))
 # ---------------- Bloco 8: o final fecha o círculo ----------------
 plano(141, env='normandia', luz='dia', cena='CEN-37 · C04 · E02',
       acoes=[dict(p='teo', vis=True, x=6.6, z=-3.8, exp='deboche', pose='cintura')],

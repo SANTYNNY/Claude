@@ -157,7 +157,7 @@ mkEnv('caminhao',gp=>{const tab=bump(std({map:repF(TXM.tabua,1,2),roughness:.85}
  for(let i=0;i<20;i++)arvore(gp,(sr()-.5)*80,12+sr()*60,1.2+sr()*.6);
  const lamp=new T.PointLight('#FFB45A',2.4,6,1.8);lamp.position.set(0,2.7,-1.2);lamp.castShadow=true;gp.add(lamp);box(.16,.2,.16,emis('#FFC86A',2),0,2.85,-1.2,gp);
  feixe(gp,v3(0,2.8,-1.2),v3(0,1.0,-1.2),.08,.9,'#FFC86A',.12);
- const hemi=new T.HemisphereLight('#6f7fc0','#120e0a',.35);gp.add(hemi);const lu=dirL(gp,'#aab8ff',.5,v3(-10,30,40),v3(0,0,0),20);
+ const hemi=new T.HemisphereLight('#7f90d8','#1a1610',.6);gp.add(hemi);const lu=dirL(gp,'#b4c2ff',.9,v3(-10,30,40),v3(0,0,0),20);
  return{nome:'Caminhão de som',ceu:'noite',fog:['#141B3A',20,120],hemi,sol:lu,lua:v3(30,40,180)}});
 
 /* ---------- CEN-40: posto de observação alemão (casamata na colina) ---------- */
@@ -188,10 +188,10 @@ mkEnv('posto',gp=>{/* sala de concreto com fenda horizontal virada para +z */
 /* ---------- CEN-41: rio Reno à noite ---------- */
 let placa30k;
 mkEnv('reno',gp=>{const ag=new T.Mesh(new T.PlaneGeometry(400,60,40,6),std({map:repF(TXF.agua,20,4),color:'#9fb2d6',roughness:.12,metalness:.55}));ag.rotation.x=-PI/2;ag.position.set(0,-.25,-34);ag.receiveShadow=true;gp.add(ag);FANT.agua=ag;
- const lamaN=bump(std({map:repF(TXM.lama,10,3),color:'#8a7a6a',roughness:.85}),.05);const mg=plane(400,40,lamaN,gp);mg.rotation.x=-PI/2;mg.position.set(0,0,0);
+ const lamaN=bump(std({map:repF(TXM.lama,10,3),color:'#5c5e52',roughness:.85}),.05);const mg=plane(400,40,lamaN,gp);mg.rotation.x=-PI/2;mg.position.set(0,0,0);
  const mg2=plane(400,60,std({map:repF(TXM.grama,60,10),color:'#33452c',roughness:1}),gp);mg2.rotation.x=-PI/2;mg2.position.set(0,-.1,-94);
  /* juncos */
- for(let i=0;i<260;i++){const x=(sr()-.5)*70,z=-3-sr()*12.5;const j=new T.Mesh(new T.ConeGeometry(.03,.9+sr()*.8,4),std({color:sr()<.5?'#5a6a3a':'#7a7a4a',roughness:1}));j.position.set(x,.4,z);j.rotation.z=(sr()-.5)*.4;gp.add(j)}
+ for(let i=0;i<260;i++){const x=(sr()-.5)*70,z=-3-sr()*12.5;const j=new T.Mesh(new T.ConeGeometry(.03,.9+sr()*.8,4),std({color:sr()<.5?'#3e4a28':'#55553a',roughness:1}));j.position.set(x,.4,z);j.rotation.z=(sr()-.5)*.4;gp.add(j)}
  /* fileira de tanques infláveis na margem de cá */
  FANT.tqR=[];for(let i=0;i<9;i++){const t=makeTanque();t.position.set(-24+i*6.2,0,-6-(i%2)*2.4);t.rotation.y=PI/2+(sr()-.5)*.2;gp.add(t);FANT.tqR.push(t)}
  /* holofotes alemães varrendo o céu, na outra margem */
@@ -202,7 +202,7 @@ mkEnv('reno',gp=>{const ag=new T.Mesh(new T.PlaneGeometry(400,60,40,6),std({map:
  /* placa de contagem 1.100 → 30.000 (FX conta30k) */
  placa30k=cvs(512,256,()=>{});const pm=new T.Mesh(new T.PlaneGeometry(3.6,1.8),std({map:placa30k,roughness:.8,emissive:'#fff',emissiveMap:placa30k,emissiveIntensity:.15}));pm.position.set(0,2.6,2);pm.castShadow=true;pm.visible=false;gp.add(pm);FANT.placa=pm;
  beam(v3(-1.5,0,2),v3(-1.5,1.8,2),.06,std({color:'#6a5640'}),gp);beam(v3(1.5,0,2),v3(1.5,1.8,2),.06,std({color:'#6a5640'}),gp);
- const hemi=new T.HemisphereLight('#6f7fc0','#120e0a',.5);gp.add(hemi);const lu=dirL(gp,'#aab8ff',.85,v3(-30,40,20),v3(0,0,-6),34);
+ const hemi=new T.HemisphereLight('#7f90d8','#1a1610',.85);gp.add(hemi);const lu=dirL(gp,'#b4c2ff',1.3,v3(-30,40,20),v3(0,0,-6),34);
  return{nome:'Rio Reno à noite',ceu:'noite',fog:['#141B3A',30,170],hemi,sol:lu,lua:v3(-60,45,-200),
   upd:(t)=>{FANT.holo.forEach((f,i)=>{f.rotation.z=Math.sin(t*.4+i*2)*.35});FANT.agua.material.map.offset.x=t*.01;FANT.barcos.forEach((b,i)=>{b.position.z=-12-i*9-(t*.6)%6})}}});
 

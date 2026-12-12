@@ -88,3 +88,9 @@
 - **Sombras nítidas:** PCF (não Soft), mapa de 4096 na luz principal e de 2048 no sol da janela.
 - **Janela 3D:** interiores com janela mostram um exterior 3D real (rua, fachadas, carros) atrás do vidro, nunca uma imagem chapada.
 - **Hospedagem:** um interior de veículo é colocado dentro do cenário exterior em que o veículo está (estrada, Invalides, rua), alinhado ao carro-âncora.
+
+## Acabamento no motor (acréscimos aprovados, vídeo O Exército Fantasma)
+- **Gradação de cor:** filtro `saturate(1.2) contrast(1.06)` no canvas 3D (constante `GRADE`), somado ao borrão de movimento das transições (`GRADE + ' url(#mb)'`). O bloom é lido do canvas antes do filtro, então não estoura. Serve para chegar à saturação dos originais (média 0,383) sem pintar os personagens fora dos tokens.
+- **Paleta de dia viva:** céu `dia`, pasto verde-amarelado com relevo 0,03, estrada de terra clara, poças de metal 0,6 que refletem o céu. Os verdes-oliva dos uniformes (`#5C6B3A`, `#4A5530`) se destacam do pasto porque o pasto é mais amarelo e mais claro.
+- **Noite legível:** hemisférica `#7f90d8` a 0,6–0,85 e lua `#b4c2ff` a 0,9–1,3. A margem de lama fica dessaturada (`#5c5e52`), para que o filtro de saturação não a deixe avermelhada.
+- **Objetos de borracha (inflável):** esferas achatadas e "gomos" com rugosidade 0,45 e brilho especular suave. Para encher ou murchar, use a escala Y do grupo `corpo`: murchar com V08 e rebote V09, encher com V11.
