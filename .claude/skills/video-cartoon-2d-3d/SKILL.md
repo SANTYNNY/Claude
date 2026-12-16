@@ -167,6 +167,7 @@ python3 cerebro/7-motor/ferramentas/comparar_referencia.py videos/<proj>/<proj>.
 - Faça o commit e o push no branch de trabalho (os mp4 com `git add -f`).
 - Se o usuário usar o repositório de vídeos, copie para lá também.
 - Envie o vídeo e a folha comparativa.
+- **Sempre entregue o vídeo pronto com o título para postar** (curto, chamativo, em português, no estilo dos Reels que viralizam), junto com 2 ou 3 alternativas e as hashtags. Salve tudo em `videos/<projeto>/titulo.md`.
 - Responda em português, em poucas frases: o que mudou, a duração e o resultado da comparação com os originais.
 
 ## Armadilhas já resolvidas (não repetir)

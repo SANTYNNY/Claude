@@ -45,3 +45,4 @@ Tudo para recriar o estilo com **qualquer tema** (futebol, agricultura, Bíblia,
 ## Produção de vídeo
 - Motor: `videos/<projeto>/index.html` (three.js). Render quadro a quadro com `build/render.js` (relógio pausado: `clock.pauseAt` + `runFor`). Avance o relógio em passos inteiros de 33/33/34 ms, nunca `runFor(1000/30)`: ele arredonda para 34 ms e a imagem adianta 2% em relação à narração.
 - Antes de entregar, confira o vídeo pronto com uma folha de contato e com `comparar_referencia.py`, sempre contra os vídeos originais.
+- **Todo vídeo pronto é entregue com o título para postar** (e 2 ou 3 alternativas e hashtags), salvo em `videos/<projeto>/titulo.md`.
