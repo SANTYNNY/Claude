@@ -61,4 +61,5 @@ Dê de 6 a 8 opções em 3 grupos (mistério, gancho do tema e polêmica), todas
     - capas `capa_M1` "PRESO ATÉ 2034" (favorita), `capa_M2` "SEM SAÍDA" e `capa_M3` "GAIOLA DE OURO", com grade dourada atrás.
   - Mais 3 capas no modelo Daily Dose, com o título modelado **COMO O GUARDIOLA PRENDEU O MELHOR ATACANTE DO MUNDO NUM TIME QUE PODE CAIR**: D1, D2 e D3.
   - Capa feita para esse título: `capa_G1` "ARMADILHA" (favorita) e `capa_G2` "SEM SAÍDA", com o Guardiola sério à esquerda e o Haaland atrás de uma grade dourada, com o rosto livre entre as barras.
+  - O usuário pediu "no estilo de antes" (modelo K). Fiz `capa_K2A` "ARMADILHA DO PEP" (favorita), `capa_K2B` "PRESO PELO PEP" e `capa_K2C` (com a foto frontal), com o Guardiola à esquerda (brilho azul) e o Haaland à direita (brilho vermelho).
   - Resultado: ainda a registrar.
