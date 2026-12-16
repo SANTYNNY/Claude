@@ -50,3 +50,7 @@ Limitação honesta: a descrição visual escrita é por cena e por mudança de 
 2. Escolha o cenário em `05-cenarios.md` e a paleta correspondente em `07-paleta-luz-texturas.md`.
 3. Monte o roteiro visual com o padrão de `08-edicao-legendas-ritmo.md` (gancho em 1 s, troca de plano a cada ~2 s).
 4. Use as expressões de `03-expressoes.md` pelo código (E01–E18) na decupagem.
+
+## Estilo separado: criativo motion design (tipografia cinética)
+
+Análise do criativo de anúncio em tipografia cinética (objetos 3D, emojis, tela de celular, transições rápidas): [motion-criativo/ANALISE.md](motion-criativo/ANALISE.md). É outro estilo, não se mistura com o cartoon 2D em cenário 3D.
