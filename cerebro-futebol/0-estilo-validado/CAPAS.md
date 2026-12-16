@@ -23,6 +23,7 @@ O código de cada estilo está em `7-motor/capas/`.
 | **Muniz Fut: foto de jogo** | Foto real cheia e escurecida para o azul, **frase minúscula** branca no topo (Nunito 1000, sombra suave), **seta amarela desenhada à mão** apontando o jogador | `haaland-gaiola/capa_G`, `musiala/capa_N2`, `capa_R1` |
 | **Muniz Fut: fundo branco** | Fundo branco, frase **serifada preta** (DM Serif Display) terminando em ponto ou "?", seta vermelha à mão, recortes, escudos com X vermelho e check verde | `haaland-gaiola/capa_H`, `musiala/capa_N4` |
 | **Victorando** | Fundo escuro vermelho com brilho, recorte grande com contorno branco + brilho, 1–2 palavras gigantes, escudo rachado | `haaland-gaiola/capa_A`, `capa_C`, `musiala/capa_P1`, `capa_N3` (com linha de batimento) |
+| **Daily Dose Of Football** (canal que o usuário modelou; o vídeo "How Guardiola TRAPPED The Best Striker..." fez 319 mil views) | Rosto frontal grande e centralizado, fundo cinza ou escuro liso com degradê, texto branco grossíssimo com contorno preto dos dois lados do rosto ("IT'S [rosto] OVER"), **X vermelho à mão nos olhos**; ou um número gigante + 1 palavra vermelha ("0€ WONDERKID"); ou uma frase empilhada alternando vermelho e branco ("HATED BECAUSE...") | `haaland-gaiola/capa_D1` "É O [XX] FIM", `capa_D2` "2034 PRESO", `capa_D3` (`7-motor`: `capa_d.py`) |
 | **Colagem (igual ao vídeo)** | Kraft, polaroid com fita, escudo adesivo, carimbo vermelho, marca-texto | `haaland-gaiola/capa_E`, `musiala/capa_P2` |
 | **Preto e branco + vermelho** | Foto dramática em P&B, círculo vermelho à mão no jogador, tarja vermelha | `musiala/capa_R2` |
 
@@ -47,4 +48,5 @@ Dê de 6 a 8 opções em 3 grupos (mistério, gancho do tema e polêmica), todas
   - Troca proposta (dez/2026), para o teste A/B do YouTube ("Testar e comparar"):
     - título **HAALAND ASSINOU ATÉ 2034… E AGORA O CITY PODE CAIR**;
     - capas `capa_M1` "PRESO ATÉ 2034" (favorita), `capa_M2` "SEM SAÍDA" e `capa_M3` "GAIOLA DE OURO", com grade dourada atrás.
+  - Mais 3 capas no modelo Daily Dose, com o título modelado **COMO O GUARDIOLA PRENDEU O MELHOR ATACANTE DO MUNDO NUM TIME QUE PODE CAIR**: D1, D2 e D3.
   - Resultado: ainda a registrar.
