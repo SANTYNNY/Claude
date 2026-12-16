@@ -7,7 +7,7 @@ Gera:
      dos originais e um aviso para cada medida fora da faixa.
 
 Uso: python3 cerebro/7-motor/ferramentas/comparar_referencia.py VIDEO.mp4 SAIDA.jpg [01-astronautas 02-arvore-1guerra ...]
-Sem lista, usa os 5 originais. Requer ffmpeg, Pillow e numpy.
+Sem lista, usa os 5 originais do cartoon. Para o estilo motion-criativo, passe: motion-criativo Requer ffmpeg, Pillow e numpy.
 """
 import sys, subprocess, tempfile, pathlib, json
 import numpy as np
@@ -18,7 +18,7 @@ QK = CER / '5-referencias' / 'quadros-chave'
 if len(sys.argv) < 3:
     sys.exit(__doc__)
 video, saida = pathlib.Path(sys.argv[1]), pathlib.Path(sys.argv[2])
-refs = sys.argv[3:] or sorted(d.name for d in QK.iterdir() if d.is_dir())
+refs = sys.argv[3:] or sorted(d.name for d in QK.iterdir() if d.is_dir() and not d.name.startswith('motion'))  # motion-criativo é outro estilo: passe-o explicitamente
 
 def medir(im):
     im = im.convert('RGB').resize((360, 640))
