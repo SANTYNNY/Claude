@@ -1,0 +1,1790 @@
+[
+{
+"env": "cassino",
+"luz": "dia",
+"fx": [
+"fumaca"
+],
+"cena": "CEN-42 · C04 · FX15 · V05",
+"cam": {
+"p": [
+-6,
+9,
+14,
+-4,
+5,
+9
+],
+"l": [
+0,
+6,
+-50,
+0,
+4,
+-40
+],
+"c": "V05"
+},
+"dur": 2.08,
+"t0": 0.0,
+"cap": [
+[
+0,
+"Em 1944,"
+]
+],
+"acoes": []
+},
+{
+"env": "cassino",
+"luz": "dia",
+"fx": [
+"fumaca"
+],
+"cena": "CEN-42 · C05 · E05 · M11 · V17",
+"acoes": [
+{
+"p": "kuba",
+"vis": true,
+"x": 0,
+"z": 0.5,
+"exp": "preocupado",
+"pose": "encolhido"
+}
+],
+"g": {
+"kuba": [
+[
+-1.6,
+0.6
+],
+[
+1.5,
+0.4
+]
+]
+},
+"cam": {
+"p": [
+-3,
+1.4,
+4.5,
+2,
+1.4,
+4.5
+],
+"l": [
+-3,
+1.2,
+0,
+2,
+1.2,
+0
+],
+"c": "V17"
+},
+"dur": 2.42,
+"t0": 2.08,
+"cap": [
+[
+0.04,
+"no meio da"
+],
+[
+0.68,
+"batalha de"
+],
+[
+1.22,
+"Monte"
+],
+[
+1.5,
+"Cassino,"
+]
+]
+},
+{
+"env": "cassino",
+"luz": "dia",
+"fx": [
+"fumaca"
+],
+"cena": "CEN-42 · C01 · M02 (cabeça fora do quadro) · V02",
+"acoes": [
+{
+"p": "wojtek",
+"vis": true,
+"s": 1.15,
+"x": 0,
+"z": -3,
+"exp": "determinado",
+"pose": "segurando",
+"prop": "caixa",
+"walk": true,
+"vx": 0.5
+}
+],
+"cam": {
+"p": [
+1.0,
+0.35,
+-1.2,
+0.9,
+0.35,
+-1.5
+],
+"l": [
+0.3,
+0.55,
+-3
+],
+"c": "V02"
+},
+"dur": 2.66,
+"t0": 4.5,
+"cap": [
+[
+0.04,
+"um soldado"
+],
+[
+0.5,
+"polonês"
+],
+[
+1.06,
+"carregava"
+],
+[
+1.58,
+"caixas de"
+],
+[
+2.26,
+"munição"
+]
+]
+},
+{
+"env": "cassino",
+"luz": "dia",
+"fx": [
+"boom"
+],
+"cena": "CEN-42 · C07 · E04 · FX03 (V08) · V07",
+"acoes": [
+{
+"p": "kuba",
+"vis": true,
+"x": -1.5,
+"z": -4.5,
+"exp": "preocupado",
+"pose": "encolhido"
+},
+{
+"p": "kuba",
+"t": 0.38,
+"exp": "choque"
+}
+],
+"cam": {
+"p": [
+1,
+1.5,
+1,
+0.6,
+1.4,
+0.4
+],
+"l": [
+-2,
+1.3,
+-5
+],
+"c": "V07"
+},
+"dur": 1.72,
+"t0": 7.16,
+"cap": [
+[
+0.04,
+"debaixo de"
+],
+[
+0.8,
+"tiro."
+]
+]
+},
+{
+"env": "cassino",
+"luz": "dia",
+"fx": [
+"fumaca"
+],
+"cena": "CEN-42 · C07 · E02 · M03 · V07",
+"acoes": [
+{
+"p": "kuba",
+"vis": true,
+"x": 0,
+"z": -2,
+"exp": "deboche",
+"pose": "apontando",
+"look": 1
+}
+],
+"cam": {
+"p": [
+0.3,
+1.75,
+0.5,
+0.15,
+1.75,
+0.1
+],
+"l": [
+0,
+1.62,
+-2
+],
+"c": "V07"
+},
+"dur": 2.12,
+"t0": 8.88,
+"cap": [
+[
+0.04,
+"O nome dele"
+],
+[
+0.66,
+"era Wojtek,"
+]
+]
+},
+{
+"env": "cassino",
+"luz": "dia",
+"fx": [
+"fumaca"
+],
+"cena": "CEN-42 · C07 · E02 · aparece V11 · V07",
+"acoes": [
+{
+"p": "wojtek",
+"vis": true,
+"s": 1.15,
+"t": 0.05,
+"x": 2,
+"z": -3,
+"exp": "deboche",
+"pose": "segurando",
+"prop": "caixa"
+}
+],
+"cam": {
+"p": [
+2,
+2.0,
+0.5,
+2,
+2.0,
+0.1
+],
+"l": [
+2,
+2.0,
+-3
+],
+"c": "V07"
+},
+"dur": 1.68,
+"t0": 11.0,
+"cap": [
+[
+0.04,
+"e ele era"
+],
+[
+0.6,
+"um urso."
+]
+]
+},
+{
+"env": "deserto",
+"luz": "dia",
+"trans": "fusao",
+"cena": "FUS · CEN-43 · C01 · E03 · V02",
+"acoes": [
+{
+"p": "wojtek",
+"vis": true,
+"s": 0.55,
+"x": 0,
+"z": -1.5,
+"exp": "feliz",
+"pose": "segurando",
+"prop": "mamadeira"
+},
+{
+"p": "kuba",
+"vis": true,
+"x": -0.9,
+"z": -1.7,
+"exp": "feliz",
+"pose": "cintura"
+}
+],
+"cam": {
+"p": [
+0.2,
+1.1,
+2.4,
+0.1,
+1.05,
+1.6
+],
+"l": [
+-0.3,
+0.9,
+-1.6
+],
+"c": "V02"
+},
+"dur": 3.34,
+"t0": 12.68,
+"cap": [
+[
+0.04,
+"Os soldados"
+],
+[
+0.56,
+"acharam o"
+],
+[
+1.2,
+"filhote no"
+],
+[
+1.74,
+"Irã em 1942"
+]
+]
+},
+{
+"env": "deserto",
+"luz": "dia",
+"cena": "CEN-43 · C04 · M02 · M11 · V05",
+"acoes": [
+{
+"p": "wojtek",
+"vis": true,
+"s": 0.65,
+"x": -0.4,
+"z": -2,
+"exp": "feliz",
+"pose": "parado",
+"walk": true,
+"vx": 0.5
+},
+{
+"p": "kuba",
+"vis": true,
+"x": -1.4,
+"z": -2.2,
+"exp": "feliz",
+"pose": "parado",
+"walk": true,
+"vx": 0.5
+}
+],
+"g": {
+"kuba": [
+[
+-3,
+-5
+],
+[
+2.5,
+-6
+]
+]
+},
+"cam": {
+"p": [
+-6,
+5,
+8,
+-4,
+3,
+6
+],
+"l": [
+0,
+1,
+-4
+],
+"c": "V05"
+},
+"dur": 2.8,
+"t0": 16.02,
+"cap": [
+[
+0.04,
+"e criaram ele"
+],
+[
+1.66,
+"no"
+],
+[
+1.8,
+"acampamento."
+]
+]
+},
+{
+"env": "deserto",
+"luz": "dia",
+"cena": "CEN-43 · C07 · E11 · M03 · V07",
+"acoes": [
+{
+"p": "wojtek",
+"vis": true,
+"s": 1.15,
+"x": 0,
+"z": -1.5,
+"exp": "descolado",
+"pose": "segurando",
+"prop": "cerveja"
+}
+],
+"cam": {
+"p": [
+0.3,
+1.9,
+1.6,
+0.2,
+1.95,
+1.0
+],
+"l": [
+0,
+1.8,
+-1.5
+],
+"c": "V07"
+},
+"dur": 1.36,
+"t0": 18.82,
+"cap": [
+[
+0.04,
+"Ele bebia"
+],
+[
+0.48,
+"cerveja,"
+]
+]
+},
+{
+"env": "deserto",
+"luz": "dia",
+"cena": "CEN-43 · C06 · E02 · M03 · V07",
+"acoes": [
+{
+"p": "wojtek",
+"vis": true,
+"s": 1.15,
+"x": 0,
+"z": -1.5,
+"exp": "malicia",
+"pose": "segurando",
+"prop": "cigarro"
+}
+],
+"cam": {
+"p": [
+-0.6,
+1.9,
+1.4,
+-0.4,
+1.9,
+1.2
+],
+"l": [
+-1,
+1.8,
+-1.5,
+0.2,
+1.9,
+-1.5
+],
+"c": "V07"
+},
+"dur": 0.86,
+"t0": 20.18,
+"cap": [
+[
+0.04,
+"comia cigarro"
+]
+]
+},
+{
+"env": "deserto",
+"luz": "dia",
+"tremor": [
+0.3,
+0.4
+],
+"cena": "CEN-43 · C05 · E03 · E08 · M03 · V08 · V17",
+"acoes": [
+{
+"p": "wojtek",
+"vis": true,
+"s": 1.15,
+"x": 0,
+"z": -2,
+"exp": "feliz",
+"pose": "punho"
+},
+{
+"p": "kuba",
+"vis": true,
+"x": -0.9,
+"z": -1.8,
+"exp": "esforco",
+"pose": "puxando"
+}
+],
+"cam": {
+"p": [
+-2.5,
+1.4,
+2,
+1.5,
+1.4,
+2
+],
+"l": [
+-0.6,
+1.3,
+-2,
+-0.2,
+1.3,
+-2
+],
+"c": "V17"
+},
+"dur": 2.6,
+"t0": 21.04,
+"cap": [
+[
+0.04,
+"e lutava com"
+],
+[
+0.96,
+"a tropa por"
+],
+[
+1.6,
+"diversão."
+]
+]
+},
+{
+"env": "cais",
+"luz": "dia",
+"trans": "chicote",
+"cena": "CHI · CEN-44 · C01 · E05 · V02",
+"acoes": [
+{
+"p": "kuba",
+"vis": true,
+"x": 0,
+"z": -2,
+"exp": "preocupado",
+"pose": "parado"
+},
+{
+"p": "wojtek",
+"vis": true,
+"s": 1.15,
+"x": 1,
+"z": -2.3,
+"exp": "neutro",
+"pose": "parado"
+}
+],
+"cam": {
+"p": [
+0,
+1.7,
+2.4,
+0,
+1.7,
+1.6
+],
+"l": [
+0.4,
+1.4,
+-2.2
+],
+"c": "V02"
+},
+"dur": 1.54,
+"t0": 23.64,
+"cap": [
+[
+0.04,
+"Mas tinha um"
+],
+[
+0.64,
+"problema."
+]
+]
+},
+{
+"env": "cais",
+"luz": "dia",
+"fx": [
+"proib"
+],
+"cena": "CEN-44 · C11 · E06 · M04 · FX15 (V11) · V04",
+"acoes": [
+{
+"p": "bartek",
+"vis": true,
+"x": 2.8,
+"z": -4.6,
+"exp": "bravo",
+"pose": "cruzados"
+}
+],
+"cam": {
+"p": [
+1,
+1.8,
+1.5,
+1.6,
+1.7,
+0.2
+],
+"l": [
+3.2,
+1.6,
+-4.4
+],
+"c": "V04"
+},
+"dur": 2.74,
+"t0": 25.18,
+"cap": [
+[
+0.04,
+"O navio para"
+],
+[
+0.78,
+"a Itália não"
+],
+[
+1.68,
+"aceitava"
+],
+[
+2.28,
+"animais."
+]
+]
+},
+{
+"env": "cais",
+"luz": "dia",
+"cena": "CEN-44 · C07 · E18 · M03 · V07",
+"acoes": [
+{
+"p": "kuba",
+"vis": true,
+"x": 0,
+"z": -2,
+"exp": "malicia",
+"pose": "cintura"
+}
+],
+"cam": {
+"p": [
+0.2,
+1.75,
+0.4,
+0.1,
+1.75,
+0
+],
+"l": [
+0,
+1.65,
+-2
+],
+"c": "V07"
+},
+"dur": 1.66,
+"t0": 27.92,
+"cap": [
+[
+0.04,
+"A solução?"
+]
+]
+},
+{
+"env": "alistamento",
+"luz": "interiorDia",
+"fx": [
+"alista"
+],
+"cena": "CEN-45 · C07 · FX03 · V08 → V09 · V07",
+"acoes": [
+{
+"p": "bartek",
+"vis": true,
+"x": 0,
+"z": -1.0,
+"exp": "determinado",
+"pose": "parado"
+}
+],
+"cam": {
+"p": [
+0.2,
+2.9,
+1.6,
+0.1,
+2.7,
+1.3
+],
+"l": [
+0.05,
+1.05,
+0.15
+],
+"c": "V07"
+},
+"dur": 1.48,
+"t0": 29.58,
+"cap": [
+[
+0.04,
+"Alistar o"
+],
+[
+0.74,
+"urso."
+]
+]
+},
+{
+"env": "alistamento",
+"luz": "interiorDia",
+"fx": [
+"alistado"
+],
+"cena": "CEN-45 · C01 · E15 · M03 · V02",
+"acoes": [
+{
+"p": "wojtek",
+"vis": true,
+"s": 1.15,
+"x": -0.3,
+"z": 0.9,
+"exp": "determinado",
+"pose": "cintura"
+},
+{
+"p": "bartek",
+"vis": true,
+"x": 0.4,
+"z": -1.0,
+"exp": "feliz",
+"pose": "parado"
+}
+],
+"cam": {
+"p": [
+0.4,
+1.9,
+2.6,
+0.3,
+1.9,
+2.3
+],
+"l": [
+0,
+1.55,
+0
+],
+"c": "V02",
+"fov": 55
+},
+"dur": 2.06,
+"t0": 31.06,
+"cap": [
+[
+0.04,
+"Wojtek virou"
+],
+[
+0.82,
+"soldado"
+],
+[
+1.24,
+"oficial,"
+]
+]
+},
+{
+"env": "alistamento",
+"luz": "interiorDia",
+"fx": [
+"alistado"
+],
+"cena": "CEN-45 · C01 · E03 · M03 · V02",
+"acoes": [
+{
+"p": "wojtek",
+"vis": true,
+"s": 1.15,
+"x": -0.3,
+"z": 0.9,
+"exp": "feliz",
+"pose": "comemora"
+}
+],
+"cam": {
+"p": [
+-0.3,
+2.0,
+2.55,
+-0.3,
+2.0,
+2.1
+],
+"l": [
+-0.3,
+1.9,
+0.9
+],
+"c": "V02"
+},
+"dur": 2.84,
+"t0": 33.12,
+"cap": [
+[
+0.04,
+"com nome,"
+],
+[
+0.82,
+"número e"
+],
+[
+1.4,
+"ração de"
+],
+[
+1.96,
+"soldado."
+]
+]
+},
+{
+"env": "cassino",
+"luz": "dia",
+"fx": [
+"fumaca"
+],
+"trans": "fusao",
+"cena": "FUS · CEN-42 · C05 · E08 · M11 · V17 · grupo V05",
+"acoes": [
+{
+"p": "kuba",
+"vis": true,
+"x": -1,
+"z": -3,
+"exp": "esforco",
+"pose": "segurando",
+"prop": "caixa",
+"walk": true,
+"vz": -0.4
+}
+],
+"g": {
+"kuba": [
+[
+0.5,
+-4.5
+],
+[
+2,
+-6
+],
+[
+-2.5,
+-6.5
+]
+]
+},
+"gm": {
+"kuba": [
+0,
+-0.6
+]
+},
+"cam": {
+"p": [
+-4,
+1.5,
+2,
+2,
+1.5,
+2
+],
+"l": [
+-3,
+1.2,
+-4,
+2,
+1.2,
+-4
+],
+"c": "V17"
+},
+"dur": 1.48,
+"t0": 35.96,
+"cap": [
+[
+0.04,
+"Na batalha,"
+],
+[
+1.0,
+"contam que"
+],
+[
+1.42,
+"ele"
+]
+]
+},
+{
+"env": "cassino",
+"luz": "dia",
+"fx": [
+"fumaca"
+],
+"cena": "CEN-42 · C07 · E16 · olhar V07 · V07",
+"acoes": [
+{
+"p": "wojtek",
+"vis": true,
+"s": 1.15,
+"x": 3,
+"z": -2,
+"exp": "espanto",
+"pose": "parado",
+"look": -1
+}
+],
+"cam": {
+"p": [
+3,
+2.0,
+0.8,
+3,
+2.0,
+0.4
+],
+"l": [
+3,
+2,
+-2
+],
+"c": "V07"
+},
+"dur": 2.12,
+"t0": 37.44,
+"cap": [
+[
+0.04,
+"viu os homens"
+],
+[
+0.66,
+"carregando"
+],
+[
+1.2,
+"munição,"
+]
+]
+},
+{
+"env": "cassino",
+"luz": "dia",
+"fx": [
+"fumaca"
+],
+"cena": "CEN-42 · C01 · E15 · M03 · V02",
+"acoes": [
+{
+"p": "wojtek",
+"vis": true,
+"s": 1.15,
+"x": 3.0,
+"z": -0.4,
+"exp": "determinado",
+"pose": "segurando",
+"prop": "caixa"
+}
+],
+"cam": {
+"p": [
+1.8,
+1.6,
+2.8,
+2.1,
+1.6,
+2.0
+],
+"l": [
+3.2,
+1.4,
+-0.6
+],
+"c": "V02"
+},
+"dur": 1.26,
+"t0": 39.56,
+"cap": [
+[
+0.04,
+"e foi ajudar."
+]
+]
+},
+{
+"env": "cassino",
+"luz": "dia",
+"fx": [
+"boom"
+],
+"cena": "CEN-42 · C05 · E15 · M02 · FX03 · V17",
+"acoes": [
+{
+"p": "wojtek",
+"vis": true,
+"s": 1.15,
+"x": 3,
+"z": -2,
+"exp": "determinado",
+"pose": "segurando",
+"prop": "caixa",
+"walk": true,
+"vx": -1.2
+}
+],
+"cam": {
+"p": [
+2,
+1.6,
+3,
+-1,
+1.6,
+3
+],
+"l": [
+2.5,
+1.4,
+-2,
+-0.5,
+1.4,
+-2
+],
+"c": "V17"
+},
+"dur": 1.32,
+"t0": 40.82,
+"cap": [
+[
+0.04,
+"Caixa por"
+],
+[
+0.66,
+"caixa,"
+]
+]
+},
+{
+"env": "cassino",
+"luz": "dia",
+"fx": [
+"empilha",
+"fumaca"
+],
+"cena": "CEN-42 · C07 · E16 · V08 → V09 · V07",
+"acoes": [
+{
+"p": "kuba",
+"vis": true,
+"x": 1.8,
+"z": -1.3,
+"exp": "espanto",
+"pose": "parado",
+"look": 1
+}
+],
+"cam": {
+"p": [
+2.2,
+1.4,
+1.6,
+2.4,
+1.45,
+1.2
+],
+"l": [
+3.3,
+1.1,
+-1.5
+],
+"c": "V07"
+},
+"dur": 2.0,
+"t0": 42.14,
+"cap": [
+[
+0.04,
+"sem deixar"
+],
+[
+0.62,
+"nenhuma cair."
+]
+]
+},
+{
+"env": "deserto",
+"luz": "dia",
+"cena": "CEN-43 · C04 · E03 · M11 · V05",
+"acoes": [
+{
+"p": "kuba",
+"vis": true,
+"x": 0,
+"z": -2,
+"exp": "feliz",
+"pose": "comemora"
+}
+],
+"g": {
+"kuba": [
+[
+-1.5,
+-2.6
+],
+[
+1.4,
+-2.4
+],
+[
+-0.7,
+-3.6
+],
+[
+0.8,
+-3.8
+]
+]
+},
+"cam": {
+"p": [
+0,
+3.5,
+5,
+0,
+2.2,
+3.2
+],
+"l": [
+0,
+1.3,
+-2.5
+],
+"c": "V05"
+},
+"dur": 2.02,
+"t0": 44.14,
+"cap": [
+[
+0.04,
+"A companhia"
+],
+[
+0.6,
+"ficou tão"
+],
+[
+1.22,
+"orgulhosa que"
+]
+]
+},
+{
+"env": "deserto",
+"luz": "dia",
+"fx": [
+"emblema"
+],
+"cena": "CEN-43 · C01 · FX15 (V11) · V02",
+"cam": {
+"p": [
+0,
+2.3,
+5.2,
+0,
+2.3,
+4.3
+],
+"l": [
+0,
+2.3,
+-1
+],
+"c": "V02"
+},
+"dur": 1.68,
+"t0": 46.16,
+"cap": [
+[
+0.04,
+"mudou o"
+],
+[
+0.58,
+"próprio"
+],
+[
+0.8,
+"símbolo,"
+]
+],
+"acoes": []
+},
+{
+"env": "deserto",
+"luz": "dia",
+"cena": "CEN-43 · C07 · V07",
+"cam": {
+"p": [
+7.6,
+1.9,
+1.9,
+6.7,
+1.75,
+1.3
+],
+"l": [
+3.93,
+1.5,
+-0.3
+],
+"c": "V07"
+},
+"dur": 3.08,
+"t0": 47.84,
+"cap": [
+[
+0.04,
+"um urso"
+],
+[
+0.64,
+"carregando um"
+],
+[
+1.38,
+"projétil de"
+],
+[
+2.06,
+"artilharia."
+]
+],
+"acoes": []
+},
+{
+"env": "deserto",
+"luz": "dia",
+"cena": "CEN-43 · C01 · E15 · E03 · M03 · V02",
+"acoes": [
+{
+"p": "wojtek",
+"vis": true,
+"s": 1.15,
+"x": 0.3,
+"z": -2.2,
+"exp": "determinado",
+"pose": "cintura"
+},
+{
+"p": "bartek",
+"vis": true,
+"x": -1,
+"z": -2,
+"exp": "feliz",
+"pose": "apontando"
+}
+],
+"cam": {
+"p": [
+0,
+1.8,
+2.6,
+0,
+1.8,
+1.8
+],
+"l": [
+-0.2,
+1.6,
+-2.1
+],
+"c": "V02"
+},
+"dur": 2.0,
+"t0": 50.92,
+"cap": [
+[
+0.04,
+"Wojtek"
+],
+[
+0.58,
+"terminou a"
+],
+[
+1.16,
+"guerra como"
+],
+[
+1.62,
+"cabo"
+]
+]
+},
+{
+"env": "zoo",
+"luz": "dia",
+"trans": "fusao",
+"cena": "FUS · CEN-46 · C04 · E13 · V05",
+"acoes": [
+{
+"p": "wojtek",
+"vis": true,
+"s": 1.15,
+"x": 0,
+"z": -6,
+"exp": "alivio",
+"pose": "parado"
+}
+],
+"cam": {
+"p": [
+0,
+4,
+8,
+0,
+2.6,
+5.5
+],
+"l": [
+0,
+1,
+-8
+],
+"c": "V05"
+},
+"dur": 2.1,
+"t0": 52.92,
+"cap": [
+[
+0.04,
+"e viveu até"
+],
+[
+0.88,
+"1963"
+]
+]
+},
+{
+"env": "zoo",
+"luz": "dia",
+"cena": "CEN-46 · C07 · FX15 · V07",
+"cam": {
+"p": [
+3.8,
+1.9,
+8.6,
+4.4,
+1.75,
+7.6
+],
+"l": [
+4.5,
+1.5,
+1.75
+],
+"c": "V07"
+},
+"dur": 2.08,
+"t0": 55.02,
+"cap": [
+[
+0.04,
+"num zoológico"
+],
+[
+1.42,
+"da Escócia,"
+]
+],
+"acoes": []
+},
+{
+"env": "zoo",
+"luz": "dia",
+"cena": "CEN-46 · C05 · E13 · M11 · V17",
+"acoes": [
+{
+"p": "veterano",
+"vis": true,
+"x": 0,
+"z": 2.6,
+"exp": "alivio",
+"pose": "segurando",
+"prop": "cigarro"
+}
+],
+"g": {
+"veterano": [
+[
+-1.4,
+2.7
+],
+[
+1.5,
+2.6
+]
+]
+},
+"cam": {
+"p": [
+-1,
+1.8,
+-1.5,
+1,
+1.8,
+-1.5
+],
+"l": [
+-1,
+1.6,
+2.4,
+1,
+1.6,
+2.4
+],
+"c": "V17"
+},
+"dur": 1.38,
+"t0": 57.1,
+"cap": [
+[
+0.04,
+"onde os"
+],
+[
+0.62,
+"veteranos"
+],
+[
+1.2,
+"ainda"
+]
+]
+},
+{
+"env": "zoo",
+"luz": "dia",
+"fx": [
+"cigJoga"
+],
+"cena": "CEN-46 · C01 · E03 · M03 · V02",
+"acoes": [
+{
+"p": "wojtek",
+"vis": true,
+"s": 1.15,
+"x": 0.6,
+"z": -3.4,
+"exp": "feliz",
+"pose": "parado"
+},
+{
+"p": "wojtek",
+"t": 0.9,
+"pose": "segurando",
+"prop": "cigarro"
+}
+],
+"cam": {
+"p": [
+2.8,
+2.0,
+1.0,
+2.4,
+1.9,
+0.4
+],
+"l": [
+0.8,
+1.5,
+-3
+],
+"c": "V02"
+},
+"dur": 1.76,
+"t0": 58.48,
+"cap": [
+[
+0.04,
+"jogavam"
+],
+[
+0.54,
+"cigarro para"
+],
+[
+1.16,
+"ele."
+]
+]
+},
+{
+"env": "deserto",
+"luz": "alvorada",
+"trans": "fusao",
+"cena": "FUS · CEN-43 · C04 · V05",
+"acoes": [
+{
+"p": "wojtek",
+"vis": true,
+"s": 1.15,
+"x": 0.6,
+"z": -2,
+"exp": "feliz",
+"pose": "parado"
+},
+{
+"p": "kuba",
+"vis": true,
+"x": -0.6,
+"z": -2,
+"exp": "feliz",
+"pose": "parado"
+}
+],
+"cam": {
+"p": [
+0,
+3,
+6,
+0,
+2,
+4.4
+],
+"l": [
+0,
+1.2,
+-2
+],
+"c": "V05"
+},
+"dur": 0.82,
+"t0": 60.24,
+"cap": [
+[
+0.04,
+"No fim,"
+]
+]
+},
+{
+"env": "deserto",
+"luz": "alvorada",
+"cena": "CEN-43 · C15 · E11 · M12 · V04",
+"acoes": [
+{
+"p": "wojtek",
+"vis": true,
+"s": 1.15,
+"x": 0,
+"z": -2,
+"exp": "descolado",
+"pose": "erguendo",
+"prop": "caixa"
+}
+],
+"cam": {
+"p": [
+0.6,
+0.4,
+0.6,
+0.8,
+0.45,
+0.2
+],
+"l": [
+0,
+2.4,
+-2
+],
+"c": "V04"
+},
+"dur": 2.0,
+"t0": 61.06,
+"cap": [
+[
+0.04,
+"o soldado"
+],
+[
+0.52,
+"mais forte da"
+],
+[
+1.44,
+"companhia"
+]
+]
+},
+{
+"env": "deserto",
+"luz": "alvorada",
+"cena": "CEN-43 · C07 · E02 · V07",
+"acoes": [
+{
+"p": "wojtek",
+"vis": true,
+"s": 1.15,
+"x": 0,
+"z": -2,
+"exp": "deboche",
+"pose": "cintura"
+}
+],
+"cam": {
+"p": [
+0,
+2.0,
+0.9,
+0,
+2.0,
+0.5
+],
+"l": [
+0,
+2.0,
+-2
+],
+"c": "V07"
+},
+"dur": 2.04,
+"t0": 63.06,
+"cap": [
+[
+0.04,
+"nunca"
+],
+[
+0.48,
+"precisou de"
+],
+[
+1.22,
+"uniforme."
+]
+]
+},
+{
+"env": "deserto",
+"luz": "alvorada",
+"cena": "CEN-43 · C07 · E02 → piscada · M03 · V07",
+"acoes": [
+{
+"p": "wojtek",
+"vis": true,
+"s": 1.15,
+"x": 0,
+"z": -2,
+"exp": "deboche",
+"pose": "segurando",
+"prop": "cerveja"
+},
+{
+"p": "wojtek",
+"exp": "piscada",
+"t": 0.5
+}
+],
+"cam": {
+"p": [
+0.2,
+2.0,
+0.6,
+0.2,
+2.0,
+0.35
+],
+"l": [
+0,
+1.95,
+-2
+],
+"c": "V07"
+},
+"dur": 1.33,
+"t0": 65.1,
+"cap": [
+[
+0.04,
+"Só de"
+],
+[
+0.52,
+"cerveja."
+]
+]
+}
+]

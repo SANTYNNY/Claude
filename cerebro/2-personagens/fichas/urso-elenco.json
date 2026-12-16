@@ -1,0 +1,48 @@
+[
+ {
+  "id": "wojtek",
+  "nome": "Wojtek",
+  "papel": "o urso-soldado",
+  "cor": "#7A4E2E",
+  "esc": "#57361F",
+  "exp": "feliz",
+  "pose": "parado",
+  "hair": "furazerka",
+  "peito": "barriga"
+ },
+ {
+  "id": "kuba",
+  "nome": "Kuba",
+  "papel": "o soldado que cuida do urso",
+  "cor": "#B59A6A",
+  "esc": "#8A7248",
+  "exp": "feliz",
+  "pose": "parado",
+  "hair": "furazerka",
+  "peito": "cinto"
+ },
+ {
+  "id": "bartek",
+  "nome": "Sargento Bartek",
+  "papel": "o oficial do alistamento",
+  "cor": "#8A7248",
+  "esc": "#64522F",
+  "exp": "desconfiado",
+  "pose": "parado",
+  "hair": "rogatywka",
+  "peito": "cinto",
+  "bigode": "#3a2a22"
+ },
+ {
+  "id": "veterano",
+  "nome": "Veterano",
+  "papel": "ex-soldado no zoológico",
+  "cor": "#5B6170",
+  "esc": "#3E4350",
+  "exp": "alivio",
+  "pose": "parado",
+  "hair": "boina",
+  "peito": "cachecol",
+  "bigode": "#e8e4dc"
+ }
+]

@@ -84,3 +84,13 @@ Fotos do elenco: `fichas/astro-elenco.png` e `fichas/taxis-elenco.png`.
   - o veterano (barba, boné, espiga)
 - **Bíblia e história:** túnica na cor do personagem, mais barba, véu ou coroa, e cajado, pergaminho ou lâmpada.
 - **Corpo humano:** células e órgãos no molde (cabeça branca, corpo na cor da célula).
+
+### Projeto `urso` — O Urso que Virou Soldado (CEN-42…46)
+| Código | Nome | Papel | Cor (clara / sombra) | Cabeça | Detalhes | Ficha |
+|---|---|---|---|---|---|---|
+| PER-urso-wojtek | Wojtek | o urso-soldado (animal histórico, desenho original) | `#7A4E2E` / `#57361F` marrom | `furazerka` (bibico cáqui) | **variação animal do molde:** `cab:'#A8773F'`, `cabS:'#7E5530'`, `orelhas:true`, `focinho:true`, `peito:'barriga'`; escala 1,15 (0,55 quando filhote) | `fichas/urso-wojtek.png` |
+| PER-urso-kuba | Kuba | o soldado que cuida do urso | `#B59A6A` / `#8A7248` cáqui do deserto | `furazerka` | `peito:'cinto'` | `fichas/urso-kuba.png` |
+| PER-urso-bartek | Sargento Bartek | o oficial do alistamento | `#8A7248` / `#64522F` | `rogatywka` (quepe polonês de quatro pontas) | bigode `#3a2a22`, `peito:'cinto'` | `fichas/urso-bartek.png` |
+| PER-urso-veterano | Veterano | ex-soldado no zoológico | `#5B6170` / `#3E4350` | `boina` | bigode branco `#e8e4dc`, `peito:'cachecol'` | `fichas/urso-veterano.png` |
+
+**Variação animal (regra):** um animal usa o mesmo molde (cabeça redonda grande, corpo de feijão, membros de palito, olhos de ponto oval, sobrancelhas que atuam). Só mudam a cor da cabeça (`cab`/`cabS`, cel shading de 2 tons), as orelhas atrás da cabeça e o focinho claro com nariz preto, onde a boca continua sendo desenhada. Objetos de mão novos: `caixa` (munição), `cerveja`, `cigarro`, `mamadeira`.
