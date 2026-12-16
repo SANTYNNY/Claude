@@ -63,5 +63,5 @@ Dê de 6 a 8 opções em 3 grupos (mistério, gancho do tema e polêmica), todas
   - Mais 3 capas no modelo Daily Dose, com o título modelado **COMO O GUARDIOLA PRENDEU O MELHOR ATACANTE DO MUNDO NUM TIME QUE PODE CAIR**: D1, D2 e D3.
   - Capa feita para esse título: `capa_G1` "ARMADILHA" (favorita) e `capa_G2` "SEM SAÍDA", com o Guardiola sério à esquerda e o Haaland atrás de uma grade dourada, com o rosto livre entre as barras.
   - O usuário pediu "no estilo de antes" (modelo K). Fiz `capa_K2A` "ARMADILHA DO PEP" (favorita), `capa_K2B` "PRESO PELO PEP" e `capa_K2C` (com a foto frontal), com o Guardiola à esquerda (brilho azul) e o Haaland à direita (brilho vermelho).
-  - **Título escolhido pelo usuário:** "Como o City PRENDEU o Melhor Atacante do Mundo Até 2034". Capas no modelo "HOW BAD?": `capa_H1` "SEM SAÍDA?" (favorita), `capa_H2` "PRA SEMPRE?" e `capa_H3` "ERRO FATAL?".
+  - **Título escolhido pelo usuário:** "Como o City PRENDEU o Melhor Atacante do Mundo Até 2034". Capas no modelo "HOW BAD?": `capa_H1` "SEM SAÍDA?" (favorita), `capa_H2` "PRA SEMPRE?" e `capa_H3` "ERRO FATAL?". Variações: `capa_H4` "TARDE DEMAIS?" (rosto à direita), `capa_H5` "ELE ESTÁ PRESO?" (zoom maior + brilho vermelho), `capa_H6` "VALEU A PENA?".
   - Resultado: ainda a registrar.

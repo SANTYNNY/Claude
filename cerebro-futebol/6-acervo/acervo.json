@@ -1,5 +1,5 @@
 {
- "total": 118,
+ "total": 121,
  "itens": [
   {
    "arquivo": "LEIA.md",
@@ -1192,6 +1192,42 @@
    "categoria": "capas",
    "nome": "capa_h3",
    "kb": 1682,
+   "projeto": "haaland-gaiola",
+   "dim": [
+    1280,
+    720
+   ],
+   "transparente": false
+  },
+  {
+   "arquivo": "capas/haaland-gaiola/capa_h4.png",
+   "categoria": "capas",
+   "nome": "capa_h4",
+   "kb": 1678,
+   "projeto": "haaland-gaiola",
+   "dim": [
+    1280,
+    720
+   ],
+   "transparente": false
+  },
+  {
+   "arquivo": "capas/haaland-gaiola/capa_h5.png",
+   "categoria": "capas",
+   "nome": "capa_h5",
+   "kb": 1698,
+   "projeto": "haaland-gaiola",
+   "dim": [
+    1280,
+    720
+   ],
+   "transparente": false
+  },
+  {
+   "arquivo": "capas/haaland-gaiola/capa_h6.png",
+   "categoria": "capas",
+   "nome": "capa_h6",
+   "kb": 1686,
    "projeto": "haaland-gaiola",
    "dim": [
     1280,
