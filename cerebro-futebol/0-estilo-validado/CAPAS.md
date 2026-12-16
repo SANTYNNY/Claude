@@ -27,6 +27,17 @@ O código de cada estilo está em `7-motor/capas/`.
 | **Colagem (igual ao vídeo)** | Kraft, polaroid com fita, escudo adesivo, carimbo vermelho, marca-texto | `haaland-gaiola/capa_E`, `musiala/capa_P2` |
 | **Preto e branco + vermelho** | Foto dramática em P&B, círculo vermelho à mão no jogador, tarja vermelha | `musiala/capa_R2` |
 
+## Acabamento rico (pedido do usuário: "mais textura, cor, sombras")
+Código: `7-motor/capas/capa_textura_rica.py`. Exemplos: `haaland-gaiola/capa_E1`, `capa_E2` e `capa_E3`.
+- **Fundo:** a própria foto do jogador, com a pessoa apagada (inpaint) para não sobrar um rosto fantasma. A foto é desfocada e pintada em duas cores (azul do clube de um lado, vermelho do outro), com brilhos radiais, raios de luz, textura de concreto e poeira.
+- **Jogador:** recorte com nitidez e saturação, **rim light** colorida nas bordas (a cor de cada lado combina com o fundo) e sombra projetada grande.
+- **Letras:**
+  - degradê vertical (branco→cinza, vermelho claro→escuro ou dourado);
+  - textura arranhada e faixa de brilho no topo;
+  - contorno preto e **extrusão 3D** na cor do tom;
+  - sombra suave.
+- **Final:** vinheta, curva de contraste e grão.
+
 ## Peças reutilizáveis (`capa_base.py`, `capa_muniz_gustavo.py`)
 - `texto(txt, alt, cor, comp=0.8, contorno)`: texto grosso comprimido com sombra.
 - `recorte(nome, alt)`: recorte PNG ampliado com nitidez e contraste.

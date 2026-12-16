@@ -1,5 +1,5 @@
 {
- "total": 105,
+ "total": 110,
  "itens": [
   {
    "arquivo": "LEIA.md",
@@ -678,6 +678,32 @@
    "transparente": false
   },
   {
+   "arquivo": "pessoas/erling-haaland/png/city-frontal.png",
+   "categoria": "pessoas",
+   "nome": "city-frontal",
+   "kb": 286,
+   "pessoa": "erling-haaland",
+   "tipo": "png",
+   "dim": [
+    1080,
+    608
+   ],
+   "transparente": true
+  },
+  {
+   "arquivo": "pessoas/erling-haaland/fotos/city-frontal.webp",
+   "categoria": "pessoas",
+   "nome": "city-frontal",
+   "kb": 23,
+   "pessoa": "erling-haaland",
+   "tipo": "fotos",
+   "dim": [
+    1080,
+    608
+   ],
+   "transparente": false
+  },
+  {
    "arquivo": "pessoas/maresca/png/F13_maresca.png",
    "categoria": "pessoas",
    "nome": "F13_maresca",
@@ -1070,6 +1096,42 @@
    "categoria": "capas",
    "nome": "capa_d3",
    "kb": 1296,
+   "projeto": "haaland-gaiola",
+   "dim": [
+    1280,
+    720
+   ],
+   "transparente": false
+  },
+  {
+   "arquivo": "capas/haaland-gaiola/capa_e1.png",
+   "categoria": "capas",
+   "nome": "capa_e1",
+   "kb": 1805,
+   "projeto": "haaland-gaiola",
+   "dim": [
+    1280,
+    720
+   ],
+   "transparente": false
+  },
+  {
+   "arquivo": "capas/haaland-gaiola/capa_e2.png",
+   "categoria": "capas",
+   "nome": "capa_e2",
+   "kb": 1804,
+   "projeto": "haaland-gaiola",
+   "dim": [
+    1280,
+    720
+   ],
+   "transparente": false
+  },
+  {
+   "arquivo": "capas/haaland-gaiola/capa_e3.png",
+   "categoria": "capas",
+   "nome": "capa_e3",
+   "kb": 1802,
    "projeto": "haaland-gaiola",
    "dim": [
     1280,
