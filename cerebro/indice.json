@@ -1,6 +1,6 @@
 {
  "gerado_por": "7-motor/ferramentas/gerar_biblioteca_visual.py",
- "total": 187,
+ "total": 196,
  "itens": [
   {
    "codigo": "PER-astro-pipo",
@@ -168,6 +168,62 @@
    "imagens": [
     "biblioteca-visual/personagens/taxis-ministro.png",
     "2-personagens/fichas/taxis-ministro.png"
+   ]
+  },
+  {
+   "codigo": "PER-urso-wojtek",
+   "tipo": "personagem",
+   "nome": "Wojtek",
+   "projeto": "urso",
+   "descricao": "papel: o urso-soldado · cor: #7A4E2E · esc: #57361F · exp: feliz · pose: parado · hair: furazerka · peito: barriga",
+   "docs": [
+    "2-personagens/elenco.md"
+   ],
+   "imagens": [
+    "biblioteca-visual/personagens/urso-wojtek.png",
+    "2-personagens/fichas/urso-wojtek.png"
+   ]
+  },
+  {
+   "codigo": "PER-urso-kuba",
+   "tipo": "personagem",
+   "nome": "Kuba",
+   "projeto": "urso",
+   "descricao": "papel: o soldado que cuida do urso · cor: #B59A6A · esc: #8A7248 · exp: feliz · pose: parado · hair: furazerka · peito: cinto",
+   "docs": [
+    "2-personagens/elenco.md"
+   ],
+   "imagens": [
+    "biblioteca-visual/personagens/urso-kuba.png",
+    "2-personagens/fichas/urso-kuba.png"
+   ]
+  },
+  {
+   "codigo": "PER-urso-bartek",
+   "tipo": "personagem",
+   "nome": "Sargento Bartek",
+   "projeto": "urso",
+   "descricao": "papel: o oficial do alistamento · cor: #8A7248 · esc: #64522F · exp: desconfiado · pose: parado · hair: rogatywka · peito: cinto · bigode: #3a2a22",
+   "docs": [
+    "2-personagens/elenco.md"
+   ],
+   "imagens": [
+    "biblioteca-visual/personagens/urso-bartek.png",
+    "2-personagens/fichas/urso-bartek.png"
+   ]
+  },
+  {
+   "codigo": "PER-urso-veterano",
+   "tipo": "personagem",
+   "nome": "Veterano",
+   "projeto": "urso",
+   "descricao": "papel: ex-soldado no zoológico · cor: #5B6170 · esc: #3E4350 · exp: alivio · pose: parado · hair: boina · peito: cachecol · bigode: #e8e4dc",
+   "docs": [
+    "2-personagens/elenco.md"
+   ],
+   "imagens": [
+    "biblioteca-visual/personagens/urso-veterano.png",
+    "2-personagens/fichas/urso-veterano.png"
    ]
   },
   {
@@ -1674,6 +1730,66 @@
    ],
    "imagens": [
     "4-cenarios/miniaturas/CEN-41_rio-reno-noite.jpg"
+   ]
+  },
+  {
+   "codigo": "CEN-42",
+   "tipo": "cenário",
+   "nome": "Encosta de Monte Cassino",
+   "descricao": "Encosta de terra revolvida que sobe até o mosteiro em ruínas, rochas de calcário, crateras, muro de sacos de areia, caixas de munição \"25 PDR\", colunas de fumaça e clarão de explosão · Dia enfumaçado (névoa #b9bdbd), sol quente baixo, fumaça cinza-escura",
+   "docs": [
+    "4-cenarios/05-cenarios.md#Acrescentados para novos projetos (não vistos nas referências; seguem as mesmas regras)"
+   ],
+   "imagens": [
+    "4-cenarios/miniaturas/CEN-42_monte-cassino.jpg"
+   ]
+  },
+  {
+   "codigo": "CEN-43",
+   "tipo": "cenário",
+   "nome": "Acampamento no deserto do Irã",
+   "descricao": "Areia dourada com ondulações, dunas e montanhas ao fundo, barracas de lona, caminhão cáqui com o emblema do urso na porta, mastro com bandeira polonesa, caixotes e tambores · Dia de sol forte (céu azul, areia #d9b77a); versão pôr do sol com luz alvorada",
+   "docs": [
+    "4-cenarios/05-cenarios.md#Acrescentados para novos projetos (não vistos nas referências; seguem as mesmas regras)"
+   ],
+   "imagens": [
+    "4-cenarios/miniaturas/CEN-43_deserto-do-ira.jpg"
+   ]
+  },
+  {
+   "codigo": "CEN-44",
+   "tipo": "cenário",
+   "nome": "Cais e navio de transporte",
+   "descricao": "Píer de tábuas sobre mar azul, casco cinza com rebites e ferrugem, superestrutura branca, chaminé, prancha de embarque, placa \"PROIBIDO ANIMAIS\", gaivotas · Dia claro, mar #2f6f9a, acento vermelho da placa",
+   "docs": [
+    "4-cenarios/05-cenarios.md#Acrescentados para novos projetos (não vistos nas referências; seguem as mesmas regras)"
+   ],
+   "imagens": [
+    "4-cenarios/miniaturas/CEN-44_cais-e-navio.jpg"
+   ]
+  },
+  {
+   "codigo": "CEN-45",
+   "tipo": "cenário",
+   "nome": "Barraca do alistamento",
+   "descricao": "Interior de barraca de lona, mesa com ficha de alistamento (foto do urso), carimbo \"ALISTADO\", lampião com feixe, caixotes · Interior quente (interiorDia), feixe âmbar do lampião",
+   "docs": [
+    "4-cenarios/05-cenarios.md#Acrescentados para novos projetos (não vistos nas referências; seguem as mesmas regras)"
+   ],
+   "imagens": [
+    "4-cenarios/miniaturas/CEN-45_barraca-do-alistamento.jpg"
+   ]
+  },
+  {
+   "codigo": "CEN-46",
+   "tipo": "cenário",
+   "nome": "Zoológico de Edimburgo",
+   "descricao": "Recinto de terra com toca de pedra e piscina, mureta de pedra com grade na frente, placa verde \"WOJTEK 1942–1963\", pinheiros escuros, cigarros no chão · Dia nublado escocês (névoa #c8d2d8), verdes frios",
+   "docs": [
+    "4-cenarios/05-cenarios.md#Acrescentados para novos projetos (não vistos nas referências; seguem as mesmas regras)"
+   ],
+   "imagens": [
+    "4-cenarios/miniaturas/CEN-46_zoologico-de-edimburgo.jpg"
    ]
   },
   {

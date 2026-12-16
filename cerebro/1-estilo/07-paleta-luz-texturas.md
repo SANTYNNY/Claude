@@ -94,3 +94,6 @@
 - **Paleta de dia viva:** céu `dia`, pasto verde-amarelado com relevo 0,03, estrada de terra clara, poças de metal 0,6 que refletem o céu. Os verdes-oliva dos uniformes (`#5C6B3A`, `#4A5530`) se destacam do pasto porque o pasto é mais amarelo e mais claro.
 - **Noite legível:** hemisférica `#7f90d8` a 0,6–0,85 e lua `#b4c2ff` a 0,9–1,3. A margem de lama fica dessaturada (`#5c5e52`), para que o filtro de saturação não a deixe avermelhada.
 - **Objetos de borracha (inflável):** esferas achatadas e "gomos" com rugosidade 0,45 e brilho especular suave. Para encher ou murchar, use a escala Y do grupo `corpo`: murchar com V08 e rebote V09, encher com V11.
+
+## Acabamento (acréscimo, vídeo O Urso que Virou Soldado)
+- **Cenas de areia e céu claro estouram o brilho.** Areia, céu e lona clara juntos deram brilho 0,670 (máximo dos originais: 0,554), e o comparador bloqueou a entrega. A correção foi feita na montagem, com `eq=gamma=0.58:contrast=1.06:saturation=0.94` no ffmpeg, e o brilho caiu para 0,521. Em projetos com muito deserto, praia ou neve, comece com areia mais escura (`#c9a46a`) ou exposição menor, para não precisar corrigir depois.
