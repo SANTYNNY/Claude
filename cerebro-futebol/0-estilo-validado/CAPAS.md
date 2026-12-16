@@ -40,3 +40,11 @@ O código de cada estilo está em `7-motor/capas/`.
 
 ## Títulos
 Dê de 6 a 8 opções em 3 grupos (mistério, gancho do tema e polêmica), todas com menos de 60 caracteres. Recomende 1 ou 2 e diga qual capa combina com cada título.
+
+## Desempenho real (aprendizado)
+- **Haaland "O FIM DO CITY?" (K) + título "O City pode cair, e o Haaland vai junto"**: com ~20 h, CTR de 1,2% e 62 views, mas duração média de 3:46 de 8:04 (~47%, acima dos outros vídeos). O roteiro segura; o problema é o clique.
+  - Diagnóstico: a capa repetia o título (os dois diziam "o City vai cair"), e o título soava como notícia morna, sem número.
+  - Troca proposta (dez/2026), para o teste A/B do YouTube ("Testar e comparar"):
+    - título **HAALAND ASSINOU ATÉ 2034… E AGORA O CITY PODE CAIR**;
+    - capas `capa_M1` "PRESO ATÉ 2034" (favorita), `capa_M2` "SEM SAÍDA" e `capa_M3` "GAIOLA DE OURO", com grade dourada atrás.
+  - Resultado: ainda a registrar.

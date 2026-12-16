@@ -1,5 +1,5 @@
 {
- "total": 98,
+ "total": 102,
  "itens": [
   {
    "arquivo": "LEIA.md",
@@ -50,6 +50,13 @@
     1125
    ],
    "transparente": false
+  },
+  {
+   "arquivo": "roteiros/santos-2027/roteiro.md",
+   "categoria": "roteiros",
+   "nome": "roteiro",
+   "kb": 14,
+   "projeto": "santos-2027"
   },
   {
    "arquivo": "roteiros/haaland-gaiola/MATERIAIS.md",
@@ -1027,6 +1034,42 @@
    "categoria": "capas",
    "nome": "capa_L",
    "kb": 1433,
+   "projeto": "haaland-gaiola",
+   "dim": [
+    1280,
+    720
+   ],
+   "transparente": false
+  },
+  {
+   "arquivo": "capas/haaland-gaiola/capa_m1.png",
+   "categoria": "capas",
+   "nome": "capa_m1",
+   "kb": 1417,
+   "projeto": "haaland-gaiola",
+   "dim": [
+    1280,
+    720
+   ],
+   "transparente": false
+  },
+  {
+   "arquivo": "capas/haaland-gaiola/capa_m2.png",
+   "categoria": "capas",
+   "nome": "capa_m2",
+   "kb": 1446,
+   "projeto": "haaland-gaiola",
+   "dim": [
+    1280,
+    720
+   ],
+   "transparente": false
+  },
+  {
+   "arquivo": "capas/haaland-gaiola/capa_m3.png",
+   "categoria": "capas",
+   "nome": "capa_m3",
+   "kb": 1470,
    "projeto": "haaland-gaiola",
    "dim": [
     1280,
