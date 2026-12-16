@@ -24,6 +24,7 @@ O código de cada estilo está em `7-motor/capas/`.
 | **Muniz Fut: fundo branco** | Fundo branco, frase **serifada preta** (DM Serif Display) terminando em ponto ou "?", seta vermelha à mão, recortes, escudos com X vermelho e check verde | `haaland-gaiola/capa_H`, `musiala/capa_N4` |
 | **Victorando** | Fundo escuro vermelho com brilho, recorte grande com contorno branco + brilho, 1–2 palavras gigantes, escudo rachado | `haaland-gaiola/capa_A`, `capa_C`, `musiala/capa_P1`, `capa_N3` (com linha de batimento) |
 | **Daily Dose Of Football** (canal que o usuário modelou; o vídeo "How Guardiola TRAPPED The Best Striker..." fez 319 mil views) | Rosto frontal grande e centralizado, fundo cinza ou escuro liso com degradê, texto branco grossíssimo com contorno preto dos dois lados do rosto ("IT'S [rosto] OVER"), **X vermelho à mão nos olhos**; ou um número gigante + 1 palavra vermelha ("0€ WONDERKID"); ou uma frase empilhada alternando vermelho e branco ("HATED BECAUSE...") | `haaland-gaiola/capa_D1` "É O [XX] FIM", `capa_D2` "2034 PRESO", `capa_D3` (`7-motor`: `capa_d.py`) |
+| **"HOW BAD?"** (referência que o usuário mandou) | Foto real, rosto enorme à esquerda (do ombro para cima), estádio escuro desfocado com luzes, pele viva e nítida, 2 linhas sem contorno, só com sombra suave: palavra branca + palavra vermelha com "?" | `haaland-gaiola/capa_H1` "SEM SAÍDA?" (`7-motor/capas/capa_how_bad.py`) |
 | **Colagem (igual ao vídeo)** | Kraft, polaroid com fita, escudo adesivo, carimbo vermelho, marca-texto | `haaland-gaiola/capa_E`, `musiala/capa_P2` |
 | **Preto e branco + vermelho** | Foto dramática em P&B, círculo vermelho à mão no jogador, tarja vermelha | `musiala/capa_R2` |
 
@@ -62,4 +63,5 @@ Dê de 6 a 8 opções em 3 grupos (mistério, gancho do tema e polêmica), todas
   - Mais 3 capas no modelo Daily Dose, com o título modelado **COMO O GUARDIOLA PRENDEU O MELHOR ATACANTE DO MUNDO NUM TIME QUE PODE CAIR**: D1, D2 e D3.
   - Capa feita para esse título: `capa_G1` "ARMADILHA" (favorita) e `capa_G2` "SEM SAÍDA", com o Guardiola sério à esquerda e o Haaland atrás de uma grade dourada, com o rosto livre entre as barras.
   - O usuário pediu "no estilo de antes" (modelo K). Fiz `capa_K2A` "ARMADILHA DO PEP" (favorita), `capa_K2B` "PRESO PELO PEP" e `capa_K2C` (com a foto frontal), com o Guardiola à esquerda (brilho azul) e o Haaland à direita (brilho vermelho).
+  - **Título escolhido pelo usuário:** "Como o City PRENDEU o Melhor Atacante do Mundo Até 2034". Capas no modelo "HOW BAD?": `capa_H1` "SEM SAÍDA?" (favorita), `capa_H2` "PRA SEMPRE?" e `capa_H3` "ERRO FATAL?".
   - Resultado: ainda a registrar.
