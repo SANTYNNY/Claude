@@ -14,6 +14,7 @@ Tudo o que é preciso para recriar este estilo **fielmente**, com **qualquer tem
 | **Achar qualquer elemento pela imagem** (rosto, pose, curva, cenário, cor, personagem) | [biblioteca-visual.html](biblioteca-visual.html): abra no navegador e busque por código ou palavra |
 | O mesmo catálogo em dados (para código e para o Claude) | [indice.json](indice.json) (178 itens) e [biblioteca.json](biblioteca.json) (tokens, proporções) |
 | Transformar um tema novo em cenários, elenco e telas | [6-temas/temas.md](6-temas/temas.md) |
+| Estilo de caricatura com diálogo (referência 07, futebol) | [1-estilo/10-linha-b-caricatura-dialogo.md](1-estilo/10-linha-b-caricatura-dialogo.md) |
 | Começar um vídeo novo | [7-motor/LEIAME.md](7-motor/LEIAME.md) e `7-motor/novo_projeto.py` |
 
 ## Mapa da pasta

@@ -1,6 +1,6 @@
 {
  "gerado_por": "7-motor/ferramentas/gerar_biblioteca_visual.py",
- "total": 196,
+ "total": 197,
  "itens": [
   {
    "codigo": "PER-astro-pipo",
@@ -2428,6 +2428,19 @@
    "imagens": [
     "5-referencias/folhas-de-contato/05-cela-rosa/sheet_00.jpg",
     "5-referencias/folhas-de-contato/05-cela-rosa/sheet_01.jpg"
+   ]
+  },
+  {
+   "codigo": "REF-07",
+   "tipo": "referência",
+   "nome": "07-neymar-barca-psg",
+   "descricao": "5 folhas de contato (3 quadros/s) e quadros-chave.",
+   "docs": [
+    "5-referencias/decupagem/07-neymar-barca-psg.md"
+   ],
+   "imagens": [
+    "5-referencias/folhas-de-contato/07-neymar-barca-psg/folha01.jpg",
+    "5-referencias/folhas-de-contato/07-neymar-barca-psg/folha02.jpg"
    ]
   }
  ]

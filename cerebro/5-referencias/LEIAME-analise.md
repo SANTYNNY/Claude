@@ -14,6 +14,9 @@ Esta é a análise original dos vídeos de referência. Nas próximas animaçõe
 | 04 | `04-dashcam-motoristas` | Why Drivers Started Filming The Road | 62,2 s | 1080×1920 | 1.867 |
 | 05 | `05-cela-rosa` | The Pink Prison Cell Experiment | 65,2 s | 1080×1920 | 1.957 |
 | 06 | — | How One Cart Stopped an Entire Army | — | — | **não analisado** |
+| 07 | `07-neymar-barca-psg` | Neymar quer sair do Barça (enviado em 17/12/2026) | 87,1 s | 1920×1080 · 60 fps | 5.222 |
+
+**Atenção:** a referência 07 é de **outro estilo** (caricatura de jogador real, cenário pintado, horizontal, só diálogo, sem narrador). O resumo está em [1-estilo/10-linha-b-caricatura-dialogo.md](../1-estilo/10-linha-b-caricatura-dialogo.md) e a decupagem em [decupagem/07-neymar-barca-psg.md](decupagem/07-neymar-barca-psg.md). Ela não muda a Linha A (01–05) até o usuário escolher a linha do canal de futebol.
 
 O vídeo 06 está só no seu computador (`C:\Users\santy\Downloads\...`), e esta sessão roda na nuvem sem acesso a ele. Para incluí-lo, envie o arquivo no chat.
 
