@@ -11,7 +11,7 @@ from scipy.signal import butter, sosfilt
 from audio_previa_v2 import tecla, papel, toque, carimbo, caneta, brilho
 from audio_previa import whoosh, impacto, riser
 
-SR = 48000; DUR = float(os.environ.get("DUR_AUDIO", 416.3)); N = int(SR * DUR)
+SR = 48000; DUR = float(os.environ.get("DUR_AUDIO", 414.09)); N = int(SR * DUR)
 rng = np.random.default_rng(21)
 def lp(x, fc, o=2): return sosfilt(butter(o, fc, 'low', fs=SR, output='sos'), x)
 def hp(x, fc, o=2): return sosfilt(butter(o, fc, 'high', fs=SR, output='sos'), x)
@@ -22,6 +22,16 @@ BLOCOS = [(0, 52.32, 'tensa'), (52.32, 70.7, 'suspense'), (70.7, 114.3, 'epica')
 CORTES = [27.82, 52.32, 205.8, 307.5]   # silêncio curto antes da virada
 IMPACTOS = [(6.38, 0.4), (26.40, 0.55), (27.82, 0.35), (34.44, 0.4), (47.24, 0.3), (57.52, 0.3), (62.54, 0.35)]
 LUZ = [8.34, 16.90]
+_EM = 'dados/emendas.json'
+EMENDAS = json.load(open(_EM)) if os.path.exists(_EM) else []
+def novo(x):  # tempo da narração original -> tempo da narração emendada (igual ao video.py)
+    d = 0.0
+    for a, b, n in EMENDAS:
+        if x >= b: d += n - (b - a)
+        elif x > a: return a + d + (x - a) * n / (b - a)
+    return x + d
+BLOCOS = [(novo(a), novo(b), k) for a, b, k in BLOCOS]; CORTES = [novo(c) for c in CORTES]
+IMPACTOS = [(novo(a), g) for a, g in IMPACTOS]; LUZ = [novo(x) for x in LUZ]
 BLOCOS = [(a, min(b, DUR), k) for a, b, k in BLOCOS if a < DUR - 1]
 CORTES = [c for c in CORTES if c < DUR - 1]; IMPACTOS = [x for x in IMPACTOS if x[0] < DUR - 1]; LUZ = [x for x in LUZ if x < DUR - 1]
 

@@ -1,29 +1,30 @@
-"""Encaixa os trechos regravados na narração.
-Uso: python3 emendar.py narracao/regravar_1.mp3 narracao/regravar_2.mp3 narracao/regravar_3.mp3
-Gera narracao/narracao_final.mp3 e dados/emendas.json (o video.py e o áudio leem esse arquivo
-e deslocam sozinhos todos os planos depois de cada trecho)."""
-import sys, json, subprocess, numpy as np
+"""Corta pedaços da narração sem regravar (cada corte vira uma pausa curta) e anota o deslocamento.
+Uso: python3 emendar.py
+Gera narracao/narracao_final.mp3 e dados/emendas.json; o video.py e o áudio leem esse arquivo e
+deslocam sozinhos todos os planos depois de cada corte."""
+import json, subprocess, numpy as np
 SR = 48000
-TRECHOS = [(132.3, 138.1), (312.1, 329.2), (297.9, 307.5)]   # Coutinho, eleição, reforços: tempos na narração original (início da frase trocada, início da seguinte)
+# (início aproximado, fim aproximado, pausa que fica no lugar), em segundos da narração original
+CORTES = [(136.08, 138.06, 0.30),   # "e já deu o passe para o gol da virada" (o passe não foi dele)
+          (312.04, 312.68, 0.06)]   # "Hoje," (a eleição já aconteceu; o resultado entra na tela)
 
-def ler(p):
-    raw = subprocess.run(['ffmpeg', '-v', 'error', '-i', p, '-ac', '1', '-ar', str(SR), '-f', 'f32le', '-'], capture_output=True).stdout
-    return np.frombuffer(raw, np.float32).copy()
+raw = subprocess.run(['ffmpeg', '-v', 'error', '-i', 'narracao/narracao.mp3', '-ac', '1', '-ar', str(SR), '-f', 'f32le', '-'],
+                     capture_output=True).stdout
+x = np.frombuffer(raw, np.float32).copy()
+def vale(t, r=0.12):
+    """Ponto mais silencioso perto de t."""
+    n = int(0.01 * SR); a = int((t - r) * SR); b = int((t + r) * SR)
+    e = [np.sqrt(np.mean(x[i:i + n] ** 2)) for i in range(a, b, n)]
+    return (a + int(np.argmin(e)) * n) / SR
 
-def aparar(x, lim=0.02, folga=0.12):
-    n = int(0.02 * SR); e = np.array([np.sqrt(np.mean(x[i:i + n] ** 2)) for i in range(0, len(x) - n, n)])
-    v = np.where(e > lim * e.max())[0]
-    a = max(0, v[0] * n - int(folga * SR)); b = min(len(x), (v[-1] + 1) * n + int(folga * SR))
-    return x[a:b]
-
-orig = ler('narracao/narracao.mp3'); novos = [aparar(ler(p)) for p in sys.argv[1:4]]
-pares = sorted(zip(TRECHOS, novos), key=lambda z: z[0][0])
 partes, emendas, pos = [], [], 0
-for (a, b), x in pares:
-    ia, ib = int((a - 0.06) * SR), int((b - 0.06) * SR)
-    partes += [orig[pos:ia], x]; pos = ib
-    emendas.append([round(a - 0.06, 3), round(b - 0.06, 3), round(len(x) / SR, 3)])
-partes.append(orig[pos:])
+for a, b, p in CORTES:
+    a, b = vale(a), vale(b)
+    ia, ib = int(a * SR), int(b * SR)
+    fade = int(0.01 * SR); seg = x[pos:ia].copy(); seg[-fade:] *= np.linspace(1, 0, fade)
+    partes += [seg, np.zeros(int(p * SR), np.float32)]
+    pos = ib; emendas.append([round(a, 3), round(b, 3), p])
+partes.append(x[pos:])
 y = np.concatenate(partes)
 subprocess.run(['ffmpeg', '-v', 'error', '-y', '-f', 'f32le', '-ar', str(SR), '-ac', '1', '-i', '-', '-b:a', '192k',
                 'narracao/narracao_final.mp3'], input=y.astype(np.float32).tobytes())

@@ -435,10 +435,10 @@ def E_gabi2(t, tl):  # 130.0-132.3
     f = subir(f, t, 130.0, grande('F03_gabigol', 960), W * 0.33, 960)
     return gigante(f, t, w('artilheiro', 129.8) if w('artilheiro', 129.8) > 130 else 130.1, 'ARTILHEIRO', 400, -40, 170, VERM, 0.04)
 
-def E_coutinho(t, tl):  # 132.3-138.1  (TRECHO REGRAVADO: tempos vêm da emenda)
+def E_coutinho(t, tl):  # 132.3-138.1  (o fim da frase foi cortado da narração: ver emendar.py)
     f = cortes(132.3, t, [(1.4, 'V04', 6.0), (1.4, 'V04', 9.0), (1.6, 'V04', 18.0), (1.4, 'V04', 27.0)])
     tela(); f = legenda(f, t, 132.4, 'PHILIPPE COUTINHO', 'ESTREIA NO MORUMBIS')
-    return texto_tela(f, t, 135.6, 'COMEÇOU A JOGADA DA VIRADA', H * 0.16, 110, AMAR)
+    return texto_tela(f, t, 134.5, 'COMEÇOU A JOGADA DA VIRADA', H * 0.16, 110, AMAR)
 
 def E_arthur(t, tl):  # 138.1-142.8
     f = cena(tl, 'papel', [(0, 0, 0, 1.0), (4.7, 30, 0, 1.04)])
@@ -655,17 +655,20 @@ def M_zero(t, tl):  # 292.1-297.9
     f = gigante(f, t, w('nenhum', 294.0), '0', 0, -40, 460, BRANCO, 0.05)
     return gigante(f, t, w('reforço', 294.4), 'REFORÇOS', 0, 260, 120, VERM, 0.04)
 
-def M_sondagens(t, tl):  # 297.9-307.5  (TRECHO REGRAVADO 3: mercado; refeito com os tempos da emenda)
-    d = 307.5 - 297.9; k = tl / d
-    f = cena(tl, 'cortica', [(0, -250, 0, 1.0), (d * 0.55, 0, 0, 1.0), (d, 250, 0, 1.04)])
-    f = maquina(f, t, 297.92, 'POR ENQUANTO, SÓ CONVERSAS', 46, 26, (30, 20, 14))
-    f = cair(f, t, 297.9 + d * 0.08, A_BOTA, -700, -230, -5, 0.8)
-    f = deslizar(f, t, 297.9 + d * 0.1, nota([('DANILO', PRETO), ('VOLANTE · BOTAFOGO', VERM)], 460, 70), -560, 0, -4, -60, 40)
-    f = carimbo(f, t, 297.9 + d * 0.3, 'PREFERE O PALMEIRAS', -560, 200, -6, 70)
-    f = deslizar(f, t, 297.9 + d * 0.4, nota([('GANSO', PRETO), ('SEM CONTRATO EM 31/12', VERM)], 480, 70), -100, 60, 3, 0, 60)
-    f = deslizar(f, t, 297.9 + d * 0.58, nota([('EMERSON PALMIERI', PRETO), ('OLYMPIQUE DE MARSELHA', VERM)], 520, 64), 330, -60, -3, 60, 40)
-    f = deslizar(f, t, 297.9 + d * 0.74, nota([('RODRYGO', PRETO), ('REAL MADRID · IMPROVÁVEL', VERM)], 500, 64), 700, 120, 4, 60, 40)
-    return gigante(f, t, 297.9 + d * 0.06, '???', 0, -300, 140, VERM, 0.05)
+def M_sondagens(t, tl):  # 297.9-307.5  nomes no radar + as sondagens que a narração cita
+    f = cena(tl, 'cortica', [(0, -330, 0, 1.0), (2.4, -330, 0, 1.0), (4.0, 0, 0, 1.0), (9.6, 330, 0, 1.03)])
+    f = maquina(f, t, 297.92, 'OS NOMES QUE APARECEM', 46, 26, (30, 20, 14))
+    radar = [(298.1, 'GANSO', 'FIM DE CONTRATO NO FLU', -700, -300, -3),
+             (298.5, 'EMERSON PALMIERI', 'OLYMPIQUE DE MARSELHA', -680, -95, 2),
+             (298.9, 'RODRYGO', 'REAL MADRID · IMPROVÁVEL', -700, 110, -2)]
+    for t0, a, b, x, y, ang in radar:
+        f = deslizar(f, t, t0, nota([(a, PRETO), (b, VERM)], 640, 66), x, y, ang, -50, 40)
+    f = carimbo(f, t, w('sondagens', 299.5), 'SÓ SONDAGENS', -420, 370, -7, 100)
+    f = cair(f, t, w('Botafogo', 303.0), A_BOTA, 20, -260, -5, 0.8)
+    f = deslizar(f, t, w('Danilo', 300.9), nota([('DANILO', PRETO), ('VOLANTE · BOTAFOGO', VERM)], 460, 66), 40, -40, -3, 0, 60)
+    f = deslizar(f, t, w('Alex', 302.0), nota([('ALEX TELLES', PRETO), ('LATERAL · BOTAFOGO', VERM)], 460, 66), 120, 190, 3, 0, 60)
+    f = deslizar(f, t, w('Weverton', 304.3), nota([('WEVERTON', PRETO), ('GOLEIRO · GRÊMIO', VERM)], 460, 66), 600, -150, -3, 60, 40)
+    return deslizar(f, t, w('jovens', 306.1), nota([('2 JOVENS', PRETO), ('CORITIBA', VERM)], 400, 66), 640, 120, 4, 60, 40)
 
 # ================= bloco 7: a eleição (5:07-5:29) =================
 def L_prometi(t, tl):  # 307.5-310.9
@@ -677,23 +680,27 @@ def L_eleicao(t, tl):  # 310.9-312.1
     f = flash(f, t, 310.9, 0.2, 0.7)
     return texto_tela(f, t, 311.0, 'A ELEIÇÃO', H * 0.42, 230)
 
-def L_regravado(t, tl):  # 312.1-329.2  (TRECHO REGRAVADO: refeito com os tempos da emenda)
-    if tl < 5.5:
-        f = cena(tl, 'papel', [(0, 0, 0, 1.0), (5.5, 0, 0, 1.04)])
-        f = maquina(f, t, 312.12, 'ELEIÇÃO DO SANTOS · TRIÊNIO 2027-2029')
-        f = gigante(f, t, 312.6, '12 DE DEZEMBRO', 0, -200, 140, PRETO, 0.035)
-        f = cair(f, t, 314.0, mini('F08_marcelo_teixeira', 560), -560, 120, -4, 1.0)
-        f = deslizar(f, t, 315.2, nota([('MAURÍCIO MARUCA', PRETO)], 440, 70), 60, 140, 3, 0, 60)
-        return deslizar(f, t, 315.9, nota([('IVAN LUDOVICE', PRETO)], 420, 70), 560, 120, -3, 60, 40)
-    if tl < 11.0:
-        f = cortes(317.6, t, [(2.7, 'V09', 9.0), (2.8, 'V09', 30.0)])
-        tela(); f = legenda(f, t, 317.7, 'MARCELO TEIXEIRA', 'REELEITO · MAIS DE 6 MIL VOTOS', 110, 740)
-        return carimbo(f, t, 319.0, 'REELEITO', 450, -300, -8, 120)
-    f = cena(tl, 'kraft', [(0, 0, 0, 1.0), (17.1, 0, 0, 1.05)])
-    f = subir(f, t, 323.1, grande('F08_marcelo_teixeira', 900), W * 0.3, 900)
-    f = deslizar(f, t, 324.0, nota([('RENOVAÇÃO DO NEYMAR', PRETO)], 520, 70), 420, -120, -3, 60, 40)
-    f = deslizar(f, t, 325.0, nota([('FIM DO TRANSFER BAN', PRETO)], 520, 70), 420, 40, 3, 60, 40)
-    return carimbo(f, t, 327.6, 'AGORA É CUMPRIR', 420, 260, -6, 110)
+def L_dia(t, tl):  # 312.1-319.4  "dia 12 de dezembro, o Santos escolhe o presidente pro triênio 2027 a 2029"
+    f = cena(tl, 'papel', [(0, 0, 0, 1.0), (7.3, 0, 0, 1.05)])
+    f = maquina(f, t, 312.12, 'ELEIÇÃO DO SANTOS')
+    f = cair(f, t, 312.3, A_SANTOS_C, -600, 40, -5, 0.8)
+    f = gigante(f, t, w('12', 312.8), '12 DE DEZEMBRO', 220, -150, 150, PRETO, 0.035)
+    f = gigante(f, t, w('presidente', 315.0), 'PRESIDENTE', 220, 30, 110, VERM, 0.035)
+    return rotulo_mundo(f, t, w('2027', 316.3), marca_texto('TRIÊNIO 2027-2029', 76), 220, 190, -2)
+
+def L_chapas(t, tl):  # 319.4-324.2  os três candidatos e o resultado (na tela)
+    f = cena(tl, 'cortica', [(0, 0, 0, 1.0), (4.8, 0, 0, 1.04)])
+    f = maquina(f, t, 319.42, 'OS CANDIDATOS', 46, 26, (30, 20, 14))
+    f = cair(f, t, w('Marcelo', 319.4), mini('F08_marcelo_teixeira', 620), -420, 40, -4, 1.0)
+    f = deslizar(f, t, w('Maurício', 321.8), nota([('MAURÍCIO MARUCA', PRETO)], 460, 74), 380, -110, 3, 60, 40)
+    f = deslizar(f, t, w('Ivano', 323.0), nota([('IVAN LUDOVICE', PRETO)], 440, 74), 380, 60, -3, 60, 40)
+    return carimbo(f, t, 323.6, 'REELEITO', -420, 280, -8, 130)
+
+def L_posse(t, tl):  # 324.2-329.2  resultado e as renovações depois da posse
+    f = cortes(324.2, t, [(2.4, 'V09', 9.0), (2.6, 'V09', 30.0)])
+    tela(); f = legenda(f, t, 324.3, 'MARCELO TEIXEIRA', 'REELEITO · MAIS DE 6 MIL VOTOS · ATÉ 2029', 110, 740)
+    f = texto_tela(f, t, w('Neymar', 326.0), 'RENOVAÇÃO DO NEYMAR', H * 0.14, 110, AMAR)
+    return texto_tela(f, t, w('depois', 327.9), 'SÓ DEPOIS DA POSSE', H * 0.28, 120)
 
 # ================= bloco 8: na balança (5:29-6:28) =================
 def V_balanca(t, tl):  # 329.2-331.1
@@ -818,7 +825,7 @@ PLANOS = [
     (256.1, 258.7, M_simples), (258.7, 265.2, M_622), (265.2, 270.6, M_193), (270.6, 274.1, M_131),
     (274.1, 276.2, M_urgente), (276.2, 281.8, M_ban), (281.8, 287.8, M_15), (287.8, 292.1, M_registro),
     (292.1, 297.9, M_zero), (297.9, 307.5, M_sondagens),
-    (307.5, 310.9, L_prometi), (310.9, 312.1, L_eleicao), (312.1, 329.2, L_regravado),
+    (307.5, 310.9, L_prometi), (310.9, 312.1, L_eleicao), (312.1, 319.4, L_dia), (319.4, 324.2, L_chapas), (324.2, 329.2, L_posse),
     (329.2, 331.1, V_balanca), (331.1, 354.8, V_lados), (354.8, 357.9, V_real), (357.9, 364.2, V_se),
     (364.2, 369.2, V_enfrentar), (369.2, 376.2, V_zero), (376.2, 381.8, V_preliminar), (381.8, 388.7, V_decisivo),
     (388.7, 392.6, Z_atras), (392.6, 396.2, Z_hoje), (396.2, 398.7, Z_muda), (398.7, 406.9, Z_capitulo),

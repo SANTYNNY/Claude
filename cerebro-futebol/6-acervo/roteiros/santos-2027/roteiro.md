@@ -107,7 +107,7 @@ O orçamento do Santos pra 2027 prevê uma receita de 622 milhões de reais. Só
 
 E tem um problema ainda mais urgente: o Santos está punido pela FIFA com transfer bans, por dívidas com outros clubes. As reportagens falam em quatro ou cinco punições, somando cerca de 15 milhões de reais. Enquanto isso não for pago, o clube não consegue registrar jogador novo.
 
-Tanto que, até agora, o Santos não tem nenhum reforço confirmado pra 2027. Os nomes que aparecem ainda são só conversas. O mais forte é o volante Danilo, do Botafogo. O Santos já começou a negociar e oferece abater a dívida que o Botafogo tem com o Santos pelas compras do John e do Jair, mais jogadores na troca. Só que, segundo a imprensa, o Danilo prefere voltar pro Palmeiras. Tem o Ganso, que fica sem contrato com o Fluminense no dia 31 de dezembro, e o Neymar já defendeu publicamente a volta dele. Tem o lateral Emerson Palmieri, do Olympique de Marselha, que foi revelado no Santos. E tem até o Rodrygo, do Real Madrid, num empréstimo que quase ninguém acredita que sai. Mas nenhum deles pode ser registrado enquanto o transfer ban não cair.
+Tanto que, até agora, o Santos não tem nenhum reforço confirmado pra 2027. Os nomes que aparecem são só sondagens: o volante Danilo e o lateral Alex Telles, do Botafogo, o goleiro Weverton, do Grêmio, e dois jovens do Coritiba.
 
 E aí entra o detalhe que eu te prometi lá no começo: a eleição.
 
@@ -196,3 +196,9 @@ Para a capa (agente Banner): emoção de "ameaça". Neymar encarando a câmera, 
 - [Gazeta Esportiva: oito jogadores em fim de contrato](https://www.gazetaesportiva.com/times/santos/santos-oito-jogadores-fim-contrato-2026-cenario-2027/)
 - [Midiamax: Gabigol vira, estreia de Coutinho](https://midiamax.com.br/esportes/2026/gabigol-vira-santos-estreia-coutinho-roteiro-antigo-sao-paulo-brasileirao/)
 - [Terra: quarteto Neymar, Coutinho, Gabigol e Cebolinha](https://www.terra.com.br/esportes/santos/escalacao-do-santos-tera-quarteto-com-neymar-coutinho-gabigol-e-cebolinha,1b4ca2519c33c38ace6a22f19532ffadofkvf5f2.html)
+
+## Versão que foi ao ar (narração gravada sem regravar)
+- A narração foi gravada a partir da versão anterior do roteiro e não foi regravada. Ajustes feitos na edição:
+  - Coutinho: cortado "e já deu o passe para o gol da virada" (o passe foi do Cebolinha; o Coutinho começou a jogada). Na tela: "COMEÇOU A JOGADA DA VIRADA".
+  - Eleição: cortado "Hoje,"; a narração diz "escolhe" e "tenta a reeleição", e a tela mostra o resultado (Teixeira reeleito, mais de 6 mil votos, até 2029).
+  - Reforços: a narração cita Danilo, Alex Telles, Weverton e dois jovens do Coritiba; a tela acrescenta Ganso, Emerson Palmieri e Rodrygo (improvável), pedido do usuário.
