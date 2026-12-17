@@ -5,7 +5,7 @@
 **Ângulo nosso:** o time que estava a um ponto do rebaixamento na parada da Copa terminou o returno entre os três melhores do Brasil. Agora a pergunta é se esse Santos vira o time mais perigoso de 2027 ou se desmonta antes de começar.
 **Marcas de edição:** `[REAL]` = vídeo ou foto em tela cheia; `[COLAGEM]` = números e explicação na mesa de papel; `[RECORTE]` = jogador do tamanho da tela.
 
-> **Atenção, data de gravação:** a eleição do Santos é hoje, 12/12/2026, e o resultado ainda não saiu. As renovações de Neymar, Coutinho, Arthur e Cebolinha também não estão assinadas. Antes de gravar, confira o resultado da eleição e ajuste o bloco 7 (há duas versões da frase).
+> **Atualizado em 17/12/2026:** Marcelo Teixeira foi reeleito em 12/12, com 6.061 votos, para o triênio 2027–2029, e o bloco 7 já está ajustado. A renovação do Neymar até 2027 continua só encaminhada, sem assinatura oficial.
 
 ---
 
@@ -111,13 +111,9 @@ Tanto que, até agora, o Santos não tem nenhum reforço confirmado pra 2027. Os
 
 E aí entra o detalhe que eu te prometi lá no começo: a eleição.
 
-Hoje, dia 12 de dezembro, o Santos escolhe o presidente pro triênio de 2027 a 2029. Marcelo Teixeira tenta a reeleição contra Maurício Maruca e Ivan Ludovice. E as renovações, inclusive a do Neymar, só devem ser assinadas depois da posse.
+No dia 12 de dezembro, o Santos escolheu o presidente pro triênio de 2027 a 2029. Marcelo Teixeira tentava a reeleição contra Maurício Maruca e Ivan Ludovice. E as renovações, inclusive a do Neymar, estavam esperando essa eleição.
 
-> **[VERSÃO A, se Marcelo Teixeira for reeleito]**
-> O Teixeira foi reeleito, e ele já prometeu derrubar os transfer bans "no momento oportuno". Agora é cumprir.
->
-> **[VERSÃO B, se outro candidato vencer]**
-> E o Santos vai ter presidente novo. Os dois candidatos de oposição também diziam que a renovação do Neymar era prioridade, mas é outra gestão, outro planejamento, começando do zero com a reapresentação marcada pra 28 de dezembro.
+E deu Marcelo Teixeira. Ele foi reeleito no sábado, com mais de 6 mil votos, e vai comandar o Santos até 2029. Com isso, a renovação do Neymar e a promessa de derrubar os transfer bans continuam nas mãos dele. Agora é cumprir.
 
 ## BLOCO 8: Então, dá pra ter medo ou não? (7:00–8:15)
 [COLAGEM] balança desenhada: de um lado "QUINTETO + CUCA + LIBERTADORES", do outro "CONTRATOS + DÉFICIT + TRANSFER BAN" → [REAL] torcida do Santos
@@ -178,7 +174,7 @@ Para a capa (agente Banner): emoção de "ameaça". Neymar encarando a câmera, 
 - A posição exata "17º": o próprio Neymar falou em "saímos de 17º para 7º", mas a tabela não foi confirmada. Por isso o roteiro usa "a um ponto da zona".
 - Quantos jogos Neymar fez no returno: as fontes divergem sobre lesões.
 - Desempenho dele na Copa.
-- Resultado da eleição: confira antes de gravar e escolha a versão A ou B do bloco 7.
+- Eleição: Marcelo Teixeira foi reeleito com 6.061 votos ([Lance!](https://www.lance.com.br/santos/marcelo-teixeira-e-reeleito-presidente-do-santos.html), [Inside World Football](https://www.insideworldfootball.com/2026/12/14/marcelo-teixeira-re-elected-at-santos-as-club-battles-to-meet-debt-and-continue-upward-push/)).
 
 **Fontes:**
 - [Gazeta Esportiva: decisões até dezembro para 2027](https://www.gazetaesportiva.com/times/santos/santos-decisoes-dezembro-planejamento-2027/)
