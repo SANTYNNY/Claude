@@ -107,7 +107,7 @@ O orçamento do Santos pra 2027 prevê uma receita de 622 milhões de reais. Só
 
 E tem um problema ainda mais urgente: o Santos está punido pela FIFA com transfer bans, por dívidas com outros clubes. As reportagens falam em quatro ou cinco punições, somando cerca de 15 milhões de reais. Enquanto isso não for pago, o clube não consegue registrar jogador novo.
 
-Tanto que, até agora, o Santos não tem nenhum reforço confirmado pra 2027. Os nomes que aparecem são só sondagens: o volante Danilo e o lateral Alex Telles, do Botafogo, o goleiro Weverton, do Grêmio, e dois jovens do Coritiba.
+Tanto que, até agora, o Santos não tem nenhum reforço confirmado pra 2027. Os nomes que aparecem ainda são só conversas. O mais forte é o volante Danilo, do Botafogo. O Santos já começou a negociar e oferece abater a dívida que o Botafogo tem com o Santos pelas compras do John e do Jair, mais jogadores na troca. Só que, segundo a imprensa, o Danilo prefere voltar pro Palmeiras. Tem o Ganso, que fica sem contrato com o Fluminense no dia 31 de dezembro, e o Neymar já defendeu publicamente a volta dele. Tem o lateral Emerson Palmieri, do Olympique de Marselha, que foi revelado no Santos. E tem até o Rodrygo, do Real Madrid, num empréstimo que quase ninguém acredita que sai. Mas nenhum deles pode ser registrado enquanto o transfer ban não cair.
 
 E aí entra o detalhe que eu te prometi lá no começo: a eleição.
 
@@ -166,7 +166,7 @@ Para a capa (agente Banner): emoção de "ameaça". Neymar encarando a câmera, 
 - Contratos até dez/2026: Neymar, Coutinho, Arthur e Cebolinha. Gabigol foi artilheiro do Santos em 2026 e está emprestado pelo Cruzeiro.
 - Orçamento 2027: receita de R$ 622 mi e déficit de R$ 193 mi.
 - Transfer bans: 4 ou 5 punições (a contagem varia conforme a data), cerca de R$ 15 mi.
-- Nenhum reforço confirmado; sondagens por Danilo, Alex Telles, Weverton, Lucas Ronier e Tiago Coser.
+- Nenhum reforço confirmado. Mercado (dez/2026): Danilo (Botafogo) em conversa, com abatimento da dívida de John e Jair + jogadores, mas prefere o Palmeiras; Ganso sem contrato com o Fluminense em 31/12 e Neymar defendeu a volta; Emerson Palmieri (Olympique de Marselha, contrato até jun/2027) em conversa; Rodrygo (Real Madrid) tratado como especulação. Fontes: Gazeta Esportiva, Lance!, Terra, Bolavip, Diário do Comércio, CNN Brasil.
 - Eleição em 12/12/2026: Marcelo Teixeira, Maurício Maruca e Ivan Ludovice.
 - Reapresentação em 28/12; estreia no Paulista em 10/01.
 

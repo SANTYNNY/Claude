@@ -135,7 +135,7 @@ def rms_env(x, win=0.08):
 
 if __name__ == '__main__':
     eventos = json.load(open(sys.argv[1]))
-    raw = subprocess.run(['ffmpeg', '-v', 'error', '-i', 'narracao/narracao.mp3', '-ac', '1', '-ar', str(SR), '-f', 'f32le', '-'], capture_output=True).stdout
+    raw = subprocess.run(['ffmpeg', '-v', 'error', '-i', ('narracao/narracao_final.mp3' if os.path.exists('narracao/narracao_final.mp3') else 'narracao/narracao.mp3'), '-ac', '1', '-ar', str(SR), '-f', 'f32le', '-'], capture_output=True).stdout
     v = np.frombuffer(raw, np.float32).astype(np.float64); v = np.pad(v, (0, max(0, N - len(v))))[:N]
     env = rms_env(v) + 1e-4; alvo = np.percentile(env[env > 0.01], 70)
     v = np.tanh(v * np.clip((alvo / env) ** 0.45, 0.6, 2.2) * 1.1) * 0.9

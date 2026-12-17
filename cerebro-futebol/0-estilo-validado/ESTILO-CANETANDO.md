@@ -119,3 +119,7 @@ Depois rode `gerar_acervo.py` e registre neste documento o que o usuário aprovo
 - **dez/2026, Haaland: a gaiola de ouro**
   - Aprovado: híbrido real + colagem, recorte do tamanho da tela, abrir com o jogador, desfoque fraco na borda.
   - Reprovado: v2 só de colagem; PNG pequeno; abrir com a foto da gaiola.
+- **dez/2026, Santos 2027: medo ou empolgação** (`videos-futebol/santos-2027/video.py`)
+  - Aprovado ("ficou perfeito"): a prévia do 1º minuto no mesmo híbrido. Funcionou: pódio de escudos com 1º/2º/3º, contador de pontos na lousa com carimbo, recorte grande do jogador ao lado de palavra gigante (nunca atrás da cabeça), card com borda branca para vídeo com marca d'água (ge), post-its na cortiça para listar motivos.
+  - Pedido do usuário: quando o assunto for mercado, citar os nomes que estão sendo falados no momento (ex.: Ganso, Danilo), não só sondagens antigas. Pesquisar o mercado na semana do vídeo.
+  - Técnica: planos no tempo da narração original; trechos regravados entram por `emendar.py` + `dados/emendas.json`, e o motor desloca tudo sozinho.
