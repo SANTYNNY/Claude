@@ -65,3 +65,11 @@ Dê de 6 a 8 opções em 3 grupos (mistério, gancho do tema e polêmica), todas
   - O usuário pediu "no estilo de antes" (modelo K). Fiz `capa_K2A` "ARMADILHA DO PEP" (favorita), `capa_K2B` "PRESO PELO PEP" e `capa_K2C` (com a foto frontal), com o Guardiola à esquerda (brilho azul) e o Haaland à direita (brilho vermelho).
   - **Título escolhido pelo usuário:** "Como o City PRENDEU o Melhor Atacante do Mundo Até 2034". Capas no modelo "HOW BAD?": `capa_H1` "SEM SAÍDA?" (favorita), `capa_H2` "PRA SEMPRE?" e `capa_H3` "ERRO FATAL?". Variações: `capa_H4` "TARDE DEMAIS?" (rosto à direita), `capa_H5` "ELE ESTÁ PRESO?" (zoom maior + brilho vermelho), `capa_H6` "VALEU A PENA?".
   - Resultado: ainda a registrar.
+
+## Santos 2027 (dez/2026)
+Código: `7-motor/capas/santos_capa_s.py` (roda dentro de `videos-futebol/santos-2027/capa/`). Foto: `F02_neymar_comemora` (Neymar de braços abertos, capitão, camisa do Santos), com a torcida da própria foto (Neymar apagado por inpaint) como fundo.
+- `capa_S1` "MEDO" + tarja "2027" (modelo Victorando, igual ao vídeo que modelamos), com fundo vermelho, recorte com contorno branco e escudo. **Favorita.** Combina com o título "O SANTOS QUASE CAIU… E AGORA PODE ASSUSTAR O BRASIL EM 2027", que não diz "medo".
+- `capa_S2` "AGORA / É SÉRIO?" (modelo "HOW BAD?"). Combina com "DE 1 PONTO DO Z-4 À LIBERTADORES: O SANTOS VAI DAR MEDO?" e serve para o teste A/B.
+- `capa_S3` caixa preta "QUASE CAIU… / AGORA ASSUSTA" (modelo Gustavo Marques). Combina com "O SANTOS 2027 PODE DAR MEDO (E O PROBLEMA NÃO É O CAMPO)".
+- Correção técnica: a sombra em `cola()` não pode usar `ImageChops.offset`, porque ele dá a volta na borda e cria uma faixa escura no topo ou na lateral.
+- Resultado: ainda a registrar.

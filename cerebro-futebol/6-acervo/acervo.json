@@ -1,5 +1,5 @@
 {
- "total": 147,
+ "total": 151,
  "itens": [
   {
    "arquivo": "LEIA.md",
@@ -66,7 +66,7 @@
    "arquivo": "roteiros/santos-2027/roteiro.md",
    "categoria": "roteiros",
    "nome": "roteiro",
-   "kb": 15,
+   "kb": 16,
    "projeto": "santos-2027"
   },
   {
@@ -1145,6 +1145,42 @@
    "transparente": false
   },
   {
+   "arquivo": "capas/santos-2027/capa_s1.png",
+   "categoria": "capas",
+   "nome": "capa_s1",
+   "kb": 1676,
+   "projeto": "santos-2027",
+   "dim": [
+    1280,
+    720
+   ],
+   "transparente": false
+  },
+  {
+   "arquivo": "capas/santos-2027/capa_s2.png",
+   "categoria": "capas",
+   "nome": "capa_s2",
+   "kb": 1671,
+   "projeto": "santos-2027",
+   "dim": [
+    1280,
+    720
+   ],
+   "transparente": false
+  },
+  {
+   "arquivo": "capas/santos-2027/capa_s3.png",
+   "categoria": "capas",
+   "nome": "capa_s3",
+   "kb": 1698,
+   "projeto": "santos-2027",
+   "dim": [
+    1280,
+    720
+   ],
+   "transparente": false
+  },
+  {
    "arquivo": "capas/haaland-gaiola/capa_A.png",
    "categoria": "capas",
    "nome": "capa_A",
@@ -1626,6 +1662,17 @@
    "dim": [
     385,
     480
+   ],
+   "transparente": true
+  },
+  {
+   "arquivo": "escudos/flamengo.png",
+   "categoria": "escudos",
+   "nome": "flamengo",
+   "kb": 186,
+   "dim": [
+    1124,
+    1368
    ],
    "transparente": true
   },

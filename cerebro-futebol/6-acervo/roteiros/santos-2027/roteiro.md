@@ -146,13 +146,20 @@ Valeu, e até o próximo vídeo do Canetando.
 ---
 
 ## Títulos (sugestões)
-1. **O SANTOS QUASE CAIU… E AGORA PODE ASSUSTAR O BRASIL EM 2027** (recomendado: tensão + virada, cumpre o gancho)
-2. SIM, O SANTOS 2027 PODE DAR MEDO (e o problema não é em campo)
-3. DE QUASE REBAIXADO A LIBERTADORES: O SANTOS VAI DAR MEDO EM 2027?
-4. O SANTOS PODE PERDER METADE DO TIME ANTES DE 2027
-5. POR QUE O SANTOS 2027 PODE SER PERIGOSO (OU DESMORONAR)
+**Mistério**
+1. O SANTOS ESTAVA A 1 PONTO DO Z-4… OLHA ELE AGORA
+2. O QUE ACONTECEU COM O SANTOS NO SEGUNDO TURNO?
 
-Para a capa (agente Banner): emoção de "ameaça". Neymar encarando a câmera, com 2–4 palavras que completem o título, por exemplo "VAI DAR MEDO?" ou "AGORA É SÉRIO".
+**Gancho do tema**
+3. **O SANTOS QUASE CAIU… E AGORA PODE ASSUSTAR O BRASIL EM 2027** (recomendado, com a capa S1 "MEDO 2027")
+4. **DE 1 PONTO DO Z-4 À LIBERTADORES: O SANTOS VAI DAR MEDO?** (para o teste A/B, com a capa S2 "AGORA É SÉRIO?")
+5. O SANTOS 2027 PODE DAR MEDO (E O PROBLEMA NÃO É O CAMPO) (com a capa S3)
+
+**Polêmica**
+6. O SANTOS PODE PERDER METADE DO TIME ANTES DE 2027
+7. COM NEYMAR, O SANTOS VAI DAR MEDO EM 2027?
+
+Capas: `videos-futebol/santos-2027/capa/capa_S1–S3.png` (acervo: `6-acervo/capas/santos-2027/`).
 
 ---
 
