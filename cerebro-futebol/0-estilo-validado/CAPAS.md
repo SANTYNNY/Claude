@@ -74,3 +74,12 @@ Código: `7-motor/capas/santos_capa_s.py` (roda dentro de `videos-futebol/santos
 - **Escolha do usuário:** título "O SANTOS QUASE CAIU… E AGORA PODE ASSUSTAR O BRASIL EM 2027" + `capa_S1` (MEDO 2027).
 - Correção técnica: a sombra em `cola()` não pode usar `ImageChops.offset`, porque ele dá a volta na borda e cria uma faixa escura no topo ou na lateral.
 - Resultado: ainda a registrar.
+
+## Pesquisa de capas virais (17/12/2026)
+Folhas: `0-estilo-validado/referencias-capas/capas_virais_1.jpg` e `capas_virais_2.jpg`. São os 40 vídeos mais recentes de Victorando, Gustavo Marques, Daily Dose e Muniz Fut, e entraram os que fizeram de 3x a 13x a média do próprio canal.
+- **Um rosto enorme olhando para a câmera + 1 a 3 palavras gigantes** (branco + vermelho), com fundo escuro liso. É o padrão mais repetido. Exemplos: Daily Dose "INSUFERABLE BRAT" e "MODERN SLAVERY"; Gustavo "UM EM UM BILHÃO".
+- **Metáfora desenhada no próprio jogador:** Bernardo com cicatriz de Frankenstein em "PEP CREATED A MONSTER" (3,1x); Richarlison chorando com "FODID*" escrito na testa (5,1x).
+- **Cena simbólica do fim:** Victorando "FIM" com o Haaland caído, o escudo do City rachado e a taça ao lado (5,8x). É o tema do nosso vídeo do Haaland.
+- **Frase entre aspas com 1 palavra vermelha:** Gustavo "SÓ EXISTE POR MINHA CAUSA" (9,6x). Só use com citação real.
+- **Confronto de 2 pessoas** com gesto forte: Muniz, Blatter x CR7 (5,9x).
+- **Diagnóstico da capa do Haaland que está no ar** (CTR de 1,2%): o Guardiola domina e o Haaland aparece pequeno dentro de um papel; o texto "PRESO ATÉ 2034" fica ilegível a 320 px; a cena tem muitos elementos. Nenhuma capa viral tem o rosto principal pequeno.
