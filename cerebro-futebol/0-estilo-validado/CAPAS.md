@@ -88,3 +88,16 @@ Folhas: `0-estilo-validado/referencias-capas/capas_virais_1.jpg` e `capas_virais
   - `capa_N2` "OBRA / DO PEP": correntes e cadeado no peito, a metáfora no próprio jogador.
   - `capa_N3` "ACABOU?": escudo do City rachado e fundo vermelho, a cena do fim no estilo do Victorando.
   - Resultado: ainda a registrar.
+
+## Santos 2027: segunda rodada, modelada na pesquisa (17/12/2026)
+Folha: `referencias-capas/capas_virais_santos.jpg`, com as capas virais sobre Santos e Neymar.
+- O que viralizou:
+  - Victorando "Yes, I'm afraid of Santos 2027" (1,2 mi, 7x a média): o **elenco junto**, Neymar no centro fazendo "shh", fogo atrás e nenhum texto;
+  - SoccerJM "Pior temporada da história" (1,9 mi): seta vermelha para baixo e o logo da Série B;
+  - Gustavo "12 jogadores destruídos por Neymar" (4,7 mi, 18,8x): rosto + o lance, em tela dividida;
+  - Muniz "É por isso que batem tanto no Neymar" (1,3 mi, 18,4x): foto de jogo com círculo no rosto machucado.
+- Código: `7-motor/capas/santos_capa_t.py` (fogo procedural com brasas, gráfico da campanha com seta).
+  - `capa_T1` "2027": elenco (Cebolinha, Gabigol, Neymar, Arthur e Coutinho) sobre fogo. **Favorita.**
+  - `capa_T2` "EM 6 MESES": curva vermelha caindo até o Z-4 e verde subindo até o logo da Libertadores, com o Neymar ao lado.
+  - `capa_T3` "CUIDADO, / BRASIL": rosto grande e fundo escuro.
+- Resultado: ainda a registrar.

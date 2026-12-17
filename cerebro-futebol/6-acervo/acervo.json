@@ -1,5 +1,5 @@
 {
- "total": 154,
+ "total": 157,
  "itens": [
   {
    "arquivo": "LEIA.md",
@@ -1173,6 +1173,42 @@
    "categoria": "capas",
    "nome": "capa_s3",
    "kb": 1698,
+   "projeto": "santos-2027",
+   "dim": [
+    1280,
+    720
+   ],
+   "transparente": false
+  },
+  {
+   "arquivo": "capas/santos-2027/capa_t1.png",
+   "categoria": "capas",
+   "nome": "capa_t1",
+   "kb": 1765,
+   "projeto": "santos-2027",
+   "dim": [
+    1280,
+    720
+   ],
+   "transparente": false
+  },
+  {
+   "arquivo": "capas/santos-2027/capa_t2.png",
+   "categoria": "capas",
+   "nome": "capa_t2",
+   "kb": 1623,
+   "projeto": "santos-2027",
+   "dim": [
+    1280,
+    720
+   ],
+   "transparente": false
+  },
+  {
+   "arquivo": "capas/santos-2027/capa_t3.png",
+   "categoria": "capas",
+   "nome": "capa_t3",
+   "kb": 1676,
    "projeto": "santos-2027",
    "dim": [
     1280,
