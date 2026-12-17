@@ -15,7 +15,7 @@
 **NARRAÇÃO:**
 Escuta isso. Em junho, na parada da Copa do Mundo, o Santos tinha 21 pontos e estava a um ponto da zona de rebaixamento.
 
-Seis meses depois, esse mesmo time fez a terceira melhor campanha do segundo turno do Brasileirão, atrás só de Cruzeiro e Flamengo. E fechou o ano com 4 a 0 em cima do Botafogo, voltando pra Libertadores depois de seis anos.
+Seis meses depois, esse mesmo time fez a terceira melhor campanha do segundo turno do Brasileirão, atrás só de Cruzeiro e Flamengo. E fechou o ano com 4 a 0 em cima do Botafogo, rebaixando o adversário e voltando pra Libertadores depois de seis anos.
 
 E eu vou ser sincero com você: eu tô começando a ficar com medo desse Santos.
 
@@ -48,7 +48,7 @@ Os 21 pontos do primeiro turno mais os 35 do segundo deram 56, e a sétima coloc
 Só que o que mais assusta não é a arrancada. É quem estava em campo.
 
 ## BLOCO 4: Motivo nº 1 pra ter medo: o quinteto (2:00–3:20)
-[RECORTE] um por um, do tamanho da tela: Neymar, Gabigol, Coutinho, Arthur, Cebolinha → [COLAGEM] os cinco em polaroids no kraft, ligados por traço vermelho → [REAL] gol da virada contra o São Paulo (passe do Coutinho, gol do Gabigol)
+[RECORTE] um por um, do tamanho da tela: Neymar, Gabigol, Coutinho, Arthur, Cebolinha → [COLAGEM] os cinco em polaroids no kraft, ligados por traço vermelho → [REAL] gol da virada contra o São Paulo (jogada do Coutinho, passe do Cebolinha, gol do Gabigol)
 
 **NARRAÇÃO:**
 Olha esse elenco comigo.
@@ -57,7 +57,7 @@ Neymar, convocado pra Copa do Mundo de 2026 e maior artilheiro da história da S
 
 Gabigol, artilheiro do Santos na temporada.
 
-Philippe Coutinho, que estreou entrando no segundo tempo contra o São Paulo e já deu o passe pro gol da virada.
+Philippe Coutinho, que estreou entrando no segundo tempo contra o São Paulo, no Morumbis, e logo de cara começou a jogada do gol da virada.
 
 Arthur, ex-Barcelona e Juventus, ditando o ritmo no meio.
 
@@ -169,6 +169,8 @@ Para a capa (agente Banner): emoção de "ameaça". Neymar encarando a câmera, 
 - Nenhum reforço confirmado; sondagens por Danilo, Alex Telles, Weverton, Lucas Ronier e Tiago Coser.
 - Eleição em 12/12/2026: Marcelo Teixeira, Maurício Maruca e Ivan Ludovice.
 - Reapresentação em 28/12; estreia no Paulista em 10/01.
+
+- Contra o São Paulo (2/10, no Morumbis, 2 a 1): Coutinho começou a jogada, Cebolinha passou e Gabigol fez o gol ([Gazeta Esportiva](https://www.gazetaesportiva.com/?p=3865721)). O 4 a 0 de 2/12 rebaixou o Botafogo ([Gazeta Esportiva](https://www.gazetaesportiva.com/times/santos/santos-goleia-botafogo-libertadores-rebaixamento/)).
 
 **Ficou de fora por falta de fonte firme:**
 - A posição exata "17º": o próprio Neymar falou em "saímos de 17º para 7º", mas a tabela não foi confirmada. Por isso o roteiro usa "a um ponto da zona".

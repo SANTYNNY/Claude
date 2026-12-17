@@ -1,5 +1,5 @@
 {
- "total": 121,
+ "total": 125,
  "itens": [
   {
    "arquivo": "LEIA.md",
@@ -55,7 +55,7 @@
    "arquivo": "roteiros/santos-2027/roteiro.md",
    "categoria": "roteiros",
    "nome": "roteiro",
-   "kb": 14,
+   "kb": 15,
    "projeto": "santos-2027"
   },
   {
@@ -1352,6 +1352,28 @@
    "transparente": true
   },
   {
+   "arquivo": "escudos/botafogo.png",
+   "categoria": "escudos",
+   "nome": "botafogo",
+   "kb": 14,
+   "dim": [
+    266,
+    300
+   ],
+   "transparente": true
+  },
+  {
+   "arquivo": "escudos/cruzeiro.png",
+   "categoria": "escudos",
+   "nome": "cruzeiro",
+   "kb": 141,
+   "dim": [
+    860,
+    860
+   ],
+   "transparente": true
+  },
+  {
    "arquivo": "escudos/crystal-palace.png",
    "categoria": "escudos",
    "nome": "crystal-palace",
@@ -1414,6 +1436,28 @@
    "dim": [
     350,
     500
+   ],
+   "transparente": true
+  },
+  {
+   "arquivo": "escudos/santos.png",
+   "categoria": "escudos",
+   "nome": "santos",
+   "kb": 65,
+   "dim": [
+    873,
+    842
+   ],
+   "transparente": true
+  },
+  {
+   "arquivo": "escudos/sao-paulo.png",
+   "categoria": "escudos",
+   "nome": "sao-paulo",
+   "kb": 9,
+   "dim": [
+    330,
+    330
    ],
    "transparente": true
   },
