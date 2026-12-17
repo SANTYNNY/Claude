@@ -1,5 +1,5 @@
 {
- "total": 125,
+ "total": 147,
  "itens": [
   {
    "arquivo": "LEIA.md",
@@ -48,6 +48,17 @@
    "dim": [
     2000,
     1125
+   ],
+   "transparente": false
+  },
+  {
+   "arquivo": "objetos/torcida-vila-belmiro.jpg",
+   "categoria": "objetos",
+   "nome": "torcida-vila-belmiro",
+   "kb": 26,
+   "dim": [
+    539,
+    303
    ],
    "transparente": false
   },
@@ -141,6 +152,58 @@
    "dim": [
     984,
     615
+   ],
+   "transparente": false
+  },
+  {
+   "arquivo": "pessoas/philippe-coutinho/png/santos.png",
+   "categoria": "pessoas",
+   "nome": "santos",
+   "kb": 351,
+   "pessoa": "philippe-coutinho",
+   "tipo": "png",
+   "dim": [
+    1200,
+    630
+   ],
+   "transparente": true
+  },
+  {
+   "arquivo": "pessoas/philippe-coutinho/fotos/santos.webp",
+   "categoria": "pessoas",
+   "nome": "santos",
+   "kb": 69,
+   "pessoa": "philippe-coutinho",
+   "tipo": "fotos",
+   "dim": [
+    1200,
+    630
+   ],
+   "transparente": false
+  },
+  {
+   "arquivo": "pessoas/cuca/png/santos.png",
+   "categoria": "pessoas",
+   "nome": "santos",
+   "kb": 115,
+   "pessoa": "cuca",
+   "tipo": "png",
+   "dim": [
+    600,
+    400
+   ],
+   "transparente": true
+  },
+  {
+   "arquivo": "pessoas/cuca/fotos/santos.jpg",
+   "categoria": "pessoas",
+   "nome": "santos",
+   "kb": 60,
+   "pessoa": "cuca",
+   "tipo": "fotos",
+   "dim": [
+    600,
+    400
    ],
    "transparente": false
   },
@@ -310,6 +373,58 @@
    "dim": [
     500,
     500
+   ],
+   "transparente": false
+  },
+  {
+   "arquivo": "pessoas/arthur/png/santos.png",
+   "categoria": "pessoas",
+   "nome": "santos",
+   "kb": 235,
+   "pessoa": "arthur",
+   "tipo": "png",
+   "dim": [
+    768,
+    574
+   ],
+   "transparente": true
+  },
+  {
+   "arquivo": "pessoas/arthur/fotos/santos.jpg",
+   "categoria": "pessoas",
+   "nome": "santos",
+   "kb": 47,
+   "pessoa": "arthur",
+   "tipo": "fotos",
+   "dim": [
+    768,
+    574
+   ],
+   "transparente": false
+  },
+  {
+   "arquivo": "pessoas/everton-cebolinha/png/santos.png",
+   "categoria": "pessoas",
+   "nome": "santos",
+   "kb": 161,
+   "pessoa": "everton-cebolinha",
+   "tipo": "png",
+   "dim": [
+    738,
+    415
+   ],
+   "transparente": true
+  },
+  {
+   "arquivo": "pessoas/everton-cebolinha/fotos/santos.jpg",
+   "categoria": "pessoas",
+   "nome": "santos",
+   "kb": 31,
+   "pessoa": "everton-cebolinha",
+   "tipo": "fotos",
+   "dim": [
+    738,
+    415
    ],
    "transparente": false
   },
@@ -674,6 +789,136 @@
    "dim": [
     1200,
     675
+   ],
+   "transparente": false
+  },
+  {
+   "arquivo": "pessoas/marcelo-teixeira/png/santos.png",
+   "categoria": "pessoas",
+   "nome": "santos",
+   "kb": 156,
+   "pessoa": "marcelo-teixeira",
+   "tipo": "png",
+   "dim": [
+    739,
+    415
+   ],
+   "transparente": true
+  },
+  {
+   "arquivo": "pessoas/marcelo-teixeira/fotos/santos.jpg",
+   "categoria": "pessoas",
+   "nome": "santos",
+   "kb": 31,
+   "pessoa": "marcelo-teixeira",
+   "tipo": "fotos",
+   "dim": [
+    739,
+    415
+   ],
+   "transparente": false
+  },
+  {
+   "arquivo": "pessoas/neymar/png/santos-comemora.png",
+   "categoria": "pessoas",
+   "nome": "santos-comemora",
+   "kb": 1000,
+   "pessoa": "neymar",
+   "tipo": "png",
+   "dim": [
+    2000,
+    1333
+   ],
+   "transparente": true
+  },
+  {
+   "arquivo": "pessoas/neymar/png/santos-frontal.png",
+   "categoria": "pessoas",
+   "nome": "santos-frontal",
+   "kb": 177,
+   "pessoa": "neymar",
+   "tipo": "png",
+   "dim": [
+    924,
+    520
+   ],
+   "transparente": true
+  },
+  {
+   "arquivo": "pessoas/neymar/png/selecao.png",
+   "categoria": "pessoas",
+   "nome": "selecao",
+   "kb": 122,
+   "pessoa": "neymar",
+   "tipo": "png",
+   "dim": [
+    739,
+    415
+   ],
+   "transparente": true
+  },
+  {
+   "arquivo": "pessoas/neymar/fotos/santos-comemora.jpg",
+   "categoria": "pessoas",
+   "nome": "santos-comemora",
+   "kb": 467,
+   "pessoa": "neymar",
+   "tipo": "fotos",
+   "dim": [
+    2000,
+    1333
+   ],
+   "transparente": false
+  },
+  {
+   "arquivo": "pessoas/neymar/fotos/santos-frontal.jpg",
+   "categoria": "pessoas",
+   "nome": "santos-frontal",
+   "kb": 28,
+   "pessoa": "neymar",
+   "tipo": "fotos",
+   "dim": [
+    924,
+    520
+   ],
+   "transparente": false
+  },
+  {
+   "arquivo": "pessoas/neymar/fotos/selecao.jpg",
+   "categoria": "pessoas",
+   "nome": "selecao",
+   "kb": 23,
+   "pessoa": "neymar",
+   "tipo": "fotos",
+   "dim": [
+    739,
+    415
+   ],
+   "transparente": false
+  },
+  {
+   "arquivo": "pessoas/gabigol/png/santos.png",
+   "categoria": "pessoas",
+   "nome": "santos",
+   "kb": 120,
+   "pessoa": "gabigol",
+   "tipo": "png",
+   "dim": [
+    708,
+    433
+   ],
+   "transparente": true
+  },
+  {
+   "arquivo": "pessoas/gabigol/fotos/santos.jpg",
+   "categoria": "pessoas",
+   "nome": "santos",
+   "kb": 27,
+   "pessoa": "gabigol",
+   "tipo": "fotos",
+   "dim": [
+    708,
+    433
    ],
    "transparente": false
   },
@@ -1440,6 +1685,17 @@
    "transparente": true
   },
   {
+   "arquivo": "escudos/santos-coroa.png",
+   "categoria": "escudos",
+   "nome": "santos-coroa",
+   "kb": 97,
+   "dim": [
+    1080,
+    1080
+   ],
+   "transparente": true
+  },
+  {
    "arquivo": "escudos/santos.png",
    "categoria": "escudos",
    "nome": "santos",
@@ -1491,6 +1747,28 @@
    "dim": [
     446,
     246
+   ],
+   "transparente": true
+  },
+  {
+   "arquivo": "logos/libertadores/logo-libertadores.webp",
+   "categoria": "logos",
+   "nome": "logo-libertadores",
+   "kb": 78,
+   "dim": [
+    1280,
+    1002
+   ],
+   "transparente": true
+  },
+  {
+   "arquivo": "logos/brasileirao/logo-brasileirao.webp",
+   "categoria": "logos",
+   "nome": "logo-brasileirao",
+   "kb": 89,
+   "dim": [
+    1550,
+    2000
    ],
    "transparente": true
   },
