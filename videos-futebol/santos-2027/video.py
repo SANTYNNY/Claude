@@ -368,7 +368,7 @@ def D_saopaulo(t, tl):  # 84.9-87.0
 def D_lider(t, tl):  # 87.0-91.9
     f = cena(tl, 'papel', [(0, 0, 0, 1.0), (4.9, 0, 0, 1.05)])
     f = maquina(f, t, 87.02, 'LIDERANÇA DO SEGUNDO TURNO')
-    f = cair(f, t, w('Santos', 87.6), A_SANTOS, -380, 0, -5, 1.0)
+    f = cair(f, t, 87.02, A_SANTOS, -380, 0, -5, 1.0)
     f = gigante(f, t, w('dividir', 88.0), '=', 0, 0, 220, PRETO, 0.05)
     f = cair(f, t, w('Flamengo', 90.0), A_FLA, 380, 0, 5, 1.0)
     return carimbo(f, t, w('liderança', 88.8), 'LÍDERES', 0, 300, -6, 120)
@@ -376,13 +376,13 @@ def D_lider(t, tl):  # 87.0-91.9
 def D_35(t, tl):  # 91.9-94.9
     f = cena(tl, 'lousa', [(0, 0, 0, 1.0), (3.0, 0, 0, 1.05)])
     f = maquina(f, t, 91.92, 'SEGUNDO TURNO', 46, 26, (235, 235, 235))
-    f = contador(f, t, w('35', 92.3), w('35', 92.3) + 0.6, 0, 35, 0, -40, 380, BRANCO)
+    f = contador(f, t, 91.95, w('35', 92.3) + 0.5, 0, 35, 0, -40, 380, BRANCO)
     return gigante(f, t, w('pontos', 92.8), 'PONTOS NO RETORNO', 0, 220, 100, AMAR, 0.03)
 
 def D_g4(t, tl):  # 94.9-101.3
     f = cena(tl, 'cortica', [(0, -200, 0, 1.0), (3.0, 0, 0, 1.0), (6.4, 150, 0, 1.06)])
     f = maquina(f, t, 94.92, 'PRA VOCÊ TER UMA IDEIA', 46, 26, (30, 20, 14))
-    f = postit(f, t, w('se', 95.6), ['e se fosse', 'só o', '2º turno?'], -480, -20, -6, 330)
+    f = postit(f, t, 94.95, ['e se fosse', 'só o', '2º turno?'], -480, -20, -6, 330)
     f = cair(f, t, w('Santos', 98.4), A_SANTOS, 160, -40, 4, 0.9)
     f = gigante(f, t, w('G4', 100.8), 'G4', 520, -30, 300, VERM, 0.05)
     return circulo(f, t, w('G4', 100.8) + 0.2, 520, -20, 230, 190, 0.4)
@@ -390,7 +390,7 @@ def D_g4(t, tl):  # 94.9-101.3
 def D_conta(t, tl):  # 101.3-108.9
     f = cena(tl, 'papel', [(0, -150, 0, 1.0), (7.6, 150, 0, 1.03)])
     f = maquina(f, t, 101.32, 'BRASILEIRÃO 2026 · SANTOS')
-    f = gigante(f, t, w('21', 101.4), '21', -600, -60, 260, PRETO, 0.05)
+    f = gigante(f, t, 101.32, '21', -600, -60, 260, PRETO, 0.05)
     f = gigante(f, t, w('35', 104.3), '+ 35', -200, -60, 260, PRETO, 0.05)
     f = gigante(f, t, w('56', 106.3), '= 56', 300, -60, 260, VERM, 0.05)
     f = gigante(f, t, w('pontos', 102.0) if False else w('56', 106.3) + 0.2, 'PONTOS', 300, 120, 90, PRETO, 0.04)
@@ -553,7 +553,7 @@ def B_contrato(t, tl):  # 210.6-217.2
 def B_quatro(t, tl):  # 217.2-222.7
     f = cena(tl, 'papel', [(0, 0, 0, 1.0), (5.5, 0, 0, 1.04)])
     f = maquina(f, t, 217.22, 'CONTRATO TERMINANDO')
-    for i, (nm, pal, p0) in enumerate([('F01_neymar_frontal', 'Neymar', 217.3), ('F04_coutinho', 'Coutinho', 218.9),
+    for i, (nm, pal, p0) in enumerate([('F01_neymar_frontal', 'Neymar', 217.25), ('F04_coutinho', 'Coutinho', 218.9),
                                        ('F05_arthur', 'Artur', 219.7), ('F06_cebolinha', 'Cebolinha', 220.5)]):
         f = cair(f, t, w(pal, p0), grande(nm, 560, borda=12), -660 + i * 440, 0, (-4, 3, -3, 4)[i], 1.0)
     return rotulo_mundo(f, t, w('situação', 221.6), tarja('NESSA SITUAÇÃO', 70), 0, 360, -2)
@@ -561,7 +561,7 @@ def B_quatro(t, tl):  # 217.2-222.7
 def B_encaminhados(t, tl):  # 222.7-227.9
     f = cena(tl, 'kraft', [(0, 0, 0, 1.0), (5.2, 0, 0, 1.04)])
     f = maquina(f, t, 222.72, 'OS MAIS ENCAMINHADOS')
-    f = subir(f, t, w('Neymar', 225.5), grande('F01_neymar_frontal', 900), W * 0.28, 900)
+    f = subir(f, t, 222.7, grande('F01_neymar_frontal', 900), W * 0.28, 900)
     f = subir(f, t, w('Cebolinha', 226.6), grande('F06_cebolinha', 900), W * 0.72, 900)
     return f
 
@@ -598,26 +598,26 @@ def B_metade(t, tl):  # 243.5-247.5
 def B_duas(t, tl):  # 247.5-256.1
     f = cena(tl, 'cortica', [(0, 0, 0, 1.0), (8.6, 0, 10, 1.05)])
     f = maquina(f, t, 247.52, 'PRA COMPRAR ALGUÉM', 46, 26, (30, 20, 14))
-    f = gigante(f, t, w('duas', 249.8), '2 COISAS', 0, -300, 120, PRETO, 0.04)
+    f = gigante(f, t, 247.55, '2 COISAS', 0, -300, 120, PRETO, 0.04)
     f = postit(f, t, w('Dinheiro', 250.7), ['1.', 'dinheiro'], -360, 20, -6, 330)
     f = postit(f, t, w('permissão', 251.6), ['2.', 'permissão', 'p/ registrar'], 360, 20, 5, 330)
     return carimbo(f, t, w('problema', 255.0), 'PROBLEMA NAS DUAS', 0, 330, -7, 110)
 
 # ================= bloco 6: dinheiro e transfer ban (4:16-5:10) =================
 def M_simples(t, tl):  # 256.1-258.7
-    return preto_txt(t, tl, w('exemplo', 256.6) - 0.1, 'EXEMPLO SIMPLES', AMAR, 200)
+    return preto_txt(t, tl, 256.12, 'EXEMPLO SIMPLES', AMAR, 200)
 
 def M_622(t, tl):  # 258.7-265.2
     f = cena(tl, 'lousa', [(0, 0, 0, 1.0), (6.5, 0, 0, 1.05)])
     f = maquina(f, t, 258.72, 'ORÇAMENTO DO SANTOS PARA 2027', 46, 26, (235, 235, 235))
-    f = gigante(f, t, w('receita', 262.0), 'RECEITA', 0, -200, 110, BRANCO, 0.04)
-    return contador(f, t, w('622', 262.4), w('622', 262.4) + 0.8, 0, 622, 0, 20, 260, (90, 220, 110), 'R$ {:d} MI')
+    f = gigante(f, t, 258.75, 'RECEITA', 0, -200, 110, BRANCO, 0.04)
+    return contador(f, t, 258.9, w('622', 262.4) + 0.4, 0, 622, 0, 20, 260, (90, 220, 110), 'R$ {:d} MI')
 
 def M_193(t, tl):  # 265.2-270.6
     f = cena(tl, 'lousa', [(0, 0, 0, 1.0), (5.4, 0, 0, 1.05)])
     f = maquina(f, t, 265.22, 'PREVISÃO PARA O FIM DO ANO', 46, 26, (235, 235, 235))
-    f = gigante(f, t, w('déficit', 266.9), 'DÉFICIT', 0, -200, 110, BRANCO, 0.04)
-    return contador(f, t, w('193', 268.0), w('193', 268.0) + 0.8, 0, 193, 0, 20, 260, (240, 60, 60), '- R$ {:d} MI')
+    f = gigante(f, t, 265.25, 'DÉFICIT', 0, -200, 110, BRANCO, 0.04)
+    return contador(f, t, 265.4, w('193', 268.0) + 0.4, 0, 193, 0, 20, 260, (240, 60, 60), '- R$ {:d} MI')
 
 def M_131(t, tl):  # 270.6-274.1
     f = cena(tl, 'papel', [(0, 0, 0, 1.0), (3.5, 0, 0, 1.05)])
@@ -639,7 +639,7 @@ def M_15(t, tl):  # 281.8-287.8
     f = cena(tl, 'kraft', [(0, 0, 0, 1.0), (6.0, 30, 0, 1.05)])
     f = maquina(f, t, 281.82, 'SEGUNDO AS REPORTAGENS')
     for i in range(5):
-        f = carimbo(f, t, w('quatro', 282.9) + i * 0.18, 'PUNIDO', -700 + i * 350, -230, (-8, 6, -4, 8, -6)[i], 70 if i < 4 else 60)
+        f = carimbo(f, t, 281.9 + i * 0.2, 'PUNIDO', -700 + i * 350, -230, (-8, 6, -4, 8, -6)[i], 70 if i < 4 else 60)
     f = gigante(f, t, w('punições', 283.6), '4 OU 5 PUNIÇÕES', 0, -60, 120, PRETO, 0.035)
     return contador(f, t, w('15', 285.0), w('15', 285.0) + 0.5, 0, 15, 0, 180, 200, VERM, 'CERCA DE R$ {:d} MI')
 
@@ -652,7 +652,7 @@ def M_registro(t, tl):  # 287.8-292.1
 def M_zero(t, tl):  # 292.1-297.9
     f = cena(tl, 'lousa', [(0, 0, 0, 1.0), (5.8, 0, 0, 1.05)])
     f = maquina(f, t, 292.12, 'REFORÇOS CONFIRMADOS PARA 2027', 46, 26, (235, 235, 235))
-    f = gigante(f, t, w('nenhum', 294.0), '0', 0, -40, 460, BRANCO, 0.05)
+    f = gigante(f, t, 292.15, '0', 0, -40, 460, BRANCO, 0.05)
     return gigante(f, t, w('reforço', 294.4), 'REFORÇOS', 0, 260, 120, VERM, 0.04)
 
 def M_sondagens(t, tl):  # 297.9-307.5  nomes no radar + as sondagens que a narração cita
@@ -726,13 +726,13 @@ def V_lados(t, tl):  # 331.1-354.8  lado bom (verde) e lado ruim (vermelho)
 
 def V_real(t, tl):  # 354.8-357.9
     f = cena(tl, 'vermelho', [(0, 0, 0, 1.0), (3.1, 0, 0, 1.04)])
-    f = gigante(f, t, w('medo', 355.4), 'O MEDO É REAL', W / 2, H * 0.36, 200, BRANCO, 0.04, mundo=False, sombra=True)
+    f = gigante(f, t, 354.85, 'O MEDO É REAL', W / 2, H * 0.36, 200, BRANCO, 0.04, mundo=False, sombra=True)
     return gigante(f, t, w('condição', 356.9), 'MAS TEM CONDIÇÃO', W / 2, H * 0.6, 150, AMAR, 0.04, mundo=False, sombra=True)
 
 def V_se(t, tl):  # 357.9-364.2
     f = cena(tl, 'cortica', [(0, 0, 0, 1.0), (6.3, 0, 0, 1.05)])
     f = maquina(f, t, 357.92, 'SE O SANTOS CONSEGUIR', 46, 26, (30, 20, 14))
-    f = postit(f, t, w('manter', 358.6), ['manter', 'a base'], -560, -40, -6, 320)
+    f = postit(f, t, 357.95, ['manter', 'a base'], -560, -40, -6, 320)
     f = postit(f, t, w('resolver', 359.8), ['resolver', 'o transfer', 'ban'], -100, -20, 5, 320)
     f = deslizar(f, t, w('estreia', 361.2), nota([('ESTREIA NO PAULISTA', PRETO), ('10 DE JANEIRO', VERM)], 520, 74), 520, -20, -3, 60, 40)
     return circulo(f, t, w('10', 362.9), 520, 30, 300, 110, 0.4)
@@ -752,7 +752,7 @@ def V_zero(t, tl):  # 369.2-376.2
 def V_preliminar(t, tl):  # 376.2-381.8
     f = cena(tl, 'preto', [(0, 0, 0, 1.0), (5.6, 0, 0, 1.05)])
     f = maquina(f, t, 376.22, 'E AINDA TEM UM DETALHE', 46, 26, (220, 220, 220))
-    f = cair(f, t, w('vaga', 378.0), A_LIBER, 0, -80, 0, 1.0)
+    f = cair(f, t, 376.25, A_LIBER, 0, -80, 0, 1.0)
     return rotulo_mundo(f, t, w('preliminar', 379.8), marca_texto('FASE PRELIMINAR', 90), 0, 300, -2)
 
 def V_decisivo(t, tl):  # 381.8-388.7
@@ -780,7 +780,8 @@ def Z_muda(t, tl):  # 396.2-398.7
 def Z_capitulo(t, tl):  # 398.7-406.9
     f = cena(tl, 'papel', [(0, 0, 0, 1.0), (8.2, 0, 0, 1.05)])
     f = maquina(f, t, 398.72, 'O PRÓXIMO CAPÍTULO DO SANTOS')
-    f = gigante(f, t, w('longe', 401.8), 'LONGE DO CAMPO', 0, -280, 140, PRETO, 0.035)
+    f = gigante(f, t, 398.75, 'O PRÓXIMO CAPÍTULO', 0, -300, 120, PRETO, 0.035)
+    f = gigante(f, t, w('longe', 401.8), 'LONGE DO CAMPO', 0, -140, 140, VERM, 0.035)
     f = deslizar(f, t, w('eleição', 403.0), nota([('NA ELEIÇÃO', VERM)], 420, 80), -560, 60, -4, -60, 40)
     f = deslizar(f, t, w('caixa', 404.2), nota([('NO CAIXA', VERM)], 400, 80), 0, 100, 3, 0, 60)
     return deslizar(f, t, w('mesa', 405.0), nota([('NA MESA DE', VERM), ('NEGOCIAÇÃO', VERM)], 420, 70), 560, 60, -3, 60, 40)
