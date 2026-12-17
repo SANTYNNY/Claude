@@ -83,3 +83,8 @@ Folhas: `0-estilo-validado/referencias-capas/capas_virais_1.jpg` e `capas_virais
 - **Frase entre aspas com 1 palavra vermelha:** Gustavo "SÓ EXISTE POR MINHA CAUSA" (9,6x). Só use com citação real.
 - **Confronto de 2 pessoas** com gesto forte: Muniz, Blatter x CR7 (5,9x).
 - **Diagnóstico da capa do Haaland que está no ar** (CTR de 1,2%): o Guardiola domina e o Haaland aparece pequeno dentro de um papel; o texto "PRESO ATÉ 2034" fica ilegível a 320 px; a cena tem muitos elementos. Nenhuma capa viral tem o rosto principal pequeno.
+- **Capas feitas a partir da pesquisa** (Haaland, título "Como o Guardiola PRENDEU o Haaland Num Time Que Pode Ser Rebaixado"). Código: `7-motor/capas/capa_viral_n.py`, com corrente e cadeado desenhados e escudo rachado.
+  - `capa_N1` "SEM SAÍDA / ATÉ 2034": rosto gigante e fundo escuro liso. **Favorita**, porque é a mais legível a 320 px.
+  - `capa_N2` "OBRA / DO PEP": correntes e cadeado no peito, a metáfora no próprio jogador.
+  - `capa_N3` "ACABOU?": escudo do City rachado e fundo vermelho, a cena do fim no estilo do Victorando.
+  - Resultado: ainda a registrar.
