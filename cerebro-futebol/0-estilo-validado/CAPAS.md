@@ -71,5 +71,6 @@ Código: `7-motor/capas/santos_capa_s.py` (roda dentro de `videos-futebol/santos
 - `capa_S1` "MEDO" + tarja "2027" (modelo Victorando, igual ao vídeo que modelamos), com fundo vermelho, recorte com contorno branco e escudo. **Favorita.** Combina com o título "O SANTOS QUASE CAIU… E AGORA PODE ASSUSTAR O BRASIL EM 2027", que não diz "medo".
 - `capa_S2` "AGORA / É SÉRIO?" (modelo "HOW BAD?"). Combina com "DE 1 PONTO DO Z-4 À LIBERTADORES: O SANTOS VAI DAR MEDO?" e serve para o teste A/B.
 - `capa_S3` caixa preta "QUASE CAIU… / AGORA ASSUSTA" (modelo Gustavo Marques). Combina com "O SANTOS 2027 PODE DAR MEDO (E O PROBLEMA NÃO É O CAMPO)".
+- **Escolha do usuário:** título "O SANTOS QUASE CAIU… E AGORA PODE ASSUSTAR O BRASIL EM 2027" + `capa_S1` (MEDO 2027).
 - Correção técnica: a sombra em `cola()` não pode usar `ImageChops.offset`, porque ele dá a volta na borda e cria uma faixa escura no topo ou na lateral.
 - Resultado: ainda a registrar.

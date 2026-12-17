@@ -151,7 +151,7 @@ Valeu, e até o próximo vídeo do Canetando.
 2. O QUE ACONTECEU COM O SANTOS NO SEGUNDO TURNO?
 
 **Gancho do tema**
-3. **O SANTOS QUASE CAIU… E AGORA PODE ASSUSTAR O BRASIL EM 2027** (recomendado, com a capa S1 "MEDO 2027")
+3. **O SANTOS QUASE CAIU… E AGORA PODE ASSUSTAR O BRASIL EM 2027** (ESCOLHIDO pelo usuário, com a capa S1 "MEDO 2027")
 4. **DE 1 PONTO DO Z-4 À LIBERTADORES: O SANTOS VAI DAR MEDO?** (para o teste A/B, com a capa S2 "AGORA É SÉRIO?")
 5. O SANTOS 2027 PODE DAR MEDO (E O PROBLEMA NÃO É O CAMPO) (com a capa S3)
 
