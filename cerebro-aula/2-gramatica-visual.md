@@ -43,6 +43,13 @@ Tudo isso está em `motor/aula.css` (variáveis no `:root`).
 | L15 | `fluxo` | etapas em pílulas ligadas por setas | 3:36 "Sculta simplifica → Blender renderiza" |
 | L16 | `checklist` | itens que ganham ✓ verde um a um | — (variação útil para aula) |
 | L17 | `resultados` | busca digitada + vídeos com views contando, destaque no viral | 0:00 página do canal com views |
+| L18 | `youtube` | janela de navegador com YouTube: `pagina:'inicio'` (grade de capas, cursor clica em `escolha`, views contam), `'busca'` (digita `busca`, resultados, `filtro` com painel, `destaques` VIRAL), `'assistir'` (player trocando `imgs`, barra andando, `acao:'link'|'baixar'`). `agente:true` mostra "Claude está navegando" | quando a fala cita YouTube, vídeo, pesquisa, viral |
+| L19 | `google` | busca digitada, resultados, `cliques` abrindo site por site, `emImagens` vira grade de fotos | "pesquisava no Google", "procurar uma foto" |
+| L20 | `editor` | editor de vídeo: `clipes` arrastados para a linha do tempo, agulha andando, `relogio` de horas | edição manual, "parte por parte" |
+| L21 | `claudeapp` | app do Claude: `pedido` digitado e enviado, `passos` com check, `saida` (`videos`, `links`, `texto`, `arquivos`), `anexo` | tudo que a IA faz pela pessoa |
+| L22 | `capaeditor` | editor de imagem montando a capa camada por camada (`camadas`: fundo, img, texto, textura, seta, brilho) | capa, Photoshop |
+
+**Telas (L18–L22):** a câmera de tela (`foco:[{t,x,y,s}]`) aproxima no que importa: na caixa enquanto digita, no resultado que vai ser clicado, no número que sobe. Elas ficam fora das batidas e da trava de enquadramento (o `foco` manda). Capas de vídeo são desenhadas pelo motor (`capa()`: campo, estádio à noite, cores, número, seta) ou usam foto dos projetos; nunca capa de terceiros. Regra: **se a fala cita uma plataforma, mostre a plataforma** (YouTube, Google, Claude), não um ícone.
 
 Ícones prontos (`icone`): claude, pasta, arquivo, terminal, codigo, git, camera, play, mic, onda, ok, x, raio, cerebro, engrenagem, livro, imagem, filme, usuario, seta, nuvem, chave, grafico, estrela, foguete, chat, lupa, relogio, dinheiro, cadeado, tesoura, musica, alvo, bola, celular, computador, link, download, equipe, calendario, youtube, editor, roteiro, marca, nicho. Texto como ícone: `txt:Ps`. Em `icones`, cada item aceita `selo:'ok'|'x'` e `sub`. `compara` aceita `icone`+`texto` no lugar de `img`. Qualquer PNG/SVG também serve (caminho do arquivo).
 

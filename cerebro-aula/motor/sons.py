@@ -168,11 +168,50 @@ def trilha(tipo, compassos=16):
     save('trilha-' + tipo, None, x)
 
 
+# ---------------- TRI-04 "aula": lo-fi calmo, 82 BPM, piano elétrico + baixo macio + bateria escovada ----------------
+def rhodes(f, d):
+    tt = t_(d)
+    s = np.sin(2 * np.pi * f * tt) + .35 * np.sin(2 * np.pi * 2 * f * tt) * np.exp(-tt * 3) + .08 * np.sin(2 * np.pi * 3 * f * tt) * np.exp(-tt * 6)
+    trem = 1 + .12 * np.sin(2 * np.pi * 4.2 * tt)
+    return s * trem * np.exp(-tt * .9) * env(len(tt), .012, .35, 2)
+
+
+def trilha_aula(compassos=16, nome='aula', bateria=True):
+    bpm = 82; bt = 60 / bpm; d = compassos * 4 * bt
+    L = np.zeros(int(d * SR) + SR); Rr = np.zeros_like(L)
+    prog = [(53, [57, 60, 64, 65]), (52, [55, 59, 62, 64]), (50, [53, 57, 60, 62]), (48, [52, 55, 59, 60])]  # Fmaj7 Em7 Dm7 Cmaj7
+    for c in range(compassos):
+        raiz, ac = prog[c % 4]; t0 = c * 4 * bt
+        for j, n in enumerate(ac):  # acorde dedilhado bem de leve (strum)
+            r = rhodes(NOTA(n), 3.6 * bt) * .09; dl = j * .018
+            poe(L, r * (1.1 - j * .1), t0 + dl); poe(Rr, r * (.8 + j * .1), t0 + dl)
+        if c % 2 == 1:  # resposta suave no "e" do 3
+            for j, n in enumerate(ac[1:]):
+                r = rhodes(NOTA(n + 12), 1.2 * bt) * .035; poe(L, r, t0 + 2.5 * bt + j * .02); poe(Rr, r, t0 + 2.5 * bt + j * .02)
+        b1 = baixo(NOTA(raiz - 12), 1.8 * bt) * .32; poe(L, b1, t0); poe(Rr, b1, t0)
+        b2 = baixo(NOTA(raiz - 12), 1.2 * bt) * .22; poe(L, b2, t0 + 2.5 * bt); poe(Rr, b2, t0 + 2.5 * bt)
+        if bateria:
+            for b in range(4):
+                if b in (0, 2): k = kick() * .28; poe(L, k, t0 + b * bt + (.5 * bt if b == 2 and c % 2 else 0)); poe(Rr, k, t0 + b * bt)
+                if b in (1, 3):
+                    sn = bandpass(ruido(.18), 900, 5000) * np.exp(-t_(.18) * 22) * .16; poe(L, sn, t0 + b * bt); poe(Rr, sn * .9, t0 + b * bt)
+                for sw in (0, .62):
+                    h = hat() * .22; poe(L, h * .7, t0 + (b + sw) * bt); poe(Rr, h, t0 + (b + sw) * bt)
+    x = np.stack([L, Rr], 1)[:int(d * SR)]
+    # calor: corta agudos (passa-baixa simples em 2 polos)
+    from numpy.fft import rfft, irfft
+    for ch in range(2):
+        X_ = rfft(x[:, ch]); fr = np.fft.rfftfreq(len(x), 1 / SR); X_ *= 1 / np.sqrt(1 + (fr / 4200) ** 4); x[:, ch] = irfft(X_, len(x))
+    f = int(.05 * SR); x[:f] *= np.linspace(0, 1, f)[:, None]; x[-f:] *= np.linspace(1, 0, f)[:, None]
+    save('trilha-' + nome, None, x)
+
+
 if __name__ == '__main__':
     os.makedirs(OUT, exist_ok=True)
     gerar_sfx()
-    for t in ('animada', 'neutra', 'tensao'):
-        trilha(t)
+    trilha_aula(); trilha_aula(nome='aula-calma', bateria=False)
+    for t in ('animada', 'neutra', 'tensao', 'aula', 'aula-calma'):
+        if t not in ('aula', 'aula-calma'): trilha(t)
         w = os.path.join(OUT, f'trilha-{t}.wav')  # trilhas ficam em mp3 (menores no repositório)
         os.system(f'ffmpeg -v error -y -i "{w}" -b:a 192k "{w[:-4]}.mp3" && rm "{w}"')
     print('sons gerados em', os.path.abspath(OUT), sorted(os.listdir(OUT)))

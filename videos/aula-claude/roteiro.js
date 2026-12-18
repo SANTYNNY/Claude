@@ -68,10 +68,55 @@ window.ROTEIRO={
 },
 {
 "ent": "zoom",
-"icone": "youtube",
-"nome": "Vídeo para o YouTube",
+"pagina": "inicio",
+"itens": [
+{
+"titulo": "Os táxis que salvaram Paris",
+"canal": "Mundo Curioso",
+"views": 2.4,
+"quando": "há 2 anos",
+"img": "projetos/quadros/taxis-do-marne_2.jpg"
+},
+{
+"titulo": "O urso que virou soldado",
+"canal": "História Viva",
+"views": 1.1,
+"quando": "há 1 ano",
+"img": "projetos/quadros/urso-soldado_2.jpg"
+},
+{
+"titulo": "1914: a batalha do Marne",
+"canal": "Documentários BR",
+"views": 0.65,
+"quando": "há 3 anos",
+"img": "projetos/quadros/taxis-do-marne_4.jpg"
+},
+{
+"titulo": "Animais que foram à guerra",
+"canal": "Mundo Curioso",
+"views": 0.9,
+"quando": "há 8 meses",
+"img": "projetos/quadros/urso-soldado_4.jpg"
+},
+{
+"titulo": "A noite em que Paris parou",
+"canal": "História Viva",
+"views": 0.42,
+"quando": "há 1 ano",
+"img": "projetos/quadros/taxis-do-marne_5.jpg"
+},
+{
+"titulo": "O soldado mais estranho da história",
+"canal": "Documentários BR",
+"views": 1.7,
+"quando": "há 2 anos",
+"img": "projetos/quadros/urso-soldado_3.jpg"
+}
+],
+"escolha": 1,
+"emEscolha": 2.3,
 "t": 21.96,
-"tipo": "logo"
+"tipo": "youtube"
 },
 {
 "ent": "subir",
@@ -154,12 +199,66 @@ window.ROTEIRO={
 "tipo": "palavra"
 },
 {
-"ent": "zoom",
-"icone": "youtube",
-"vidro": true,
-"nome": "Relatos de youtubers",
+"ent": "subir",
+"pagina": "assistir",
+"video": {
+"titulo": "Quanto eu gastei pra fazer UM vídeo",
+"canal": "Diário do Criador",
+"views": 1.6,
+"quando": "há 2 anos"
+},
+"capa": {
+"estilo": "vermelho",
+"num": "R$ 15 MIL",
+"txt": "Quanto custa<br>um vídeo?",
+"dur": "14:20"
+},
+"itens": [
+{
+"titulo": "Os táxis que salvaram Paris",
+"canal": "Mundo Curioso",
+"views": 2.4,
+"quando": "há 2 anos",
+"img": "projetos/quadros/taxis-do-marne_2.jpg"
+},
+{
+"titulo": "O urso que virou soldado",
+"canal": "História Viva",
+"views": 1.1,
+"quando": "há 1 ano",
+"img": "projetos/quadros/urso-soldado_2.jpg"
+},
+{
+"titulo": "1914: a batalha do Marne",
+"canal": "Documentários BR",
+"views": 0.65,
+"quando": "há 3 anos",
+"img": "projetos/quadros/taxis-do-marne_4.jpg"
+},
+{
+"titulo": "Animais que foram à guerra",
+"canal": "Mundo Curioso",
+"views": 0.9,
+"quando": "há 8 meses",
+"img": "projetos/quadros/urso-soldado_4.jpg"
+},
+{
+"titulo": "A noite em que Paris parou",
+"canal": "História Viva",
+"views": 0.42,
+"quando": "há 1 ano",
+"img": "projetos/quadros/taxis-do-marne_5.jpg"
+},
+{
+"titulo": "O soldado mais estranho da história",
+"canal": "Documentários BR",
+"views": 1.7,
+"quando": "há 2 anos",
+"img": "projetos/quadros/urso-soldado_3.jpg"
+}
+],
 "t": 45.8,
-"tipo": "logo"
+"tipo": "youtube"
 },
 {
 "ent": "subir",
@@ -372,28 +471,122 @@ window.ROTEIRO={
 },
 {
 "ent": "subir",
+"pagina": "busca",
+"busca": "curiosidades de história",
+"cps": 22,
 "itens": [
 {
-"icone": "youtube",
-"rotulo": "Procurar"
+"titulo": "Os táxis que salvaram Paris",
+"canal": "Mundo Curioso",
+"views": 2.4,
+"quando": "há 2 anos",
+"img": "projetos/quadros/taxis-do-marne_2.jpg"
 },
 {
-"icone": "play",
-"rotulo": "Assistir"
+"titulo": "O urso que virou soldado",
+"canal": "História Viva",
+"views": 1.1,
+"quando": "há 1 ano",
+"img": "projetos/quadros/urso-soldado_2.jpg"
 },
 {
-"icone": "arquivo",
-"rotulo": "Transcrever"
+"titulo": "1914: a batalha do Marne",
+"canal": "Documentários BR",
+"views": 0.65,
+"quando": "há 3 anos",
+"img": "projetos/quadros/taxis-do-marne_4.jpg"
+},
+{
+"titulo": "Animais que foram à guerra",
+"canal": "Mundo Curioso",
+"views": 0.9,
+"quando": "há 8 meses",
+"img": "projetos/quadros/urso-soldado_4.jpg"
+},
+{
+"titulo": "A noite em que Paris parou",
+"canal": "História Viva",
+"views": 0.42,
+"quando": "há 1 ano",
+"img": "projetos/quadros/taxis-do-marne_5.jpg"
+},
+{
+"titulo": "O soldado mais estranho da história",
+"canal": "Documentários BR",
+"views": 1.7,
+"quando": "há 2 anos",
+"img": "projetos/quadros/urso-soldado_3.jpg"
 }
 ],
-"iw": 380,
-"em": [
-0.1,
-2.42,
-4.22
+"clica": 0,
+"emClique": 2.84,
+"t": 121.54,
+"tipo": "youtube"
+},
+{
+"ent": "zoom",
+"pagina": "assistir",
+"imgs": [
+"projetos/quadros/taxis-do-marne_1.jpg",
+"projetos/quadros/taxis-do-marne_2.jpg",
+"projetos/quadros/taxis-do-marne_3.jpg",
+"projetos/quadros/taxis-do-marne_4.jpg",
+"projetos/quadros/taxis-do-marne_5.jpg"
 ],
-"t": 122.26,
-"tipo": "fluxo"
+"video": {
+"titulo": "Os táxis que salvaram Paris",
+"canal": "Mundo Curioso",
+"views": 2.4,
+"quando": "há 2 anos",
+"img": "projetos/quadros/taxis-do-marne_2.jpg"
+},
+"itens": [
+{
+"titulo": "Os táxis que salvaram Paris",
+"canal": "Mundo Curioso",
+"views": 2.4,
+"quando": "há 2 anos",
+"img": "projetos/quadros/taxis-do-marne_2.jpg"
+},
+{
+"titulo": "O urso que virou soldado",
+"canal": "História Viva",
+"views": 1.1,
+"quando": "há 1 ano",
+"img": "projetos/quadros/urso-soldado_2.jpg"
+},
+{
+"titulo": "1914: a batalha do Marne",
+"canal": "Documentários BR",
+"views": 0.65,
+"quando": "há 3 anos",
+"img": "projetos/quadros/taxis-do-marne_4.jpg"
+},
+{
+"titulo": "Animais que foram à guerra",
+"canal": "Mundo Curioso",
+"views": 0.9,
+"quando": "há 8 meses",
+"img": "projetos/quadros/urso-soldado_4.jpg"
+},
+{
+"titulo": "A noite em que Paris parou",
+"canal": "História Viva",
+"views": 0.42,
+"quando": "há 1 ano",
+"img": "projetos/quadros/taxis-do-marne_5.jpg"
+},
+{
+"titulo": "O soldado mais estranho da história",
+"canal": "Documentários BR",
+"views": 1.7,
+"quando": "há 2 anos",
+"img": "projetos/quadros/urso-soldado_3.jpg"
+}
+],
+"velocidade": 0.02,
+"t": 124.68,
+"tipo": "youtube"
 },
 {
 "ent": "lado",
@@ -427,29 +620,16 @@ window.ROTEIRO={
 "tipo": "icones"
 },
 {
-"ent": "subir",
-"itens": [
-{
-"icone": "lupa",
-"rotulo": "Google"
-},
-{
-"icone": "nuvem",
-"rotulo": "Site por site"
-},
-{
-"icone": "roteiro",
-"rotulo": "Juntar tudo"
-}
-],
-"iw": 380,
-"em": [
-0.1,
-1.92,
+"ent": "lado",
+"busca": "primeira guerra mundial resumo",
+"cps": 19,
+"cliques": [
+1.46,
+3.34,
 5.24
 ],
 "t": 138.24,
-"tipo": "fluxo"
+"tipo": "google"
 },
 {
 "ent": "lado",
@@ -525,69 +705,129 @@ window.ROTEIRO={
 },
 {
 "ent": "subir",
+"pagina": "busca",
+"busca": "documentário primeira guerra",
+"cps": 17,
 "itens": [
 {
-"icone": "imagem",
-"rotulo": "Ilustrações"
+"titulo": "1914: a batalha do Marne",
+"canal": "Documentários BR",
+"views": 0.65,
+"quando": "há 3 anos",
+"img": "projetos/quadros/taxis-do-marne_4.jpg"
 },
 {
-"icone": "lupa",
-"rotulo": "Canal de curiosidade"
+"titulo": "Animais que foram à guerra",
+"canal": "Mundo Curioso",
+"views": 0.9,
+"quando": "há 8 meses",
+"img": "projetos/quadros/urso-soldado_4.jpg"
+},
+{
+"titulo": "A noite em que Paris parou",
+"canal": "História Viva",
+"views": 0.42,
+"quando": "há 1 ano",
+"img": "projetos/quadros/taxis-do-marne_5.jpg"
+},
+{
+"titulo": "O soldado mais estranho da história",
+"canal": "Documentários BR",
+"views": 1.7,
+"quando": "há 2 anos",
+"img": "projetos/quadros/urso-soldado_3.jpg"
+},
+{
+"titulo": "Os táxis que salvaram Paris",
+"canal": "Mundo Curioso",
+"views": 2.4,
+"quando": "há 2 anos",
+"img": "projetos/quadros/taxis-do-marne_2.jpg"
+},
+{
+"titulo": "O urso que virou soldado",
+"canal": "História Viva",
+"views": 1.1,
+"quando": "há 1 ano",
+"img": "projetos/quadros/urso-soldado_2.jpg"
 }
 ],
-"em": [
-0.1,
-2.78
-],
+"clica": 1,
+"emClique": 5.28,
 "t": 172.32,
-"tipo": "icones"
+"tipo": "youtube"
 },
 {
-"ent": "subir",
+"ent": "zoom",
+"pagina": "assistir",
+"imgs": [
+"projetos/quadros/taxis-do-marne_4.jpg",
+"projetos/quadros/taxis-do-marne_1.jpg",
+"projetos/quadros/taxis-do-marne_5.jpg",
+"projetos/quadros/taxis-do-marne_3.jpg"
+],
+"video": {
+"titulo": "1914: a batalha do Marne",
+"canal": "Documentários BR",
+"views": 0.65,
+"quando": "há 3 anos",
+"img": "projetos/quadros/taxis-do-marne_4.jpg"
+},
 "itens": [
 {
-"icone": "youtube",
-"rotulo": "Documentários"
+"titulo": "Os táxis que salvaram Paris",
+"canal": "Mundo Curioso",
+"views": 2.4,
+"quando": "há 2 anos",
+"img": "projetos/quadros/taxis-do-marne_2.jpg"
 },
 {
-"icone": "tesoura",
-"rotulo": "Achar a cena"
+"titulo": "O urso que virou soldado",
+"canal": "História Viva",
+"views": 1.1,
+"quando": "há 1 ano",
+"img": "projetos/quadros/urso-soldado_2.jpg"
 },
 {
-"icone": "editor",
-"rotulo": "Editar o efeito"
+"titulo": "1914: a batalha do Marne",
+"canal": "Documentários BR",
+"views": 0.65,
+"quando": "há 3 anos",
+"img": "projetos/quadros/taxis-do-marne_4.jpg"
+},
+{
+"titulo": "Animais que foram à guerra",
+"canal": "Mundo Curioso",
+"views": 0.9,
+"quando": "há 8 meses",
+"img": "projetos/quadros/urso-soldado_4.jpg"
+},
+{
+"titulo": "A noite em que Paris parou",
+"canal": "História Viva",
+"views": 0.42,
+"quando": "há 1 ano",
+"img": "projetos/quadros/taxis-do-marne_5.jpg"
+},
+{
+"titulo": "O soldado mais estranho da história",
+"canal": "Documentários BR",
+"views": 1.7,
+"quando": "há 2 anos",
+"img": "projetos/quadros/urso-soldado_3.jpg"
 }
 ],
-"iw": 400,
-"em": [
-0.82,
-2.76,
-4.92
-],
+"troca": 0.9,
+"velocidade": 0.045,
+"inicioVideo": 0.3,
 "t": 177.9,
-"tipo": "fluxo"
+"tipo": "youtube"
 },
 {
 "ent": "lado",
-"itens": [
-{
-"icone": "lupa",
-"rotulo": "Google"
-},
-{
-"icone": "imagem",
-"rotulo": "Foto"
-}
-],
-"em": [
-0.1,
-0.5
-],
-"t": 186.04,
-"tipo": "icones"
-},
-{
-"ent": "subir",
+"busca": "táxis paris 1914",
+"cps": 22,
+"emImagens": 1.05,
 "imgs": [
 "projetos/quadros/taxis-do-marne_1.jpg",
 "projetos/quadros/taxis-do-marne_2.jpg",
@@ -595,40 +835,67 @@ window.ROTEIRO={
 "projetos/quadros/taxis-do-marne_4.jpg",
 "projetos/quadros/taxis-do-marne_5.jpg",
 "projetos/quadros/urso-soldado_1.jpg",
-"projetos/quadros/urso-soldado_2.jpg",
-"projetos/quadros/urso-soldado_3.jpg",
-"projetos/quadros/urso-soldado_4.jpg",
-"projetos/quadros/urso-soldado_5.jpg"
+"projetos/quadros/urso-soldado_5.jpg",
+"projetos/quadros/urso-soldado_3.jpg"
 ],
-"topo": "no editor",
-"valor": "Parte por parte",
-"dur": 8,
-"t": 188.02,
-"tipo": "tempo"
+"escolhaImg": 2,
+"emEscolhaImg": 1.7,
+"foco": [
+{
+"t": 0.1,
+"x": 860,
+"y": 175,
+"s": 1.5
 },
 {
-"ent": "subir",
-"itens": [
-{
-"icone": "onda",
-"rotulo": "Ouvir a voz"
+"t": 1.0,
+"x": 960,
+"y": 540,
+"s": 1.0
+}
+],
+"t": 186.04,
+"tipo": "google"
 },
 {
-"icone": "imagem",
-"rotulo": "Pôr a ilustração"
+"ent": "zoom",
+"clipes": [
+{
+"img": "projetos/quadros/taxis-do-marne_1.jpg"
 },
 {
-"icone": "lupa",
-"rotulo": "Pesquisar"
+"img": "projetos/quadros/taxis-do-marne_2.jpg"
+},
+{
+"img": "projetos/quadros/urso-soldado_1.jpg"
+},
+{
+"img": "projetos/quadros/taxis-do-marne_4.jpg"
+},
+{
+"img": "projetos/quadros/urso-soldado_3.jpg"
+},
+{
+"img": "projetos/quadros/taxis-do-marne_5.jpg"
 }
 ],
 "em": [
-0.1,
-2.08,
-2.76
+0.7,
+1.54,
+2.78,
+4.86,
+4.94,
+5.94
 ],
-"t": 190.8,
-"tipo": "icones"
+"relogio": {
+"de": 0,
+"ate": 8,
+"suf": " h",
+"ini": 0.5,
+"dur": 8.5
+},
+"t": 188.02,
+"tipo": "editor"
 },
 {
 "ent": "zoom",
@@ -680,24 +947,46 @@ window.ROTEIRO={
 "tipo": "icones"
 },
 {
-"ent": "subir",
-"titulo": "Capa caprichada",
-"itens": [
+"ent": "zoom",
+"camadas": [
 {
-"icone": "raio",
-"rotulo": "Efeitos"
+"tipo": "fundo",
+"nome": "Fundo",
+"estilo": "noite"
 },
 {
-"icone": "imagem",
-"rotulo": "Textura"
+"tipo": "img",
+"img": "projetos/quadros/urso-soldado_2.jpg",
+"nome": "Foto"
+},
+{
+"tipo": "texto",
+"txt": "O urso<br>soldado",
+"nome": "Título"
+},
+{
+"tipo": "textura",
+"nome": "Textura"
+},
+{
+"tipo": "seta",
+"nome": "Seta"
+},
+{
+"tipo": "brilho",
+"nome": "Brilho"
 }
 ],
 "em": [
-0.1,
-3.68
+0.4,
+1.4,
+2.4,
+3.68,
+4.66,
+6.22
 ],
 "t": 216.68,
-"tipo": "icones"
+"tipo": "capaeditor"
 },
 {
 "ent": "orbe",
@@ -771,10 +1060,22 @@ window.ROTEIRO={
 },
 {
 "ent": "subir",
-"texto": "Meu canal é sobre o nicho de futebol.",
-"cps": 30,
+"pedido": "Meu canal é do nicho de futebol. Me ajuda a criar vídeos?",
+"cps": 34,
+"passos": [
+"Entendendo o seu nicho"
+],
+"saida": {
+"tipo": "texto",
+"linhas": [
+"Claro! Para o seu canal de futebol eu posso:",
+"• achar os vídeos que estão viralizando",
+"• escrever o roteiro no seu formato",
+"• montar a edição, a capa e o título"
+]
+},
 "t": 252.5,
-"tipo": "chat"
+"tipo": "claudeapp"
 },
 {
 "ent": "zoom",
@@ -824,56 +1125,172 @@ window.ROTEIRO={
 },
 {
 "ent": "subir",
-"icone": "youtube",
-"nome": "Pesquisa no YouTube",
-"t": 272.24,
-"tipo": "logo"
-},
-{
-"ent": "subir",
-"itens": [
-{
-"icone": "youtube",
-"rotulo": "Seu YouTube"
-},
-{
-"icone": "bola",
-"rotulo": "Só vídeo de futebol"
-}
-],
-"em": [
-0.1,
-6.34
-],
-"t": 275.9,
-"tipo": "icones"
-},
-{
-"ent": "subir",
+"pagina": "busca",
 "busca": "futebol",
-"em": [
-0.6,
-2.4
-],
+"cps": 12,
 "itens": [
+{
+"titulo": "A virada mais louca do ano",
+"canal": "Resenha FC",
+"views": 2.1,
+"quando": "há 3 semanas",
+"capa": {
+"estilo": "noite",
+"txt": "Virada<br>histórica",
+"seta": true
+}
+},
 {
 "titulo": "O drible que parou o estádio",
-"canal": "mês passado",
+"canal": "Futebol Raiz",
 "views": 1.0,
-"dur": "11:42"
+"quando": "há 1 mês",
+"capa": {
+"estilo": "campo",
+"txt": "O drible<br>impossível"
+}
+},
+{
+"titulo": "O goleiro que fez gol de bicicleta",
+"canal": "Bola na Rede",
+"views": 1.4,
+"quando": "há 3 semanas",
+"capa": {
+"estilo": "azul",
+"txt": "Goleiro<br>artilheiro"
+}
+},
+{
+"titulo": "5 jogadores que sumiram do mapa",
+"canal": "Bola na Rede",
+"views": 0.84,
+"quando": "há 2 semanas",
+"capa": {
+"estilo": "vermelho",
+"num": "5",
+"txt": "Sumiram<br>do mapa"
+}
 },
 {
 "titulo": "Bastidores do clássico",
-"canal": "mês passado",
-"views": 0.3,
-"cor": "#2b5fa8",
-"dur": "9:15"
+"canal": "Resenha FC",
+"views": 0.31,
+"quando": "há 1 mês",
+"capa": {
+"estilo": "roxo",
+"txt": "Bastidores"
+}
+},
+{
+"titulo": "Os gols mais bonitos da década",
+"canal": "Futebol Raiz",
+"views": 3.2,
+"quando": "há 2 meses",
+"capa": {
+"estilo": "laranja",
+"num": "TOP 10",
+"txt": "Golaços"
+}
 }
 ],
-"destaque": 0,
-"emDestaque": 1.4,
-"t": 284.5,
-"tipo": "resultados"
+"t": 272.24,
+"tipo": "youtube"
+},
+{
+"ent": "zoom",
+"pagina": "inicio",
+"itens": [
+{
+"titulo": "O goleiro que fez gol de bicicleta",
+"canal": "Bola na Rede",
+"views": 1.4,
+"quando": "há 3 semanas",
+"capa": {
+"estilo": "azul",
+"txt": "Goleiro<br>artilheiro"
+}
+},
+{
+"titulo": "O drible que parou o estádio",
+"canal": "Futebol Raiz",
+"views": 1.0,
+"quando": "há 1 mês",
+"capa": {
+"estilo": "campo",
+"txt": "O drible<br>impossível"
+}
+},
+{
+"titulo": "A virada mais louca do ano",
+"canal": "Resenha FC",
+"views": 2.1,
+"quando": "há 3 semanas",
+"capa": {
+"estilo": "noite",
+"txt": "Virada<br>histórica",
+"seta": true
+}
+},
+{
+"titulo": "Os gols mais bonitos da década",
+"canal": "Futebol Raiz",
+"views": 3.2,
+"quando": "há 2 meses",
+"capa": {
+"estilo": "laranja",
+"num": "TOP 10",
+"txt": "Golaços"
+}
+},
+{
+"titulo": "5 jogadores que sumiram do mapa",
+"canal": "Bola na Rede",
+"views": 0.84,
+"quando": "há 2 semanas",
+"capa": {
+"estilo": "vermelho",
+"num": "5",
+"txt": "Sumiram<br>do mapa"
+}
+},
+{
+"titulo": "Bastidores do clássico",
+"canal": "Resenha FC",
+"views": 0.31,
+"quando": "há 1 mês",
+"capa": {
+"estilo": "roxo",
+"txt": "Bastidores"
+}
+}
+],
+"chips": [
+"Tudo",
+"Futebol",
+"Gols",
+"Resenha",
+"Clássicos",
+"Ao vivo"
+],
+"escolha": 1,
+"emEscolha": 9.2,
+"foco": [
+{
+"t": 5.88,
+"x": 960,
+"y": 600,
+"s": 1.12,
+"d": 1.6
+},
+{
+"t": 9.549999999999999,
+"x": 960,
+"y": 470,
+"s": 1.75
+}
+],
+"t": 275.9,
+"tipo": "youtube"
 },
 {
 "ent": "zoom",
@@ -884,10 +1301,19 @@ window.ROTEIRO={
 },
 {
 "ent": "subir",
-"texto": "Analise este vídeo e faça um modelo para o meu canal. Não é para copiar.",
-"cps": 34,
+"pedido": "Analise este vídeo e faça um modelo para o meu canal. Não é para copiar.",
+"cps": 36,
+"anexo": {
+"estilo": "campo",
+"txt": "O drible<br>impossível"
+},
+"passos": [
+"Assistindo o vídeo",
+"Analisando o tipo de roteiro",
+"Criando a sua versão"
+],
 "t": 293.08,
-"tipo": "chat"
+"tipo": "claudeapp"
 },
 {
 "ent": "zoom",
@@ -926,57 +1352,104 @@ window.ROTEIRO={
 },
 {
 "ent": "subir",
-"texto": "Procure os vídeos mais virais do nicho de futebol no YouTube.",
-"cps": 34,
+"pedido": "Procure os vídeos mais virais do nicho de futebol no YouTube.",
+"cps": 36,
+"passos": [
+"Abrindo o YouTube",
+"Pesquisando: futebol"
+],
 "t": 311.7,
-"tipo": "chat"
+"tipo": "claudeapp"
 },
 {
-"ent": "subir",
-"icone": "youtube",
-"nome": "Ela entra no YouTube",
-"sub": "e faz a pesquisa por você",
-"t": 317.14,
-"tipo": "logo"
-},
-{
-"ent": "lado",
-"icone": "calendario",
-"rotulo": "filtro",
-"valor": "3 semanas",
-"abaixo": "até hoje",
-"t": 322.4,
-"tipo": "numero"
-},
-{
-"ent": "subir",
-"busca": "futebol · últimas 3 semanas",
+"ent": "zoom",
+"pagina": "busca",
+"agente": true,
+"busca": "futebol",
+"cps": 10,
 "itens": [
 {
 "titulo": "A virada mais louca do ano",
-"canal": "há 3 semanas",
+"canal": "Resenha FC",
 "views": 2.1,
-"dur": "12:30"
+"quando": "há 3 semanas",
+"capa": {
+"estilo": "noite",
+"txt": "Virada<br>histórica",
+"seta": true
+}
 },
 {
-"titulo": "O goleiro que fez gol",
-"canal": "há 3 semanas",
-"views": 1.4,
-"cor": "#2b5fa8",
-"dur": "10:05"
-},
-{
-"titulo": "5 jogadores esquecidos",
-"canal": "há 2 semanas",
+"titulo": "O drible que parou o estádio",
+"canal": "Futebol Raiz",
 "views": 1.0,
-"cor": "#7a3fb8",
-"dur": "14:48"
+"quando": "há 1 mês",
+"capa": {
+"estilo": "campo",
+"txt": "O drible<br>impossível"
+}
+},
+{
+"titulo": "O goleiro que fez gol de bicicleta",
+"canal": "Bola na Rede",
+"views": 1.4,
+"quando": "há 3 semanas",
+"capa": {
+"estilo": "azul",
+"txt": "Goleiro<br>artilheiro"
+}
+},
+{
+"titulo": "5 jogadores que sumiram do mapa",
+"canal": "Bola na Rede",
+"views": 0.84,
+"quando": "há 2 semanas",
+"capa": {
+"estilo": "vermelho",
+"num": "5",
+"txt": "Sumiram<br>do mapa"
+}
+},
+{
+"titulo": "Bastidores do clássico",
+"canal": "Resenha FC",
+"views": 0.31,
+"quando": "há 1 mês",
+"capa": {
+"estilo": "roxo",
+"txt": "Bastidores"
+}
+},
+{
+"titulo": "Os gols mais bonitos da década",
+"canal": "Futebol Raiz",
+"views": 3.2,
+"quando": "há 2 meses",
+"capa": {
+"estilo": "laranja",
+"num": "TOP 10",
+"txt": "Golaços"
+}
 }
 ],
-"destaque": 0,
-"emDestaque": 6,
-"t": 327.58,
-"tipo": "resultados"
+"filtro": "Últimas 3 semanas",
+"emFiltro": 4.38,
+"destaques": [
+{
+"i": 0,
+"t": 11.04
+},
+{
+"i": 1,
+"t": 10.44
+},
+{
+"i": 2,
+"t": 12.54
+}
+],
+"t": 317.14,
+"tipo": "youtube"
 },
 {
 "ent": "zoom",
@@ -1000,33 +1473,73 @@ window.ROTEIRO={
 "tipo": "icones"
 },
 {
-"ent": "subir",
-"busca": "os mais virais",
+"ent": "zoom",
+"pedido": "Procure os vídeos mais virais do nicho de futebol no YouTube.",
+"emPedido": 0,
+"emEnvio": 0.02,
+"passos": [
+"Abrindo o YouTube",
+"Pesquisando: futebol",
+"Filtrando: últimas 3 semanas",
+"Ordenando por visualizações"
+],
+"emPassos": [
+0.05,
+0.1,
+0.15,
+0.2
+],
+"saida": {
+"tipo": "videos",
 "itens": [
 {
 "titulo": "A virada mais louca do ano",
-"views": 2.1
+"canal": "Resenha FC",
+"views": 2.1,
+"quando": "há 3 semanas",
+"capa": {
+"estilo": "noite",
+"txt": "Virada<br>histórica",
+"seta": true
+}
 },
 {
-"titulo": "O goleiro que fez gol",
-"views": 1.4,
-"cor": "#2b5fa8"
-},
-{
-"titulo": "5 jogadores esquecidos",
+"titulo": "O drible que parou o estádio",
+"canal": "Futebol Raiz",
 "views": 1.0,
-"cor": "#7a3fb8"
+"quando": "há 1 mês",
+"capa": {
+"estilo": "campo",
+"txt": "O drible<br>impossível"
+}
+},
+{
+"titulo": "O goleiro que fez gol de bicicleta",
+"canal": "Bola na Rede",
+"views": 1.4,
+"quando": "há 3 semanas",
+"capa": {
+"estilo": "azul",
+"txt": "Goleiro<br>artilheiro"
+}
 }
 ],
 "em": [
-0.3,
+0.4,
 1.44,
 90.22
+]
+},
+"foco": [
+{
+"t": 0.2,
+"x": 920,
+"y": 620,
+"s": 1.25
+}
 ],
-"destaque": 0,
-"emDestaque": 5,
 "t": 336.9,
-"tipo": "resultados"
+"tipo": "claudeapp"
 },
 {
 "ent": "feixe",
@@ -1053,10 +1566,23 @@ window.ROTEIRO={
 },
 {
 "ent": "subir",
-"texto": "Crie o roteiro no formato do meu canal.",
-"cps": 30,
+"pedido": "Crie o roteiro desse tema no formato do meu canal.",
+"cps": 40,
+"passos": [
+"Lendo o vídeo de referência",
+"Escrevendo a sua versão"
+],
+"saida": {
+"tipo": "texto",
+"linhas": [
+"<b>Roteiro — A virada mais louca do ano</b>",
+"[0:00] Gancho: “Ninguém acreditava…”",
+"[0:15] O jogo estava perdido",
+"[1:30] A virada em 7 minutos"
+]
+},
 "t": 357.5,
-"tipo": "chat"
+"tipo": "claudeapp"
 },
 {
 "ent": "zoom",
@@ -1089,20 +1615,81 @@ window.ROTEIRO={
 },
 {
 "ent": "zoom",
-"img": "projetos/quadros/taxis-do-marne_2.jpg",
-"texto": "Edição de um canal que você gosta.",
+"pagina": "assistir",
+"imgs": [
+"projetos/quadros/taxis-do-marne_1.jpg",
+"projetos/quadros/taxis-do-marne_2.jpg",
+"projetos/quadros/taxis-do-marne_3.jpg",
+"projetos/quadros/taxis-do-marne_4.jpg",
+"projetos/quadros/taxis-do-marne_5.jpg"
+],
+"video": {
+"titulo": "Táxis do Marne — a história completa",
+"canal": "Mundo Curioso",
+"views": 2.4,
+"quando": "há 2 anos"
+},
+"itens": [
+{
+"titulo": "Os táxis que salvaram Paris",
+"canal": "Mundo Curioso",
+"views": 2.4,
+"quando": "há 2 anos",
+"img": "projetos/quadros/taxis-do-marne_2.jpg"
+},
+{
+"titulo": "O urso que virou soldado",
+"canal": "História Viva",
+"views": 1.1,
+"quando": "há 1 ano",
+"img": "projetos/quadros/urso-soldado_2.jpg"
+},
+{
+"titulo": "1914: a batalha do Marne",
+"canal": "Documentários BR",
+"views": 0.65,
+"quando": "há 3 anos",
+"img": "projetos/quadros/taxis-do-marne_4.jpg"
+},
+{
+"titulo": "Animais que foram à guerra",
+"canal": "Mundo Curioso",
+"views": 0.9,
+"quando": "há 8 meses",
+"img": "projetos/quadros/urso-soldado_4.jpg"
+},
+{
+"titulo": "A noite em que Paris parou",
+"canal": "História Viva",
+"views": 0.42,
+"quando": "há 1 ano",
+"img": "projetos/quadros/taxis-do-marne_5.jpg"
+},
+{
+"titulo": "O soldado mais estranho da história",
+"canal": "Documentários BR",
+"views": 1.7,
+"quando": "há 2 anos",
+"img": "projetos/quadros/urso-soldado_3.jpg"
+}
+],
+"troca": 1.0,
 "t": 371.26,
-"tipo": "imagem"
+"tipo": "youtube"
 },
 {
 "ent": "subir",
-"texto": "Quero o estilo de edição igual ao deste vídeo.",
-"anexos": [
-"projetos/quadros/taxis-do-marne_3.jpg"
+"pedido": "Quero o estilo de edição igual ao deste vídeo.",
+"cps": 34,
+"anexo": {
+"img": "projetos/quadros/taxis-do-marne_3.jpg"
+},
+"passos": [
+"Assistindo frame a frame",
+"Mapeando música, transições e efeitos"
 ],
-"cps": 32,
 "t": 375.04,
-"tipo": "chat"
+"tipo": "claudeapp"
 },
 {
 "ent": "zoom",
@@ -1183,28 +1770,90 @@ window.ROTEIRO={
 },
 {
 "ent": "lado",
+"pagina": "assistir",
+"video": {
+"titulo": "O drible que parou o estádio",
+"canal": "Futebol Raiz",
+"views": 1.0,
+"quando": "há 1 mês",
+"capa": {
+"estilo": "campo",
+"txt": "O drible<br>impossível"
+}
+},
+"capa": {
+"estilo": "campo",
+"txt": "O drible<br>impossível"
+},
 "itens": [
 {
-"icone": "youtube",
-"rotulo": "Vídeo"
+"titulo": "A virada mais louca do ano",
+"canal": "Resenha FC",
+"views": 2.1,
+"quando": "há 3 semanas",
+"capa": {
+"estilo": "noite",
+"txt": "Virada<br>histórica",
+"seta": true
+}
 },
 {
-"icone": "download",
-"rotulo": "Baixar"
+"titulo": "O drible que parou o estádio",
+"canal": "Futebol Raiz",
+"views": 1.0,
+"quando": "há 1 mês",
+"capa": {
+"estilo": "campo",
+"txt": "O drible<br>impossível"
+}
 },
 {
-"icone": "claude",
-"rotulo": "Mandar pra IA"
+"titulo": "O goleiro que fez gol de bicicleta",
+"canal": "Bola na Rede",
+"views": 1.4,
+"quando": "há 3 semanas",
+"capa": {
+"estilo": "azul",
+"txt": "Goleiro<br>artilheiro"
+}
+},
+{
+"titulo": "5 jogadores que sumiram do mapa",
+"canal": "Bola na Rede",
+"views": 0.84,
+"quando": "há 2 semanas",
+"capa": {
+"estilo": "vermelho",
+"num": "5",
+"txt": "Sumiram<br>do mapa"
+}
+},
+{
+"titulo": "Bastidores do clássico",
+"canal": "Resenha FC",
+"views": 0.31,
+"quando": "há 1 mês",
+"capa": {
+"estilo": "roxo",
+"txt": "Bastidores"
+}
+},
+{
+"titulo": "Os gols mais bonitos da década",
+"canal": "Futebol Raiz",
+"views": 3.2,
+"quando": "há 2 meses",
+"capa": {
+"estilo": "laranja",
+"num": "TOP 10",
+"txt": "Golaços"
+}
 }
 ],
-"iw": 380,
-"em": [
-0,
-3.5,
-4.12
-],
+"acao": "link",
+"emAcao": 3.7,
 "t": 400.3,
-"tipo": "fluxo"
+"tipo": "youtube"
 },
 {
 "ent": "zoom",
@@ -1215,26 +1864,45 @@ window.ROTEIRO={
 },
 {
 "ent": "subir",
-"texto": "Me mande os arquivos que eu preciso para você construir o vídeo.",
-"cps": 36,
-"t": 411.24,
-"tipo": "chat"
+"pedido": "Me mande os arquivos que eu preciso para você construir o vídeo.",
+"cps": 38,
+"passos": [
+"Pesquisando no YouTube",
+"Separando os trechos"
+],
+"saida": {
+"tipo": "links",
+"itens": [
+"Lance 1 — youtu.be/…",
+"Lance 2 — youtu.be/…",
+"Entrevista do técnico — youtu.be/…",
+"Torcida no estádio — youtu.be/…",
+"Foto do estádio (PNG)"
+],
+"em": [
+4.98,
+5.38,
+6.64,
+7.66,
+9.24
+]
+},
+"foco": [
+{
+"t": 1.0,
+"x": 900,
+"y": 900,
+"s": 1.35
 },
 {
-"ent": "subir",
-"titulo": "Arquivos para baixar",
-"itens": [
-"Lance 1 — youtube.com/watch?v=…",
-"Lance 2 — youtube.com/watch?v=…",
-"Entrevista — youtube.com/watch?v=…",
-"Foto do estádio (PNG)",
-"Escudo do time (PNG)",
-"Torcida — youtube.com/watch?v=…"
+"t": 4.48,
+"x": 900,
+"y": 650,
+"s": 1.12
+}
 ],
-"colunas": 1,
-"stagger": 0.35,
-"t": 416.22,
-"tipo": "lista"
+"t": 411.24,
+"tipo": "claudeapp"
 },
 {
 "ent": "zoom",
@@ -1471,35 +2139,18 @@ window.ROTEIRO={
 "trilhas": [
 {
 "t": 0,
-"nome": "animada"
-},
-{
-"t": 30.82,
-"nome": "tensao"
-},
-{
-"t": 51.82,
-"nome": "animada"
-},
-{
-"t": 95.68,
-"nome": "neutra"
+"nome": "aula",
+"db": -25
 },
 {
 "t": 118.54,
-"nome": "neutra"
+"nome": "aula-calma",
+"db": -25
 },
 {
 "t": 244.1,
-"nome": "animada"
-},
-{
-"t": 367.32,
-"nome": "neutra"
-},
-{
-"t": 469.9,
-"nome": "animada"
+"nome": "aula",
+"db": -25
 }
 ],
 "cortes": [
@@ -1518,19 +2169,9 @@ window.ROTEIRO={
 ],
 "sfx": [
 {
-"t": 50.22,
-"nome": "riser",
-"db": -15
-},
-{
 "t": 242.5,
 "nome": "riser",
-"db": -15
-},
-{
-"t": 48.599999999999994,
-"nome": "contador",
-"db": -20
+"db": -22
 },
 {
 "t": 463.46,

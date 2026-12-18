@@ -34,6 +34,10 @@ Medido separando voz e fundo do vídeo de referência (Demucs) e lendo o espectr
 | TRI-01 | `trilha-animada` | gancho, virada, passos | — |
 | TRI-02 | `trilha-neutra` | explicação longa | — |
 | TRI-03 | `trilha-tensao` | problema / dor | — |
+| TRI-04 | `trilha-aula` | **padrão para aula**: lo-fi calmo, 82 BPM, piano elétrico, baixo macio, bateria escovada | aula inteira |
+| TRI-05 | `trilha-aula-calma` | o mesmo sem bateria | trechos de história/"antes" |
+
+**Aula narrada:** use TRI-04/05 a **−25 dB** da voz (pedido do usuário: música "de boa, pra aula, e baixa"). As trilhas animada/tensão (122 BPM) ficam para vídeos de ritmo de anúncio.
 
 As trilhas sintetizadas funcionam, mas são simples. Para ficar no nível da referência, troque por faixas livres de direitos (mesmo clima, ~120 BPM): no roteiro, `som.trilhas[].arquivo`.
 
