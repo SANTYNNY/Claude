@@ -1,6 +1,7 @@
 """Compara um vídeo nosso com o vídeo de referência ORIGINAL do estilo "aula motion".
-uso: python3 comparar_aula.py <video.mp4> <saida.jpg>
-     python3 comparar_aula.py --medir-referencia <video_referencia.mp4>   (só para regravar referencia/dados/metricas.json)
+uso: python3 comparar_aula.py [--edicao grid1|grid2] <video.mp4> <saida.jpg>
+     python3 comparar_aula.py --medir-referencia <video_referencia.mp4> [--edicao grid2]   (só para regravar dados/metricas.json)
+Cada edição (ver ../edicoes.md) tem a própria referência original e as próprias faixas. Sem --edicao vale grid1.
 
 Mede ritmo (mudanças visuais por minuto, duração das transições, quadros parados), cor (matiz, saturação, brilho)
 e volume (LUFS). Cada medida sai OK ou FORA da faixa tirada da referência. Uma medida FORA bloqueia a entrega.
@@ -10,8 +11,15 @@ import json, os, subprocess, sys
 import numpy as np, cv2
 
 AQUI = os.path.dirname(os.path.abspath(__file__))
-REF = os.path.join(AQUI, '..', 'referencia')
+PASTAS = {'grid1': os.path.join(AQUI, '..', 'referencia'), 'grid2': os.path.join(AQUI, '..', 'grid2', 'referencia')}
+REF = PASTAS['grid1']
 MET = os.path.join(REF, 'dados', 'metricas.json')
+
+
+def usar_edicao(nome):
+    global REF, MET, FAIXAS, TOL
+    REF = PASTAS[nome]; MET = os.path.join(REF, 'dados', 'metricas.json')
+    FAIXAS, TOL = EDICOES[nome]
 
 
 def medir(video):
@@ -62,10 +70,20 @@ FAIXAS = {
 # saturação: a média da referência inclui ~20 % de câmera do apresentador (pouco saturada); os quadros só de
 # motion da referência medem 195–213. Aula só com áudio não tem esse trecho, por isso a tolerância é maior.
 TOL = {'matiz_graus': 25, 'saturacao': 65, 'brilho': 40}
+# grid2 (aula escura, acento lima): a referência mede 11,9/min, 0,24 s, 1,68 s, 40 % parado, brilho 49, LUFS -14.
+# Menos mudanças que o grid1, mas cada uma mais rápida (chicote); a tela é escura. A saturação e a matiz da referência
+# incluem ~35 % de câmera do apresentador (pele): por isso a tolerância de cor é maior; o brilho tem de ficar escuro.
+FAIXAS2 = {
+    'mudancas_por_min': (8, 26), 'transicao_mediana_s': (.12, .6), 'intervalo_mediano_s': (1.0, 3.5), 'parado_pct': (25, 65),
+    'matiz_graus': None, 'saturacao': None, 'brilho': None, 'lufs': (-16, -12),
+}
+TOL2 = {'matiz_graus': 45, 'saturacao': 55, 'brilho': 22}
+EDICOES = {'grid1': (FAIXAS, TOL), 'grid2': (FAIXAS2, TOL2)}
 
 
 def folha(video, saida):
-    qs = sorted(f for f in os.listdir(os.path.join(REF, 'quadros-chave')) if f.endswith('.jpg'))[:6]
+    qs = sorted(f for f in os.listdir(os.path.join(REF, 'quadros-chave')) if f.endswith('.jpg'))
+    qs = [qs[round(k * (len(qs) - 1) / 5)] for k in range(6)]
     ref = [cv2.resize(cv2.imread(os.path.join(REF, 'quadros-chave', q)), (480, 270)) for q in qs]
     cap = cv2.VideoCapture(video); n = int(cap.get(7)); nos = []
     for k in range(6):
@@ -75,6 +93,8 @@ def folha(video, saida):
 
 
 if __name__ == '__main__':
+    if '--edicao' in sys.argv:
+        k = sys.argv.index('--edicao'); usar_edicao(sys.argv[k + 1]); del sys.argv[k:k + 2]
     if sys.argv[1] == '--medir-referencia':
         m = medir(sys.argv[2]); json.dump(m, open(MET, 'w'), indent=1); print(m); sys.exit()
     video, saida = sys.argv[1], sys.argv[2]

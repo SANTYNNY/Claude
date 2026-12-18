@@ -1,0 +1,196 @@
+[   0.00-   4.62]  Esse canal passou de 200 milhões de views com poucos vídeos nesse estilo de animação.
+[   4.80-   7.64]  E aqui no Brasil tem gente vendendo curso caríssimo pra fazer um desses.
+[   7.96-   9.68]  Mas eu descobri uma forma de fazer igual.
+[   9.90-  12.80]  Sem usar o cloud, chat de PT ou sem usar o HiggsField.
+[  12.98-  16.04]  Sim, e no final eu vou te mostrar lado a lado qual é o vídeo original
+[  16.04-  18.42]  e qual que é o meu pra ver se você consegue notar a diferença.
+[  18.76-  21.24]  Então, se inscreve no canal, aqui não tem curso pago nem nada.
+[  21.40-  22.36]  Bora pro primeiro passo.
+[  22.56-  25.10]  O seguinte, a maneira secreta que eu falei é o anti gravity.
+[  25.48-  26.54]  Meu Deus, o que que é isso?
+[  26.54-  29.94]  É um aplicativo do Google, onde a IA trabalha direto no seu computador.
+[  30.10-  31.56]  É igual o cloud, é igualzinho.
+[  31.68-  33.58]  A única coisa que muda são os nomes.
+[  33.70-  37.06]  Por exemplo, eles lançaram agora um novo modelo chamado Neon.
+[  37.28-  40.72]  E meus amigos, tapau a pau com o opo 5.5, tá bom?
+[  40.88-  42.08]  Só que muito mais barato.
+[  42.20-  42.64]  Então, vamos lá.
+[  42.84-  45.22]  Pra instalar, entra no site do anti gravity.
+[  45.48-  48.36]  Baixa a versão no seu computador e entra com a sua conta do Google.
+[  48.72-  50.34]  Ó, o anti gravity é gratuito.
+[  50.58-  54.64]  Mas o Neon, por enquanto, ele só tá aparecendo pra quem tem o plano pago ali do Google.
+[  54.64-  56.78]  Agora é só abrir o anti gravity e pronto, pessoal.
+[  57.00-  58.86]  Clicando aqui, você pode estar escolhendo o modelo.
+[  59.36-  63.04]  E nós vamos utilizar o Neon, que é o modelo mais raipado de todos.
+[  63.44-  66.36]  Pode selecionar ele, coloca aqui no modo high, perfeito.
+[  66.72-  68.94]  Pronto, agora ele precisa de um vídeo pra estudar.
+[  69.16-  70.22]  E não pode ser qualquer vídeo.
+[  70.46-  71.96]  E tem que ser um vídeo que já bombou.
+[  72.16-  75.04]  Esses canais, por exemplo, seguem quase sempre a mesma receita.
+[  75.18-  78.48]  Uma história real absurda, contada em mais ou menos um minuto.
+[  78.60-  81.36]  Com personagens 2D, em cenários 3D.
+[  81.66-  83.96]  Só que com aquele contorno preto de desenho.
+[  83.96-  89.40]  Então vamos lá, você vai entrar nesses canais, vai pegar um vídeo que tá viral dentro de
+[  89.40-  90.98]  uma janela ali de 7 dias.
+[  91.26-  95.10]  Pega o que mais viralizou, esse é o seu modelo de vídeo, seu vídeo vai ficar parecido com
+[  95.10-  95.36]  esse.
+[  95.52- 100.48]  Vamos salvar o link de uns 3 ou 4 vídeos, só que calma lá, tem um erro que deixe esses
+[ 100.48- 104.76]  vídeos com uma cara muito feia e o vídeo quase nunca se parece com o original.
+[ 105.02- 108.38]  Então, volta pro anti gravity e coloca os vídeos ali no chat.
+[ 108.72- 111.12]  Só que você não vai mandar ele copiar esse estilo.
+[ 111.12- 114.82]  Senão ele vai fazer um vídeo clichê igual a esse, porque ele não vai entender o conceito.
+[ 115.06- 118.64]  O que você precisa fazer é ensinar o cloud a criar esse vídeo.
+[ 118.72- 120.74]  Tá, mas como que eu vou ensinar sempre que nem eu sei fazer?
+[ 120.96- 124.68]  Relaxa, eu vou explicar de uma forma simples, geralmente um vídeo desse tem uns 30 frames
+[ 124.68- 125.42]  por segundo.
+[ 125.66- 130.12]  E se nós pegarmos um vídeo de 30 segundos, vai ter, em média, ali nos 900 frames.
+[ 130.34- 134.80]  Só que quando você manda o vídeo inteiro, aí, ah, ela olha mais ou menos um frame
+[ 134.80- 135.38]  por segundo.
+[ 135.54- 139.20]  Ou seja, ela não vai conseguir olhar todos os frames, então ela vai perder cada
+[ 139.20- 144.56]  detalhe importante, a aproximação da câmera, as cores, a profundidade.
+[ 144.84- 146.56]  Então pra arrumar isso, manda assim pro Neon.
+[ 146.70- 151.36]  Eu quero que você analise frame a frame, analise todos os personagens, todos os elementos
+[ 151.36- 152.44]  que compõem a cena.
+[ 152.66- 159.26]  Movimentos, cores, expressões, movimento das expressões, ambientes e separe tudo em
+[ 159.26- 160.50]  uma biblioteca.
+[ 160.90- 165.44]  Pessoal, essa biblioteca é interessante, porque toda vez que você for criar a
+[ 165.44- 169.26]  sua animação, ela não vai criar tudo do zero, então não vai ficar torrando token.
+[ 169.60- 173.00]  Ela só vai pegar de lado daquela biblioteca que já tá feita, igual essa daqui que você
+[ 173.00- 173.40]  tá vendo.
+[ 173.58- 177.32]  Por exemplo, nesse vídeo aqui que você tá vendo, a gente já separou todos os personagens,
+[ 177.72- 182.02]  todos os cenários, ele estudou todas as expressões, então como eu disse, você
+[ 182.02- 184.08]  não vai mais criar nada do zero, tá bom?
+[ 184.24- 188.92]  Tá tudo salvo, movimento, expressões, personagens, até os cenários.
+[ 189.26- 192.90]  Beleza, a gente tem a biblioteca, mas quando eu tava produzindo deu tudo errado.
+[ 192.90- 197.36]  Porque ele montou tudo em 3D, ele continuou daquele jeito clichê, mesmo separando os
+[ 197.36- 197.90]  personagens.
+[ 198.18- 203.08]  E o que você precisa fazer é pra ele criar uma regra, sempre pra conferir a biblioteca.
+[ 203.20- 206.78]  E o nome disso, geralmente, as pessoas chamam de skill, ou seja, um manual que a IA sempre
+[ 206.78- 207.66]  vai conferir.
+[ 207.72- 211.40]  Mas, por via das dúvidas, você vai pedir o seguinte, eu quero que você crie personagens
+[ 211.40- 213.74]  2D em cima do cenário 3D.
+[ 213.98- 218.50]  Pronto, bastou isso, ele já começou a entender, só que os movimentos ainda
+[ 218.50- 220.86]  estão completamente errados.
+[ 220.86- 225.62]  Isso acontece porque o Claude não sabe o que é um movimento suave, um movimento profissional.
+[ 226.00- 229.62]  Então você vai clicar no link aqui abaixo que eu vou deixar em gráficos de movimento.
+[ 230.20- 232.50]  Você vai clicar e você vai abrir uma página como essa.
+[ 232.70- 234.20]  Não se preocupa, você não precisa entender nada.
+[ 234.40- 238.84]  Então copia esse link, cola aqui no anti-gravity e você vai falar o seguinte, eu preciso
+[ 238.84- 241.94]  que você estude esses movimentos porque não está tão suave, né?
+[ 242.12- 246.84]  Dá uma analisada nesses gráficos de movimento, estuda eles a fundo e deixa eles profissionais.
+[ 247.18- 248.86]  Pronto, temos a nossa primeira versão.
+[ 248.86- 250.92]  Só que saiba que ela ainda não está boa.
+[ 251.32- 253.44]  Tá bom, ainda tem muitas coisas que tem pra melhorar.
+[ 253.68- 258.48]  Esse movimento aqui, ele está muito estranho, tem muito erro de cena, mas relaxa que dá
+[ 258.48- 259.98]  pra gente consertar isso daqui.
+[ 260.14- 264.26]  Fala pra ele refinar cada detalhe, seguir fielmente a biblioteca.
+[ 264.38- 268.86]  Desde os movimentos, as expressões, movimento de câmera e cores.
+[ 269.40- 272.48]  Ah, e mais um ponto, fala pra ele valorizar as texturas também.
+[ 272.76- 274.36]  E pronto, vai ficar assim, pessoal.
+[ 274.82- 276.30]  Só que ainda faltam mais coisas, tá bom?
+[ 276.62- 278.12]  Mas olhe a qualidade disso aqui.
+[ 278.12- 280.22]  Olha isso, sinistro, tá bom?
+[ 280.74- 284.50]  Perceba que as expressões estão muito mais engajadas, né?
+[ 284.68- 288.76]  Beleza, a gente já tem 90% do processo, mas não cometa esse erro aqui.
+[ 288.94- 292.20]  Não fale pra ele criar já o seu primeiro vídeo, a sua primeira ideia.
+[ 292.56- 295.02]  Você precisa salvar isso localmente.
+[ 295.14- 296.84]  Então você vai mandar sim pro anti-gravity.
+[ 296.92- 300.40]  Eu quero que você crie um cérebro pra esse projeto, projeto local, pra que a gente
+[ 300.40- 305.58]  recrie esse mesmo estilo fielmente com todas as ideias que eu for te mandar.
+[ 305.58- 309.34]  Não importa se a ideia é sobre futebol ou sobre agricultura,
+[ 309.62- 311.24]  você vai deixar nesse mesmo estilo.
+[ 311.42- 312.16]  Agora é só mandar.
+[ 312.50- 313.10]  E pronto, pessoal.
+[ 313.34- 316.86]  É só você abrir a pasta, que você vai ver aqui, tudo organizado.
+[ 317.00- 320.60]  As sets, em até logotipo, da nossa biblioteca que ele criou.
+[ 321.06- 325.94]  Todos os assets, tudo feito aqui, todos os personagens, cada detalhe.
+[ 326.14- 328.04]  Deixa eu mostrar aqui pra vocês entenderem.
+[ 328.48- 333.70]  Ah, em todas as referências dos vídeos, do carinha lá salvo, chapéu, café, tudo.
+[ 333.70- 336.88]  Só que pra combinar os movimentos e todos esses assets,
+[ 337.12- 339.48]  você precisa falar pra ele criar uma biblioteca visual
+[ 339.48- 342.46]  que facilite o entendimento da própria inteligência artificial.
+[ 342.64- 344.06]  Manda isso pra ele e pronto.
+[ 344.26- 347.24]  Pessoal, você vai ter uma biblioteca nesse estilo aqui,
+[ 347.36- 351.40]  que ela vai conseguir acompanhar tudo, desde código, expressões, tudo, tudo.
+[ 351.58- 354.14]  Se você encontrar um novo vídeo, um novo estilo,
+[ 354.28- 357.26]  é só você falar pra ele atualizar a sua biblioteca.
+[ 357.48- 359.46]  Mas lembrando, ela tá local, tá bom?
+[ 359.78- 362.74]  Ela não vai funcionar na internet, tá aqui no navegador,
+[ 362.74- 365.68]  mas ela só funciona no seu computador, tá bom?
+[ 366.02- 367.04]  Isso é muito legal.
+[ 367.36- 369.30]  Beleza, pessoal, fez a biblioteca.
+[ 369.58- 373.06]  Agora você precisa salvar a skill global desse projeto, tá bom?
+[ 373.26- 376.44]  Então você dá barra, learn e você manda um prompt assim, ó.
+[ 376.56- 379.82]  Eu quero que você salve isso aqui como uma skill, tanto faz, ou um plugin.
+[ 380.26- 383.00]  Todo esse processo pra que a gente consiga recriá-lo toda vez.
+[ 383.16- 386.80]  Sempre confira a biblioteca e siga o mesmo estilo que foi validado.
+[ 387.02- 390.70]  De preferência, siga 100% os vídeos de inspiração do projeto.
+[ 390.70- 391.60]  O que isso significa?
+[ 391.86- 394.04]  Ele sempre vai revisitar aquela identidade.
+[ 394.12- 397.12]  Que se tinha por favor pensar, quando você gera uma foto no chat de EPT,
+[ 397.32- 398.40]  essa primeira foto fica boa,
+[ 398.46- 401.98]  só que se você cria uma foto em cima dessa, a qualidade já fica meio estranha.
+[ 402.20- 403.76]  É exatamente isso que acontece com a skill.
+[ 404.10- 407.86]  Então sempre fala pra ele pegar de inspiração ou projeto raiz
+[ 407.86- 408.94]  que você tá se inspirando.
+[ 409.12- 413.88]  Beleza, a gente já tem o processo salvo, agora só falta o roteiro e a história.
+[ 414.08- 416.40]  E pras histórias, esses canais, eles têm uma fórmula.
+[ 416.56- 419.24]  E ela geralmente começa com um negócio absurdo.
+[ 419.24- 422.60]  Ele vai passar todas as informações, o ano, o lugar, a hora
+[ 422.60- 426.02]  e mostra esse problema crescendo, só que ele fecha com uma virada.
+[ 426.14- 428.90]  Então você vai pedir pro Neon o seguinte, achar uma história real
+[ 428.90- 431.96]  que caiba nessa fórmula e pra ele escrever em um minuto.
+[ 432.10- 434.10]  Só que fala pra ele dividir ela em cenas.
+[ 434.18- 438.90]  Só que a duração dessas cenas tem que ser entre 1 segundo a 1,5 segundos.
+[ 439.02- 441.16]  E quem fala isso não sou eu, é o próprio Mr.
+[ 441.32- 444.02]  Beach, que fala que pra manter a retenção em vídeos dinâmicos
+[ 444.02- 446.56]  é esse tempo aí mudando de cena por cena.
+[ 446.56- 449.16]  E outra coisa, não copie história.
+[ 449.46- 451.84]  Porque o YouTube não monetiza vídeo repetido, tá?
+[ 452.04- 455.10]  Ele tem a gente tá utilizando a ferramenta do próprio Google,
+[ 455.28- 457.04]  que é o dono do YouTube aqui, o anti gravity.
+[ 457.22- 459.60]  Então ele sabe, pessoal, ele leu o vídeo, identifica.
+[ 459.96- 461.54]  Pronto, pessoal, finalizou o seu roteiro.
+[ 461.68- 463.38]  Ele já vai ter as suas próprias vozes.
+[ 463.48- 466.06]  Olha isso aqui, colocou um botão de café grátis da copa.
+[ 466.86- 468.92]  No primeiro dia, ninguém acreditou.
+[ 469.98- 472.64]  Bastou um gole e o escritório virou para isso.
+[ 473.10- 476.02]  Provavelmente tem vozes melhores do que essa, tá bom?
+[ 476.02- 478.40]  Porque a Ia evoluiu muito, ele tá utilizando a voz padrão.
+[ 478.52- 480.56]  Então é só você pedir aqui pra ele, tá?
+[ 480.82- 483.28]  Porque o Google tem Ia de voz de vir de tudo.
+[ 483.46- 485.72]  Agora, vamos falar pra ele fazer todo o plano de cena
+[ 485.72- 488.24]  e falar pra ele criar três vídeos ao mesmo tempo.
+[ 488.32- 489.40]  Ele vai começar a desenvolver os três.
+[ 489.56- 492.18]  Vai ler a biblioteca, vai ler o roteiro, vai criar cena por cena,
+[ 492.36- 493.64]  toda a storytelling e pronto.
+[ 493.86- 494.96]  Você vai ter os três vídeos.
+[ 495.10- 497.26]  E dá pra você fazer vários vídeos aqui, pessoal.
+[ 497.40- 498.28]  Eu já fiz uns dez.
+[ 498.56- 500.72]  E pra provar pra vocês, eu tô no plano de 100 reais,
+[ 500.84- 503.04]  que me dá direito ainda o drive lá do Google.
+[ 503.04- 506.44]  Eu nem tenho acesso a esse carbon aqui, que deve ser excelente também, tá bom?
+[ 506.76- 508.30]  E olha só quanto que eu utilizei, pessoal.
+[ 508.70- 512.20]  A gente produziu vários vídeos e, ó, 62% só.
+[ 512.58- 514.02]  Então tá valendo muito a pena.
+[ 514.24- 517.52]  Fora que você consegue utilizar também os modelos do GPT aqui também.
+[ 517.84- 519.18]  Tá, agora que você entendeu tudo,
+[ 519.52- 521.26]  vamos transformar o seu canal numa máquina?
+[ 521.48- 524.78]  Cara, foque em um canal só, em um nicho específico.
+[ 524.90- 527.46]  Você vai fazer todo esse processo todos os dias,
+[ 527.52- 529.04]  vai publicar três vídeos por dia.
+[ 529.18- 531.80]  Você vai publicar no YouTube, TikTok, Instagram.
+[ 532.72- 533.14]  Incessantemente.
+[ 533.50- 535.54]  No YouTube, você pode ganhar dinheiro com a monetização.
+[ 535.76- 539.74]  Já no Instagram, você pode ganhar dinheiro vendendo seus próprios produtos.
+[ 540.00- 541.94]  E se você entrar lá na comunidade do ultimato,
+[ 542.06- 545.02]  a gente te entrega tudo pra você poder ganhar dinheiro, tá bom?
+[ 545.38- 547.08]  Desde a monetização do Instagram,
+[ 547.32- 550.24]  até te ensinar vários estilos também, como editar.
+[ 550.54- 551.68]  Enfim, muitas coisas.
+[ 551.80- 553.22]  O link tá aqui abaixo, tá bom?
+[ 553.46- 554.60]  E, pessoal, chegou ao fim.
+[ 554.76- 556.32]  Se inscreve no canal, deixa o like aí, por favor.
+[ 556.64- 558.08]  E comenta aí o que você achou, beleza?
+[ 558.60- 559.66]  Valeu, até a próxima.
+[ 605.64- 607.04]  Tchau, tchau, tchau.

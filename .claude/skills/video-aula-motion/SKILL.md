@@ -7,6 +7,9 @@ description: Transforma a narração de uma aula/curso (só o áudio) em vídeo 
 
 Tudo do estilo está em `cerebro-aula/` (comece por `cerebro-aula/LEIA-PRIMEIRO.md`). As regras do cartoon 2D/3D (`cerebro/`) **não** valem aqui, só o princípio: a referência é sempre o vídeo original (`cerebro-aula/referencia/`), nunca uma aula nossa.
 
+## Edição
+Há mais de uma edição (`cerebro-aula/edicoes.md`): **grid1** (azul, cartões, chat; documentos 1–5) e **grid2** (escura, acento lima, chicote com borrão; `cerebro-aula/grid2/LEIA-PRIMEIRO.md`). Use a que o usuário pedir; sem pedido, pergunte ou repita a da aula anterior do curso. Grave `edicao:'grid2'` no roteiro e passe `--edicao grid2` ao comparador. Cores, peças, movimento e som vêm do documento da edição; a referência é o vídeo original dela.
+
 ## Processo
 
 1. **Projeto:** `videos/<aula>/` com `audio/narracao.<ext>`.
@@ -21,7 +24,7 @@ Tudo do estilo está em `cerebro-aula/` (comece por `cerebro-aula/LEIA-PRIMEIRO.
 6. **Prévia:** fotos de instantes com `aula.html?r=...&t=<s>` (Playwright) e confira contra `referencia/quadros-chave/`.
 7. **Som** (`4-som.md`): trilha muda nos passos, corte seco antes do problema/frases fortes, riser antes da virada, poucos efeitos.
 8. **Montar:** `python3 cerebro-aula/motor/montar.py videos/<aula>/roteiro.js 30 4` (30 fps, ~7,5 quadros/s de render: aula de 8 min ≈ 35 min). Em segundo plano, dê limite de tempo de 1 h ou mais: as partes rodam em paralelo e, se a tarefa for interrompida, nada se aproveita. Antes, teste o ritmo num trecho de 60 s (`render.js ... 30 <ini> <fim> 4`) com `comparar_aula.py`.
-9. **Conferir:** folha de contato e `python3 cerebro-aula/motor/comparar_aula.py videos/<aula>/<aula>.mp4 videos/<aula>/comparativo-referencia.jpg`. Medida FORA bloqueia a entrega.
+9. **Conferir:** folha de contato e `python3 cerebro-aula/motor/comparar_aula.py [--edicao grid2] videos/<aula>/<aula>.mp4 videos/<aula>/comparativo-referencia.jpg`. Medida FORA bloqueia a entrega.
 10. **Entregar** com `videos/<aula>/titulo.md` (título, 2–3 alternativas, hashtags).
 
 Se faltar um tipo de cena, ícone ou efeito, acrescente primeiro em `cerebro-aula/` (motor + documento) e só depois use.
