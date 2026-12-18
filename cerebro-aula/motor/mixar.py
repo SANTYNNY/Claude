@@ -88,7 +88,8 @@ def main(rot, saida):
     if S.get('auto', True):
         # referência: efeito audível em só ~3 % das trocas, nas viradas de bloco (orbe/feixe).
         # whoosh em subir/lado e impacto em 'palavra' só quando a cena pede (sfx:'whoosh' / sfx:'impacto')
-        AUTO = {'orbe': ('impacto', .05, -12), 'feixe': ('brilho', .0, -18)}
+        AUTO = {'orbe': ('impacto', .05, -12), 'feixe': ('brilho', .0, -18),
+                'chicote': ('whoosh-chicote', .05, -11)}  # grid2: whoosh em cada chicote (pico no meio do giro, ~11 dB abaixo da voz)
         for c in R.get('cenas', []):
             if c.get('sfx') is False:
                 continue

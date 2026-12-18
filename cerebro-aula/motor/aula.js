@@ -89,9 +89,10 @@ function anim(e,lt,ini,tipo='sobe',dur=.55,saida=null){
   case 'zoom':{const q=EZ.sai(k);tf=`scale(${lerp(.7,1,q)})`;op=cl(k*2);bl=(1-q)*10;break}
   case 'seta':{const q=EZ.aula(k);tf=`translateX(${-(1-q)*70}px)`;op=cl(k*2.5);break}
   case 'nada':break;
+  default:if(ANX[tipo]){const r=ANX[tipo](k,e);tf=r.tf||'';op=r.op??1;bl=r.bl||0}
  }
  if(saida){const s=P(lt,saida[0],saida[1]||.4),q=EZ.entra(s);if(s>0){op*=1-s;bl+=q*18;tf+=` scale(${1+q*.08})`}}
- if(e._flut!==false&&k>=1){const ph=(e._ph??=((parseFloat(e.style.left)||0)*.013+(parseFloat(e.style.top)||0)*.029)%6.28);const tt=lt-ini-dur;tf+=` translateY(${Math.sin(tt*2.2+ph)*20*Math.min(1,tt*2)}px) rotate(${Math.sin(tt*1.1+ph)*.5*Math.min(1,tt*2)}deg)`}
+ if(e._flut!==false&&k>=1){const ph=(e._ph??=((parseFloat(e.style.left)||0)*.013+(parseFloat(e.style.top)||0)*.029)%6.28);const tt=lt-ini-dur;tf+=` translateY(${Math.sin(tt*2.2+ph)*CFG.flut*Math.min(1,tt*2)}px) rotate(${Math.sin(tt*1.1+ph)*.5*Math.min(1,tt*2)}deg)`}
  e.style.transform=base+' '+tf;e.style.opacity=op;e.style.filter=bl>.3?`blur(${bl.toFixed(1)}px)`:'none';
 }
 // texto letra a letra (desfoque + subida), como o "PROBLEMA" de 0:09,9
@@ -103,6 +104,8 @@ function typed(txt,lt,ini,cps){const n=Math.floor(cl((lt-ini)*cps,0,txt.length))
 
 /* ---------- tipos de cena (L-xx) ---------- */
 const T={};
+const ANX={},TRX={};   // entradas e transições extras (edições, ex.: grid2)
+const CFG={batGap:1.7,quadroEsc:1,deriva:.18,flut:20,batDur:.9,escala:1}; // ajustes de câmera por edição
 
 // L01 Passo + título (com cartão opcional à esquerda)
 T.titulo=c=>{const el=mk('div','cena');const img=c.img?place(mk('div','cartao',null,`<img src="${src(c.img)}">`),330,90,520,900):null;
@@ -472,9 +475,11 @@ function trans(tipo,k,papel){ // papel: 'entra' | 'sai'; devolve {tf,op,bl}
   case 'lado':return papel==='entra'?{tf:`translateX(${(1-q)*W*1.05}px)`}:{tf:`translateX(${-q*W*1.05}px)`};
   case 'zoom':{const s=EZ.aula(k);return papel==='entra'?{tf:`scale(${lerp(.62,1,s)})`,op:cl(k*2.2),bl:(1-s)*16}:{tf:`scale(${1+EZ.entra(k)*.55})`,op:1-cl(k*1.8),bl:EZ.entra(k)*20}}
   case 'feixe':case 'orbe':case 'dissolve':return papel==='entra'?{op:cl((k-.25)/.5),bl:(1-cl((k-.2)/.6))*12}:{op:1-cl(k/.55),bl:cl(k/.55)*12};
-  default:return papel==='entra'?{}:{op:0};
+  default:if(TRX[tipo])return TRX[tipo](k,papel);return papel==='entra'?{}:{op:0};
  }
 }
+// edições (grid2…): registram tipos de cena, entradas, transições e ajustes antes da montagem
+(window.AULA_EXT||[]).forEach(f=>f({R,W,H,T,ANX,TRX,TRD,CFG,EZ,P,cl,lerp,mk,place,anim,letras,animLetras,fmt,typed,ic,ICON,src,capa,palco,bez}));
 
 /* ---------- montagem ---------- */
 const CS=(R.cenas||[]).slice().sort((a,b)=>a.t-b.t);
@@ -487,16 +492,16 @@ const QUADROS=[{s:0,x:0,y:0},{s:.13,x:-110,y:-45},{s:.04,x:90,y:20},{s:.17,x:40,
 CS.forEach((c,i)=>{if(R.batidas===false||c.batidas===false){c._bat=[];return}
  if(Array.isArray(c.batidas)){c._bat=c.batidas.slice().sort((a,b)=>a-b);return}
  const fim=c._dur-.9,b=[];let ult=0;
- for(const e of (c.em||[]).slice().sort((a,b)=>a-b)){if(e>=.9&&e<=fim&&e-ult>=1.2){b.push(e);ult=e}}
+ for(const e of [].concat(c.em??[]).slice().sort((a,b)=>a-b)){if(e>=.9&&e<=fim&&e-ult>=1.2){b.push(e);ult=e}}
  const todos=[0,...b,c._dur].sort((a,b)=>a-b),out=[];
  for(let j=0;j<todos.length-1;j++){const a=todos[j],z=Math.min(todos[j+1],fim+.9),g=z-a;if(j>0)out.push(a);
-  if(g>2.2){const n=Math.ceil(g/1.7)-1;for(let m=1;m<=n;m++){const x=a+g*m/(n+1);if(x<=fim)out.push(+x.toFixed(2))}}}
+  if(g>CFG.batGap+.5){const n=Math.ceil(g/CFG.batGap)-1;for(let m=1;m<=n;m++){const x=a+g*m/(n+1);if(x<=fim)out.push(+x.toFixed(2))}}}
  c._bat=out.sort((a,b)=>a-b)});
 // cenas largas (texto de borda a borda) reenquadram menos, para nada sair da tela
 const AMP={numero:.65,numeros:.6,fluxo:.55,palavra:.6,resultados:.55,lista:.6,compara:.6,titulo:.7,icones:.8,checklist:.8,janela:.75,chat:.75,tempo:.65,cartoes:.8,pasta:.85,logo:.95,imagem:.8};
 // caixa do conteúdo da cena (medida uma vez, com tudo já entrado), para a câmera nunca empurrar nada para fora da tela
 function caixa(f,c){if(f._cx)return f._cx;const el=f.el,old=el.style.transform,oldD=el.style.display;el.style.display='block';el.style.transform='none';
- const lt=Math.min(c._dur,Math.max(c.trd+.9,1.6,...(c.em||[]).map(x=>x+1),(c.emDestaque||0)+.6));f.upd(lt);
+ const lt=Math.min(c._dur,Math.max(c.trd+.9,1.6,...[].concat(c.em??[]).map(x=>x+1),(c.emDestaque||0)+.6));f.upd(lt);
  const P=palco.getBoundingClientRect(),sc=P.width/W;let x1=1e9,x2=-1e9,y1=1e9,y2=-1e9;
  const add=r=>{if(r.width<2||r.height<2)return;x1=Math.min(x1,(r.left-P.left)/sc);x2=Math.max(x2,(r.right-P.left)/sc);y1=Math.min(y1,(r.top-P.top)/sc);y2=Math.max(y2,(r.bottom-P.top)/sc)};
  const tw=document.createTreeWalker(el,NodeFilter.SHOW_TEXT);const rg=document.createRange();let n;while(n=tw.nextNode()){if(!n.textContent.trim())continue;rg.selectNodeContents(n);for(const r of rg.getClientRects())add(r)}
@@ -509,8 +514,8 @@ function limita(bx,tx,ty,S){const mx=56,my=40;const lw=bx.x2-bx.x1,lh=bx.y2-bx.y
  tx=cl2(tx,mx-W/2-S*(bx.x1-W/2),W-mx-W/2-S*(bx.x2-W/2));ty=cl2(ty,my-H/2-S*(bx.y1-H/2),H-my-H/2-S*(bx.y2-H/2));return [tx,ty,S]}
 function quadro(c,lt){const a=c.amp??AMP[c.tipo]??.7,q=quadro0(c,lt);return {s:q.s*a,x:q.x*a,y:q.y*a,a}}
 function quadro0(c,lt){const B=c._bat;let j=-1;for(let n=0;n<B.length;n++){if(lt>=B[n])j=n;else break}
- if(j<0)return QUADROS[0];const de=QUADROS[j%QUADROS.length],para=QUADROS[(j+1)%QUADROS.length],k=EZ.aula(P(lt,B[j],.9));
- return {s:lerp(de.s,para.s,k),x:lerp(de.x,para.x,k),y:lerp(de.y,para.y,k)}}
+ if(j<0)return QUADROS[0];const de=QUADROS[j%QUADROS.length],para=QUADROS[(j+1)%QUADROS.length],k=EZ.aula(P(lt,B[j],CFG.batDur)),q=CFG.quadroEsc;
+ return {s:lerp(de.s,para.s,k)*q,x:lerp(de.x,para.x,k)*q,y:lerp(de.y,para.y,k)*q}}
 const built=new Map();
 function get(i){if(!built.has(i)){const c=CS[i];const f=(T[c.tipo]||T.palavra)(c);f.el.style.display='none';cenasEl.appendChild(f.el);built.set(i,f)}return built.get(i)}
 // cruzes do fundo (grade de "+" como na referência)
@@ -540,12 +545,12 @@ function seek(t){
  for(let i=0;i<CS.length;i++){const c=CS[i],nx=CS[i+1];
   const visIni=c.t,visFim=nx?nx.t+nx.trd:c.fim;if(t<visIni||t>visFim)continue;
   const f=get(i);f.el.style.display='block';const lt=t-c.t;f.upd(lt);
-  let tf='',op=1,bl=0;
+  let tf='',op=1,bl=0,mb=0;
   // deriva da "câmera" dentro da cena (CV-04)
-  const kd=EZ.suave(P(lt,0,Math.max(1,c._dur)));const dv=c.deriva??.18,lado=(i%2?1:-1);const qd=quadro(c,lt);const dl=Math.min(c._dur*34,260)*Math.max(qd.a,.7)*dv/.18;const [ctx,cty,cS]=(c.livre?(a,b,d)=>[a,b,d]:(x,y,z)=>limita(caixa(f,c),x,y,z))(lado*kd*dl+qd.x,-dv*kd*160*qd.a+qd.y,(1+dv*kd*qd.a)*(1+qd.s));f.upd(lt);tf+=` translate(${ctx}px,${cty}px) scale(${cS})`;if(t>=c.t)camFundo=quadro0(c,lt);
-  if(lt<c.trd&&i>0){const r=trans(c.ent,lt/c.trd,'entra');tf=(r.tf||'')+tf;op*=r.op??1;bl+=r.bl||0}
-  if(nx&&t>nx.t){const r=trans(nx.ent,cl((t-nx.t)/nx.trd),'sai');tf=(r.tf||'')+tf;op*=r.op??1;bl+=r.bl||0}
-  f.el.style.transform=tf;f.el.style.opacity=op;f.el.style.filter=bl>.3?`blur(${bl.toFixed(1)}px)`:'none';f.el.style.zIndex=i;
+  const kd=EZ.suave(P(lt,0,Math.max(1,c._dur)));const dv=c.deriva??CFG.deriva,lado=(i%2?1:-1);const qd=quadro(c,lt);const dl=Math.min(c._dur*34,260)*Math.max(qd.a,.7)*dv/.18;const [ctx,cty,cS]=(c.livre?(a,b,d)=>[a,b,d]:(x,y,z)=>limita(caixa(f,c),x,y,z))(lado*kd*dl+qd.x,-dv*kd*160*qd.a+qd.y,(1+dv*kd*qd.a)*(1+qd.s)*(c.escala??(TELAS.has(c.tipo)?1:CFG.escala)));f.upd(lt);tf+=` translate(${ctx}px,${cty}px) scale(${cS})`;if(t>=c.t)camFundo=quadro0(c,lt);
+  if(lt<c.trd&&i>0){const r=trans(c.ent,lt/c.trd,'entra');tf=(r.tf||'')+tf;op*=r.op??1;bl+=r.bl||0;mb+=r.mb||0}
+  if(nx&&t>nx.t){const r=trans(nx.ent,cl((t-nx.t)/nx.trd),'sai');tf=(r.tf||'')+tf;op*=r.op??1;bl+=r.bl||0;mb+=r.mb||0}
+  f.el.style.transform=tf;f.el.style.opacity=op;f.el.style.filter=mb>1?`url(#mb${Math.min(12,Math.round(mb/8))})`+(bl>.3?` blur(${bl.toFixed(1)}px)`:''):(bl>.3?`blur(${bl.toFixed(1)}px)`:'none');f.el.style.zIndex=i;
   // efeitos de tela na entrada
   if(i>0&&(c.ent==='feixe'||c.ent==='orbe'||c.flash)&&lt<c.trd+.2){const k=cl(lt/(c.trd+.2));
    if(c.ent==='feixe'){const e=fxNode(i,'feixe');e.style.display='block';e.style.left=(lerp(-600,W+200,EZ.aula(k)))+'px';e.style.opacity=Math.sin(k*Math.PI)}

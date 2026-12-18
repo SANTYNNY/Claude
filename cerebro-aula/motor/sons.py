@@ -206,12 +206,43 @@ def trilha_aula(compassos=16, nome='aula', bateria=True):
     save('trilha-' + nome, None, x)
 
 
+def trilha_grid2(compassos=16, nome='grid2'):
+    """TRI-06 (edição grid2): batida eletrônica leve em meio-tempo (130 BPM sentido como 65), sub-baixo e pad escuro
+    em Lá menor, sem melodia na frente — como a trilha medida na referência do grid2, mas calma e baixa para aula."""
+    bpm = 130; bt = 60 / bpm; d = compassos * 4 * bt
+    L = np.zeros(int(d * SR) + SR); Rr = np.zeros_like(L)
+    prog = [(45, [57, 60, 64]), (41, [57, 60, 65]), (48, [55, 60, 64]), (43, [55, 59, 62])]  # Am F C G
+    for c in range(compassos):
+        raiz, ac = prog[(c // 2) % 4]; t0 = c * 4 * bt
+        if c % 2 == 0:
+            for j, n in enumerate(ac):
+                pd = pad(NOTA(n), 8 * bt) * .05; poe(L, pd * (1.1 - j * .15), t0); poe(Rr, pd * (.8 + j * .15), t0)
+        for b in (0, 1.5, 2.75):  # sub-baixo sincopado
+            sb = baixo(NOTA(raiz - 12), .9 * bt) * .3; poe(L, sb, t0 + b * bt); poe(Rr, sb, t0 + b * bt)
+        k = kick() * .34; poe(L, k, t0); poe(Rr, k, t0)
+        if c % 2: poe(L, kick() * .2, t0 + 2.5 * bt); poe(Rr, kick() * .2, t0 + 2.5 * bt)
+        sn = bandpass(ruido(.22), 700, 4500) * np.exp(-t_(.22) * 16) * .15; poe(L, sn * .9, t0 + 2 * bt); poe(Rr, sn, t0 + 2 * bt)
+        for h in range(8):
+            g = .16 if h % 2 else .1; x = hat() * g; poe(L, x * .8, t0 + h * bt / 2); poe(Rr, x, t0 + h * bt / 2 + .004)
+    x = np.stack([L, Rr], 1)[:int(d * SR)]
+    from numpy.fft import rfft, irfft
+    for ch in range(2):
+        X_ = rfft(x[:, ch]); fr = np.fft.rfftfreq(len(x), 1 / SR); X_ *= 1 / np.sqrt(1 + (fr / 5200) ** 4); x[:, ch] = irfft(X_, len(x))
+    f = int(.05 * SR); x[:f] *= np.linspace(0, 1, f)[:, None]; x[-f:] *= np.linspace(1, 0, f)[:, None]
+    save('trilha-' + nome, None, x)
+
+
+def whoosh_chicote():
+    """SFX-12 (grid2): whoosh do chicote horizontal. Pico em 0,15 s (coloque 0,05 s antes do corte), cai em 0,35 s."""
+    w = whoosh(.5, 180, 5200, .3); save('whoosh-chicote', None, pan(w, .7, -.7))
+
+
 if __name__ == '__main__':
     os.makedirs(OUT, exist_ok=True)
-    gerar_sfx()
-    trilha_aula(); trilha_aula(nome='aula-calma', bateria=False)
-    for t in ('animada', 'neutra', 'tensao', 'aula', 'aula-calma'):
-        if t not in ('aula', 'aula-calma'): trilha(t)
+    gerar_sfx(); whoosh_chicote()
+    trilha_aula(); trilha_aula(nome='aula-calma', bateria=False); trilha_grid2()
+    for t in ('animada', 'neutra', 'tensao', 'aula', 'aula-calma', 'grid2'):
+        if t not in ('aula', 'aula-calma', 'grid2'): trilha(t)
         w = os.path.join(OUT, f'trilha-{t}.wav')  # trilhas ficam em mp3 (menores no repositório)
         os.system(f'ffmpeg -v error -y -i "{w}" -b:a 192k "{w[:-4]}.mp3" && rm "{w}"')
     print('sons gerados em', os.path.abspath(OUT), sorted(os.listdir(OUT)))

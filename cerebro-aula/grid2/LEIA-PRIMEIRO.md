@@ -146,6 +146,16 @@ Diferença do grid1: aqui a trilha some no miolo, e o efeito sonoro principal é
 
 ---
 
+## 4b. No motor
+
+- Ative com `edicao:'grid2'` no roteiro. O módulo é `motor/aula-grid2.js` (carregado antes de `aula.js`; usa os ganchos `AULA_EXT`, `ANX`, `TRX`, `CFG`).
+- Fontes: `motor/fontes/InstrumentSerif-*.ttf` (licença OFL).
+- Tipos de cena: `g_icones`, `g_frase`, `g_numero`, `g_anel`, `g_caixas`, `g_trilha`, `g_cartao`, `g_compara`, `g_linha`, `g_lista`, `g_tag`, `g_capas`, `g_cartaz`, `g_fim`. As telas do grid1 (youtube, busca...) também valem e ganham rótulo lima. Modelo com um de cada: `videos/aula-demo-grid2/roteiro.js`.
+- Transição `chicote` (TR2-01): 0,45 s, curva `bez(.6,0,.2,1)`, desliza W·1,08 com borrão horizontal. Entradas `g2`, `g2mola`, `pouso`, `desce`.
+- Câmera que passou no comparador: `batGap 1.8, quadroEsc 1.6, batDur .5, deriva .2, flut 8, escala 1.22` (telas ficam em escala 1).
+- Som: TRI-06 `trilha-grid2` e SFX-12 `whoosh-chicote` (posto sozinho em cada chicote).
+- Aula feita: `videos/aula-monetizacao/`.
+
 ## 5. Comparar antes de entregar
 
 ```bash

@@ -25,7 +25,7 @@ cerebro-aula/
 ├─ edicoes.md    registro das edições (grid1, grid2)
 ├─ grid2/        documento e referência original da edição grid2
 ├─ referencia/   (grid1) folhas de contato (3 s), tiras de transição (25 q/s), quadros-chave, espectros, dados (transcrição, eventos, métricas)
-├─ motor/        aula.html + aula.css + aula.js (cenas), render.js, sons.py, mixar.py, transcrever.py, montar.py, comparar_aula.py
+├─ motor/        aula.html + aula.css + aula.js (cenas), render.js, sons.py, mixar.py, limpar_voz.py, aula-grid2.js (edição grid2), transcrever.py, montar.py, comparar_aula.py
 ├─ capas/        capas de YouTube do usuário, por nicho (futebol, curiosidade)
 ├─ sons/         efeitos e trilhas sintetizados (sem direitos autorais)
 └─ projetos/     quadros dos vídeos do usuário para usar como exemplo
@@ -33,6 +33,7 @@ cerebro-aula/
 
 ## Comandos
 ```bash
+python3 cerebro-aula/motor/limpar_voz.py videos/<aula>/audio/narracao-original.mp3 videos/<aula>/audio/narracao.mp3   # voz limpa (Demucs + filtros)
 python3 cerebro-aula/motor/transcrever.py videos/<aula>/audio/narracao.mp3 videos/<aula>/build
 python3 cerebro-aula/motor/montar.py videos/<aula>/roteiro.js
 python3 cerebro-aula/motor/comparar_aula.py videos/<aula>/<aula>.mp4 videos/<aula>/comparativo-referencia.jpg            # grid1

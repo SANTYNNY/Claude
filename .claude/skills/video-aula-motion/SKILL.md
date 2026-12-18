@@ -13,14 +13,15 @@ Há mais de uma edição (`cerebro-aula/edicoes.md`): **grid1** (azul, cartões,
 ## Processo
 
 1. **Projeto:** `videos/<aula>/` com `audio/narracao.<ext>`.
-2. **Transcrever:** `python3 cerebro-aula/motor/transcrever.py videos/<aula>/audio/narracao.mp3 videos/<aula>/build` → `palavras.json` e `frases.txt`. Corrija nomes próprios (Claude, Claude Code, skill, MCP...).
+2. **Limpar a voz:** `python3 cerebro-aula/motor/limpar_voz.py videos/<aula>/audio/narracao-original.mp3 videos/<aula>/audio/narracao.mp3` (Demucs + redução de ruído, sem ruído de fundo).
+   **Transcrever:** `python3 cerebro-aula/motor/transcrever.py videos/<aula>/audio/narracao.mp3 videos/<aula>/build` → `palavras.json` e `frases.txt`. Corrija nomes próprios (Claude, Claude Code, skill, MCP...).
 3. **Mapear a aula** (`1-analise-referencia.md` §3): gancho, problema, virada, passos, fecho. Marque cada "próximo passo".
 4. **Decupar** em `videos/<aula>/decupagem.md`: uma linha por cena, com tempo, frase, tipo L, transição TR, entrada EL e som. Regras:
    - **ilustração literal**: cada substantivo forte vira objeto na tela (ferramenta → `logo`/`icones`; número → `numero`/`numeros`; prompt → `chat`; arquivo → `janela`; lista → `lista`; comparação → `compara`);
    - algo novo a cada ~1,9 s; cena nova a cada 2–5 s; elemento entra 0,3–0,5 s **antes** da palavra;
    - cada passo abre com `titulo` ("Passo 0N");
    - use exemplos reais do usuário (`5-meus-projetos.md`) quando a fala for sobre o que dá para fazer com o Claude.
-5. **Roteiro:** `videos/<aula>/roteiro.js` (`window.ROTEIRO = {base:'../', audio:'../../videos/<aula>/audio/narracao.mp3', duracao, cenas:[...], som:{...}, cursor:[...]}`). Modelo completo: `videos/aula-demo/roteiro.js`. Caminhos são relativos a `cerebro-aula/`.
+5. **Roteiro:** `videos/<aula>/roteiro.js` (`window.ROTEIRO = {base:'../', audio:'../../videos/<aula>/audio/narracao.mp3', duracao, cenas:[...], som:{...}, cursor:[...]}`). Modelo completo: `videos/aula-demo/roteiro.js` (grid1) ou `videos/aula-demo-grid2/roteiro.js` (grid2, com `edicao:'grid2'`). Caminhos são relativos a `cerebro-aula/`.
 6. **Prévia:** fotos de instantes com `aula.html?r=...&t=<s>` (Playwright) e confira contra `referencia/quadros-chave/`.
 7. **Som** (`4-som.md`): trilha muda nos passos, corte seco antes do problema/frases fortes, riser antes da virada, poucos efeitos.
 8. **Montar:** `python3 cerebro-aula/motor/montar.py videos/<aula>/roteiro.js 30 4` (30 fps, ~7,5 quadros/s de render: aula de 8 min ≈ 35 min). Em segundo plano, dê limite de tempo de 1 h ou mais: as partes rodam em paralelo e, se a tarefa for interrompida, nada se aproveita. Antes, teste o ritmo num trecho de 60 s (`render.js ... 30 <ini> <fim> 4`) com `comparar_aula.py`.

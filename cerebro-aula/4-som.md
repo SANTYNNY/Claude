@@ -36,6 +36,8 @@ Medido separando voz e fundo do vídeo de referência (Demucs) e lendo o espectr
 | TRI-03 | `trilha-tensao` | problema / dor | — |
 | TRI-04 | `trilha-aula` | **padrão para aula**: lo-fi calmo, 82 BPM, piano elétrico, baixo macio, bateria escovada | aula inteira |
 | TRI-05 | `trilha-aula-calma` | o mesmo sem bateria | trechos de história/"antes" |
+| TRI-06 | `trilha-grid2` | **edição grid2**: 130 BPM em meio-tempo, pad Am F C G, sub-baixo, bateria macia, filtro em 5,2 kHz | aula grid2 (some no miolo) |
+| SFX-12 | `whoosh-chicote` | whoosh da transição chicote (TR2-01), entra sozinho no mixador | cada chicote do grid2 |
 
 **Aula narrada:** use TRI-04/05 a **−25 dB** da voz (pedido do usuário: música "de boa, pra aula, e baixa"). As trilhas animada/tensão (122 BPM) ficam para vídeos de ritmo de anúncio.
 

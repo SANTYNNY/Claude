@@ -15,9 +15,10 @@
 </div>
 <script>
 // O roteiro vem por ?r=caminho/roteiro.js (relativo a esta página) ou já carregado em window.ROTEIRO.
+// As edições (aula-grid2.js…) carregam antes do motor e só agem se o roteiro pedir (edicao:'grid2').
 (function(){const q=new URLSearchParams(location.search).get('r');
- if(q){const s=document.createElement('script');s.src=q;s.onload=()=>{const m=document.createElement('script');m.src='aula.js';document.body.appendChild(m)};document.body.appendChild(s)}
- else{const m=document.createElement('script');m.src='aula.js';document.body.appendChild(m)}})();
+ const carrega=(l,fim)=>{if(!l.length)return fim&&fim();const s=document.createElement('script');s.src=l[0];s.onload=()=>carrega(l.slice(1),fim);document.body.appendChild(s)};
+ carrega([...(q?[q]:[]),'aula-grid2.js','aula.js'])})();
 </script>
 </body>
 </html>
