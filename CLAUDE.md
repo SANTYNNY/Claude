@@ -9,6 +9,9 @@ Tudo para recriar o estilo com **qualquer tema** (futebol, agricultura, Bíblia,
 - **Para tema novo:** `cerebro/6-temas/temas.md`. **Projeto novo:** `python3 cerebro/7-motor/novo_projeto.py <nome>`.
 - **Depois de acrescentar algo** (personagem, cenário, ficha, miniatura), rode `python3 cerebro/7-motor/ferramentas/gerar_biblioteca_visual.py`.
 
+## Segundo estilo: aula em motion graphics (`cerebro-aula/`)
+Para **aulas/cursos narrados** (o usuário manda só o áudio), use `cerebro-aula/LEIA-PRIMEIRO.md` e a skill `video-aula-motion`. As regras de personagem/cenário 3D abaixo valem só para o estilo cartoon; na aula valem a gramática, as curvas CV, as transições TR e o som de `cerebro-aula/`, e a referência é o vídeo original analisado em `cerebro-aula/referencia/`. Antes de entregar, rode `python3 cerebro-aula/motor/comparar_aula.py <video.mp4> <saida.jpg>` (medida FORA bloqueia).
+
 ## Referência principal (obrigatório)
 - O padrão de qualidade são **sempre os vídeos de inspiração originais** (`cerebro/5-referencias/`). **Nunca use um vídeo nosso como referência visual.** Os vídeos já feitos servem só como código reutilizável. Assim a qualidade não cai a cada vídeo.
 - O processo completo está na skill `video-cartoon-2d-3d` (`.claude/skills/video-cartoon-2d-3d/SKILL.md`). Use-a para todo vídeo novo ou refino.

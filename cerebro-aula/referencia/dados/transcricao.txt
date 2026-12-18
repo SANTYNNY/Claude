@@ -1,0 +1,127 @@
+[   0.00-   4.24]  Esse canal aqui está pegando milhões de views com esse novo estilo de animação, e eu consegui
+[   4.24-   9.32]  chegar nesse resultado utilizando o novo modelo do chat GPT, o 6.3 Astra.
+[   9.48-  13.52]  Só que tem um problema, se você for tentar fazer, você provavelmente vai mandar os vídeos
+[  13.52-  18.32]  do canal dele pra ia e pedir pra ele copiar, e vai acontecer duas coisas, ou seu computador
+[  18.32-  22.68]  vai travar de tão pesado que vai ser isso, ou simplesmente vai ter um resultado horrível
+[  22.68-  23.40]  igual a esse aqui.
+[  23.60-  27.94]  Mas relaxa, porque existe um método pra chegar nesse nível de qualidade sem precisar
+[  27.94-  33.06]  ter computador potente e utilizando apenas o chat GPT sem nenhuma ia a mais pra pagar.
+[  33.32-  35.94]  Então se inscreve no canal e bora criar o seu próprio estilo.
+[  36.12-  39.70]  Primeiro de tudo, você vai separar alguns dos melhores vídeos do canal que você quer
+[  39.70-  41.20]  utilizar como referência.
+[  41.36-  44.00]  Nesse caso, eu vou utilizar desse canal aqui do zelva.
+[  44.12-  48.28]  Então, vamos adicionar esses vídeos ao chat GPT e enviar os primeiros prontes, que
+[  48.28-  51.08]  inclusive eu deixei tudo aqui na descrição passo a passo.
+[  51.22-  56.74]  Beleza, a gente quer identificar 4 coisas, a estética, a movimentação dos personagens,
+[  56.74-  59.04]  a câmera e o ritmo da edição.
+[  59.26-  61.78]  É tudo isso que esse prompt que você mandou se resume.
+[  62.06-  64.78]  Depois que você mandou isso, ele vai fazer toda essa análise.
+[  64.86-  68.08]  E agora, olha no passo 2, repara nesse movimento de câmera.
+[  68.32-  73.70]  Se você pedir pra ia aproximar a câmera lentamente, ela vai interpretar isso da maneira
+[  73.70-  74.34]  que ela quiser.
+[  74.66-  77.92]  Então, por exemplo, se você mandar assim, ai, ai, eu quero criar nesse estilo aqui
+[  77.92-  78.86]  lá, não vai conseguir.
+[  79.24-  84.06]  Então, você precisa ensinar o chat GPT a definir aonde que a câmera começa,
+[  84.06-  88.28]  aonde que ela termina e quanto tempo leva esse movimento, porque assim você consegue
+[  88.28-  89.30]  ter muito mais controle.
+[  89.50-  90.76]  Ah, mas como que eu faço isso?
+[  90.92-  94.50]  Seguinte, bora pedir pro chat GPT utilizar 3 técnicas aqui.
+[  94.74-  98.36]  A primeira é extrair e organizar os frames pra comparar as cenas.
+[  98.72- 102.20]  A segunda é medir os movimentos de câmera e dos personagens.
+[ 102.50- 106.20]  Já a terceira é identificar as cores, as texturas e a iluminação.
+[ 106.54- 111.06]  E sim, são só essas 3 técnicas, porque assim a gente transforma um estilo de animação
+[ 111.06- 114.78]  em instruções que podem ser reproduzidas através de código.
+[ 115.18- 118.46]  Não, relaxa que isso aqui não é difícil, né, coisa de programador.
+[ 118.72- 124.14]  Porque a ia vai literalmente trabalhar apenas com números e isso vai otimizar muito mais
+[ 124.14- 126.92]  o trabalho dela entender o que você realmente quer.
+[ 127.54- 132.58]  Então, toda essa informação é compactada, apenas pra ia entender e isso ninguém fala.
+[ 132.78- 136.94]  Mas ainda não acabou, porque agora a gente precisa descobrir como esse canal conta
+[ 136.94- 140.02]  essas histórias, porque não é qualquer história, tá bom?
+[ 140.02- 144.84]  Então primeiro de tudo, reparem como ele começa apresentando uma situação absurda.
+[ 144.96- 150.44]  Olha só como ele vai desenvolvendo o problema e ainda consegue manter a curiosidade e a revelação
+[ 150.44- 151.26]  até o final.
+[ 151.58- 156.10]  Pra gente reproduzir isso nos nossos vídeos, não é copiar os vídeos dele, é a proposta
+[ 156.10- 157.28]  desse vídeo nem é essa.
+[ 157.36- 161.94]  Então, o que você precisa fazer é pro chat GPT transcrever todos aqueles vídeos
+[ 161.94- 167.02]  que a gente viu lá no início pra conseguir identificar os padrões de narrativa.
+[ 167.02- 172.28]  Porque aí sim, a gente consegue pedir umas 10 novas ideias de histórias e escolher a mais
+[ 172.28- 174.70]  interessante e conseguir desenvolver o primeiro roteiro.
+[ 174.96- 179.12]  Não, então você não precisa ter uma ideia genial, nem nada do tipo, porque como ele
+[ 179.12- 183.38]  já aprendeu aquela anatomia, basta você mandar, sei lá, talvez uma ideia muito viral
+[ 183.38- 187.34]  ou algo que tá acontecendo agora, que ele vai conseguir transformar nesse mesmo
+[ 187.34- 187.78]  estilo.
+[ 187.96- 188.62]  Próximo passo.
+[ 189.00- 193.80]  Bora começar a utilizar o Codex, o Codex ele fica dentro do chat GPT, agora a gente
+[ 193.80- 199.54]  precisa fazer o chat GPT criar as cenas e pra isso a gente precisa utilizar o Blender, não
+[ 199.54- 205.44]  precisa de computador bom, porque eu descobri um repositório que clonou o Blender e chega
+[ 205.44- 211.32]  a ser 10 vezes ou até 15 vezes mais leve do que o Blender e olha a comparação dos
+[ 211.32- 215.58]  dois resultados, um foi feito no Blender e o outro foi feito sem o Blender, praticamente
+[ 215.58- 220.32]  não há mudanças, porque esse repositório conseguiu reescrever o Blender inteiro em
+[ 220.32- 224.94]  rust, você não precisa entender isso, mas ou seja o Blender ficou muito mais leve e roda
+[ 224.94- 225.78]  até numa batata.
+[ 225.98- 229.86]  Então beleza, agora que você instalou esse repositório, que é só clicar nesse botão
+[ 229.86- 235.26]  aqui e mandar pro chat GPT instalar, a gente precisa criar uma biblioteca como seus personagens,
+[ 235.62- 241.16]  as articulações, expressões faciais, cenário e os movimentos da câmera, pra gente conseguir
+[ 241.16- 246.08]  reutilizar esses elementos aí em outros vídeos também, porque se você não criar
+[ 246.08- 250.70]  essa biblioteca, ele vai ficar recriando o personagem toda vez e não é isso que você
+[ 250.70- 250.96]  quer.
+[ 251.22- 256.08]  Beleza, próximo passo, a gente já tem o roteiro, a biblioteca visual, as instruções de movimento
+[ 256.08- 261.08]  e também já tem o Blender que é leve pra gente criar as animações, só que em vez
+[ 261.08- 266.44]  de você criar um vídeo inteiro, você precisa fazer uma coisa muito importante, criar
+[ 266.44- 271.38]  apenas os primeiros 15 segundos, sim, porque você precisa saber qual é o direcionamento,
+[ 271.38- 275.90]  então aqui a gente já consegue corrigir os movimentos, a iluminação, a aparência dos
+[ 275.90- 280.80]  personagens antes de produzir qualquer outra cena e isso aí também economiza processamento
+[ 280.80- 281.30]  e tokens.
+[ 281.66- 286.64]  Agora sim, a gente validou o primeiro resultado, então é só ir concertando algumas coisas
+[ 286.64- 291.56]  como expressões, animações e é normal dar a errar, ah meu primeiro resultado ficou
+[ 291.56- 296.60]  ruim, é normal, pelo menos você vai fazer umas 5 tentativas ali e vai ficar ruim,
+[ 296.60- 302.26]  só que o GPT 6.3 Astra, ele tá incrível, ele tá errando muito menos e fazendo muito
+[ 302.26- 308.10]  mais rápido e o propósito desse modelo pelo que eu vi foi sim trabalhar nessa parte audiovisual,
+[ 308.22- 311.90]  né, fazer esses vídeos que nós estamos fazendo aqui, então ele é otimizado pra isso.
+[ 312.02- 316.10]  Beleza, chega de enrolação, bora pro próximo passo que é gerar a narração, e aqui
+[ 316.10- 320.64]  tem duas ferramentas, o 11 Labs que é pago ou o Voice Box, que é uma alternativa
+[ 320.64- 326.00]  gratuita no seu computador, ele roda localmente, então pra instalar o Voice Box você
+[ 326.00- 330.14]  entra ali no repostório que eu deixei aqui na descrição, tá com tudo lá, tá com Blender,
+[ 330.44- 334.80]  Voice Box, tudo que você precisar, você clica ali, manda pro Codex e ele vai instalar, pronto,
+[ 335.04- 338.98]  você não precisa mexer na interface do Voice Box, tá bom, você só fala pro Codex que
+[ 338.98- 343.04]  você quer clonar a sua voz e fala pra ele configurar tudo lá, instala os modelos
+[ 343.04- 347.60]  que ele precisa, pronto, manda um prompt ali, que ele vai abrir o Voice Box, vai pedir
+[ 347.60- 351.14]  pra você gravar uma amostra da sua voz, então grava ali uns 3 minutos falando
+[ 351.14- 357.24]  ou você consegue a biblioteca nesse site aqui com os presets de voz já prontos, tá bom, caso você
+[ 357.24- 361.58]  não queira gravar a sua voz ou não tenha microfone, beleza, ele que vai mexer lá no Codex vai conseguir
+[ 361.58- 366.04]  gerar essas vozes pra você conseguir fazer o seu vídeo, com o áudio pronto, agora a gente só adiciona
+[ 366.04- 371.26]  ele no projeto e pede pro Codex sincronizar ali com os movimentos, os cortes, os efeitos sonoros
+[ 371.26- 376.54]  ali com a história, e o próprio Codex vai conseguir utilizar o FFM peg pra montar e
+[ 376.54- 381.10]  exportar o nosso vídeo, tá bom, que é uma extensãozinha que eu acho que o Codex já instala
+[ 381.70- 385.72]  automaticamente quando você cita a palavra vídeo, então você não precisa entender o que é isso,
+[ 385.82- 391.14]  que hoje praticamente todo mundo tá utilizando, beleza, próximo passo porque eu não quero ter
+[ 391.14- 396.10]  que repetir agora tudo isso aqui que eu te mostrei toda vez pra gente criar um vídeo,
+[ 396.26- 402.02]  então a gente vai pedir pro Codex transformar tudo isso que nós fizemos em uma skill, inclusive
+[ 402.02- 407.80]  eu deixei a skill gratuita aqui, tá bom, sem curso pago, sem nada, tá bom, você clica aqui instala,
+[ 407.92- 411.24]  mas a única coisa que eu te peço é pra deixar o like e comentar aqui, cara, comenta aí,
+[ 411.32- 415.54]  é a única coisa que eu te peço, tá bom, então você vai chegar no Codex, vai dar um barri skill
+[ 415.54- 421.20]  creator e você vai transformar todo esse processo que você fez em uma skill e você vai subir
+[ 421.20- 426.78]  ela no GitHub, você vai criar um repositório lá, porque assim você não precisa armazenar
+[ 426.78- 431.36]  esse projeto no seu computador, porque ele é muito pesado as vezes, e se você ficar criando
+[ 431.36- 434.92]  vários vídeos, vai chegar um momento que ele vai pesar, então você cria uma conta no GitHub,
+[ 435.44- 440.14]  cria seu primeiro repositório, não, você não precisa saber mexer, tá bom, o Astra agora ele tem
+[ 440.14- 443.94]  um conhecimento absurdo, é muito veloz também pra conseguir configurar tudinho ali pra você,
+[ 444.22- 450.32]  só clica aqui em conectores dentro de plugins aqui do próprio Astra, conecta o MCP ali do
+[ 450.84- 455.18]  GitHub, que ele vai conseguir subir todos os repositórios, todos as suas skills lá e você
+[ 455.18- 459.26]  deixa privadas apenas pro seu uso, tá, a não ser que você queira compartilhar com outras
+[ 459.26- 464.00]  pessoas, igual a mim aqui que eu compartilho com vocês. Agora que você criou a sua skill,
+[ 464.34- 469.82]  é só você dar barra o nome da sua skill e testar o primeiro vídeo, não, você não vai falar pro
+[ 469.82- 474.36]  chat dpt, tem uma ideia genial, cara, a ideia vai ser uma porcaria, então o que você precisa fazer
+[ 474.36- 479.68]  é abrir o seu Instagram e ver a primeira ideia viral, com essa ideia viral você pega esse
+[ 479.68- 485.20]  vídeo, só manda pro chat dpt e fala pra ele criar esse mesmo vídeo, só que baseado nesse
+[ 485.20- 490.32]  estilo de história em três ângulos diferentes, mudando três vezes o hook, e aí você começa
+[ 490.32- 495.22]  a postar. Eu recomendo você postar no Instagram e depois que você adquirir uma base, você consegue
+[ 495.76- 500.42]  monetizar vendendo talvez a sua própria skill ou entrando na nossa comunidade, que a gente
+[ 500.42- 504.64]  disponibiliza vários produtos pra vocês monetizarem também, que tá aqui abaixo, onde a gente tem
+[ 504.64- 510.16]  várias bibliotecas e números na qual você não precisa gastar seus tokens aí à toa, tá
+[ 510.16- 515.72]  bom? Porque lá a gente disponibiliza várias bibliotecas virais, inclusive até ensinar esse
+[ 515.72- 521.08]  tipo de motion que você viu nesse vídeo aqui, que foi inteiramente editado com Astra 6.3, se
+[ 521.08- 525.74]  você for tentar refazer talvez ele não saia igual, porque a gente também tá com uma
+[ 525.74- 530.82]  skill muito boa na qual você aplica e seu vídeo fica desse jeito aqui, editado igual
+[ 530.82- 535.22]  aos dos nossos vídeos. Então se inscreve no canal se você gostou desse vídeo aqui
+[ 535.22- 537.94]  meus amigos, porque aqui tem ouro, porra!

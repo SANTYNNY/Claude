@@ -1,0 +1,49 @@
+# Som
+
+Medido separando voz e fundo do vídeo de referência (Demucs) e lendo o espectro (`referencia/espectros/`).
+
+## O que a referência faz
+1. **Narração contínua**, silêncios cortados (196 palavras/min). A voz domina: −17,8 dBFS.
+2. **Trilha o tempo todo**, cerca de **17 dB abaixo da voz**, ~122 BPM, Ré maior, eletrônica leve (graves + pluck/sinos).
+3. **A trilha conta a história**:
+   - gancho com música alegre e melodia;
+   - **corte seco da trilha** no "PROBLEMA" (0:09,2–0:10,3);
+   - só grave pulsando durante o problema (tensão, sem melodia);
+   - **riser** (subida de ruído) em 0:22 antes do "mas relaxa";
+   - música nova na virada;
+   - depois, **troca de trilha a cada "próximo passo"** (0:34, 0:51, 1:05, 2:09, 3:08, 4:05, 5:10, 6:29, 6:47, 7:43);
+   - cortes de ~1 s na trilha antes de frases fortes.
+4. **Poucos efeitos sonoros.** Só 3 % das transições têm efeito audível. Whoosh/impacto aparecem nas viradas de bloco; o resto é só trilha + voz.
+5. Volume final −14 LUFS.
+
+## Biblioteca (`sons/`, gerada por `motor/sons.py`, sem direitos autorais)
+
+| Código | Arquivo | Uso | Automático em |
+|---|---|---|---|
+| SFX-01 | `whoosh` | troca de cena com empurrão | `ent: subir/descer/lado` |
+| SFX-02 | `whoosh-curto` | cartão/elemento voando | — |
+| SFX-03 | `riser` | 1,6 s subindo, termina na virada | — |
+| SFX-04 | `impacto` | grave + estalo | `ent: orbe`, `tipo: palavra` |
+| SFX-05 | `clique` | clique do cursor | cliques do `cursor` |
+| SFX-06 | `pop` | ícone/selo aparecendo | — |
+| SFX-07 | `digitar` | teclas (use pouco) | — |
+| SFX-08 | `ding` | sucesso / ✓ | — |
+| SFX-09 | `brilho` | cintilar do feixe | `ent: feixe` |
+| SFX-10 | `contador` | número subindo | — |
+| SFX-11 | `erro` | ✗ vermelho | — |
+| TRI-01 | `trilha-animada` | gancho, virada, passos | — |
+| TRI-02 | `trilha-neutra` | explicação longa | — |
+| TRI-03 | `trilha-tensao` | problema / dor | — |
+
+As trilhas sintetizadas funcionam, mas são simples. Para ficar no nível da referência, troque por faixas livres de direitos (mesmo clima, ~120 BPM): no roteiro, `som.trilhas[].arquivo`.
+
+## No roteiro
+```js
+som:{
+  trilhas:[{t:0,nome:'animada'},{t:9.2,nome:'tensao'},{t:23.6,nome:'animada'},{t:36,nome:'neutra'}],
+  cortes:[{t:9.2,dur:1.1}],            // drop antes do "PROBLEMA"
+  sfx:[{t:21.9,nome:'riser',db:-14}],  // extras; o resto sai das transições
+  auto:true
+}
+```
+`db` é relativo à voz (trilha padrão −17 dB). `mixar.py` normaliza o resultado a −14 LUFS.

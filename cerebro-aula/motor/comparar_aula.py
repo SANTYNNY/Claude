@@ -1,0 +1,91 @@
+"""Compara um vídeo nosso com o vídeo de referência ORIGINAL do estilo "aula motion".
+uso: python3 comparar_aula.py <video.mp4> <saida.jpg>
+     python3 comparar_aula.py --medir-referencia <video_referencia.mp4>   (só para regravar referencia/dados/metricas.json)
+
+Mede ritmo (mudanças visuais por minuto, duração das transições, quadros parados), cor (matiz, saturação, brilho)
+e volume (LUFS). Cada medida sai OK ou FORA da faixa tirada da referência. Uma medida FORA bloqueia a entrega.
+Gera também uma folha lado a lado: quadros-chave da referência × quadros do vídeo.
+"""
+import json, os, subprocess, sys
+import numpy as np, cv2
+
+AQUI = os.path.dirname(os.path.abspath(__file__))
+REF = os.path.join(AQUI, '..', 'referencia')
+MET = os.path.join(REF, 'dados', 'metricas.json')
+
+
+def medir(video):
+    cap = cv2.VideoCapture(video); fps = cap.get(5) or 30; passo = max(1, round(fps / 25))
+    prev = None; dif = []; hsv = []; i = 0
+    while True:
+        ok, f = cap.read()
+        if not ok: break
+        if i % passo == 0:
+            s = cv2.resize(f, (160, 90), interpolation=cv2.INTER_AREA); g = cv2.cvtColor(s, cv2.COLOR_BGR2GRAY).astype(np.float32)
+            if prev is not None: dif.append(float(np.mean(np.abs(g - prev))) / 255)
+            prev = g
+            if (i // passo) % 12 == 0: hsv.append(cv2.cvtColor(s, cv2.COLOR_BGR2HSV).reshape(-1, 3).mean(0))
+        i += 1
+    dt = passo / fps; d = np.array(dif); dur = len(d) * dt
+    ev = []; on = None
+    for k, v in enumerate(d):
+        if v > .015 and on is None: on = k
+        if v <= .015 and on is not None:
+            if k - on >= 2: ev.append((on * dt, k * dt))
+            on = None
+    H = np.array(hsv)
+    # matiz média circular (OpenCV: 0–180)
+    ang = H[:, 0] * np.pi / 90; mat = (np.degrees(np.arctan2(np.sin(ang).mean(), np.cos(ang).mean())) % 360)
+    lufs = None
+    try:
+        o = subprocess.run(['ffmpeg', '-hide_banner', '-i', video, '-af', 'ebur128', '-f', 'null', '-'], capture_output=True, text=True).stderr
+        lufs = float(o.rsplit('I:', 1)[1].split('LUFS')[0])
+    except Exception:
+        pass
+    return {
+        'mudancas_por_min': round(len(ev) / dur * 60, 1),
+        'transicao_mediana_s': round(float(np.median([b - a for a, b in ev])) if ev else 0, 2),
+        'intervalo_mediano_s': round(float(np.median(np.diff([a for a, _ in ev]))) if len(ev) > 2 else 0, 2),
+        'parado_pct': round(100 * float((d < .002).mean()), 1),
+        'matiz_graus': round(float(mat), 1),
+        'saturacao': round(float(H[:, 1].mean()), 1),
+        'brilho': round(float(H[:, 2].mean()), 1),
+        'lufs': lufs,
+    }
+
+
+# faixas aceitas em torno da referência (a referência mede: 28/min, 0,52 s, 1,9 s, 28 % parado)
+FAIXAS = {
+    'mudancas_por_min': (14, 40), 'transicao_mediana_s': (.2, .8), 'intervalo_mediano_s': (1.0, 4.0), 'parado_pct': (15, 55),
+    'matiz_graus': None, 'saturacao': None, 'brilho': None, 'lufs': (-16, -12),
+}
+# saturação: a média da referência inclui ~20 % de câmera do apresentador (pouco saturada); os quadros só de
+# motion da referência medem 195–213. Aula só com áudio não tem esse trecho, por isso a tolerância é maior.
+TOL = {'matiz_graus': 25, 'saturacao': 65, 'brilho': 40}
+
+
+def folha(video, saida):
+    qs = sorted(f for f in os.listdir(os.path.join(REF, 'quadros-chave')) if f.endswith('.jpg'))[:6]
+    ref = [cv2.resize(cv2.imread(os.path.join(REF, 'quadros-chave', q)), (480, 270)) for q in qs]
+    cap = cv2.VideoCapture(video); n = int(cap.get(7)); nos = []
+    for k in range(6):
+        cap.set(1, int(n * (k + .5) / 6)); ok, f = cap.read(); nos.append(cv2.resize(f, (480, 270)) if ok else np.zeros((270, 480, 3), np.uint8))
+    lin = lambda L, t: cv2.putText(np.hstack(L), t, (10, 30), cv2.FONT_HERSHEY_SIMPLEX, .9, (0, 255, 255), 2)
+    cv2.imwrite(saida, np.vstack([lin(ref, 'REFERENCIA ORIGINAL'), lin(nos, 'NOSSO VIDEO')]))
+
+
+if __name__ == '__main__':
+    if sys.argv[1] == '--medir-referencia':
+        m = medir(sys.argv[2]); json.dump(m, open(MET, 'w'), indent=1); print(m); sys.exit()
+    video, saida = sys.argv[1], sys.argv[2]
+    ref = json.load(open(MET)); m = medir(video); fora = 0
+    print(f'{"medida":24s} {"referência":>11s} {"nosso":>9s}  situação')
+    for k, v in m.items():
+        r = ref.get(k)
+        if v is None: print(f'{k:24s} {str(r):>11s} {"—":>9s}  sem áudio'); continue
+        if FAIXAS.get(k): lo, hi = FAIXAS[k]
+        else: lo, hi = r - TOL[k], r + TOL[k]
+        ok = lo <= v <= hi; fora += not ok
+        print(f'{k:24s} {str(r):>11s} {v:>9}  {"OK" if ok else "FORA"}  (faixa {lo:g}–{hi:g})')
+    folha(video, saida); print('folha lado a lado:', saida)
+    print('RESULTADO:', 'OK para entregar' if not fora else f'{fora} medida(s) FORA — corrigir antes de entregar')

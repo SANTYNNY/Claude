@@ -1,0 +1,178 @@
+"""Gera a biblioteca de sons do estilo "aula motion" (sintetizados, sem direitos autorais).
+uso: python3 sons.py  -> grava cerebro-aula/sons/*.wav (44,1 kHz, estéreo)
+
+Efeitos (SFX-xx) e trilhas (TRI-xx) descritos em cerebro-aula/4-som.md.
+As trilhas daqui são "de trabalho": funcionam, mas uma faixa livre de direitos de boa qualidade
+(mesmo clima e ~120 BPM) pode substituir qualquer uma delas no roteiro (campo som.trilhas[].arquivo).
+"""
+import numpy as np, wave, os
+SR = 44100
+OUT = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'sons')
+rng = np.random.default_rng(7)
+
+
+def save(nome, x, st=None):
+    x = np.asarray(st if st is not None else x, dtype=np.float64)
+    if x.ndim == 1:
+        x = np.stack([x, x], 1)
+    pk = np.abs(x).max() or 1
+    x = x / pk * 0.89
+    with wave.open(os.path.join(OUT, nome + '.wav'), 'wb') as w:
+        w.setnchannels(2); w.setsampwidth(2); w.setframerate(SR)
+        w.writeframes((x * 32767).astype('<i2').tobytes())
+
+
+def t_(d):
+    return np.arange(int(d * SR)) / SR
+
+
+def env(n, a, r, curva=3):
+    e = np.ones(n); ai = max(1, int(a * SR)); ri = max(1, int(r * SR))
+    e[:ai] = np.linspace(0, 1, ai) ** 2
+    e[-ri:] *= np.linspace(1, 0, ri) ** curva
+    return e
+
+
+def bandpass(x, f_lo, f_hi):
+    """filtro passa-faixa variável no tempo (f_lo/f_hi podem ser arrays), feito por blocos FFT."""
+    out = np.zeros_like(x); B = 1024; hop = 512; win = np.hanning(B)
+    f = np.fft.rfftfreq(B, 1 / SR)
+    for i in range(0, len(x) - B, hop):
+        lo = f_lo[i] if np.ndim(f_lo) else f_lo; hi = f_hi[i] if np.ndim(f_hi) else f_hi
+        X = np.fft.rfft(x[i:i + B] * win)
+        m = np.exp(-0.5 * (np.log2(np.maximum(f, 1) / np.sqrt(lo * hi)) / (0.5 * np.log2(hi / lo) + .3)) ** 2)
+        out[i:i + B] += np.fft.irfft(X * m) * win
+    return out
+
+
+def ruido(d):
+    return rng.standard_normal(int(d * SR))
+
+
+def pan(x, de, ate):
+    p = np.linspace(de, ate, len(x)); return np.stack([x * np.cos((p + 1) * np.pi / 4), x * np.sin((p + 1) * np.pi / 4)], 1)
+
+
+def whoosh(d=0.55, f0=300, f1=4000, pico=0.45):
+    n = int(d * SR); k = np.linspace(0, 1, n)
+    curva = np.where(k < pico, (k / pico) ** 2, 1 - np.clip((k - pico) / (1 - pico), 0, 1) ** 0.6)
+    fc = f0 + (f1 - f0) * curva
+    x = bandpass(ruido(d), fc * 0.6, fc * 1.6) * (0.15 + curva) * env(n, .02, .2)
+    return x
+
+
+def gerar_sfx():
+    # SFX-01 whoosh médio (troca de cena "subir"/"lado")
+    w = whoosh(); save('whoosh', None, pan(w, -.6, .6))
+    # SFX-02 whoosh curto (entrada de cartão/elemento)
+    w = whoosh(.3, 600, 6000, .5) * .7; save('whoosh-curto', None, pan(w, .3, -.3))
+    # SFX-03 riser (subida de tensão de 1,6 s, termina no corte)
+    d = 1.6; n = int(d * SR); k = np.linspace(0, 1, n); tt = t_(d)
+    fr = 180 * 2 ** (k * 3.2); ph = 2 * np.pi * np.cumsum(fr) / SR
+    x = (np.sin(ph) * .25 + bandpass(ruido(d), 400 + 5000 * k ** 2, 1500 + 9000 * k ** 2) * .9) * k ** 2.2 * env(n, .05, .015, 1)
+    save('riser', x)
+    # SFX-04 impacto (sub + estalo + cauda), usado na "orbe" e em palavras gigantes
+    d = 1.4; tt = t_(d); n = len(tt)
+    sub = np.sin(2 * np.pi * (55 + 60 * np.exp(-tt * 18)) * tt) * np.exp(-tt * 3.2)
+    est = bandpass(ruido(d), 1500, 9000) * np.exp(-tt * 40) * .6
+    cauda = bandpass(ruido(d), 200, 2500) * np.exp(-tt * 4) * .12
+    save('impacto', sub + est + cauda)
+    # SFX-05 clique de interface
+    d = .08; tt = t_(d); x = (np.sin(2 * np.pi * 2400 * tt) * .5 + bandpass(ruido(d), 2500, 9000)) * np.exp(-tt * 140)
+    save('clique', x)
+    # SFX-06 pop (ícone/selo aparecendo)
+    d = .16; tt = t_(d); f = 520 + 600 * np.exp(-tt * 45); x = np.sin(2 * np.pi * np.cumsum(f) / SR) * np.exp(-tt * 30)
+    save('pop', x)
+    # SFX-07 digitação (2 s de teclas, use em loop curto sob o chat)
+    d = 2.0; x = np.zeros(int(d * SR)); tpos = 0.0
+    while tpos < d - .05:
+        i = int(tpos * SR); m = int(.03 * SR); tk = t_(.03)
+        x[i:i + m] += (bandpass(ruido(.03), 1800, 7000) * .7 + np.sin(2 * np.pi * rng.uniform(900, 1400) * tk) * .3) * np.exp(-tk * 260) * rng.uniform(.5, 1)
+        tpos += rng.uniform(.055, .11)
+    save('digitar', x)
+    # SFX-08 ding de sucesso (check verde)
+    d = 1.0; tt = t_(d); x = (np.sin(2 * np.pi * 1318.5 * tt) + .6 * np.sin(2 * np.pi * 1975.5 * tt) + .2 * np.sin(2 * np.pi * 2637 * tt)) * np.exp(-tt * 5) * env(len(tt), .003, .1)
+    save('ding', x)
+    # SFX-09 brilho (cintilar curto para o "feixe" de luz)
+    d = .9; tt = t_(d); x = sum(np.sin(2 * np.pi * f * tt + rng.uniform(0, 6)) * np.exp(-((tt - o) * 14) ** 2) for f, o in [(2637, .1), (3136, .22), (3520, .34), (4186, .46), (5274, .58)]) * .5
+    save('brilho', x)
+    # SFX-10 contador (ticks rápidos para números subindo)
+    d = .9; x = np.zeros(int(d * SR))
+    for j, tp in enumerate(np.linspace(0, .8, 14) ** 1.3):
+        i = int(tp * SR); tk = t_(.02); x[i:i + len(tk)] += np.sin(2 * np.pi * (1800 + 40 * j) * tk) * np.exp(-tk * 300)
+    save('contador', x)
+    # SFX-11 apagar/erro (som curto e grave para o X vermelho)
+    d = .35; tt = t_(d); x = (np.sign(np.sin(2 * np.pi * 150 * tt)) * .3 + np.sin(2 * np.pi * 110 * tt)) * np.exp(-tt * 9)
+    save('erro', bandpass(x, 80, 1600))
+
+
+# ---------------- trilhas (TRI-xx): 122 BPM, Ré maior, como a referência ----------------
+BPM = 122; BEAT = 60 / BPM
+NOTA = lambda m: 440 * 2 ** ((m - 69) / 12)
+
+
+def pluck(f, d, br=0.5):
+    tt = t_(d); s = sum((1 / h) * np.sin(2 * np.pi * f * h * tt) * np.exp(-tt * (6 + h * 4 * br)) for h in range(1, 6))
+    return s * env(len(tt), .004, .05)
+
+
+def pad(f, d):
+    tt = t_(d); s = sum(np.sin(2 * np.pi * f * dt * tt + ph) for dt, ph in [(1, 0), (1.004, 1), (.996, 2), (2.002, .5)]) / 4
+    return s * env(len(tt), .6, .8, 1.5)
+
+
+def baixo(f, d):
+    tt = t_(d); return (np.sin(2 * np.pi * f * tt) + .25 * np.sin(4 * np.pi * f * tt)) * np.exp(-tt * 2.5) * env(len(tt), .005, .08)
+
+
+def kick():
+    tt = t_(.35); return np.sin(2 * np.pi * np.cumsum(50 + 110 * np.exp(-tt * 30)) / SR) * np.exp(-tt * 9)
+
+
+def hat():
+    d = .05; return bandpass(ruido(d), 7000, 14000) * np.exp(-t_(d) * 90) * .35
+
+
+def poe(buf, x, t, g=1.0):
+    i = int(t * SR); j = min(len(buf), i + len(x));
+    if i < len(buf): buf[i:j] += x[:j - i] * g
+
+
+def trilha(tipo, compassos=16):
+    d = compassos * 4 * BEAT; L = np.zeros(int(d * SR) + SR); Rr = np.zeros_like(L)
+    prog = [(62, [62, 66, 69, 74]), (59, [59, 62, 66, 71]), (55, [55, 59, 62, 67]), (57, [57, 61, 64, 69])]  # D Bm G A
+    for c in range(compassos):
+        raiz, acorde = prog[c % 4]; t0 = c * 4 * BEAT
+        if tipo in ('animada', 'neutra'):
+            for a in acorde[:3]:
+                p = pad(NOTA(a), 4 * BEAT) * (.10 if tipo == 'animada' else .16); poe(L, p, t0); poe(Rr, p, t0)
+            poe(L, baixo(NOTA(raiz - 24), 2 * BEAT) * .55, t0); poe(Rr, baixo(NOTA(raiz - 24), 2 * BEAT) * .55, t0)
+            poe(L, baixo(NOTA(raiz - 24), 1.5 * BEAT) * .45, t0 + 2.5 * BEAT); poe(Rr, baixo(NOTA(raiz - 24), 1.5 * BEAT) * .45, t0 + 2.5 * BEAT)
+            padrao = [0, 2, 1, 3, 2, 1, 3, 2] if tipo == 'animada' else [0, 2, 1, 3]
+            passo = BEAT / 2 if tipo == 'animada' else BEAT
+            for k, idx in enumerate(padrao):
+                n = acorde[idx] + 12; pl = pluck(NOTA(n), .5) * .22; pp = .35 * np.sin(k)
+                poe(L, pl * (1 - pp), t0 + k * passo); poe(Rr, pl * (1 + pp), t0 + k * passo)
+            if tipo == 'animada':
+                for b in range(4):
+                    poe(L, kick() * .5, t0 + b * BEAT); poe(Rr, kick() * .5, t0 + b * BEAT)
+                    poe(L, hat(), t0 + b * BEAT + BEAT / 2); poe(Rr, hat() * .8, t0 + b * BEAT + BEAT / 2)
+        elif tipo == 'tensao':  # só grave pulsando + drone, sem melodia (como 0:10–0:22 da referência)
+            dr = pad(NOTA(38), 4 * BEAT) * .5; poe(L, dr, t0); poe(Rr, dr, t0)
+            for b in range(4):
+                g = baixo(NOTA(26), BEAT * .9) * .8; poe(L, g, t0 + b * BEAT); poe(Rr, g, t0 + b * BEAT)
+            poe(L, kick() * .35, t0); poe(Rr, kick() * .35, t0)
+    x = np.stack([L, Rr], 1)[:int(d * SR)]
+    # emenda sem clique para tocar em loop
+    f = int(.05 * SR); x[:f] *= np.linspace(0, 1, f)[:, None]; x[-f:] *= np.linspace(1, 0, f)[:, None]
+    save('trilha-' + tipo, None, x)
+
+
+if __name__ == '__main__':
+    os.makedirs(OUT, exist_ok=True)
+    gerar_sfx()
+    for t in ('animada', 'neutra', 'tensao'):
+        trilha(t)
+        w = os.path.join(OUT, f'trilha-{t}.wav')  # trilhas ficam em mp3 (menores no repositório)
+        os.system(f'ffmpeg -v error -y -i "{w}" -b:a 192k "{w[:-4]}.mp3" && rm "{w}"')
+    print('sons gerados em', os.path.abspath(OUT), sorted(os.listdir(OUT)))

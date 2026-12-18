@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Aula motion</title>
+<link rel="stylesheet" href="aula.css">
+</head>
+<body>
+<div id="palco">
+  <div id="fundo"><div class="luz"></div><div class="feixe-fundo"></div><div class="grade"></div><div class="cruzes"></div></div>
+  <div id="cenas"></div>
+  <div id="apresentador"></div>
+  <div id="cursor"><svg viewBox="0 0 24 24"><path d="M4 2l15 11-6.5 1.2L9 21z" fill="#fff" stroke="#111" stroke-width="1.4" stroke-linejoin="round"/></svg><i></i></div>
+  <div id="fx"></div>
+</div>
+<script>
+// O roteiro vem por ?r=caminho/roteiro.js (relativo a esta página) ou já carregado em window.ROTEIRO.
+(function(){const q=new URLSearchParams(location.search).get('r');
+ if(q){const s=document.createElement('script');s.src=q;s.onload=()=>{const m=document.createElement('script');m.src='aula.js';document.body.appendChild(m)};document.body.appendChild(s)}
+ else{const m=document.createElement('script');m.src='aula.js';document.body.appendChild(m)}})();
+</script>
+</body>
+</html>

@@ -1,0 +1,27 @@
+---
+name: video-aula-motion
+description: Transforma a narração de uma aula/curso (só o áudio) em vídeo 16:9 de motion graphics no estilo analisado quadro a quadro (fundo azul de marca, cartões, chat digitando, números gigantes, transições animadas a cada ~2 s, trilha que muda com a história). Use quando o usuário mandar o áudio de uma aula ou pedir para editar/refinar uma aula nesse estilo.
+---
+
+# Aula em motion graphics a partir do áudio
+
+Tudo do estilo está em `cerebro-aula/` (comece por `cerebro-aula/LEIA-PRIMEIRO.md`). As regras do cartoon 2D/3D (`cerebro/`) **não** valem aqui, só o princípio: a referência é sempre o vídeo original (`cerebro-aula/referencia/`), nunca uma aula nossa.
+
+## Processo
+
+1. **Projeto:** `videos/<aula>/` com `audio/narracao.<ext>`.
+2. **Transcrever:** `python3 cerebro-aula/motor/transcrever.py videos/<aula>/audio/narracao.mp3 videos/<aula>/build` → `palavras.json` e `frases.txt`. Corrija nomes próprios (Claude, Claude Code, skill, MCP...).
+3. **Mapear a aula** (`1-analise-referencia.md` §3): gancho, problema, virada, passos, fecho. Marque cada "próximo passo".
+4. **Decupar** em `videos/<aula>/decupagem.md`: uma linha por cena, com tempo, frase, tipo L, transição TR, entrada EL e som. Regras:
+   - **ilustração literal**: cada substantivo forte vira objeto na tela (ferramenta → `logo`/`icones`; número → `numero`/`numeros`; prompt → `chat`; arquivo → `janela`; lista → `lista`; comparação → `compara`);
+   - algo novo a cada ~1,9 s; cena nova a cada 2–5 s; elemento entra 0,3–0,5 s **antes** da palavra;
+   - cada passo abre com `titulo` ("Passo 0N");
+   - use exemplos reais do usuário (`5-meus-projetos.md`) quando a fala for sobre o que dá para fazer com o Claude.
+5. **Roteiro:** `videos/<aula>/roteiro.js` (`window.ROTEIRO = {base:'../', audio:'../../videos/<aula>/audio/narracao.mp3', duracao, cenas:[...], som:{...}, cursor:[...]}`). Modelo completo: `videos/aula-demo/roteiro.js`. Caminhos são relativos a `cerebro-aula/`.
+6. **Prévia:** fotos de instantes com `aula.html?r=...&t=<s>` (Playwright) e confira contra `referencia/quadros-chave/`.
+7. **Som** (`4-som.md`): trilha muda nos passos, corte seco antes do problema/frases fortes, riser antes da virada, poucos efeitos.
+8. **Montar:** `python3 cerebro-aula/motor/montar.py videos/<aula>/roteiro.js` (30 fps, ~9 quadros/s de render).
+9. **Conferir:** folha de contato e `python3 cerebro-aula/motor/comparar_aula.py videos/<aula>/<aula>.mp4 videos/<aula>/comparativo-referencia.jpg`. Medida FORA bloqueia a entrega.
+10. **Entregar** com `videos/<aula>/titulo.md` (título, 2–3 alternativas, hashtags).
+
+Se faltar um tipo de cena, ícone ou efeito, acrescente primeiro em `cerebro-aula/` (motor + documento) e só depois use.
