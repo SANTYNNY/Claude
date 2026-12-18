@@ -1138,47 +1138,35 @@ window.ROTEIRO={
 "handle": "resenhatotal",
 "inscritos": "215 mil inscritos",
 "nvideos": "312 vídeos",
-"slogan": "vídeo novo toda semana",
 "paleta": 0,
 "itens": [
 {
-"titulo": "O drible que parou o estádio",
+"titulo": "Quem é Yamal?",
+"canal": "Seu canal",
 "views": 1.2,
-"quando": "há 1 semana",
-"capa": {
-"estilo": "campo",
-"txt": "O drible<br>impossível"
-}
-},
-{
-"titulo": "A virada mais louca do ano",
-"views": 0.84,
 "quando": "há 2 semanas",
-"capa": {
-"estilo": "noite",
-"txt": "Virada<br>histórica",
-"seta": true
-}
+"img": "capas/futebol/quem-e-yamal.jpg"
 },
 {
-"titulo": "5 jogadores que sumiram",
-"views": 0.52,
+"titulo": "O fim do City?",
+"canal": "Seu canal",
+"views": 0.84,
 "quando": "há 3 semanas",
-"capa": {
-"estilo": "vermelho",
-"num": "5",
-"txt": "Sumiram<br>do mapa"
-}
+"img": "capas/futebol/o-fim-do-city.jpg"
 },
 {
-"titulo": "Os gols mais bonitos",
-"views": 2.1,
+"titulo": "A briga feia no vestiário",
+"canal": "Seu canal",
+"views": 0.51,
 "quando": "há 1 mês",
-"capa": {
-"estilo": "laranja",
-"num": "TOP 10",
-"txt": "Golaços"
-}
+"img": "capas/futebol/briga-feia.jpg"
+},
+{
+"titulo": "Grêmio e Inter na Série B",
+"canal": "Seu canal",
+"views": 0.43,
+"quando": "há 1 mês",
+"img": "capas/futebol/serie-b-gremio-inter.jpg"
 }
 ],
 "emClique": 7.62,
