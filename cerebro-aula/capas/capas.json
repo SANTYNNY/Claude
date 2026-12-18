@@ -1,0 +1,82 @@
+{
+ "nota": "Capas do usuário (feitas para ele). Use em telas do YouTube (L18) e cartões de vídeo: {\"img\": caminho}. Caminho relativo a cerebro-aula/.",
+ "futebol": [
+  {
+   "arquivo": "capas/futebol/quem-e-yamal.jpg",
+   "titulo": "Quem é Yamal?",
+   "assunto": "jogador jovem, perfil, quem é"
+  },
+  {
+   "arquivo": "capas/futebol/bola-de-ouro-ia.jpg",
+   "titulo": "A IA escolheu o Bola de Ouro",
+   "assunto": "prêmio, IA prevendo, ranking"
+  },
+  {
+   "arquivo": "capas/futebol/briga-feia.jpg",
+   "titulo": "A briga feia no vestiário",
+   "assunto": "briga, técnico, polêmica"
+  },
+  {
+   "arquivo": "capas/futebol/fim-portugal.jpg",
+   "titulo": "O fim na seleção de Portugal",
+   "assunto": "fim de carreira, despedida, emoção"
+  },
+  {
+   "arquivo": "capas/futebol/nunca-sera.jpg",
+   "titulo": "Ele nunca será o novo craque",
+   "assunto": "comparação de jogadores, \"nunca será\""
+  },
+  {
+   "arquivo": "capas/futebol/serie-b-gremio-inter.jpg",
+   "titulo": "Grêmio e Inter na Série B",
+   "assunto": "rebaixamento, clássico, crise de clube"
+  },
+  {
+   "arquivo": "capas/futebol/por-que-tem-esse-nome.jpg",
+   "titulo": "Por que os clubes têm esse nome?",
+   "assunto": "curiosidade, escudos, história dos clubes"
+  },
+  {
+   "arquivo": "capas/futebol/o-fim-do-city.jpg",
+   "titulo": "O fim do City?",
+   "assunto": "crise de clube, punição, queda"
+  },
+  {
+   "arquivo": "capas/futebol/preso-ate-2034-tecnico.jpg",
+   "titulo": "Preso até 2034",
+   "assunto": "contrato, bastidores, técnico"
+  },
+  {
+   "arquivo": "capas/futebol/preso-ate-2034-city.jpg",
+   "titulo": "Preso até 2034: o caso do City",
+   "assunto": "contrato, acusações, caso polêmico"
+  }
+ ],
+ "curiosidade": [
+  {
+   "arquivo": "capas/curiosidade/orkut-renascimento.jpg",
+   "titulo": "Orkut: o renascimento?",
+   "assunto": "rede social antiga, volta, nostalgia"
+  },
+  {
+   "arquivo": "capas/curiosidade/crise-bilionaria-banco.jpg",
+   "titulo": "A crise bilionária do banco",
+   "assunto": "empresa em crise, dinheiro, falência"
+  },
+  {
+   "arquivo": "capas/curiosidade/acabou-jornal-extra.jpg",
+   "titulo": "Acabou! O fim do jornal",
+   "assunto": "empresa que fechou, fim de marca"
+  },
+  {
+   "arquivo": "capas/curiosidade/desabou-puma.jpg",
+   "titulo": "Desabou: a queda da marca",
+   "assunto": "marca em queda, ações, patrocínio"
+  },
+  {
+   "arquivo": "capas/curiosidade/pior-filme-marvel.jpg",
+   "titulo": "O pior filme da Marvel",
+   "assunto": "cinema, fracasso, crítica"
+  }
+ ]
+}

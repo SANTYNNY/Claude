@@ -16,6 +16,7 @@ Segundo estilo do projeto, separado do cartoon 2D em cenário 3D (`cerebro/`). S
 | Cores, fontes, tipos de cena L01–L16 | [2-gramatica-visual.md](2-gramatica-visual.md) |
 | Curvas CV, transições TR, entradas EL, sincronia | [3-movimento-transicoes.md](3-movimento-transicoes.md) |
 | Trilha, efeitos SFX, níveis | [4-som.md](4-som.md) |
+| Capas de YouTube do usuário (futebol, curiosidade) para as telas do YouTube | [capas/LEIA.md](capas/LEIA.md) |
 | Exemplos dos projetos do usuário para mostrar | [5-meus-projetos.md](5-meus-projetos.md) |
 | O processo passo a passo | `.claude/skills/video-aula-motion/SKILL.md` |
 
@@ -25,6 +26,7 @@ cerebro-aula/
 ├─ grid2/        documento e referência original da edição grid2
 ├─ referencia/   (grid1) folhas de contato (3 s), tiras de transição (25 q/s), quadros-chave, espectros, dados (transcrição, eventos, métricas)
 ├─ motor/        aula.html + aula.css + aula.js (cenas), render.js, sons.py, mixar.py, transcrever.py, montar.py, comparar_aula.py
+├─ capas/        capas de YouTube do usuário, por nicho (futebol, curiosidade)
 ├─ sons/         efeitos e trilhas sintetizados (sem direitos autorais)
 └─ projetos/     quadros dos vídeos do usuário para usar como exemplo
 ```
