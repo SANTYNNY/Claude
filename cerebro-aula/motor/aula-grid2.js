@@ -35,7 +35,7 @@ svg.innerHTML=Array.from({length:12},(_,i)=>`<filter id="mb${i+1}" x="-20%" y="0
 document.body.appendChild(svg);
 
 /* ---------- câmera do grid2: menos batidas, reenquadres menores, quase sem flutuar ---------- */
-CFG.batGap=1.8;CFG.quadroEsc=1.6;CFG.batDur=.5;CFG.deriva=.2;CFG.flut=8;CFG.escala=1.22;
+CFG.batGap=2.1;CFG.quadroEsc=1.6;CFG.batDur=.5;CFG.deriva=.28;CFG.flut=12;CFG.escala=1.22;CFG.respira=1.6;
 
 /* ---------- ícones extras ---------- */
 const S=(d)=>`<svg viewBox="0 0 64 64" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">${d}</svg>`;

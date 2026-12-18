@@ -105,7 +105,7 @@ function typed(txt,lt,ini,cps){const n=Math.floor(cl((lt-ini)*cps,0,txt.length))
 /* ---------- tipos de cena (L-xx) ---------- */
 const T={};
 const ANX={},TRX={};   // entradas e transições extras (edições, ex.: grid2)
-const CFG={batGap:1.7,quadroEsc:1,deriva:.18,flut:20,batDur:.9,escala:1}; // ajustes de câmera por edição
+const CFG={batGap:1.7,quadroEsc:1,deriva:.18,flut:20,batDur:.9,escala:1,respira:0}; // respira: balanço de mão contínuo depois do limite de quadro // ajustes de câmera por edição
 
 // L01 Passo + título (com cartão opcional à esquerda)
 T.titulo=c=>{const el=mk('div','cena');const img=c.img?place(mk('div','cartao',null,`<img src="${src(c.img)}">`),330,90,520,900):null;
@@ -547,7 +547,7 @@ function seek(t){
   const f=get(i);f.el.style.display='block';const lt=t-c.t;f.upd(lt);
   let tf='',op=1,bl=0,mb=0;
   // deriva da "câmera" dentro da cena (CV-04)
-  const kd=EZ.suave(P(lt,0,Math.max(1,c._dur)));const dv=c.deriva??CFG.deriva,lado=(i%2?1:-1);const qd=quadro(c,lt);const dl=Math.min(c._dur*34,260)*Math.max(qd.a,.7)*dv/.18;const [ctx,cty,cS]=(c.livre?(a,b,d)=>[a,b,d]:(x,y,z)=>limita(caixa(f,c),x,y,z))(lado*kd*dl+qd.x,-dv*kd*160*qd.a+qd.y,(1+dv*kd*qd.a)*(1+qd.s)*(c.escala??(TELAS.has(c.tipo)?1:CFG.escala)));f.upd(lt);tf+=` translate(${ctx}px,${cty}px) scale(${cS})`;if(t>=c.t)camFundo=quadro0(c,lt);
+  const kd=EZ.suave(P(lt,0,Math.max(1,c._dur)));const dv=c.deriva??CFG.deriva,lado=(i%2?1:-1);const qd=quadro(c,lt);const dl=Math.min(c._dur*34,260)*Math.max(qd.a,.7)*dv/.18;const [ctx,cty,cS]=(c.livre?(a,b,d)=>[a,b,d]:(x,y,z)=>limita(caixa(f,c),x,y,z))(lado*kd*dl+qd.x,-dv*kd*160*qd.a+qd.y,(1+dv*kd*qd.a)*(1+qd.s)*(c.escala??(TELAS.has(c.tipo)?1:CFG.escala)));f.upd(lt);const rs=c.respira??CFG.respira,rx=rs?Math.sin(lt*.83+i*1.7)*rs*30:0,ry=rs?Math.cos(lt*.61+i*2.3)*rs*18:0,rz=rs?1+rs*.025*(.5-.5*Math.cos(lt*.47)):1;tf+=` translate(${ctx+rx}px,${cty+ry}px) scale(${cS*rz})`;if(t>=c.t)camFundo=quadro0(c,lt);
   if(lt<c.trd&&i>0){const r=trans(c.ent,lt/c.trd,'entra');tf=(r.tf||'')+tf;op*=r.op??1;bl+=r.bl||0;mb+=r.mb||0}
   if(nx&&t>nx.t){const r=trans(nx.ent,cl((t-nx.t)/nx.trd),'sai');tf=(r.tf||'')+tf;op*=r.op??1;bl+=r.bl||0;mb+=r.mb||0}
   f.el.style.transform=tf;f.el.style.opacity=op;f.el.style.filter=mb>1?`url(#mb${Math.min(12,Math.round(mb/8))})`+(bl>.3?` blur(${bl.toFixed(1)}px)`:''):(bl>.3?`blur(${bl.toFixed(1)}px)`:'none');f.el.style.zIndex=i;
