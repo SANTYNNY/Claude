@@ -42,8 +42,9 @@ Tudo isso está em `motor/aula.css` (variáveis no `:root`).
 | L14 | `logo` | marca/ferramenta no centro com anéis | 4:57 logo do modelo |
 | L15 | `fluxo` | etapas em pílulas ligadas por setas | 3:36 "Sculta simplifica → Blender renderiza" |
 | L16 | `checklist` | itens que ganham ✓ verde um a um | — (variação útil para aula) |
+| L17 | `resultados` | busca digitada + vídeos com views contando, destaque no viral | 0:00 página do canal com views |
 
-Ícones prontos (`icone`): claude, pasta, arquivo, terminal, codigo, git, camera, play, mic, onda, ok, x, raio, cerebro, engrenagem, livro, imagem, filme, usuario, seta, nuvem, chave, grafico, estrela, foguete, chat, lupa, relogio, dinheiro, cadeado, tesoura, musica, alvo. Qualquer PNG/SVG também serve (caminho do arquivo).
+Ícones prontos (`icone`): claude, pasta, arquivo, terminal, codigo, git, camera, play, mic, onda, ok, x, raio, cerebro, engrenagem, livro, imagem, filme, usuario, seta, nuvem, chave, grafico, estrela, foguete, chat, lupa, relogio, dinheiro, cadeado, tesoura, musica, alvo, bola, celular, computador, link, download, equipe, calendario, youtube, editor, roteiro, marca, nicho. Texto como ícone: `txt:Ps`. Em `icones`, cada item aceita `selo:'ok'|'x'` e `sub`. `compara` aceita `icone`+`texto` no lugar de `img`. Qualquer PNG/SVG também serve (caminho do arquivo).
 
 ## Regras de composição
 - Um assunto por tela; no máximo 5 elementos.

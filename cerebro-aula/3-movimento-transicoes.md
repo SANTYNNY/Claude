@@ -18,7 +18,7 @@ Nada se move em velocidade constante, exceto as partículas do fundo.
 |---|---|---|---|---|
 | TR-01 | `subir` | 0,7 s | a cena velha sobe para fora e a nova sobe de baixo (empurrão vertical) | 0:48 app → YouTube |
 | TR-02 | `lado` | 0,7 s | empurrão horizontal | 0:20 notebook → cartão |
-| TR-03 | `zoom` | 0,55 s | a velha cresce e desfoca, a nova vem de 86 % e desfoca para nítido | padrão da maioria das trocas |
+| TR-03 | `zoom` | 0,55 s | atravessa a tela: a velha cresce até 155 % e some desfocando, a nova vem de 62 % para 100 % (CV-01) | padrão da maioria das trocas |
 | TR-04 | `orbe` | 0,6 s | bola de luz branca se expande, a cena nova aparece por trás | 0:09,3 antes de "PROBLEMA" |
 | TR-05 | `feixe` | 0,6 s | feixe de luz diagonal atravessa a tela | 4:30, 7:36 |
 | TR-06 | `dissolve` | 0,45 s | fusão com leve desfoque | — |
@@ -34,14 +34,19 @@ Nada se move em velocidade constante, exceto as partículas do fundo.
 | `blur` | 112 % → 100 % com desfoque 26 → 0 | números e títulos |
 | `pop` | 55 % → 100 % com rebote | ícones, selos |
 | `baixo` | sobe 900 px (CV-01) | cartões |
-| `direita` / `esquerda` | entra de lado (CV-01) | número que chega empurrando o resto |
+| `direita` / `esquerda` | entra de lado (CV-01), invisível até começar | número que chega empurrando o resto |
+| `seta` | desliza 70 px da esquerda com fade | setas de fluxo |
 | `zoom` | 70 % → 100 % | janelas, caixa de chat |
 
 Escalonamento: 0,08–0,14 s entre irmãos. Texto gigante entra **letra a letra** (0,028–0,035 s por letra).
 
 ## Vida contínua (o que tira o "slide parado")
-- Câmera de cada cena: empurrão leve e deriva lateral durante toda a cena (`deriva`, padrão 0,1).
-- Elementos pousados flutuam (±10 px, ±0,5°).
+- **Batidas de câmera (CV-01, 0,9 s):** a cada elemento que entra (`em`) e, sem elemento, a cada ~1,7 s, a câmera reenquadra (zoom de 4–17 % e deslocamento de até 110 px, alternando entre 5 enquadramentos). É o que dá o "algo novo a cada 1,9 s" da referência. `batidas:[s...]` na cena força os instantes; `batidas:false` desliga; `amp` muda a força (padrão por tipo: números/fluxos/palavras ≈ 0,55–0,65, ícones/cartões ≈ 0,8, logo 0,95).
+- Câmera de cada cena: empurrão leve e deriva lateral contínua (~34 px/s, até 260 px; `deriva`, padrão 0,18).
+- **Trava de enquadramento:** o motor mede a caixa do conteúdo de cada cena e limita zoom e deslocamento para nada chegar a menos de 56 px da borda.
+- O fundo acompanha as batidas (paralaxe 70 %).
+- Elementos pousados flutuam (±20 px, ±0,5°).
+- Meta medida (`comparar_aula.py`): ≥ 14 mudanças/min, intervalo 1–4 s, parado ≤ 55 %. A referência fica parada 28,5 % (32 % mesmo tirando o apresentador), então só ilustração não justifica afrouxar a régua.
 - Fundo: degradê e feixe derivando; partículas de luz subindo.
 - Algo novo a cada **~1,9 s** (um item, um número, uma lupa, um selo). Cena de 4 s precisa de pelo menos 1 acontecimento interno.
 

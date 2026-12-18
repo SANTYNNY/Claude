@@ -86,8 +86,9 @@ def main(rot, saida):
     # ---- efeitos ----
     fx = np.zeros((N, 2)); lista = list(S.get('sfx', []))
     if S.get('auto', True):
-        AUTO = {'subir': ('whoosh', -.12, -15), 'descer': ('whoosh', -.12, -15), 'lado': ('whoosh', -.12, -15),
-                'orbe': ('impacto', .05, -12), 'feixe': ('brilho', .0, -18)}
+        # referência: efeito audível em só ~3 % das trocas, nas viradas de bloco (orbe/feixe).
+        # whoosh em subir/lado e impacto em 'palavra' só quando a cena pede (sfx:'whoosh' / sfx:'impacto')
+        AUTO = {'orbe': ('impacto', .05, -12), 'feixe': ('brilho', .0, -18)}
         for c in R.get('cenas', []):
             if c.get('sfx') is False:
                 continue
@@ -96,8 +97,6 @@ def main(rot, saida):
             a = AUTO.get(c.get('ent'))
             if a and c['t'] > 0:
                 lista.append({'t': c['t'] + a[1], 'nome': a[0], 'db': a[2]})
-            if c.get('tipo') == 'palavra':
-                lista.append({'t': c['t'] + .05, 'nome': 'impacto', 'db': -13})
         for k in R.get('cursor', []):
             if k.get('clique'):
                 lista.append({'t': k['t'], 'nome': 'clique', 'db': -16})

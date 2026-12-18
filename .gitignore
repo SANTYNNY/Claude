@@ -1,0 +1,5 @@
+__pycache__/
+videos/*/build/mudo.mp4
+videos/*/build/mix.wav
+videos/*/build/*.partes/
+videos/aula-claude/aula-claude.mp4

@@ -20,10 +20,10 @@ Medido separando voz e fundo do vídeo de referência (Demucs) e lendo o espectr
 
 | Código | Arquivo | Uso | Automático em |
 |---|---|---|---|
-| SFX-01 | `whoosh` | troca de cena com empurrão | `ent: subir/descer/lado` |
+| SFX-01 | `whoosh` | troca de cena com empurrão, só quando pedida (`sfx:'whoosh'`) | — |
 | SFX-02 | `whoosh-curto` | cartão/elemento voando | — |
 | SFX-03 | `riser` | 1,6 s subindo, termina na virada | — |
-| SFX-04 | `impacto` | grave + estalo | `ent: orbe`, `tipo: palavra` |
+| SFX-04 | `impacto` | grave + estalo (palavra gigante só com `sfx:'impacto'`) | `ent: orbe` |
 | SFX-05 | `clique` | clique do cursor | cliques do `cursor` |
 | SFX-06 | `pop` | ícone/selo aparecendo | — |
 | SFX-07 | `digitar` | teclas (use pouco) | — |

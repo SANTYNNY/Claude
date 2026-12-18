@@ -20,7 +20,7 @@ Tudo do estilo está em `cerebro-aula/` (comece por `cerebro-aula/LEIA-PRIMEIRO.
 5. **Roteiro:** `videos/<aula>/roteiro.js` (`window.ROTEIRO = {base:'../', audio:'../../videos/<aula>/audio/narracao.mp3', duracao, cenas:[...], som:{...}, cursor:[...]}`). Modelo completo: `videos/aula-demo/roteiro.js`. Caminhos são relativos a `cerebro-aula/`.
 6. **Prévia:** fotos de instantes com `aula.html?r=...&t=<s>` (Playwright) e confira contra `referencia/quadros-chave/`.
 7. **Som** (`4-som.md`): trilha muda nos passos, corte seco antes do problema/frases fortes, riser antes da virada, poucos efeitos.
-8. **Montar:** `python3 cerebro-aula/motor/montar.py videos/<aula>/roteiro.js` (30 fps, ~9 quadros/s de render).
+8. **Montar:** `python3 cerebro-aula/motor/montar.py videos/<aula>/roteiro.js 30 4` (30 fps, ~7,5 quadros/s de render: aula de 8 min ≈ 35 min). Em segundo plano, dê limite de tempo de 1 h ou mais: as partes rodam em paralelo e, se a tarefa for interrompida, nada se aproveita. Antes, teste o ritmo num trecho de 60 s (`render.js ... 30 <ini> <fim> 4`) com `comparar_aula.py`.
 9. **Conferir:** folha de contato e `python3 cerebro-aula/motor/comparar_aula.py videos/<aula>/<aula>.mp4 videos/<aula>/comparativo-referencia.jpg`. Medida FORA bloqueia a entrega.
 10. **Entregar** com `videos/<aula>/titulo.md` (título, 2–3 alternativas, hashtags).
 
