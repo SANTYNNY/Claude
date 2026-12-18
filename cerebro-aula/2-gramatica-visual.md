@@ -48,6 +48,19 @@ Tudo isso está em `motor/aula.css` (variáveis no `:root`).
 | L20 | `editor` | editor de vídeo: `clipes` arrastados para a linha do tempo, agulha andando, `relogio` de horas | edição manual, "parte por parte" |
 | L21 | `claudeapp` | app do Claude: `pedido` digitado e enviado, `passos` com check, `saida` (`videos`, `links`, `texto`, `arquivos`), `anexo` | tudo que a IA faz pela pessoa |
 | L22 | `capaeditor` | editor de imagem montando a capa camada por camada (`camadas`: fundo, img, texto, textura, seta, brilho) | capa, Photoshop |
+| L23 | `ytstudio` | painel do YouTube Studio > Monetização: `itens` (rotulo, atual, meta, de, unid, `muda:{t,meta}`), barras enchendo em `em`, `aviso:{t,txt}`, `botao:{t,txt}` | requisitos para monetizar, regra que muda |
+| L24 | `ytcanal` | página de canal com banner e foto **aleatórios** (gerados pelo nome; `paleta`, `slogan`), vídeos, botão **Seja membro**; `emClique` abre os níveis (`niveis`), `escolha`/`emEscolha` | seja membro, canal, inscritos |
+| L25 | `ytvideo` | página do vídeo tocando um trecho do usuário (`video`), rola (`emRolar`), clica em "…mais" (`emMais`) e marca a linha `destaque` da `desc` (`emDestaque`); `membro` mostra o botão Seja membro | descrição, link do produto, contato |
+| L26 | `caderno` | caderno escrito à mão (fonte Caveat) com o lápis seguindo o traço: `titulo`, `itens`, `em`, `marca:'check'`, `destaque`/`emDestaque` (círculo) | passos, anotações, resumo |
+| L27 | `calendario` | mês com `inicio` (dia da semana do dia 1), `dias`, `marcas` ({de,ate,t,rotulo} ou {dia,t,rotulo,circulo:true}); rótulos na legenda do rodapé | datas, prazos, calendário de pagamento |
+| L28 | `mesa3d` | escritório em 3D (three.js, `motor/lib/three.min.js`): pessoa de costas no PC, o monitor toca o `video`; `emZoom` entra na tela; `capas` na coluna de sugeridos; `rotulo` | alguém assistindo, "o público assiste até o fim" |
+| L29 | `viewsgrana` | vídeo tocando com as visualizações subindo (`de`→`ate`) e, ao lado, os ganhos em US$ (`rpm`) com gráfico; `carimbo:{t,txt}` | "o dinheiro só vem das views?", views viram dinheiro |
+
+**Efeitos FX em qualquer cena:** `fx:[{tipo:'dinheiro',t,x,y,n},{tipo:'views',t,de,ate,x,y,fmt:'mi',dur}]`. O mixador põe o som sozinho (SFX-13 `dinheiro`, SFX-14 `views`); o caderno ganha SFX-15 `escrever`, o calendário um `pop` por marca, e os cliques das telas L23–L25 um `clique`. Use pouco: só onde a fala fala de dinheiro ou de views.
+
+**Vídeos do usuário:** `videos-usuario/<canal>/<nome>.mp4` (trechos de 6 s, já sem a logo do canal). Em qualquer capa: `{video:'videos-usuario/...mp4'}`. Os quadros saem em `videos-usuario/_quadros/` (fora do git) com `motor/clipe_quadros.py`, que o `montar.py` roda sozinho. Em vídeo longo use estes trechos; em short, um projeto do usuário.
+
+**Logos:** `logos/` (Photoshop, Husky, Remessa Online). Ícone `logo:logos/x.png` preenche o quadrado; `img:logos/x.png` fica dentro do quadrado escuro.
 
 **Telas (L18–L22):** a câmera de tela (`foco:[{t,x,y,s}]`) aproxima no que importa: na caixa enquanto digita, no resultado que vai ser clicado, no número que sobe. Elas ficam fora das batidas e da trava de enquadramento (o `foco` manda). Capas de vídeo são desenhadas pelo motor (`capa()`: campo, estádio à noite, cores, número, seta) ou usam foto dos projetos; nunca capa de terceiros. Regra: **se a fala cita uma plataforma, mostre a plataforma** (YouTube, Google, Claude), não um ícone.
 

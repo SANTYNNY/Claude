@@ -70,7 +70,7 @@ const ICON={
  nicho:S('<circle cx="32" cy="32" r="24"/><circle cx="32" cy="32" r="13"/><path d="M32 4v12M32 48v12M4 32h12M48 32h12"/>'),
  alvo:S('<circle cx="32" cy="32" r="24"/><circle cx="32" cy="32" r="14"/><circle cx="32" cy="32" r="4" fill="#fff"/>')
 };
-const ic=n=>(n&&n.startsWith&&n.startsWith('txt:'))?`<svg viewBox="0 0 64 64"><text x="32" y="43" text-anchor="middle" font-family="Inter Display,Inter" font-weight="800" font-size="${n.length>7?20:30}" fill="#fff">${n.slice(4)}</text></svg>`:ICON[n]||(n&&/\.(png|jpe?g|webp|svg)$/i.test(n)?`<img src="${BASE+n}" style="width:100%;height:100%;object-fit:contain">`:ICON.estrela);
+const ic=n=>(n&&n.startsWith&&n.startsWith('logo:'))?`<img src="${src(n.slice(5))}" style="width:100%;height:100%;object-fit:cover;border-radius:24%">`:(n&&n.startsWith&&n.startsWith('img:'))?`<img src="${src(n.slice(4))}" style="width:66%;height:66%;object-fit:contain">`:(n&&n.startsWith&&n.startsWith('txt:'))?`<svg viewBox="0 0 64 64"><text x="32" y="43" text-anchor="middle" font-family="Inter Display,Inter" font-weight="800" font-size="${n.length>7?20:30}" fill="#fff">${n.slice(4)}</text></svg>`:ICON[n]||(n&&/\.(png|jpe?g|webp|svg)$/i.test(n)?`<img src="${BASE+n}" style="width:100%;height:100%;object-fit:contain">`:ICON.estrela);
 const src=s=>s?(/^(data:|https?:|\/)/.test(s)?s:BASE+s):'';
 
 /* ---------- helpers de DOM e entrada de elementos (EL-xx) ---------- */
@@ -276,13 +276,16 @@ const SETA_V='<svg viewBox="0 0 64 64"><path d="M10 54L48 16M48 16H22M48 16v26" 
 const YTLOGO='<svg viewBox="0 0 64 64" style="width:44px;height:44px"><rect x="4" y="14" width="56" height="38" rx="11" fill="#ff1f1f"/><path d="M27 24l15 9-15 9z" fill="#fff"/></svg>';
 const LUPA='<svg viewBox="0 0 24 24" style="width:26px;height:26px"><circle cx="10.5" cy="10.5" r="6.5" stroke="#ddd" stroke-width="2" fill="none"/><path d="M15.5 15.5L21 21" stroke="#ddd" stroke-width="2" stroke-linecap="round"/></svg>';
 // capa de vídeo desenhada (sem imagem de terceiros): campo, estádio à noite, cores; ou foto dos projetos
-function capa(o,fs){o=o||{};const e=o.estilo||(o.img?'img':'campo');let bg;
- if(o.img)bg=`<img src="${src(o.img)}" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover">`;
+// trechos de vídeo do usuário (cerebro-aula/videos-usuario/*.mp4): quadros em _quadros/ (clipe_quadros.py), 15 q/s
+const VQ_FPS=15,VQ_N=90;const vq=(v,i)=>'videos-usuario/_quadros/'+v.replace(/^videos-usuario\//,'').replace(/\.mp4$/,'')+'/'+String(i+1).padStart(3,'0')+'.jpg';
+function capa(o,fs){o=o||{};const e=o.estilo||(o.img||o.video?'img':'campo');let bg;
+ if(o.video)bg=`<img data-v="${o.video}" data-t0="${o.t0||0}" src="${src(vq(o.video,0))}" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover">`;
+ else if(o.img)bg=`<img src="${src(o.img)}" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover">`;
  else if(e==='campo')bg=`<div style="position:absolute;inset:0;background:repeating-linear-gradient(90deg,#1d8a38 0 11%,#25a145 11% 22%)"></div><div style="position:absolute;left:50%;top:50%;width:34%;height:60%;border:.1em solid rgba(255,255,255,.75);border-radius:50%;transform:translate(-50%,-50%)"></div><div style="position:absolute;left:50%;top:0;bottom:0;border-left:.1em solid rgba(255,255,255,.75)"></div><div style="position:absolute;inset:0;background:radial-gradient(circle at 70% 15%,rgba(255,255,255,.28),transparent 50%),linear-gradient(0deg,rgba(0,0,0,.6),transparent 60%)"></div>`;
  else if(e==='noite')bg=`<div style="position:absolute;inset:0;background:radial-gradient(circle at 18% 8%,#fffbe0 0 2.5%,rgba(255,250,210,.5) 6%,transparent 20%),radial-gradient(circle at 82% 8%,#fffbe0 0 2.5%,rgba(255,250,210,.5) 6%,transparent 20%),linear-gradient(180deg,#081230 0%,#1b3a7a 52%,#1f8a3c 53%,#0f4f24 100%)"></div><div style="position:absolute;inset:0;background:linear-gradient(0deg,rgba(0,0,0,.65),transparent 60%)"></div>`;
  else{const k={vermelho:['#ff2d3a','#4a040c'],roxo:['#8b5cf6','#1e0a4a'],azul:['#2f80ff','#06173f'],laranja:['#ffb020','#6a2304'],preto:['#3a3a3a','#050505'],verde:['#22c55e','#052e14']}[e]||['#2f80ff','#06173f'];
   bg=`<div style="position:absolute;inset:0;background:radial-gradient(circle at 72% 30%,${k[0]},${k[1]} 78%)"></div>`}
- const bola=(!o.img&&!o.num&&o.bola!==false)?`<div style="position:absolute;right:6%;top:10%;width:30%;aspect-ratio:1;transform:rotate(${o.rot??-14}deg);filter:drop-shadow(0 .1em .2em rgba(0,0,0,.5))">${BOLA}</div>`:'';
+ const bola=(!o.img&&!o.video&&!o.num&&o.bola!==false)?`<div style="position:absolute;right:6%;top:10%;width:30%;aspect-ratio:1;transform:rotate(${o.rot??-14}deg);filter:drop-shadow(0 .1em .2em rgba(0,0,0,.5))">${BOLA}</div>`:'';
  const seta=o.seta?`<div style="position:absolute;left:40%;top:10%;width:22%;aspect-ratio:1;filter:drop-shadow(0 .05em .1em rgba(0,0,0,.6))">${SETA_V}</div>`:'';
  const num=o.num?`<div style="position:absolute;right:6%;top:9%;font-weight:900;font-size:1.6em;letter-spacing:-.03em;color:#ffe14a;-webkit-text-stroke:.06em #000;paint-order:stroke fill">${o.num}</div>`:'';
  const tx=o.txt?`<div style="position:absolute;left:6%;right:6%;bottom:17%;font-weight:900;font-size:${o.ts||1}em;line-height:.98;letter-spacing:-.02em;color:${o.cor||'#fff'};text-transform:uppercase;-webkit-text-stroke:.08em #000;paint-order:stroke fill">${o.txt}</div>`:'';
@@ -479,11 +482,12 @@ function trans(tipo,k,papel){ // papel: 'entra' | 'sai'; devolve {tf,op,bl}
  }
 }
 // edições (grid2…): registram tipos de cena, entradas, transições e ajustes antes da montagem
-(window.AULA_EXT||[]).forEach(f=>f({R,W,H,T,ANX,TRX,TRD,CFG,EZ,P,cl,lerp,mk,place,anim,letras,animLetras,fmt,typed,ic,ICON,src,capa,palco,bez}));
+const TELAS=new Set(['youtube','google','editor','claudeapp','capaeditor']);
+(window.AULA_EXT||[]).forEach(f=>f({R,W,H,T,ANX,TRX,TRD,CFG,EZ,P,cl,lerp,mk,place,anim,letras,animLetras,fmt,typed,ic,ICON,src,capa,palco,bez,
+ TELAS,tela,janelaApp,focoCam,cursorApp,moveCursor,ytTopo,ytChips,viewsTxt,YTLOGO,LUPA,WX,WY,WW,WH,X,Y,vq}));
 
 /* ---------- montagem ---------- */
 const CS=(R.cenas||[]).slice().sort((a,b)=>a.t-b.t);
-const TELAS=new Set(['youtube','google','editor','claudeapp','capaeditor']);
 CS.forEach((c,i)=>{c.fim=i<CS.length-1?CS[i+1].t:(R.duracao||c.t+4);c._dur=c.fim-c.t;c.ent=c.ent||'zoom';c.trd=c.trd??TRD[c.ent]??.6;
  if(TELAS.has(c.tipo)){c.livre??=true;if(c.batidas==null)c.batidas=false;c.amp??=.3;c.deriva??=.06}});
 /* batidas de câmera (CV-01): reenquadramento curto a cada elemento que entra e, sem elemento, a cada ~2 s,
@@ -550,6 +554,7 @@ function seek(t){
   const kd=EZ.suave(P(lt,0,Math.max(1,c._dur)));const dv=c.deriva??CFG.deriva,lado=(i%2?1:-1);const qd=quadro(c,lt);const dl=Math.min(c._dur*34,260)*Math.max(qd.a,.7)*dv/.18;const [ctx,cty,cS]=(c.livre?(a,b,d)=>[a,b,d]:(x,y,z)=>limita(caixa(f,c),x,y,z))(lado*kd*dl+qd.x,-dv*kd*160*qd.a+qd.y,(1+dv*kd*qd.a)*(1+qd.s)*(c.escala??(TELAS.has(c.tipo)?1:CFG.escala)));f.upd(lt);const rs=c.respira??CFG.respira,rx=rs?Math.sin(lt*.83+i*1.7)*rs*30:0,ry=rs?Math.cos(lt*.61+i*2.3)*rs*18:0,rz=rs?1+rs*.025*(.5-.5*Math.cos(lt*.47)):1;tf+=` translate(${ctx+rx}px,${cty+ry}px) scale(${cS*rz})`;if(t>=c.t)camFundo=quadro0(c,lt);
   if(lt<c.trd&&i>0){const r=trans(c.ent,lt/c.trd,'entra');tf=(r.tf||'')+tf;op*=r.op??1;bl+=r.bl||0;mb+=r.mb||0}
   if(nx&&t>nx.t){const r=trans(nx.ent,cl((t-nx.t)/nx.trd),'sai');tf=(r.tf||'')+tf;op*=r.op??1;bl+=r.bl||0;mb+=r.mb||0}
+  if(!f._vq)f._vq=[...f.el.querySelectorAll('img[data-v]')];for(const im of f._vq){const n=+(im.dataset.n||VQ_N),k=Math.max(0,Math.floor((lt-(+im.dataset.t0||0))*VQ_FPS))%n;const sr=src(vq(im.dataset.v,k));if(im._s!==sr){im._s=sr;im.src=sr}}
   f.el.style.transform=tf;f.el.style.opacity=op;f.el.style.filter=mb>1?`url(#mb${Math.min(12,Math.round(mb/8))})`+(bl>.3?` blur(${bl.toFixed(1)}px)`:''):(bl>.3?`blur(${bl.toFixed(1)}px)`:'none');f.el.style.zIndex=i;
   // efeitos de tela na entrada
   if(i>0&&(c.ent==='feixe'||c.ent==='orbe'||c.flash)&&lt<c.trd+.2){const k=cl(lt/(c.trd+.2));

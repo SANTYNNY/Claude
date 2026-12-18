@@ -38,8 +38,11 @@ Medido separando voz e fundo do vídeo de referência (Demucs) e lendo o espectr
 | TRI-05 | `trilha-aula-calma` | o mesmo sem bateria | trechos de história/"antes" |
 | TRI-06 | `trilha-grid2` | **edição grid2**: 130 BPM em meio-tempo, pad Am F C G, sub-baixo, bateria macia, filtro em 5,2 kHz | aula grid2 (some no miolo) |
 | SFX-12 | `whoosh-chicote` | whoosh da transição chicote (TR2-01), entra sozinho no mixador | cada chicote do grid2 |
+| SFX-13 | `dinheiro` | ka-ching curto + moedas | efeito FX `dinheiro` (automático) |
+| SFX-14 | `views` | tique de contador com brilho | efeito FX `views` (automático) |
+| SFX-15 | `escrever` | lápis no papel | cada linha do caderno (L26, automático) |
 
-**Aula narrada:** use TRI-04/05 a **−25 dB** da voz (pedido do usuário: música "de boa, pra aula, e baixa"). As trilhas animada/tensão (122 BPM) ficam para vídeos de ritmo de anúncio.
+**Aula narrada:** comece com TRI-01 `animada` (≈ −15 dB) no gancho e passe para TRI-04 `aula` bem baixa (≈ −30 dB) com troca longa (`xf:3`, em s, no item da trilha que entra); no fim, a animada volta sozinha. Antes: TRI-04/05 a **−25 dB** da voz (pedido do usuário: música "de boa, pra aula, e baixa"). As trilhas animada/tensão (122 BPM) ficam para vídeos de ritmo de anúncio.
 
 As trilhas sintetizadas funcionam, mas são simples. Para ficar no nível da referência, troque por faixas livres de direitos (mesmo clima, ~120 BPM): no roteiro, `som.trilhas[].arquivo`.
 

@@ -72,11 +72,13 @@ def main(rot, saida):
             continue
         x = decodificar(os.path.join(base, tr['arquivo'])) if tr.get('arquivo') else som('trilha-' + tr.get('nome', 'neutra'))
         ini = int(tr['t'] * SR); fim = int(trilhas[k + 1]['t'] * SR) if k + 1 < len(trilhas) else N
-        n = fim - ini + xf
+        # tr['xf'] (s): duração da troca que ENTRA nesta trilha (a anterior se estende e some nesse tempo)
+        xi = int(tr.get('xf', .35) * SR); xo = int(trilhas[k + 1].get('xf', .35) * SR) if k + 1 < len(trilhas) else xf
+        n = fim - ini + xo
         rep = np.tile(x, (n // len(x) + 1, 1))[:n]
         alvo = voz_db + tr.get('db', -17.0)
         rep = rep * 10 ** ((alvo - rms_db(x)) / 20)
-        e = np.ones(n); e[:xf] = np.linspace(0, 1, xf) if k else 1; e[-xf:] = np.linspace(1, 0, xf)
+        e = np.ones(n); e[:xi] = np.linspace(0, 1, xi) if k else 1; e[-xo:] = np.linspace(1, 0, xo)
         colar(bed, rep * e[:, None], tr['t'])
     for c in S.get('cortes', []):  # corte seco da trilha (fade de 40 ms) e volta em 0,25 s
         a = int(c['t'] * SR); b = int((c['t'] + c.get('dur', 1.0)) * SR); f = int(.04 * SR); v = int(.25 * SR)
@@ -98,6 +100,21 @@ def main(rot, saida):
             a = AUTO.get(c.get('ent'))
             if a and c['t'] > 0:
                 lista.append({'t': c['t'] + a[1], 'nome': a[0], 'db': a[2]})
+            # cenas L23–L28 e efeitos FX: som de dinheiro, views, lápis, marcação e cliques, sem exagero
+            t0 = c['t']; em = c.get('em') if isinstance(c.get('em'), list) else []
+            for f in c.get('fx', []):
+                nome = {'dinheiro': ('dinheiro', -17), 'views': ('views', -21)}.get(f.get('tipo'))
+                if nome: lista.append({'t': t0 + f['t'], 'nome': nome[0], 'db': nome[1]})
+            if c.get('tipo') == 'caderno':
+                for x in em: lista.append({'t': t0 + x, 'nome': 'escrever', 'db': -24})
+            if c.get('tipo') == 'calendario':
+                for m in c.get('marcas', []): lista.append({'t': t0 + m['t'], 'nome': 'pop', 'db': -22})
+            for campo in ('emClique', 'emEscolha', 'emMais'):
+                if c.get(campo) is not None: lista.append({'t': t0 + c[campo], 'nome': 'clique', 'db': -18})
+            if c.get('tipo') == 'ytvideo' and c.get('emRolar') is not None and c.get('emMais') is None:
+                lista.append({'t': t0 + c['emRolar'] + 1, 'nome': 'clique', 'db': -18})
+            if c.get('tipo') == 'ytstudio' and (c.get('botao') or {}).get('t') is not None:
+                lista.append({'t': t0 + c['botao']['t'], 'nome': 'clique', 'db': -18})
         for k in R.get('cursor', []):
             if k.get('clique'):
                 lista.append({'t': k['t'], 'nome': 'clique', 'db': -16})

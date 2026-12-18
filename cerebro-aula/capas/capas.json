@@ -50,6 +50,11 @@
    "arquivo": "capas/futebol/preso-ate-2034-city.jpg",
    "titulo": "Preso até 2034: o caso do City",
    "assunto": "contrato, acusações, caso polêmico"
+  },
+  {
+   "arquivo": "capas/futebol/papai-noel-natal.jpg",
+   "titulo": "O craque virou Papai Noel",
+   "assunto": "Natal, bastidores, lado engraçado do jogador, fim de ano"
   }
  ],
  "curiosidade": [
@@ -77,6 +82,30 @@
    "arquivo": "capas/curiosidade/pior-filme-marvel.jpg",
    "titulo": "O pior filme da Marvel",
    "assunto": "cinema, fracasso, crítica"
+  }
+ ],
+ "podcast": [
+  {
+   "arquivo": "capas/podcast/mais-feliz-lavando-carros.jpg",
+   "titulo": "Era muito mais feliz lavando carros",
+   "assunto": "podcast, entrevista, história de vida, dinheiro x felicidade"
+  }
+ ],
+ "tecnologia": [
+  {
+   "arquivo": "capas/tecnologia/ganhe-dinheiro-capcut.jpg",
+   "titulo": "Ganhe dinheiro com CapCut",
+   "assunto": "renda extra, editar vídeos, tutorial de editor, dinheiro no app"
+  },
+  {
+   "arquivo": "capas/tecnologia/novela-de-ia-escola-famosos.jpg",
+   "titulo": "Novela de IA: escola dos famosos",
+   "assunto": "vídeo feito com IA, entretenimento, reação, viral"
+  },
+  {
+   "arquivo": "capas/tecnologia/full-workflow-edicao.jpg",
+   "titulo": "Full workflow (After Effects + Photoshop)",
+   "assunto": "edição profissional, motion, passo a passo de edição"
   }
  ]
 }

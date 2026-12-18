@@ -6,17 +6,48 @@ window.ROTEIRO={
 "duracao": 573.66,
 "cenas": [
 {
+"video": "videos-usuario/canetando/gol-rede.mp4",
+"titulo": "O gol que ninguém esperava",
+"de": 12000,
+"ate": 1240000,
+"rpm": 1.1,
+"fxEm": [],
+"carimbo": {
+"t": 3.46,
+"txt": "o maior erro"
+},
+"fx": [
+{
+"tipo": "dinheiro",
+"t": 1.2,
+"x": 1480,
+"y": 430,
+"n": 7
+},
+{
+"tipo": "dinheiro",
+"t": 2.9,
+"x": 1480,
+"y": 430,
+"n": 7
+}
+],
+"t": 0,
+"tipo": "viewsgrana",
+"ent": "corte"
+},
+{
 "rotulo": "o maior erro de quem começa",
 "pre": "Ganhar só com",
 "itens": [
 "visualizações"
 ],
-"risca": 9.56,
+"risca": 4.06,
 "novo": "mais de uma renda",
-"emNovo": 10.16,
-"t": 0,
+"emNovo": 4.66,
+"t": 5.5,
 "tipo": "g_tag",
-"ent": "corte"
+"ent": "chicote"
 },
 {
 "rotulo": "nesta aula",
@@ -46,7 +77,7 @@ window.ROTEIRO={
 ],
 "t": 12.06,
 "tipo": "g_caixas",
-"ent": "chicote"
+"ent": "corte"
 },
 {
 "rotulo": "seu faturamento",
@@ -59,7 +90,7 @@ window.ROTEIRO={
 "tam": 280,
 "t": 18.06,
 "tipo": "g_numero",
-"ent": "corte"
+"ent": "chicote"
 },
 {
 "pagina": "inicio",
@@ -128,7 +159,7 @@ window.ROTEIRO={
 ],
 "t": 28.92,
 "tipo": "g_trilha",
-"ent": "chicote"
+"ent": "corte"
 },
 {
 "rotulo": "formas de ganhar no youtube",
@@ -157,34 +188,31 @@ window.ROTEIRO={
 "pilulaDestaque": "foco desta parte",
 "t": 38.64,
 "tipo": "g_icones",
-"ent": "corte"
+"ent": "chicote"
 },
 {
-"rotulo": "para monetizar",
+"canal": "Seu canal",
+"etiqueta": "PAINEL DO YOUTUBE STUDIO",
 "itens": [
 {
-"icone": "inscritos",
-"pilula": "01",
-"nome": "1.000 inscritos",
-"barra": "#4f7cff"
+"rotulo": "Inscritos",
+"atual": 1000,
+"meta": 1000,
+"unid": "inscritos"
 },
 {
-"icone": "relogio",
-"pilula": "02",
-"nome": "4.000 horas",
-"barra": "#e8643c"
+"rotulo": "Horas de exibição públicas (12 meses)",
+"atual": 4000,
+"meta": 4000,
+"unid": "horas assistidas"
 }
 ],
 "em": [
 1.96,
 3.36
 ],
-"frase": {
-"txt": "assistidas",
-"em": 4.22
-},
 "t": 51.44,
-"tipo": "g_icones",
+"tipo": "ytstudio",
 "ent": "chicote"
 },
 {
@@ -192,29 +220,64 @@ window.ROTEIRO={
 "tam": 120,
 "t": 58.5,
 "tipo": "g_frase",
-"ent": "chicote"
-},
-{
-"rotulo": "a regra muda em",
-"txt": "1º de fevereiro de 2027",
-"tam": 130,
-"sub": "o YouTube vai mudar os requisitos",
-"emSub": 4.26,
-"t": 61.44,
-"tipo": "g_frase",
 "ent": "corte"
 },
 {
-"rotulo": "horas assistidas",
+"mes": "Fevereiro",
+"ano": 2027,
+"inicio": 1,
+"dias": 28,
+"marcas": [
+{
+"dia": 1,
+"t": 1.66,
+"rotulo": "requisitos mudam",
+"circulo": true
+}
+],
+"t": 61.44,
+"tipo": "calendario",
+"ent": "chicote"
+},
+{
+"canal": "Seu canal",
+"itens": [
+{
+"rotulo": "Inscritos",
+"atual": 1000,
+"meta": 1000,
+"unid": "inscritos"
+},
+{
+"rotulo": "Horas de exibição públicas (12 meses)",
 "de": 4000,
-"ate": 8000,
-"sufixo": " h",
-"em": 2.0,
-"dur": 1.0,
-"sub": "dobrou",
-"emSub": 4.88,
+"atual": 4000,
+"meta": 4000,
+"unid": "horas assistidas",
+"muda": {
+"t": 2.0,
+"meta": 8000
+}
+}
+],
+"em": [
+0.1,
+0.2
+],
+"aviso": {
+"t": 4.88,
+"txt": "A partir de 1º de fevereiro de 2027: 8.000 horas (o dobro)"
+},
+"foco": [
+{
+"t": 0.2,
+"x": 1120,
+"y": 560,
+"s": 1.25
+}
+],
 "t": 68.2,
-"tipo": "g_numero",
+"tipo": "ytstudio",
 "ent": "chicote"
 },
 {
@@ -233,7 +296,7 @@ window.ROTEIRO={
 ],
 "t": 78.48,
 "tipo": "g_lista",
-"ent": "chicote"
+"ent": "corte"
 },
 {
 "rotulo": "views em shorts",
@@ -247,7 +310,7 @@ window.ROTEIRO={
 "emSub": 0.3,
 "t": 86.64,
 "tipo": "g_numero",
-"ent": "corte"
+"ent": "chicote"
 },
 {
 "txt": "parece <span class=\"g2-lima\">muito</span>?",
@@ -279,7 +342,7 @@ window.ROTEIRO={
 "cw": 620,
 "t": 98.88,
 "tipo": "g_capas",
-"ent": "chicote"
+"ent": "corte"
 },
 {
 "rotulo": "ou vários vídeos somando",
@@ -307,73 +370,23 @@ window.ROTEIRO={
 ],
 "t": 101.26,
 "tipo": "g_capas",
-"ent": "corte"
+"ent": "chicote"
 },
 {
-"pagina": "assistir",
-"imgs": [
+"video": "videos-usuario/canetando/pai-e-jogador.mp4",
+"titulo": "Como o técnico prendeu o craque num time que pode cair",
+"canal": "Seu canal",
+"inscritos": "215 mil inscritos",
+"capas": [
 "capas/futebol/quem-e-yamal.jpg",
-"capas/futebol/por-que-tem-esse-nome.jpg",
+"capas/futebol/o-fim-do-city.jpg",
 "capas/futebol/briga-feia.jpg",
-"capas/futebol/o-fim-do-city.jpg"
+"capas/futebol/por-que-tem-esse-nome.jpg"
 ],
-"video": {
-"titulo": "Quem é Yamal?",
-"canal": "Seu canal",
-"views": 1.2,
-"quando": "há 2 semanas",
-"img": "capas/futebol/quem-e-yamal.jpg"
-},
-"itens": [
-{
-"titulo": "Quem é Yamal?",
-"canal": "Seu canal",
-"views": 1.2,
-"quando": "há 2 semanas",
-"img": "capas/futebol/quem-e-yamal.jpg"
-},
-{
-"titulo": "O fim do City?",
-"canal": "Seu canal",
-"views": 0.84,
-"quando": "há 3 semanas",
-"img": "capas/futebol/o-fim-do-city.jpg"
-},
-{
-"titulo": "A briga feia no vestiário",
-"canal": "Seu canal",
-"views": 0.51,
-"quando": "há 1 mês",
-"img": "capas/futebol/briga-feia.jpg"
-},
-{
-"titulo": "Grêmio e Inter na Série B",
-"canal": "Seu canal",
-"views": 0.43,
-"quando": "há 1 mês",
-"img": "capas/futebol/serie-b-gremio-inter.jpg"
-},
-{
-"titulo": "Por que os clubes têm esse nome?",
-"canal": "Seu canal",
-"views": 0.95,
-"quando": "há 2 meses",
-"img": "capas/futebol/por-que-tem-esse-nome.jpg"
-},
-{
-"titulo": "O fim na seleção de Portugal",
-"canal": "Seu canal",
-"views": 0.67,
-"quando": "há 2 meses",
-"img": "capas/futebol/fim-portugal.jpg"
-}
-],
-"troca": 1.3,
-"velocidade": 0.06,
-"inicioVideo": 0.35,
-"etiqueta": "ASSISTIRAM ATÉ O FINAL",
+"rotulo": "assistindo até o final",
+"emZoom": 2.6,
 "t": 106.88,
-"tipo": "youtube",
+"tipo": "mesa3d",
 "ent": "chicote"
 },
 {
@@ -387,7 +400,7 @@ window.ROTEIRO={
 "emSub": 3.84,
 "t": 112.4,
 "tipo": "g_numero",
-"ent": "chicote"
+"ent": "corte"
 },
 {
 "rotulo": "depende do seu conteúdo",
@@ -410,7 +423,7 @@ window.ROTEIRO={
 "pilulaDestaque": "bate as horas rápido",
 "t": 117.68,
 "tipo": "g_icones",
-"ent": "corte"
+"ent": "chicote"
 },
 {
 "rotulo": "e da duração do vídeo",
@@ -449,7 +462,7 @@ window.ROTEIRO={
 },
 "t": 134.4,
 "tipo": "g_frase",
-"ent": "chicote"
+"ent": "corte"
 },
 {
 "rotulo": "para sacar o dinheiro",
@@ -475,23 +488,18 @@ window.ROTEIRO={
 {
 "titulo": "Conta no AdSense",
 "itens": [
-{
-"txt": "criar a conta"
-},
-{
-"txt": "código PIN"
-},
-{
-"txt": "forma de pagamento"
-}
+"1. Criar a conta",
+"2. Código PIN",
+"3. Forma de pagamento"
 ],
 "em": [
 0.2,
 3.5,
 6.32
 ],
+"marca": "check",
 "t": 144.88,
-"tipo": "g_lista",
+"tipo": "caderno",
 "ent": "chicote"
 },
 {
@@ -544,7 +552,7 @@ window.ROTEIRO={
 "etiqueta": "PESQUISE NO YOUTUBE",
 "t": 152.62,
 "tipo": "youtube",
-"ent": "chicote"
+"ent": "corte"
 },
 {
 "rotulo": "o caminho do dinheiro",
@@ -560,7 +568,7 @@ window.ROTEIRO={
 },
 {
 "icone": "troca",
-"nome": "Plataforma"
+"nome": "Husky / Remessa"
 },
 {
 "icone": "real",
@@ -575,7 +583,7 @@ window.ROTEIRO={
 ],
 "t": 163.76,
 "tipo": "g_icones",
-"ent": "corte"
+"ent": "chicote"
 },
 {
 "rotulo": "você ganha em dólar",
@@ -602,12 +610,12 @@ window.ROTEIRO={
 "rotulo": "duas plataformas",
 "itens": [
 {
-"icone": "troca",
+"icone": "img:logos/husky.png",
 "pilula": "01",
-"nome": "Kreatos"
+"nome": "Husky"
 },
 {
-"icone": "banco",
+"icone": "logo:logos/remessa-online.png",
 "pilula": "02",
 "nome": "Remessa Online"
 }
@@ -618,7 +626,7 @@ window.ROTEIRO={
 ],
 "t": 181.26,
 "tipo": "g_icones",
-"ent": "chicote"
+"ent": "corte"
 },
 {
 "rotulo": "usei a remessa online por",
@@ -632,29 +640,38 @@ window.ROTEIRO={
 "tam": 220,
 "t": 190.62,
 "tipo": "g_numero",
-"ent": "corte"
+"ent": "chicote"
 },
 {
-"rotulo": "kreatos · taxa de conversão",
+"rotulo": "husky · taxa de conversão",
 "pct": 1,
 "dec": 0,
 "em": 2.88,
 "dur": 1.0,
-"sub": "kreatos",
+"sub": "husky",
 "t": 202.28,
 "tipo": "g_anel",
 "ent": "chicote"
 },
 {
-"rotulo": "kreatos",
+"rotulo": "husky",
 "titulo": "primeiro saque",
-"icone": "presente",
+"icone": "img:logos/husky.png",
 "valor": "grátis",
 "sub": "sai de graça",
 "lima": true,
+"fx": [
+{
+"tipo": "dinheiro",
+"t": 1.0,
+"x": 960,
+"y": 640,
+"n": 10
+}
+],
 "t": 208.44,
 "tipo": "g_cartao",
-"ent": "chicote"
+"ent": "corte"
 },
 {
 "rotulo": "remessa online · câmbio",
@@ -669,7 +686,7 @@ window.ROTEIRO={
 "emSub": 6.86,
 "t": 214.04,
 "tipo": "g_numero",
-"ent": "corte"
+"ent": "chicote"
 },
 {
 "rotulo": "remessa online · tarifa por saque",
@@ -704,17 +721,17 @@ window.ROTEIRO={
 "valor": "IOF 0,38%",
 "t": 233.54,
 "tipo": "g_cartao",
-"ent": "chicote"
+"ent": "corte"
 },
 {
 "rotulo": "canal começando · saque abaixo de R$ 1.200",
 "a": {
-"nome": "Kreatos",
-"icone": "troca"
+"nome": "Husky",
+"icone": "img:logos/husky.png"
 },
 "b": {
 "nome": "Remessa Online",
-"icone": "banco"
+"icone": "logo:logos/remessa-online.png"
 },
 "linhas": [
 {
@@ -748,12 +765,12 @@ window.ROTEIRO={
 {
 "rotulo": "quem já ganha muito",
 "a": {
-"nome": "Kreatos",
-"icone": "troca"
+"nome": "Husky",
+"icone": "img:logos/husky.png"
 },
 "b": {
 "nome": "Remessa Online",
-"icone": "banco"
+"icone": "logo:logos/remessa-online.png"
 },
 "linhas": [
 {
@@ -782,7 +799,7 @@ window.ROTEIRO={
 "tam": 110,
 "t": 265.18,
 "tipo": "g_frase",
-"ent": "chicote"
+"ent": "corte"
 },
 {
 "rotulo": "como o youtube paga",
@@ -826,7 +843,7 @@ window.ROTEIRO={
 ],
 "t": 276.86,
 "tipo": "g_linha",
-"ent": "chicote"
+"ent": "corte"
 },
 {
 "txt": "esse é o valor <span class=\"g2-lima\">que conta</span>",
@@ -836,32 +853,36 @@ window.ROTEIRO={
 "ent": "chicote"
 },
 {
-"rotulo": "exemplo",
-"pontos": [
+"mes": "Janeiro",
+"ano": 2027,
+"inicio": 5,
+"dias": 31,
+"marcas": [
 {
-"data": "dezembro",
-"txt": "você ganha",
-"icone": "dolar"
+"de": 7,
+"ate": 12,
+"t": 4.06,
+"rotulo": "fecha o valor de dezembro"
 },
 {
-"data": "7 a 12 de janeiro",
-"txt": "fecha o valor",
-"icone": "calendario"
-},
-{
-"data": "21 a 26 de janeiro",
-"txt": "pagamento",
-"icone": "banco"
+"de": 21,
+"ate": 26,
+"t": 5.16,
+"rotulo": "pagamento"
 }
 ],
-"em": [
-1.26,
-4.06,
-5.16
+"fx": [
+{
+"tipo": "dinheiro",
+"t": 6.06,
+"x": 1250,
+"y": 760,
+"n": 10
+}
 ],
 "t": 295.68,
-"tipo": "g_linha",
-"ent": "corte"
+"tipo": "calendario",
+"ent": "chicote"
 },
 {
 "rotulo": "mínimo para sacar",
@@ -886,7 +907,7 @@ window.ROTEIRO={
 "tamNum": 110,
 "t": 311.34,
 "tipo": "g_anel",
-"ent": "chicote"
+"ent": "corte"
 },
 {
 "txt": "passe da meta de <span class=\"g2-lima\">US$ 100</span>",
@@ -897,9 +918,18 @@ window.ROTEIRO={
 "em": 0.3,
 "dur": 0.9
 },
+"fx": [
+{
+"tipo": "dinheiro",
+"t": 1.25,
+"x": 960,
+"y": 700,
+"n": 10
+}
+],
 "t": 316.88,
 "tipo": "g_frase",
-"ent": "corte"
+"ent": "chicote"
 },
 {
 "rotulo": "outras formas de ganhar",
@@ -939,23 +969,25 @@ window.ROTEIRO={
 "emSub": 5.58,
 "t": 334.84,
 "tipo": "g_frase",
-"ent": "chicote"
+"ent": "corte"
 },
 {
-"pagina": "assistir",
-"imgs": [
-"capas/curiosidade/desabou-puma.jpg",
-"capas/curiosidade/crise-bilionaria-banco.jpg",
-"capas/curiosidade/orkut-renascimento.jpg"
-],
-"video": {
-"titulo": "Desabou: a queda da marca",
+"video": "videos-usuario/disruptivo/camisetas-comprar.mp4",
+"titulo": "O que aconteceu com a marca de surfe dos anos 80?",
 "canal": "Seu canal",
-"views": 1.1,
+"inscritos": "98 mil inscritos",
+"views": 1.4,
 "quando": "há 3 semanas",
-"img": "capas/curiosidade/desabou-puma.jpg"
-},
-"itens": [
+"desc": [
+"A história completa da marca que dominou as praias.",
+"Capítulos: 0:00 início • 4:12 a crise • 9:40 a volta",
+"",
+"🛒 Camiseta do canal: loja.seucanal.com",
+"📸 Instagram: @seucanal"
+],
+"destaque": 3,
+"emRolar": 2.0,
+"sugeridos": [
 {
 "titulo": "Orkut: o renascimento?",
 "canal": "Seu canal",
@@ -971,33 +1003,17 @@ window.ROTEIRO={
 "img": "capas/curiosidade/crise-bilionaria-banco.jpg"
 },
 {
-"titulo": "Acabou! O fim do jornal",
-"canal": "Seu canal",
-"views": 0.62,
-"quando": "há 1 mês",
-"img": "capas/curiosidade/acabou-jornal-extra.jpg"
-},
-{
 "titulo": "Desabou: a queda da marca",
 "canal": "Seu canal",
 "views": 1.1,
 "quando": "há 3 semanas",
 "img": "capas/curiosidade/desabou-puma.jpg"
-},
-{
-"titulo": "O pior filme da Marvel",
-"canal": "Seu canal",
-"views": 0.77,
-"quando": "há 1 mês",
-"img": "capas/curiosidade/pior-filme-marvel.jpg"
 }
 ],
-"troca": 1.4,
-"velocidade": 0.02,
 "etiqueta": "LINK NA DESCRIÇÃO",
 "t": 342.8,
-"tipo": "youtube",
-"ent": "corte"
+"tipo": "ytvideo",
+"ent": "chicote"
 },
 {
 "rotulo": "views do vídeo",
@@ -1008,6 +1024,15 @@ window.ROTEIRO={
 "sub": "+ um produto bom = faturamento dobra",
 "emSub": 5.78,
 "tam": 200,
+"fx": [
+{
+"tipo": "dinheiro",
+"t": 5.98,
+"x": 960,
+"y": 760,
+"n": 10
+}
+],
 "t": 352.34,
 "tipo": "g_numero",
 "ent": "chicote"
@@ -1040,7 +1065,7 @@ window.ROTEIRO={
 ],
 "t": 362.66,
 "tipo": "g_icones",
-"ent": "chicote"
+"ent": "corte"
 },
 {
 "rotulo": "regra de ouro",
@@ -1048,7 +1073,7 @@ window.ROTEIRO={
 "tam": 150,
 "t": 369.9,
 "tipo": "g_frase",
-"ent": "corte"
+"ent": "chicote"
 },
 {
 "rotulo": "combina",
@@ -1099,32 +1124,87 @@ window.ROTEIRO={
 },
 "t": 384.34,
 "tipo": "g_icones",
-"ent": "corte"
+"ent": "chicote"
 },
 {
 "txt": "cuidado com <span class=\"g2-lima\">o nicho</span>",
 "tam": 140,
 "t": 393.28,
 "tipo": "g_frase",
-"ent": "chicote"
+"ent": "corte"
 },
 {
-"rotulo": "outra forma",
+"canal": "Resenha Total",
+"handle": "resenhatotal",
+"inscritos": "215 mil inscritos",
+"nvideos": "312 vídeos",
+"slogan": "vídeo novo toda semana",
+"paleta": 0,
 "itens": [
 {
-"icone": "coroa",
-"nome": "Seja membro"
+"titulo": "O drible que parou o estádio",
+"views": 1.2,
+"quando": "há 1 semana",
+"capa": {
+"estilo": "campo",
+"txt": "O drible<br>impossível"
+}
+},
+{
+"titulo": "A virada mais louca do ano",
+"views": 0.84,
+"quando": "há 2 semanas",
+"capa": {
+"estilo": "noite",
+"txt": "Virada<br>histórica",
+"seta": true
+}
+},
+{
+"titulo": "5 jogadores que sumiram",
+"views": 0.52,
+"quando": "há 3 semanas",
+"capa": {
+"estilo": "vermelho",
+"num": "5",
+"txt": "Sumiram<br>do mapa"
+}
+},
+{
+"titulo": "Os gols mais bonitos",
+"views": 2.1,
+"quando": "há 1 mês",
+"capa": {
+"estilo": "laranja",
+"num": "TOP 10",
+"txt": "Golaços"
+}
 }
 ],
-"tam": 240,
-"destaque": 0,
-"emDestaque": 8.22,
-"pilulaDestaque": "libera com requisito",
-"em": [
-0.2
+"emClique": 7.62,
+"escolha": 1,
+"emEscolha": 10.62,
+"niveis": [
+{
+"nome": "Torcedor",
+"preco": "R$ 2,00/mês",
+"beneficios": [
+"Selo de membro ao lado do nome",
+"Emojis exclusivos"
+]
+},
+{
+"nome": "Camisa 10",
+"preco": "R$ 5,00/mês",
+"beneficios": [
+"Tudo do nível anterior",
+"Vídeos só para membros",
+"Lives exclusivas"
+]
+}
 ],
 "t": 394.86,
-"tipo": "g_icones",
+"tipo": "ytcanal",
 "ent": "chicote"
 },
 {
@@ -1143,9 +1223,18 @@ window.ROTEIRO={
 0.2,
 2.02
 ],
+"fx": [
+{
+"tipo": "dinheiro",
+"t": 0.5,
+"x": 700,
+"y": 620,
+"n": 8
+}
+],
 "t": 407.84,
 "tipo": "g_icones",
-"ent": "chicote"
+"ent": "corte"
 },
 {
 "rotulo": "por mês",
@@ -1177,7 +1266,7 @@ window.ROTEIRO={
 "tam": 96,
 "t": 411.86,
 "tipo": "g_cartao",
-"ent": "corte"
+"ent": "chicote"
 },
 {
 "rotulo": "imagina",
@@ -1210,7 +1299,7 @@ window.ROTEIRO={
 ],
 "t": 421.8,
 "tipo": "g_icones",
-"ent": "chicote"
+"ent": "corte"
 },
 {
 "rotulo": "mais uma forma",
@@ -1236,21 +1325,17 @@ window.ROTEIRO={
 {
 "titulo": "Elas chegam até você",
 "itens": [
-{
-"txt": "proposta de parceria",
-"extra": "nova"
-},
-{
-"txt": "divulgação no seu canal",
-"extra": "nova"
-}
+"• Proposta de parceria",
+"• Divulgação no seu canal"
 ],
 "em": [
-2.68,
-3.38
+1.48,
+3.28
 ],
+"destaque": 0,
+"emDestaque": 4.88,
 "t": 438.04,
-"tipo": "g_lista",
+"tipo": "caderno",
 "ent": "chicote"
 },
 {
@@ -1260,31 +1345,52 @@ window.ROTEIRO={
 "emSub": 0.5,
 "t": 443.34,
 "tipo": "g_frase",
-"ent": "chicote"
+"ent": "corte"
 },
 {
-"rotulo": "na descrição do vídeo: um contato",
-"itens": [
+"video": "videos-usuario/canetando/reporter-estadio.mp4",
+"titulo": "Como o técnico prendeu o craque num time que pode cair",
+"canal": "Seu canal",
+"inscritos": "215 mil inscritos",
+"views": 0.84,
+"quando": "há 1 semana",
+"desc": [
+"Toda a história do contrato até 2034.",
+"Capítulos: 0:00 o papel • 2:30 a cláusula • 6:10 o futuro",
+"",
+"💬 WhatsApp: (11) 9 0000-0000",
+"📩 Parcerias e contato comercial: contato@seucanal.com"
+],
+"destaque": 4,
+"emRolar": 0.9,
+"emDestaque": 5.08,
+"sugeridos": [
 {
-"icone": "conversa",
-"nome": "WhatsApp"
+"titulo": "O fim do City?",
+"canal": "Seu canal",
+"views": 0.84,
+"quando": "há 3 semanas",
+"img": "capas/futebol/o-fim-do-city.jpg"
 },
 {
-"icone": "email",
-"nome": "e-mail"
+"titulo": "A briga feia no vestiário",
+"canal": "Seu canal",
+"views": 0.51,
+"quando": "há 1 mês",
+"img": "capas/futebol/briga-feia.jpg"
+},
+{
+"titulo": "Grêmio e Inter na Série B",
+"canal": "Seu canal",
+"views": 0.43,
+"quando": "há 1 mês",
+"img": "capas/futebol/serie-b-gremio-inter.jpg"
 }
 ],
-"em": [
-0.92,
-4.88
-],
-"destaque": 1,
-"emDestaque": 5.08,
-"apaga": 5.28,
-"pilulaDestaque": "mais profissional",
+"etiqueta": "CONTATO NA DESCRIÇÃO",
 "t": 449.02,
-"tipo": "g_icones",
-"ent": "corte"
+"tipo": "ytvideo",
+"ent": "chicote"
 },
 {
 "rotulo": "a empresa procura você",
@@ -1337,9 +1443,21 @@ window.ROTEIRO={
 0.5
 ],
 "destaque": null,
+"fx": [
+{
+"tipo": "views",
+"t": 1.0,
+"de": 800000,
+"ate": 1400000,
+"x": 960,
+"y": 150,
+"fmt": "mi",
+"dur": 3.0
+}
+],
 "t": 468.86,
 "tipo": "g_capas",
-"ent": "chicote"
+"ent": "corte"
 },
 {
 "rotulo": "a parceria",
@@ -1355,7 +1473,7 @@ window.ROTEIRO={
 ],
 "t": 478.5,
 "tipo": "g_trilha",
-"ent": "corte"
+"ent": "chicote"
 },
 {
 "rotulo": "parceria",
@@ -1408,7 +1526,7 @@ window.ROTEIRO={
 "tam": 220,
 "t": 497.58,
 "tipo": "g_numero",
-"ent": "corte"
+"ent": "chicote"
 },
 {
 "pre": "Só com",
@@ -1433,7 +1551,7 @@ window.ROTEIRO={
 },
 "t": 508.44,
 "tipo": "g_frase",
-"ent": "chicote"
+"ent": "corte"
 },
 {
 "rotulo": "construção",
@@ -1449,7 +1567,7 @@ window.ROTEIRO={
 ],
 "t": 510.86,
 "tipo": "g_trilha",
-"ent": "corte"
+"ent": "chicote"
 },
 {
 "txt": "mais de <span class=\"g2-lima\">uma</span> forma",
@@ -1478,14 +1596,14 @@ window.ROTEIRO={
 ],
 "t": 524.2,
 "tipo": "g_icones",
-"ent": "chicote"
+"ent": "corte"
 },
 {
 "txt": "vale <span class=\"g2-lima\">muito</span> a pena",
 "tam": 150,
 "t": 536.96,
 "tipo": "g_frase",
-"ent": "corte"
+"ent": "chicote"
 },
 {
 "txt": "isso <span class=\"g2-lima\">muda vidas</span>",
@@ -1532,22 +1650,20 @@ window.ROTEIRO={
 "trilhas": [
 {
 "t": 0,
-"nome": "grid2",
-"db": -25
+"nome": "animada",
+"db": -15
 },
 {
-"t": 137.18,
-"nome": "silencio"
-},
-{
-"t": 320.14,
-"nome": "grid2",
-"db": -27
+"t": 21.66,
+"nome": "aula",
+"db": -30,
+"xf": 3.0
 },
 {
 "t": 566.96,
-"nome": "grid2",
-"db": -8
+"nome": "animada",
+"db": -9,
+"xf": 1.5
 }
 ],
 "cortes": [

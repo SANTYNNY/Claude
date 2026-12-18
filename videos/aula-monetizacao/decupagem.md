@@ -29,10 +29,10 @@ Gerada de `build/roteiro.py`. Transição: **chicote** = TR2-01 (chicote horizon
 | 2:32.6 | Não vou especificar aqui sobre isso, porque no YouTube você consegue p | L18 tela do YouTube (G16) |  · , , ,  · página busca · busca “como configurar pagamento adsense” | chicote |
 | 2:43.8 | forma de pagamento, né? Por onde vocês vão conectar ali uma plataforma | G01/G02 ícones | o caminho do dinheiro · YouTube, AdSense, Plataforma, Brasil | corte |
 | 2:55.7 | vai ganhar um dólar. Então você já tem que trazer ela direto para uma  | G01/G02 ícones | você ganha em dólar · dólar, real | chicote |
-| 3:01.3 | Então duas plataformas que eu vou deixar para vocês aqui, é o Creatos, | G01/G02 ícones | duas plataformas · Kreatos, Remessa Online | chicote |
+| 3:01.3 | Então duas plataformas que eu vou deixar para vocês aqui, é o Creatos, | G01/G02 ícones | duas plataformas · Husky, Remessa Online | chicote |
 | 3:10.6 | galera, eu estava usando a Remessa Online, faz mais de uns 7 meses e t | G04 contador | usei a remessa online por | corte |
-| 3:22.3 | a plataforma da Creatos, ela cobra 1 % de taxa de conversão, tá? | G09 anel | kreatos · taxa de conversão | chicote |
-| 3:28.4 | E o primeiro pagamento, né? Quando você for tirar ali o primeiro pagam | G10 cartão de valor | kreatos · primeiro saque | chicote |
+| 3:22.3 | a plataforma da Creatos, ela cobra 1 % de taxa de conversão, tá? | G09 anel | husky · taxa de conversão | chicote |
+| 3:28.4 | E o primeiro pagamento, né? Quando você for tirar ali o primeiro pagam | G10 cartão de valor | husky · primeiro saque | chicote |
 | 3:34.0 | o Remessa Online, eles têm um câmbio que vai de 1 ,64 % até 0 | G04 contador | remessa online · câmbio | corte |
 | 3:46.4 | Abaixo de 1 .200, há uma tarifa de 39 ,90%. Acima disso, não há tarifa | G10 cartão de valor | remessa online · tarifa por saque · ,  | chicote |
 | 3:53.5 | o IOF de 0 ,38%. E | G10 cartão de valor | e ainda entra · imposto | chicote |

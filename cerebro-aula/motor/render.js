@@ -8,7 +8,7 @@ const {chromium}=require('playwright');const {spawn,execFileSync}=require('child
  const fps=+fpsA,esc=+escA,W=Math.round(1920*esc),H=Math.round(1080*esc);
  const page=path.resolve(__dirname,'aula.html');const rel=path.relative(__dirname,path.resolve(rot));
  const url='file://'+page+'?r='+encodeURIComponent(rel)+'&t=0';
- const b=await chromium.launch();
+ const b=await chromium.launch({args:['--allow-file-access-from-files']});
  const probe=await b.newPage({viewport:{width:W,height:H}});await probe.goto(url);await probe.waitForFunction(()=>window.__ok);
  const dur=await probe.evaluate(()=>window.DUR);await probe.close();
  const ini=+iniA,fim=fimA?+fimA:dur;const N=Math.round((fim-ini)*fps);const wk=Math.max(1,Math.min(+wkA,N));

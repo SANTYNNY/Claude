@@ -30,3 +30,23 @@ No roteiro: `{"titulo": "...", "canal": "...", "views": 1.2, "quando": "há 2 se
 | `capas/curiosidade/pior-filme-marvel.jpg` | O pior filme da Marvel | cinema, fracasso, crítica |
 
 Para acrescentar: salve em `capas/<nicho>/<nome>.jpg` (1280×720) e inclua a linha aqui e em `capas.json`.
+
+## Futebol (mais)
+
+| Arquivo | Título sugerido | Assunto |
+|---|---|---|
+| `capas/futebol/papai-noel-natal.jpg` | O craque virou Papai Noel | Natal, bastidores, lado engraçado do jogador |
+
+## Podcast
+
+| Arquivo | Título sugerido | Assunto |
+|---|---|---|
+| `capas/podcast/mais-feliz-lavando-carros.jpg` | Era muito mais feliz lavando carros | podcast, entrevista, história de vida, dinheiro × felicidade |
+
+## Tecnologia / IA / edição
+
+| Arquivo | Título sugerido | Assunto |
+|---|---|---|
+| `capas/tecnologia/ganhe-dinheiro-capcut.jpg` | Ganhe dinheiro com CapCut | renda extra, editar vídeos, tutorial de editor |
+| `capas/tecnologia/novela-de-ia-escola-famosos.jpg` | Novela de IA: escola dos famosos | vídeo feito com IA, entretenimento, viral |
+| `capas/tecnologia/full-workflow-edicao.jpg` | Full workflow (After Effects + Photoshop) | edição profissional, motion, passo a passo |

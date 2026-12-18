@@ -237,9 +237,32 @@ def whoosh_chicote():
     w = whoosh(.5, 180, 5200, .3); save('whoosh-chicote', None, pan(w, .7, -.7))
 
 
+def sfx_extras():
+    """SFX-13 dinheiro (caixa + moedas, curto e suave), SFX-14 views (tique de contador com brilho), SFX-15 escrever (lápis no papel)."""
+    # dinheiro: dois sinos metálicos (ka-ching) + 6 moedinhas
+    t = t_(.9); x = np.zeros(len(t))
+    for ini, f, g in ((0, 2093, .5), (.07, 2637, .7)):
+        n = len(t) - int(ini * SR); tt = t[:n]
+        tom = sum(np.sin(2 * np.pi * f * k * tt) / k ** 1.4 for k in (1, 2.76, 5.4)) * np.exp(-tt * 7)
+        x[int(ini * SR):] += g * tom
+    for i in range(6):
+        ini = .12 + i * .055 + rng.uniform(0, .02); f = rng.uniform(3200, 5200); n = int(.12 * SR); tt = t_(.12)
+        a = int(ini * SR); x[a:a + n] += .25 * np.sin(2 * np.pi * f * tt) * np.exp(-tt * 40)
+    save('dinheiro', None, pan(x * env(len(x), .002, .3), -.2, .2))
+    # views: tique curto + brilho agudo
+    t = t_(.35); x = np.sin(2 * np.pi * 1800 * t) * np.exp(-t * 60) * .8 + np.sin(2 * np.pi * 3600 * t) * np.exp(-t * 18) * .25
+    save('views', None, x)
+    # escrever: rabiscos de ruído filtrado (3 traços)
+    x = np.zeros(int(1.2 * SR))
+    for ini, d in ((0, .28), (.34, .22), (.62, .4)):
+        r = bandpass(ruido(d), 2500, 7000) * env(int(d * SR), .02, .08) * (0.7 + 0.3 * np.sin(2 * np.pi * 9 * t_(d)))
+        a = int(ini * SR); x[a:a + len(r)] += r
+    save('escrever', None, x * .6)
+
+
 if __name__ == '__main__':
     os.makedirs(OUT, exist_ok=True)
-    gerar_sfx(); whoosh_chicote()
+    gerar_sfx(); whoosh_chicote(); sfx_extras()
     trilha_aula(); trilha_aula(nome='aula-calma', bateria=False); trilha_grid2()
     for t in ('animada', 'neutra', 'tensao', 'aula', 'aula-calma', 'grid2'):
         if t not in ('aula', 'aula-calma', 'grid2'): trilha(t)
