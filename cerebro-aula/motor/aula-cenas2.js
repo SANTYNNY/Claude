@@ -22,7 +22,7 @@ const AV=['#e11d48','#2563eb','#16a34a','#f59e0b','#7c3aed','#0891b2'];
 const btn=(t,bg,cor,extra='')=>`<span style="display:inline-flex;align-items:center;gap:10px;background:${bg};color:${cor};padding:12px 26px;border-radius:26px;font-weight:700;font-size:24px;${extra}">${t}</span>`;
 
 /* ---------- L23 YouTube Studio: monetização ----------
- c.itens=[{rotulo,atual,meta,de?,unid?,muda:{t,meta,txt}}], c.em=[t de cada barra], c.aviso={t,txt}, c.botao={t,txt}, c.canal */
+ c.itens=[{rotulo,atual,meta,de?,unid?,muda:{t,meta,txt}}], c.em=[t de cada barra], c.aviso={t,txt,vermelho?}, c.botao={t,txt}, c.canal */
 const SICON={painel:'M4 4h7v9H4zM13 4h7v5h-7zM13 11h7v9h-7zM4 15h7v5H4z',conteudo:'M4 6h16v12H4zM10 9l5 3-5 3z',estat:'M5 20V10M12 20V4M19 20v-7',coment:'M4 5h16v11H9l-5 4z',mon:'M12 3v18M16 7c0-2-2-3-4-3s-4 1-4 3 2 3 4 3 4 1 4 3-2 3-4 3-4-1-4-3',pers:'M12 3l2 5 5 .5-4 3.5 1.5 5L12 14l-4.5 3L9 12 5 8.5 10 8z'};
 const sIco=(d,cor)=>`<svg viewBox="0 0 24 24" style="width:30px;height:30px"><path d="${d}" fill="none" stroke="${cor}" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>`;
 T.ytstudio=c=>{const S=tela(c,'studio.youtube.com/channel/monetization','#1f1f1f');const {el,win}=S;win.classList.add('c2-yt');
@@ -45,7 +45,7 @@ T.ytstudio=c=>{const S=tela(c,'studio.youtube.com/channel/monetization','#1f1f1f
   `<div style="display:flex;align-items:center;gap:24px;margin-top:26px"><span class="ap" style="display:inline-block;padding:16px 44px;border-radius:12px;font-size:26px;font-weight:800;background:#3d3d3d;color:#777">${(c.botao&&c.botao.txt)||'Aplicar'}</span><span class="av" style="font-size:22px;color:#aaa"></span></div>`;
  win.appendChild(card);
  const rows=[...card.querySelectorAll('.rq')];const em=c.em||it.map((_,i)=>.6+i*.9);
- let aviso=null;if(c.aviso){aviso=place(mk('div','abs',{background:'#3b2f0a',border:'2px solid #f5b400',color:'#ffd75e',borderRadius:'14px',padding:'16px 26px',fontSize:'25px',fontWeight:700,zIndex:5,boxShadow:'0 20px 50px rgba(0,0,0,.5)'}),380,880);aviso.innerHTML='⚠ '+c.aviso.txt;win.appendChild(aviso)}
+ let aviso=null;if(c.aviso){const vm=c.aviso.vermelho;aviso=place(mk('div','abs',{background:vm?'#3a0d10':'#3b2f0a',border:vm?'2px solid #ff4d4f':'2px solid #f5b400',color:vm?'#ff8a8c':'#ffd75e',borderRadius:'14px',padding:'16px 26px',fontSize:'25px',fontWeight:700,zIndex:5,boxShadow:'0 20px 50px rgba(0,0,0,.5)'}),380,880);aviso.innerHTML=(c.aviso.vermelho?'⛔ ':'⚠ ')+c.aviso.txt;if(c.aviso.vermelho){aviso.style.fontSize='30px';aviso.style.padding='22px 32px'}win.appendChild(aviso)}
  const K=[];const bt=c.botao;if(bt&&bt.t!=null){K.push({t:bt.t-1,x:X(1100),y:Y(700)},{t:bt.t,x:X(470),y:Y(300+190+it.length*120+50),clique:true})}
  const cf=focoCam(c.foco||[{t:.2,x:X(970),y:Y(560),s:1.12}]);
  return {el,upd(lt){if(K.length&&!K._ok){K._ok=1;const ap=card.querySelector('.ap');K[1].x=X(card.offsetLeft+ap.offsetLeft+ap.offsetWidth/2);K[1].y=Y(card.offsetTop+ap.offsetTop+ap.offsetHeight/2)}

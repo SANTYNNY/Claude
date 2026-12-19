@@ -1,14 +1,16 @@
 # Título para postar
 
-**Como modelar vídeos que viralizam no YouTube (sem copiar nada)**
+**Perdi a monetização de 2 canais: as regras do YouTube que ninguém te conta**
 
 ## Alternativas
-1. O segredo dos vídeos virais: mesmo tema, título e capa diferentes
-2. Ache um vídeo que deu certo e faça o seu: exemplo na prática
-3. Título + capinha: o que faz a pessoa clicar no seu vídeo
+1. Modelar não é copiar: como não perder a monetização do seu canal
+2. 3 strikes e o canal acaba: regras do YouTube que todo criador precisa saber
+3. Não cometa esses erros no YouTube (eu perdi a monetização por eles)
 
 ## Hashtags
-#YouTube #ComoCrescerNoYouTube #VideosVirais #CriadorDeConteudo #MiniaturaYouTube #TituloYouTube #Modelagem
+#YouTube #MonetizacaoYouTube #RegrasDoYouTube #CriadorDeConteudo #ConteudoReutilizado #Strike #ComoCrescerNoYouTube
 
 ## Descrição
-Nesta aula eu mostro na prática, dentro do YouTube, como achar um vídeo que deu certo e modelar: pegar o mesmo tema, mudar o título, fazer uma capa no mesmo padrão com outro ângulo e escrever o seu próprio roteiro. Nada é copiado, tudo é construído do zero, e serve para qualquer nicho.
+Imagina abrir o YouTube Studio e ver: "seu canal não está mais qualificado para monetização". Nesta aula eu conto como perdi a monetização de dois canais e mostro como não cair nas mesmas armadilhas: a diferença entre modelar e copiar (com exemplo real dentro do YouTube), as Diretrizes da Comunidade, conteúdo reutilizado, strikes e por que nunca comprar inscritos.
+
+📄 Políticas do YouTube: (coloque aqui o link)

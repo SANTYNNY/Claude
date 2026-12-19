@@ -78,7 +78,7 @@ function mk(tag,cls,st,html){const e=document.createElement(tag);if(cls)e.classN
 function place(e,x,y,w,h){e.style.left=x+'px';e.style.top=y+'px';if(w!=null)e.style.width=w+'px';if(h!=null)e.style.height=h+'px';return e}
 // aplica animação de entrada/saída em cima da transformação-base do elemento
 function anim(e,lt,ini,tipo='sobe',dur=.55,saida=null){
- const k=P(lt,ini,dur),base=e._base||'';let tf='',op=1,bl=0;
+ dur*=CFG.animK;const k=P(lt,ini,dur),base=e._base||'';let tf='',op=1,bl=0;
  switch(tipo){
   case 'sobe':{const q=EZ.sai(k);tf=`translateY(${(1-q)*70}px)`;op=cl(k*2.2);bl=(1-q)*14;break}
   case 'blur':{const q=EZ.sai(k);tf=`scale(${lerp(1.12,1,q)})`;op=cl(k*1.8);bl=(1-q)*26;break}
@@ -105,7 +105,7 @@ function typed(txt,lt,ini,cps){const n=Math.floor(cl((lt-ini)*cps,0,txt.length))
 /* ---------- tipos de cena (L-xx) ---------- */
 const T={};
 const ANX={},TRX={};   // entradas e transições extras (edições, ex.: grid2)
-const CFG={batGap:1.7,quadroEsc:1,deriva:.18,flut:20,batDur:.9,escala:1,respira:0}; // respira: balanço de mão contínuo depois do limite de quadro // ajustes de câmera por edição
+const CFG={batGap:1.7,quadroEsc:1,deriva:.18,flut:20,batDur:.9,escala:1,respira:0,animK:1,trK:1}; // respira: balanço de mão contínuo depois do limite de quadro // ajustes de câmera por edição
 
 // L01 Passo + título (com cartão opcional à esquerda)
 T.titulo=c=>{const el=mk('div','cena');const img=c.img?place(mk('div','cartao',null,`<img src="${src(c.img)}">`),330,90,520,900):null;
@@ -488,7 +488,8 @@ const TELAS=new Set(['youtube','google','editor','claudeapp','capaeditor']);
 
 /* ---------- montagem ---------- */
 const CS=(R.cenas||[]).slice().sort((a,b)=>a.t-b.t);
-CS.forEach((c,i)=>{c.fim=i<CS.length-1?CS[i+1].t:(R.duracao||c.t+4);c._dur=c.fim-c.t;c.ent=c.ent||'zoom';c.trd=c.trd??TRD[c.ent]??.6;
+if(R.cfg)Object.assign(CFG,R.cfg); // ajustes de câmera/tempo por aula (animK: entradas de elemento mais lentas, trK: transições)
+CS.forEach((c,i)=>{c.fim=i<CS.length-1?CS[i+1].t:(R.duracao||c.t+4);c._dur=c.fim-c.t;c.ent=c.ent||'zoom';c.trd=c.trd??(TRD[c.ent]??.6)*CFG.trK;
  if(TELAS.has(c.tipo)){c.livre??=true;if(c.batidas==null)c.batidas=false;c.amp??=.3;c.deriva??=.06}});
 /* batidas de câmera (CV-01): reenquadramento curto a cada elemento que entra e, sem elemento, a cada ~2 s,
    como na referência (algo novo na tela a cada ~1,9 s). c.batidas=[s...] força; c.batidas=false desliga; R.batidas=false desliga tudo */

@@ -3,8 +3,33 @@
    Só age quando o roteiro tem edicao:'grid2'. Peças G01–G20 viram tipos de cena "g_*". */
 (window.AULA_EXT=window.AULA_EXT||[]).push(function(A){
 const {R,W,H,T,ANX,TRX,TRD,CFG,EZ,P,cl,lerp,mk,place,anim,fmt,typed,ic,ICON,src,palco,bez}=A;
-if(R.edicao!=='grid2')return;
 const LIMA='#d3fb3b',TX='#f2f2f2',TX2='#8a8f91';
+/* ---------- ícones extras (valem nas duas edições) ---------- */
+const S=(d)=>`<svg viewBox="0 0 64 64" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">${d}</svg>`;
+Object.assign(ICON,{
+ dolar:S('<path d="M32 6v52M44 18c-2-5-7-7-12-7-7 0-12 4-12 9 0 12 25 7 25 20 0 6-6 10-13 10-6 0-11-3-13-8"/>'),
+ real:'<svg viewBox="0 0 64 64"><text x="32" y="44" text-anchor="middle" font-family="Inter Display,Inter" font-weight="800" font-size="30" fill="#fff">R$</text></svg>',
+ loja:S('<path d="M8 24l5-14h38l5 14M8 24h48v6a8 8 0 0 1-16 0 8 8 0 0 1-16 0 8 8 0 0 1-16 0zM12 34v22h40V34M26 56V42h12v14"/>'),
+ camisa:S('<path d="M22 8l-14 8 6 12 6-3v31h24V25l6 3 6-12-14-8c-2 5-6 7-10 7s-8-2-10-7z"/>'),
+ coroa:S('<path d="M8 22l12 10 12-18 12 18 12-10-5 28H13z" fill="rgba(211,251,59,.18)"/><path d="M13 56h38"/>'),
+ maos:S('<path d="M4 30l10-10 10 4 8-4 8 4 10-4 10 10M14 20l-6 22 14 12 6-4M50 20l6 22-14 12M24 34l8 8M30 30l8 8M36 28l6 6"/>'),
+ email:S('<rect x="6" y="14" width="52" height="36" rx="5"/><path d="M8 17l24 18 24-18"/>'),
+ conversa:S('<path d="M32 8a24 24 0 0 0-21 36L8 56l12-3a24 24 0 1 0 12-45z"/><path d="M24 26c0 8 6 14 14 14l3-4-5-3-3 2c-3-1-5-3-6-6l2-3-3-5z"/>'),
+ olho:S('<path d="M4 32s10-18 28-18 28 18 28 18-10 18-28 18S4 32 4 32z"/><circle cx="32" cy="32" r="8"/>'),
+ controle:S('<path d="M18 20h28a12 12 0 0 1 12 12l2 12a6 6 0 0 1-11 4l-5-6H20l-5 6a6 6 0 0 1-11-4l2-12a12 12 0 0 1 12-12z"/><path d="M20 28v10M15 33h10"/><circle cx="42" cy="30" r="2.5"/><circle cx="48" cy="36" r="2.5"/>'),
+ titulo:S('<path d="M10 14h44M32 14v38M22 52h20"/>'),
+ copia:S('<rect x="20" y="20" width="32" height="36" rx="4"/><path d="M14 44V12a4 4 0 0 1 4-4h26"/>'),
+ banco:S('<path d="M6 24L32 8l26 16zM10 28v20M22 28v20M42 28v20M54 28v20M6 54h52"/>'),
+ troca:S('<path d="M10 22h40M40 12l10 10-10 10M54 42H14M24 32L14 42l10 10"/>'),
+ shorts:S('<rect x="16" y="6" width="32" height="52" rx="8"/><path d="M28 24l12 8-12 8z" fill="#fff"/>'),
+ inscritos:S('<circle cx="26" cy="22" r="10"/><path d="M6 56c2-11 10-17 20-17s18 6 20 17M48 20v14M41 27h14"/>'),
+ presente:S('<rect x="8" y="26" width="48" height="30" rx="3"/><path d="M4 18h56v8H4zM32 18v38M32 18c-4-10-16-12-16-4 0 4 8 4 16 4zM32 18c4-10 16-12 16-4 0 4-8 4-16 4z"/>'),
+ tempo:S('<circle cx="32" cy="34" r="22"/><path d="M32 22v12l8 6M26 6h12M32 6v6"/>'),
+ tendencia:S('<path d="M6 50l16-16 10 8 24-26"/><path d="M42 16h14v14"/>'),
+ 'x-vermelho':'<svg viewBox="0 0 64 64"><path d="M16 16l32 32M48 16L16 48" stroke="#e5484d" stroke-width="8" stroke-linecap="round"/></svg>',
+ cheque:`<svg viewBox="0 0 64 64"><path d="M14 33l12 12 24-26" fill="none" stroke="${LIMA}" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/></svg>`
+});
+if(R.edicao!=='grid2')return;
 
 /* ---------- visual (tokens --g2-*) ---------- */
 document.body.classList.add('g2');
@@ -37,31 +62,7 @@ document.body.appendChild(svg);
 /* ---------- câmera do grid2: menos batidas, reenquadres menores, quase sem flutuar ---------- */
 CFG.batGap=2.1;CFG.quadroEsc=1.6;CFG.batDur=.5;CFG.deriva=.28;CFG.flut=12;CFG.escala=1.22;CFG.respira=1.6;
 
-/* ---------- ícones extras ---------- */
-const S=(d)=>`<svg viewBox="0 0 64 64" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">${d}</svg>`;
-Object.assign(ICON,{
- dolar:S('<path d="M32 6v52M44 18c-2-5-7-7-12-7-7 0-12 4-12 9 0 12 25 7 25 20 0 6-6 10-13 10-6 0-11-3-13-8"/>'),
- real:'<svg viewBox="0 0 64 64"><text x="32" y="44" text-anchor="middle" font-family="Inter Display,Inter" font-weight="800" font-size="30" fill="#fff">R$</text></svg>',
- loja:S('<path d="M8 24l5-14h38l5 14M8 24h48v6a8 8 0 0 1-16 0 8 8 0 0 1-16 0 8 8 0 0 1-16 0zM12 34v22h40V34M26 56V42h12v14"/>'),
- camisa:S('<path d="M22 8l-14 8 6 12 6-3v31h24V25l6 3 6-12-14-8c-2 5-6 7-10 7s-8-2-10-7z"/>'),
- coroa:S('<path d="M8 22l12 10 12-18 12 18 12-10-5 28H13z" fill="rgba(211,251,59,.18)"/><path d="M13 56h38"/>'),
- maos:S('<path d="M4 30l10-10 10 4 8-4 8 4 10-4 10 10M14 20l-6 22 14 12 6-4M50 20l6 22-14 12M24 34l8 8M30 30l8 8M36 28l6 6"/>'),
- email:S('<rect x="6" y="14" width="52" height="36" rx="5"/><path d="M8 17l24 18 24-18"/>'),
- conversa:S('<path d="M32 8a24 24 0 0 0-21 36L8 56l12-3a24 24 0 1 0 12-45z"/><path d="M24 26c0 8 6 14 14 14l3-4-5-3-3 2c-3-1-5-3-6-6l2-3-3-5z"/>'),
- olho:S('<path d="M4 32s10-18 28-18 28 18 28 18-10 18-28 18S4 32 4 32z"/><circle cx="32" cy="32" r="8"/>'),
- controle:S('<path d="M18 20h28a12 12 0 0 1 12 12l2 12a6 6 0 0 1-11 4l-5-6H20l-5 6a6 6 0 0 1-11-4l2-12a12 12 0 0 1 12-12z"/><path d="M20 28v10M15 33h10"/><circle cx="42" cy="30" r="2.5"/><circle cx="48" cy="36" r="2.5"/>'),
- titulo:S('<path d="M10 14h44M32 14v38M22 52h20"/>'),
- copia:S('<rect x="20" y="20" width="32" height="36" rx="4"/><path d="M14 44V12a4 4 0 0 1 4-4h26"/>'),
- banco:S('<path d="M6 24L32 8l26 16zM10 28v20M22 28v20M42 28v20M54 28v20M6 54h52"/>'),
- troca:S('<path d="M10 22h40M40 12l10 10-10 10M54 42H14M24 32L14 42l10 10"/>'),
- shorts:S('<rect x="16" y="6" width="32" height="52" rx="8"/><path d="M28 24l12 8-12 8z" fill="#fff"/>'),
- inscritos:S('<circle cx="26" cy="22" r="10"/><path d="M6 56c2-11 10-17 20-17s18 6 20 17M48 20v14M41 27h14"/>'),
- presente:S('<rect x="8" y="26" width="48" height="30" rx="3"/><path d="M4 18h56v8H4zM32 18v38M32 18c-4-10-16-12-16-4 0 4 8 4 16 4zM32 18c4-10 16-12 16-4 0 4-8 4-16 4z"/>'),
- tempo:S('<circle cx="32" cy="34" r="22"/><path d="M32 22v12l8 6M26 6h12M32 6v6"/>'),
- tendencia:S('<path d="M6 50l16-16 10 8 24-26"/><path d="M42 16h14v14"/>'),
- 'x-vermelho':'<svg viewBox="0 0 64 64"><path d="M16 16l32 32M48 16L16 48" stroke="#e5484d" stroke-width="8" stroke-linecap="round"/></svg>',
- cheque:`<svg viewBox="0 0 64 64"><path d="M14 33l12 12 24-26" fill="none" stroke="${LIMA}" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/></svg>`
-});
+
 
 /* ---------- entradas (EL2-xx) ---------- */
 const chic=bez(.6,0,.2,1);   // V02→V04: arranca forte e freia (chicote medido: 0,2 s acelera, 0,15 s freia)

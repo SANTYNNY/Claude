@@ -4,13 +4,14 @@ Algumas aulas têm edição diferente. Cada edição tem um nome, a própria ref
 
 | Edição | Visual | Referência original | Documentos | Aula feita |
 |---|---|---|---|---|
-| **grid1** | fundo azul de marca, cartões claros, chat digitando, números gigantes, telas animadas (YouTube, Google, Claude), troca de cena a cada 2–5 s, trilha lo-fi baixa | tutorial ChatGPT/Codex (`referencia/`) | `1-analise-referencia.md` … `5-meus-projetos.md` | `videos/aula-claude/` |
+| **grid1** | fundo azul de marca, cartões claros, chat digitando, números gigantes, telas animadas (YouTube, Google, Claude), troca de cena a cada 2–5 s, trilha lo-fi baixa | tutorial ChatGPT/Codex (`referencia/`) | `1-analise-referencia.md` … `5-meus-projetos.md` | `videos/aula-claude/`, `videos/aula-modelar-videos/` (com gravação de tela do usuário) |
 | **grid2** | fundo quase preto com luz radial, acento lima único, ícones em quadrados escuros, serifada itálica + rótulos mono, chicote horizontal com borrão, trilha que some no miolo | "Esqueça CLAUDE Essa IA Cria Qualquer ESTILO…" (`grid2/referencia/`) | `grid2/LEIA-PRIMEIRO.md` | `videos/aula-monetizacao/` |
 
 ## Como escolher
 - O usuário diz a edição ("faz em grid2"). Se não disser, pergunte ou use a da última aula do mesmo curso.
 - No roteiro: `edicao:'grid1'` ou `edicao:'grid2'` (sem o campo, vale grid1).
 - No comparador: `--edicao grid2` (sem a opção, vale grid1).
+- Ajuste por aula: `cfg:{...}` no roteiro sobrepõe a câmera e os tempos do motor (`batGap`, `deriva`, `respira`, `trK` = multiplica a duração das transições, `animK` = das entradas de elemento). No grid1, a entrada `zoom` quase não aparece no fundo azul e o comparador mede transição curta demais: prefira `subir` e `feixe` (a aula `aula-modelar-videos` passou com `cfg:{trK:1.4}`).
 
 ## Nova edição (grid3, …)
 1. Analise o vídeo original quadro a quadro e salve em `cerebro-aula/grid<N>/referencia/` (folhas, quadros-chave, tiras, `dados/metricas.json` com `comparar_aula.py --medir-referencia <video> --edicao grid<N>`).
