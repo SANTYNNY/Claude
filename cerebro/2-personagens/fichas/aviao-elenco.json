@@ -1,0 +1,46 @@
+[
+ {
+  "id": "michel",
+  "nome": "Michel",
+  "papel": "o Senhor Come-Tudo",
+  "cor": "#2F5E9E",
+  "esc": "#22467A",
+  "exp": "feliz",
+  "pose": "parado",
+  "hair": "boina",
+  "peito": "guardanapo",
+  "bigode": "#2a1e1a"
+ },
+ {
+  "id": "medico",
+  "nome": "Doutora Inês",
+  "papel": "a médica que explica o estômago",
+  "cor": "#EDEBE6",
+  "esc": "#C2BDB2",
+  "exp": "neutro",
+  "pose": "parado",
+  "hair": "coque",
+  "peito": "jaleco",
+  "oculos": true
+ },
+ {
+  "id": "publico",
+  "nome": "Plateia A",
+  "papel": "público do espetáculo",
+  "cor": "#8A4A6A",
+  "esc": "#673550",
+  "exp": "espanto",
+  "pose": "parado",
+  "hair": "topete"
+ },
+ {
+  "id": "publico2",
+  "nome": "Plateia B",
+  "papel": "público do espetáculo",
+  "cor": "#3E7A6E",
+  "esc": "#2C5950",
+  "exp": "espanto",
+  "pose": "parado",
+  "hair": "coque"
+ }
+]

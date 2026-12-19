@@ -1,6 +1,6 @@
 {
  "gerado_por": "7-motor/ferramentas/gerar_biblioteca_visual.py",
- "total": 196,
+ "total": 204,
  "itens": [
   {
    "codigo": "PER-astro-pipo",
@@ -42,6 +42,62 @@
    "imagens": [
     "biblioteca-visual/personagens/astro-balta.png",
     "2-personagens/fichas/astro-balta.png"
+   ]
+  },
+  {
+   "codigo": "PER-aviao-michel",
+   "tipo": "personagem",
+   "nome": "Michel",
+   "projeto": "aviao",
+   "descricao": "papel: o Senhor Come-Tudo · cor: #2F5E9E · esc: #22467A · exp: feliz · pose: parado · hair: boina · peito: guardanapo · bigode: #2a1e1a",
+   "docs": [
+    "2-personagens/elenco.md"
+   ],
+   "imagens": [
+    "biblioteca-visual/personagens/aviao-michel.png",
+    "2-personagens/fichas/aviao-michel.png"
+   ]
+  },
+  {
+   "codigo": "PER-aviao-medico",
+   "tipo": "personagem",
+   "nome": "Doutora Inês",
+   "projeto": "aviao",
+   "descricao": "papel: a médica que explica o estômago · cor: #EDEBE6 · esc: #C2BDB2 · exp: neutro · pose: parado · hair: coque · peito: jaleco · oculos: True",
+   "docs": [
+    "2-personagens/elenco.md"
+   ],
+   "imagens": [
+    "biblioteca-visual/personagens/aviao-medico.png",
+    "2-personagens/fichas/aviao-medico.png"
+   ]
+  },
+  {
+   "codigo": "PER-aviao-publico",
+   "tipo": "personagem",
+   "nome": "Plateia A",
+   "projeto": "aviao",
+   "descricao": "papel: público do espetáculo · cor: #8A4A6A · esc: #673550 · exp: espanto · pose: parado · hair: topete",
+   "docs": [
+    "2-personagens/elenco.md"
+   ],
+   "imagens": [
+    "biblioteca-visual/personagens/aviao-publico.png",
+    "2-personagens/fichas/aviao-publico.png"
+   ]
+  },
+  {
+   "codigo": "PER-aviao-publico2",
+   "tipo": "personagem",
+   "nome": "Plateia B",
+   "projeto": "aviao",
+   "descricao": "papel: público do espetáculo · cor: #3E7A6E · esc: #2C5950 · exp: espanto · pose: parado · hair: coque",
+   "docs": [
+    "2-personagens/elenco.md"
+   ],
+   "imagens": [
+    "biblioteca-visual/personagens/aviao-publico2.png",
+    "2-personagens/fichas/aviao-publico2.png"
    ]
   },
   {
@@ -1790,6 +1846,54 @@
    ],
    "imagens": [
     "4-cenarios/miniaturas/CEN-46_zoologico-de-edimburgo.jpg"
+   ]
+  },
+  {
+   "codigo": "CEN-54",
+   "tipo": "cenário",
+   "nome": "Hangar com o avião",
+   "descricao": "Galpão em arco de chapa ondulada com arcos de estrutura e claraboias, parede do fundo com portão aberto (12 × 7 m, viga amarela) para a pista e o gramado, piso de concreto com manchas de óleo, luminárias com feixes, bancada de ferramentas, tambores vermelhos; avião pequeno de asa alta (branco com faixa vermelha e azul) montado em peças que somem; mesa com toalha xadrez, prato e talheres gigantes; ",
+   "docs": [
+    "4-cenarios/05-cenarios.md#Acrescentados para novos projetos (não vistos nas referências; seguem as mesmas regras)"
+   ],
+   "imagens": [
+    "4-cenarios/miniaturas/CEN-54_hangar-com-o-aviao.jpg"
+   ]
+  },
+  {
+   "codigo": "CEN-55",
+   "tipo": "cenário",
+   "nome": "Palco do espetáculo",
+   "descricao": "Cortina de veludo vermelho com dobras e franja dourada, moldura dourada, ribalta acesa, letreiro \"MONSIEUR MANGETOUT\" com lâmpadas que piscam, mesa xadrez com copos e talheres, bicicleta, TV de tubo, carrinho de arame, caixão de madeira escura, placas de contagem, poltronas vermelhas e plateia em coro (M11) · interior escuro (#120a0c) + dois holofotes quentes com feixes",
+   "docs": [
+    "4-cenarios/05-cenarios.md#Acrescentados para novos projetos (não vistos nas referências; seguem as mesmas regras)"
+   ],
+   "imagens": [
+    "4-cenarios/miniaturas/CEN-55_palco-do-espetaculo.jpg"
+   ]
+  },
+  {
+   "codigo": "CEN-56",
+   "tipo": "cenário",
+   "nome": "Consultório com raio-X",
+   "descricao": "Azulejos verde-água, piso xadrez, negatoscópio com o raio-X do estômago (\"PAREDE GROSSA\"), mesa, maca azul, armário com frascos, luminária de teto com feixe, placas \"PERIGO! METAL\" e \"NÃO TENTE ISSO!\" · interiorDia frio e limpo; acentos vermelho e amarelo nas placas",
+   "docs": [
+    "4-cenarios/05-cenarios.md#Acrescentados para novos projetos (não vistos nas referências; seguem as mesmas regras)"
+   ],
+   "imagens": [
+    "4-cenarios/miniaturas/CEN-56_consultorio-com-raio-x.jpg"
+   ]
+  },
+  {
+   "codigo": "CEN-57",
+   "tipo": "cenário",
+   "nome": "Dentro do estômago (explicação visual)",
+   "descricao": "Túnel rosa-coral com dobras (rugas gástricas) que respira, chão ondulado, lago de suco amarelo brilhante, luz quente vinda da \"garganta\"; corte da parede em primeiro plano (anel que engrossa, borda amarela, rótulo \"PAREDE GROSSA\"); pedacinhos de metal, gotas de água e de óleo caindo. Estilizado e limpo, nunca nojento · interior quente (#3a1414), rosa #e8887a, amarelo #FFD25A",
+   "docs": [
+    "4-cenarios/05-cenarios.md#Acrescentados para novos projetos (não vistos nas referências; seguem as mesmas regras)"
+   ],
+   "imagens": [
+    "4-cenarios/miniaturas/CEN-57_dentro-do-estomago.jpg"
    ]
   },
   {

@@ -94,3 +94,12 @@ Fotos do elenco: `fichas/astro-elenco.png` e `fichas/taxis-elenco.png`.
 | PER-urso-veterano | Veterano | ex-soldado no zoológico | `#5B6170` / `#3E4350` | `boina` | bigode branco `#e8e4dc`, `peito:'cachecol'` | `fichas/urso-veterano.png` |
 
 **Variação animal (regra):** um animal usa o mesmo molde (cabeça redonda grande, corpo de feijão, membros de palito, olhos de ponto oval, sobrancelhas que atuam). Só mudam a cor da cabeça (`cab`/`cabS`, cel shading de 2 tons), as orelhas atrás da cabeça e o focinho claro com nariz preto, onde a boca continua sendo desenhada. Objetos de mão novos: `caixa` (munição), `cerveja`, `cigarro`, `mamadeira`.
+
+### Projeto "O Homem que Comeu um Avião" (videos/homem-aviao)
+| id | Personagem | Desenho | Fichas |
+|---|---|---|---|
+| `michel` | Michel, o Senhor Come-Tudo (desenho original, sem imitar a aparência real) | camisa listrada azul e branca (`#2F5E9E`), guardanapo branco no pescoço, boina preta, bigode em "M" escuro; objetos: garfo gigante, serra, pedaço de avião, copo com água e óleo | `fichas/aviao-michel.png` |
+| `medico` | Doutora Inês, a médica | jaleco branco (`#EDEBE6`) com gola azul, estetoscópio, bolso com canetas, coque castanho, óculos redondos com cordão | `fichas/aviao-medico.png` |
+| `publico`, `publico2` | plateia (coro M11) | vinho `#8A4A6A` com topete / verde `#3E7A6E` com coque | `fichas/aviao-publico.png`, `fichas/aviao-publico2.png` |
+
+Peças novas do motor: cabelos `coque` e `topete`; peitos `guardanapo` (listras + guardanapo) e `jaleco`; objetos `garfo`, `pedaco`, `serra`, `copo`, `prancheta`, `banana`.

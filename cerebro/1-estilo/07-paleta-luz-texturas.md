@@ -97,3 +97,8 @@
 
 ## Acabamento (acréscimo, vídeo O Urso que Virou Soldado)
 - **Cenas de areia e céu claro estouram o brilho.** Areia, céu e lona clara juntos deram brilho 0,670 (máximo dos originais: 0,554), e o comparador bloqueou a entrega. A correção foi feita na montagem, com `eq=gamma=0.58:contrast=1.06:saturation=0.94` no ffmpeg, e o brilho caiu para 0,521. Em projetos com muito deserto, praia ou neve, comece com areia mais escura (`#c9a46a`) ou exposição menor, para não precisar corrigir depois.
+
+### Nota do vídeo "O Homem que Comeu um Avião"
+- Cenários claros (hangar de dia, consultório de azulejo) saem com brilho alto (0,60). A correção final no ffmpeg foi `eq=gamma=0.76:contrast=1.0:saturation=1.04`, que deu brilho 0,534, contraste 0,286 e saturação 0,438, todos dentro da faixa dos originais.
+- **Placas de texto (`textPlane`):** use `W:1024` e um `fs` que caiba (cerca de 1300 ÷ número de letras). Com `fs` grande, o texto é cortado dos dois lados.
+- **Cartão do personagem dentro de um móvel 3D** (por exemplo, atrás da toalha da mesa) fica com metade do rosto escura. Ponha o personagem sempre atrás do móvel, nunca dentro dele.
