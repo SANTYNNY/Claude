@@ -1,0 +1,1502 @@
+[
+{
+"env": "selva",
+"luz": "dia",
+"fx": [
+"limpa"
+],
+"cena": "CEN-58 · C04 · E05 · M09 · V05",
+"acoes": [
+{
+"p": "onodaB",
+"vis": true,
+"x": 0,
+"z": -2.6,
+"exp": "preocupado",
+"pose": "segurando",
+"prop": "rifle",
+"look": -1
+}
+],
+"cam": {
+"p": [
+-1.5,
+4.5,
+4.5,
+-0.6,
+2.0,
+1.6
+],
+"l": [
+0,
+1.2,
+-6,
+0,
+1.6,
+-2.6
+],
+"c": "V05"
+},
+"dur": 2.36,
+"t0": 0.0,
+"cap": [
+[
+0,
+"Esse soldado"
+],
+[
+0.78,
+"continuou"
+],
+[
+1.32,
+"lutando numa"
+],
+[
+2.04,
+"guerra"
+]
+]
+},
+{
+"env": "selva",
+"luz": "dia",
+"fx": [
+"limpa"
+],
+"cena": "CEN-58 · C07 · E18 · olhar V07 · V07",
+"acoes": [
+{
+"p": "onodaB",
+"vis": true,
+"x": 0,
+"z": -2.6,
+"exp": "desconfiado",
+"pose": "segurando",
+"prop": "rifle",
+"look": 1
+}
+],
+"cam": {
+"p": [
+0.3,
+1.76,
+-0.1,
+0.2,
+1.73,
+-0.45
+],
+"l": [
+0,
+1.65,
+-2.6
+],
+"c": "V07"
+},
+"dur": 1.58,
+"t0": 2.36,
+"cap": [
+[
+0.04,
+"que já tinha"
+],
+[
+0.74,
+"acabado,"
+]
+]
+},
+{
+"env": "selva",
+"luz": "dia",
+"fx": [
+"p29"
+],
+"tremor": [
+0.4,
+0.3
+],
+"cena": "CEN-58 · C01 · E15 · FX15 (V08 → V09) · V02",
+"acoes": [
+{
+"p": "onodaB",
+"vis": true,
+"x": -0.5,
+"z": -3.0,
+"exp": "determinado",
+"pose": "segurando",
+"prop": "rifle"
+}
+],
+"cam": {
+"p": [
+0.2,
+2.0,
+2.6,
+0.1,
+2.1,
+1.6
+],
+"l": [
+0,
+2.2,
+-3.2
+],
+"c": "V02"
+},
+"dur": 2.58,
+"t0": 3.94,
+"cap": [
+[
+0.04,
+"por vinte e"
+],
+[
+0.98,
+"nove anos."
+]
+]
+},
+{
+"env": "selva",
+"luz": "alvorada",
+"fx": [
+"p44"
+],
+"cena": "CEN-58 alvorada · C01 · E15 · M03 · V02",
+"acoes": [
+{
+"p": "onoda",
+"vis": true,
+"x": 0,
+"z": -2.6,
+"exp": "determinado",
+"pose": "parado"
+}
+],
+"cam": {
+"p": [
+0,
+1.9,
+2.8,
+0,
+1.9,
+1.8
+],
+"l": [
+0,
+2.0,
+-3.2
+],
+"c": "V02"
+},
+"dur": 2.32,
+"t0": 6.52,
+"cap": [
+[
+0.04,
+"Em 1944,"
+]
+]
+},
+{
+"env": "selva",
+"luz": "alvorada",
+"fx": [
+"limpa"
+],
+"cena": "CEN-58 · C07 · E15 · M03 (continência) · V07",
+"acoes": [
+{
+"p": "onoda",
+"vis": true,
+"x": 0,
+"z": -2.6,
+"exp": "determinado",
+"pose": "acenando"
+}
+],
+"cam": {
+"p": [
+0.3,
+1.76,
+-0.1,
+0.2,
+1.73,
+-0.45
+],
+"l": [
+0,
+1.7,
+-2.6
+],
+"c": "V07"
+},
+"dur": 1.82,
+"t0": 8.84,
+"cap": [
+[
+0.04,
+"o tenente"
+],
+[
+0.34,
+"japonês Hiroo"
+],
+[
+1.36,
+"Onoda"
+]
+]
+},
+{
+"env": "ceuIlha",
+"luz": "dia",
+"fx": [
+"voo"
+],
+"trans": "chicote",
+"cena": "CHI · CEN-59 · C04 · V12 (avião em cruzeiro) · V05",
+"cam": {
+"p": [
+-6,
+14,
+12,
+-2,
+9,
+6
+],
+"l": [
+-4,
+0,
+-40,
+2,
+2,
+-20
+],
+"c": "V05"
+},
+"dur": 2.34,
+"t0": 10.66,
+"cap": [
+[
+0.04,
+"foi mandado"
+],
+[
+0.96,
+"para uma ilha"
+],
+[
+1.64,
+"nas Filipinas"
+]
+],
+"acoes": []
+},
+{
+"env": "selva",
+"luz": "alvorada",
+"fx": [
+"limpa"
+],
+"cena": "CEN-58 · C01 · E05 · M09 · V02",
+"acoes": [
+{
+"p": "onoda",
+"vis": true,
+"x": 0,
+"z": -2.6,
+"exp": "preocupado",
+"pose": "segurando",
+"prop": "papel"
+}
+],
+"cam": {
+"p": [
+0.4,
+1.8,
+1.4,
+0.3,
+1.75,
+0.8
+],
+"l": [
+0.1,
+1.6,
+-2.6
+],
+"c": "V02"
+},
+"dur": 1.6,
+"t0": 13.0,
+"cap": [
+[
+0.04,
+"com uma"
+],
+[
+0.72,
+"ordem:"
+]
+]
+},
+{
+"env": "selva",
+"luz": "alvorada",
+"fx": [
+"ordem"
+],
+"cena": "CEN-58 · C07 · E15 · M03 · FX (V08) · V07",
+"acoes": [
+{
+"p": "onoda",
+"vis": true,
+"x": -1.0,
+"z": -2.6,
+"exp": "determinado",
+"pose": "punho"
+}
+],
+"cam": {
+"p": [
+-0.2,
+2.1,
+2.8,
+-0.1,
+2.15,
+2.2
+],
+"l": [
+-0.1,
+2.2,
+-3.2
+],
+"c": "V07"
+},
+"dur": 1.9,
+"t0": 14.6,
+"cap": [
+[
+0.04,
+"nunca se"
+],
+[
+0.82,
+"render."
+]
+]
+},
+{
+"env": "ceuIlha",
+"luz": "dia",
+"fx": [
+"voo45"
+],
+"cena": "CEN-59 · C05 · FX15 (V11) · V17",
+"cam": {
+"p": [
+-3,
+6.4,
+5,
+3,
+6.4,
+5
+],
+"l": [
+-1.5,
+7.0,
+-14,
+1.5,
+7.0,
+-14
+],
+"c": "V17"
+},
+"dur": 2.56,
+"t0": 16.5,
+"cap": [
+[
+0.04,
+"Um ano"
+],
+[
+0.44,
+"depois,"
+],
+[
+1.28,
+"a guerra"
+],
+[
+1.56,
+"acabou."
+]
+],
+"acoes": []
+},
+{
+"env": "ceuIlha",
+"luz": "dia",
+"fx": [
+"vooPanf"
+],
+"cena": "CEN-59 · C04 · FX panfletos (V06) · V05",
+"cam": {
+"p": [
+0,
+7,
+5,
+0,
+5.5,
+2.5
+],
+"l": [
+0,
+3.5,
+-14,
+0,
+1.0,
+-14
+],
+"c": "V05"
+},
+"dur": 2.56,
+"t0": 19.06,
+"cap": [
+[
+0.04,
+"Aviões"
+],
+[
+0.42,
+"jogaram"
+],
+[
+0.82,
+"panfletos"
+],
+[
+1.52,
+"avisando,"
+]
+],
+"acoes": []
+},
+{
+"env": "selva",
+"luz": "dia",
+"fx": [
+"limpa"
+],
+"cena": "CEN-58 · C07 · E18 → E06 · M09 · V07",
+"acoes": [
+{
+"p": "onoda",
+"vis": true,
+"x": 0,
+"z": -2.6,
+"exp": "desconfiado",
+"pose": "segurando",
+"prop": "panfleto"
+},
+{
+"p": "onoda",
+"exp": "bravo",
+"pose": "punho",
+"t": 1.3
+}
+],
+"cam": {
+"p": [
+0.3,
+1.76,
+-0.1,
+0.2,
+1.73,
+-0.45
+],
+"l": [
+0,
+1.65,
+-2.6
+],
+"c": "V07"
+},
+"dur": 2.3,
+"t0": 21.62,
+"cap": [
+[
+0.04,
+"mas Onoda"
+],
+[
+0.62,
+"achou que era"
+],
+[
+1.2,
+"um truque do"
+],
+[
+1.86,
+"inimigo"
+]
+]
+},
+{
+"env": "selva",
+"luz": "dia",
+"fx": [
+"limpa"
+],
+"cena": "CEN-58 · C02 · M02 (some na mata, V05) · V04",
+"acoes": [
+{
+"p": "onoda",
+"vis": true,
+"x": 0,
+"z": -2.6,
+"exp": "determinado",
+"pose": "parado",
+"walk": true,
+"vz": -1.6,
+"look": -1
+}
+],
+"cam": {
+"p": [
+0,
+1.8,
+1.2,
+0,
+2.4,
+3.6
+],
+"l": [
+0,
+1.4,
+-4
+],
+"c": "V04"
+},
+"dur": 2.32,
+"t0": 23.92,
+"cap": [
+[
+0.04,
+"e se escondeu"
+],
+[
+1.14,
+"na selva."
+]
+]
+},
+{
+"env": "selva",
+"luz": "dia",
+"fx": [
+"anos"
+],
+"cena": "CEN-58 · C01 · E09 · FX15 contador · V02",
+"acoes": [
+{
+"p": "onodaB",
+"vis": true,
+"x": -0.8,
+"z": -2.8,
+"exp": "tedio",
+"pose": "segurando",
+"prop": "rifle"
+}
+],
+"cam": {
+"p": [
+0,
+1.9,
+2.6,
+0,
+1.9,
+1.8
+],
+"l": [
+-0.2,
+2.0,
+-3.2
+],
+"c": "V02"
+},
+"dur": 1.52,
+"t0": 26.24,
+"cap": [
+[
+0.04,
+"Os anos"
+],
+[
+0.56,
+"passaram,"
+]
+]
+},
+{
+"env": "selva",
+"luz": "dia",
+"fx": [
+"limpa"
+],
+"cena": "CEN-58 · C05 · E05 · companheiros somem · V17",
+"acoes": [
+{
+"p": "onodaB",
+"vis": true,
+"x": -1.5,
+"z": -2.6,
+"exp": "preocupado",
+"pose": "parado",
+"look": 1
+},
+{
+"p": "comp1",
+"vis": true,
+"x": -0.3,
+"z": -3.0
+},
+{
+"p": "comp2",
+"vis": true,
+"x": 0.8,
+"z": -2.8
+},
+{
+"p": "comp3",
+"vis": true,
+"x": 1.8,
+"z": -3.2
+},
+{
+"p": "comp1",
+"vis": false,
+"t": 0.98
+},
+{
+"p": "comp2",
+"vis": false,
+"t": 1.26
+},
+{
+"p": "comp3",
+"vis": false,
+"t": 2.08
+}
+],
+"cam": {
+"p": [
+-1.2,
+1.8,
+2.4,
+1.2,
+1.8,
+2.4
+],
+"l": [
+-0.6,
+1.5,
+-3,
+0.6,
+1.5,
+-3
+],
+"c": "V17"
+},
+"dur": 2.92,
+"t0": 27.76,
+"cap": [
+[
+0.04,
+"os"
+],
+[
+0.22,
+"companheiros"
+],
+[
+0.72,
+"dele foram"
+],
+[
+1.28,
+"embora ou"
+],
+[
+2.1,
+"morreram."
+]
+]
+},
+{
+"env": "selva",
+"luz": "noite",
+"fx": [
+"janelas"
+],
+"trans": "fusao",
+"cena": "FUS · CEN-58 noite · C01 lento · E05 · M11 · V02",
+"g": {
+"morador": [
+[
+-6.2,
+-18.6
+],
+[
+-2.4,
+-21.4
+],
+[
+2.8,
+-19.6
+],
+[
+5.6,
+-22.2
+],
+[
+-4.4,
+-19.4
+]
+]
+},
+"cam": {
+"p": [
+0,
+2.4,
+2,
+0,
+2.3,
+0.4
+],
+"l": [
+0,
+1.6,
+-20
+],
+"c": "V02"
+},
+"dur": 1.62,
+"t0": 30.68,
+"cap": [
+[
+0.04,
+"E moradores"
+],
+[
+0.74,
+"da ilha"
+],
+[
+1.34,
+"também"
+]
+],
+"acoes": []
+},
+{
+"env": "selva",
+"luz": "noite",
+"cena": "CEN-58 noite · C07 · E05 · M11 (sem violência na tela) · V07",
+"g": {
+"morador": [
+[
+-2.0,
+-20.6
+],
+[
+-3.0,
+-20.8
+],
+[
+-4.0,
+-20.4
+]
+]
+},
+"cam": {
+"p": [
+-2.2,
+1.9,
+-15.6,
+-2.6,
+1.9,
+-16.4
+],
+"l": [
+-3.0,
+1.5,
+-21
+],
+"c": "V07"
+},
+"dur": 2.86,
+"t0": 32.3,
+"cap": [
+[
+0.04,
+"perderam a"
+],
+[
+0.72,
+"vida nos"
+],
+[
+1.16,
+"confrontos"
+],
+[
+1.74,
+"com o grupo."
+]
+],
+"acoes": []
+},
+{
+"env": "selva",
+"luz": "dia",
+"fx": [
+"p74"
+],
+"cena": "CEN-58 · C05 · E03 · M02 · V17",
+"acoes": [
+{
+"p": "suzuki",
+"vis": true,
+"x": -1.4,
+"z": -2.6,
+"exp": "feliz",
+"pose": "parado",
+"walk": true,
+"vx": 0.5
+}
+],
+"cam": {
+"p": [
+-1.8,
+1.8,
+2.2,
+0.4,
+1.8,
+2.2
+],
+"l": [
+-1.4,
+1.6,
+-3,
+0.2,
+1.6,
+-3
+],
+"c": "V17"
+},
+"dur": 3.04,
+"t0": 35.16,
+"cap": [
+[
+0.04,
+"Até que,"
+],
+[
+0.88,
+"em 1974,"
+]
+]
+},
+{
+"env": "selva",
+"luz": "dia",
+"fx": [
+"limpa"
+],
+"cena": "CEN-58 · C07 · E16 · M09 · olhar V07 · V07",
+"acoes": [
+{
+"p": "suzuki",
+"vis": true,
+"x": 0,
+"z": -2.6,
+"exp": "espanto",
+"pose": "segurando",
+"prop": "camera",
+"look": -1
+},
+{
+"p": "suzuki",
+"look": 1,
+"exp": "desconfiado",
+"t": 2.08
+}
+],
+"cam": {
+"p": [
+0.3,
+1.76,
+-0.1,
+0.2,
+1.73,
+-0.45
+],
+"l": [
+0,
+1.65,
+-2.6
+],
+"c": "V07"
+},
+"dur": 3.0,
+"t0": 38.2,
+"cap": [
+[
+0.04,
+"um jovem"
+],
+[
+0.5,
+"mochileiro"
+],
+[
+1.02,
+"japonês"
+],
+[
+1.52,
+"resolveu"
+],
+[
+2.1,
+"procurar por"
+],
+[
+2.82,
+"ele"
+]
+]
+},
+{
+"env": "selva",
+"luz": "dia",
+"fx": [
+"limpa"
+],
+"cena": "CEN-58 · C07 · E04 · aparece V11 · V07",
+"acoes": [
+{
+"p": "suzuki",
+"vis": true,
+"x": -0.8,
+"z": -2.4,
+"exp": "choque",
+"pose": "encolhido",
+"look": 1
+},
+{
+"p": "onodaB",
+"vis": true,
+"t": 0.5,
+"x": 0.8,
+"z": -2.8,
+"exp": "desconfiado",
+"pose": "segurando",
+"prop": "rifle",
+"look": -1
+}
+],
+"cam": {
+"p": [
+0,
+1.8,
+1.4,
+0,
+1.8,
+1.0
+],
+"l": [
+0,
+1.6,
+-2.6
+],
+"c": "V07"
+},
+"dur": 1.7,
+"t0": 41.2,
+"cap": [
+[
+0.04,
+"e encontrou."
+]
+]
+},
+{
+"env": "selva",
+"luz": "dia",
+"fx": [
+"limpa"
+],
+"cena": "CEN-58 · C07 · E06 · M03 · V07",
+"acoes": [
+{
+"p": "onodaB",
+"vis": true,
+"x": 0,
+"z": -2.6,
+"exp": "bravo",
+"pose": "cruzados"
+}
+],
+"cam": {
+"p": [
+0.3,
+1.76,
+-0.1,
+0.2,
+1.73,
+-0.45
+],
+"l": [
+0,
+1.65,
+-2.6
+],
+"c": "V07"
+},
+"dur": 1.38,
+"t0": 42.9,
+"cap": [
+[
+0.04,
+"Mas Onoda"
+],
+[
+0.58,
+"avisou:"
+]
+]
+},
+{
+"env": "selva",
+"luz": "dia",
+"fx": [
+"limpa"
+],
+"cena": "CEN-58 · C11 · E15 · M03 · V04",
+"acoes": [
+{
+"p": "onodaB",
+"vis": true,
+"x": 0,
+"z": -2.6,
+"exp": "determinado",
+"pose": "apontando"
+},
+{
+"p": "suzuki",
+"vis": true,
+"x": -1.6,
+"z": -1.6,
+"exp": "preocupado",
+"pose": "parado",
+"look": 1
+}
+],
+"cam": {
+"p": [
+0.8,
+0.9,
+0.6,
+0.9,
+0.8,
+0.2
+],
+"l": [
+0,
+2.0,
+-2.6
+],
+"c": "V04"
+},
+"dur": 3.14,
+"t0": 44.28,
+"cap": [
+[
+0.04,
+"só saio daqui"
+],
+[
+1.02,
+"se o meu"
+],
+[
+1.56,
+"comandante"
+],
+[
+2.1,
+"mandar."
+]
+]
+},
+{
+"env": "livraria",
+"luz": "interior",
+"trans": "chicote",
+"cena": "CHI · CEN-60 · C04 · E01 · M09 · V05",
+"acoes": [
+{
+"p": "taniguchi",
+"vis": true,
+"x": 0,
+"z": -1.4,
+"exp": "neutro",
+"pose": "segurando",
+"prop": "livro"
+}
+],
+"cam": {
+"p": [
+-2,
+3.2,
+3.6,
+-0.6,
+2.0,
+2.2
+],
+"l": [
+0,
+1.6,
+-2,
+0,
+1.4,
+-1.2
+],
+"c": "V05"
+},
+"dur": 2.82,
+"t0": 47.42,
+"cap": [
+[
+0.04,
+"Então,"
+],
+[
+0.62,
+"o Japão achou"
+],
+[
+1.42,
+"o antigo"
+],
+[
+1.86,
+"comandante."
+]
+]
+},
+{
+"env": "livraria",
+"luz": "interior",
+"cena": "CEN-60 · C07 · E03 · M03 · V07",
+"acoes": [
+{
+"p": "taniguchi",
+"vis": true,
+"x": 0,
+"z": -1.4,
+"exp": "feliz",
+"pose": "cintura"
+}
+],
+"cam": {
+"p": [
+0.3,
+1.75,
+0.95,
+0.2,
+1.72,
+0.6
+],
+"l": [
+0,
+1.65,
+-1.4
+],
+"c": "V07"
+},
+"dur": 2.44,
+"t0": 50.24,
+"cap": [
+[
+0.04,
+"ele tinha"
+],
+[
+0.42,
+"virado"
+],
+[
+0.8,
+"vendedor de"
+],
+[
+1.46,
+"livros."
+]
+]
+},
+{
+"env": "ceuIlha",
+"luz": "dia",
+"fx": [
+"voo2"
+],
+"cena": "CEN-59 · C05 · V12 (avião em cruzeiro) · V17",
+"cam": {
+"p": [
+-6,
+5,
+2,
+6,
+5,
+2
+],
+"l": [
+-4,
+4,
+-14,
+4,
+4,
+-14
+],
+"c": "V17"
+},
+"dur": 1.22,
+"t0": 52.68,
+"cap": [
+[
+0.04,
+"viajou até a"
+],
+[
+0.9,
+"selva"
+]
+],
+"acoes": []
+},
+{
+"env": "selva",
+"luz": "dia",
+"fx": [
+"limpa"
+],
+"cena": "CEN-58 · C01 · E15 · E05 · M09 · V02",
+"acoes": [
+{
+"p": "taniguchi",
+"vis": true,
+"x": -0.6,
+"z": -2.4,
+"exp": "determinado",
+"pose": "segurando",
+"prop": "papel",
+"look": 1
+},
+{
+"p": "onodaB",
+"vis": true,
+"x": 0.6,
+"z": -2.8,
+"exp": "preocupado",
+"pose": "parado",
+"look": -1
+}
+],
+"cam": {
+"p": [
+0,
+1.8,
+3.4,
+0,
+1.8,
+2.8
+],
+"l": [
+0,
+1.5,
+-2.6
+],
+"c": "V02"
+},
+"dur": 0.94,
+"t0": 53.9,
+"cap": [
+[
+0.04,
+"e leu a"
+],
+[
+0.62,
+"ordem:"
+]
+]
+},
+{
+"env": "selva",
+"luz": "dia",
+"fx": [
+"limpa"
+],
+"cena": "CEN-58 · C07 · E13 · M10 (entrega o rifle) · V07",
+"acoes": [
+{
+"p": "onodaB",
+"vis": true,
+"x": 0,
+"z": -2.6,
+"exp": "alivio",
+"pose": "segurando",
+"prop": "rifle"
+},
+{
+"p": "onodaB",
+"pose": "parado",
+"exp": "alivio",
+"t": 0.96
+}
+],
+"cam": {
+"p": [
+0.3,
+1.76,
+-0.1,
+0.2,
+1.73,
+-0.45
+],
+"l": [
+0,
+1.65,
+-2.6
+],
+"c": "V07"
+},
+"dur": 2.3,
+"t0": 54.84,
+"cap": [
+[
+0.04,
+"a guerra"
+],
+[
+0.98,
+"acabou."
+]
+]
+},
+{
+"env": "fazenda",
+"luz": "alvorada",
+"trans": "fusao",
+"cena": "FUS · CEN-61 · C04 · E03 · M11 · V05",
+"acoes": [
+{
+"p": "onodaV",
+"vis": true,
+"x": 0.4,
+"z": -2.4,
+"exp": "feliz",
+"pose": "parado"
+}
+],
+"cam": {
+"p": [
+-4,
+6,
+8,
+-1.6,
+2.6,
+4.2
+],
+"l": [
+0,
+1,
+-10,
+0.3,
+1.4,
+-2.4
+],
+"c": "V05"
+},
+"dur": 2.5,
+"t0": 57.14,
+"cap": [
+[
+0.04,
+"E sabe onde"
+],
+[
+0.78,
+"Onoda foi"
+],
+[
+1.28,
+"morar depois?"
+]
+]
+},
+{
+"env": "fazenda",
+"luz": "alvorada",
+"cena": "CEN-61 · C07 · E03 → piscada · M03 · V07",
+"acoes": [
+{
+"p": "onodaV",
+"vis": true,
+"x": 0.4,
+"z": -2.4,
+"exp": "feliz",
+"pose": "cintura"
+},
+{
+"p": "onodaV",
+"exp": "piscada",
+"t": 1.4
+}
+],
+"cam": {
+"p": [
+0.6,
+1.78,
+0.3,
+0.5,
+1.74,
+-0.05
+],
+"l": [
+0.3,
+1.6,
+-2.4
+],
+"c": "V07"
+},
+"dur": 2.76,
+"t0": 59.64,
+"cap": [
+[
+0.04,
+"No Brasil,"
+],
+[
+1.02,
+"criando gado."
+]
+]
+}
+]

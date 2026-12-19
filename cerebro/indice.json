@@ -1,6 +1,6 @@
 {
  "gerado_por": "7-motor/ferramentas/gerar_biblioteca_visual.py",
- "total": 204,
+ "total": 217,
  "itens": [
   {
    "codigo": "PER-astro-pipo",
@@ -154,6 +154,132 @@
    "imagens": [
     "biblioteca-visual/personagens/fantasma-vigia.png",
     "2-personagens/fichas/fantasma-vigia.png"
+   ]
+  },
+  {
+   "codigo": "PER-onoda-onoda",
+   "tipo": "personagem",
+   "nome": "Onoda (1944)",
+   "projeto": "onoda",
+   "descricao": "papel: o soldado que não sabia · cor: #8A7A4E · esc: #665A36 · exp: determinado · pose: parado · hair: quepe · peito: farda",
+   "docs": [
+    "2-personagens/elenco.md"
+   ],
+   "imagens": [
+    "biblioteca-visual/personagens/onoda-onoda.png",
+    "2-personagens/fichas/onoda-onoda.png"
+   ]
+  },
+  {
+   "codigo": "PER-onoda-onodaB",
+   "tipo": "personagem",
+   "nome": "Onoda na selva",
+   "projeto": "onoda",
+   "descricao": "papel: anos depois, uniforme gasto · cor: #7A6E48 · esc: #585032 · exp: desconfiado · pose: parado · hair: quepe · peito: farda",
+   "docs": [
+    "2-personagens/elenco.md"
+   ],
+   "imagens": [
+    "biblioteca-visual/personagens/onoda-onodaB.png",
+    "2-personagens/fichas/onoda-onodaB.png"
+   ]
+  },
+  {
+   "codigo": "PER-onoda-onodaV",
+   "tipo": "personagem",
+   "nome": "Onoda no Brasil",
+   "projeto": "onoda",
+   "descricao": "papel: fazendeiro em Mato Grosso do Sul · cor: #B5543A · esc: #8A3E2A · exp: feliz · pose: parado · hair: palha · peito: xadrez · bigode: #d8d4cc",
+   "docs": [
+    "2-personagens/elenco.md"
+   ],
+   "imagens": [
+    "biblioteca-visual/personagens/onoda-onodaV.png",
+    "2-personagens/fichas/onoda-onodaV.png"
+   ]
+  },
+  {
+   "codigo": "PER-onoda-suzuki",
+   "tipo": "personagem",
+   "nome": "O Mochileiro",
+   "projeto": "onoda",
+   "descricao": "papel: o jovem que o encontrou · cor: #E5B714 · esc: #B88F0E · exp: feliz · pose: parado · hair: chapeu · peito: mochila",
+   "docs": [
+    "2-personagens/elenco.md"
+   ],
+   "imagens": [
+    "biblioteca-visual/personagens/onoda-suzuki.png",
+    "2-personagens/fichas/onoda-suzuki.png"
+   ]
+  },
+  {
+   "codigo": "PER-onoda-taniguchi",
+   "tipo": "personagem",
+   "nome": "O Comandante",
+   "projeto": "onoda",
+   "descricao": "papel: virou vendedor de livros · cor: #5B6170 · esc: #3E4350 · exp: neutro · pose: parado · hair: grisalho · peito: terno · oculos: True",
+   "docs": [
+    "2-personagens/elenco.md"
+   ],
+   "imagens": [
+    "biblioteca-visual/personagens/onoda-taniguchi.png",
+    "2-personagens/fichas/onoda-taniguchi.png"
+   ]
+  },
+  {
+   "codigo": "PER-onoda-comp1",
+   "tipo": "personagem",
+   "nome": "Companheiro",
+   "projeto": "onoda",
+   "descricao": "papel: soldado do grupo · cor: #8A7A4E · esc: #665A36 · exp: preocupado · pose: parado · hair: quepe · peito: farda",
+   "docs": [
+    "2-personagens/elenco.md"
+   ],
+   "imagens": [
+    "biblioteca-visual/personagens/onoda-comp1.png",
+    "2-personagens/fichas/onoda-comp1.png"
+   ]
+  },
+  {
+   "codigo": "PER-onoda-comp2",
+   "tipo": "personagem",
+   "nome": "Companheiro",
+   "projeto": "onoda",
+   "descricao": "papel: soldado do grupo · cor: #7F7550 · esc: #5E5638 · exp: tedio · pose: parado · hair: quepe · peito: farda",
+   "docs": [
+    "2-personagens/elenco.md"
+   ],
+   "imagens": [
+    "biblioteca-visual/personagens/onoda-comp2.png",
+    "2-personagens/fichas/onoda-comp2.png"
+   ]
+  },
+  {
+   "codigo": "PER-onoda-comp3",
+   "tipo": "personagem",
+   "nome": "Companheiro",
+   "projeto": "onoda",
+   "descricao": "papel: soldado do grupo · cor: #857447 · esc: #625532 · exp: sono · pose: parado · hair: quepe · peito: farda",
+   "docs": [
+    "2-personagens/elenco.md"
+   ],
+   "imagens": [
+    "biblioteca-visual/personagens/onoda-comp3.png",
+    "2-personagens/fichas/onoda-comp3.png"
+   ]
+  },
+  {
+   "codigo": "PER-onoda-morador",
+   "tipo": "personagem",
+   "nome": "Morador",
+   "projeto": "onoda",
+   "descricao": "papel: morador da ilha · cor: #C9A877 · esc: #A08456 · exp: preocupado · pose: parado · hair: topete",
+   "docs": [
+    "2-personagens/elenco.md"
+   ],
+   "imagens": [
+    "biblioteca-visual/personagens/onoda-morador.png",
+    "2-personagens/fichas/onoda-morador.png"
    ]
   },
   {
@@ -1894,6 +2020,54 @@
    ],
    "imagens": [
     "4-cenarios/miniaturas/CEN-57_dentro-do-estomago.jpg"
+   ]
+  },
+  {
+   "codigo": "CEN-58",
+   "tipo": "cenário",
+   "nome": "Selva de Lubang",
+   "descricao": "Chão de folhas caídas, bananeiras e palmeiras, moitas escuras, cipós, esconderijo de varas com telhado de folhas, colinas de mata ao fundo, feixes de sol entre as copas; ao longe, aldeia de cabanas de palafita com janelas acesas; panfletos caindo; placas \"29 ANOS\", \"1944\", \"1974\", contador de anos, \"NUNCA SE RENDA\" com carimbo · Dia úmido (névoa #7a9a70), versões alvorada (1944) e noite (aldeia)",
+   "docs": [
+    "4-cenarios/05-cenarios.md#Acrescentados para novos projetos (não vistos nas referências; seguem as mesmas regras)"
+   ],
+   "imagens": [
+    "4-cenarios/miniaturas/CEN-58_selva-de-lubang.jpg"
+   ]
+  },
+  {
+   "codigo": "CEN-59",
+   "tipo": "cenário",
+   "nome": "Céu sobre a ilha",
+   "descricao": "Mar azul visto do alto, ilha de morros de mata com praia, nuvens 3D fofas, avião de asa alta em cruzeiro, panfletos saindo do avião, placa \"1945 – A GUERRA ACABOU\" · Dia claro, mar #1f6f96, verde de mata",
+   "docs": [
+    "4-cenarios/05-cenarios.md#Acrescentados para novos projetos (não vistos nas referências; seguem as mesmas regras)"
+   ],
+   "imagens": [
+    "4-cenarios/miniaturas/CEN-59_ceu-sobre-a-ilha.jpg"
+   ]
+  },
+  {
+   "codigo": "CEN-60",
+   "tipo": "cenário",
+   "nome": "Livraria em Tóquio",
+   "descricao": "Estantes cheias de livros coloridos, balcão de madeira, pilhas de livros, caixa registradora, luminária pendente com feixe, placa \"LIVROS\" · interior quente (#1a120c), âmbar da luminária",
+   "docs": [
+    "4-cenarios/05-cenarios.md#Acrescentados para novos projetos (não vistos nas referências; seguem as mesmas regras)"
+   ],
+   "imagens": [
+    "4-cenarios/miniaturas/CEN-60_livraria-em-toquio.jpg"
+   ]
+  },
+  {
+   "codigo": "CEN-61",
+   "tipo": "cenário",
+   "nome": "Fazenda no Brasil",
+   "descricao": "Pasto verde, cerca de madeira, ipês amarelos, casa branca com telhado de barro, vacas brancas com manchas pretas, morros suaves · Fim de tarde (alvorada), luz dourada baixa",
+   "docs": [
+    "4-cenarios/05-cenarios.md#Acrescentados para novos projetos (não vistos nas referências; seguem as mesmas regras)"
+   ],
+   "imagens": [
+    "4-cenarios/miniaturas/CEN-61_fazenda-no-brasil.jpg"
    ]
   },
   {

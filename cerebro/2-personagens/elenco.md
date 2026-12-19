@@ -103,3 +103,15 @@ Fotos do elenco: `fichas/astro-elenco.png` e `fichas/taxis-elenco.png`.
 | `publico`, `publico2` | plateia (coro M11) | vinho `#8A4A6A` com topete / verde `#3E7A6E` com coque | `fichas/aviao-publico.png`, `fichas/aviao-publico2.png` |
 
 Peças novas do motor: cabelos `coque` e `topete`; peitos `guardanapo` (listras + guardanapo) e `jaleco`; objetos `garfo`, `pedaco`, `serra`, `copo`, `prancheta`, `banana`.
+
+### Projeto "O Soldado que Não Sabia que a Guerra Tinha Acabado" (videos/onoda)
+| id | Personagem | Desenho | Fichas |
+|---|---|---|---|
+| `onoda` | Onoda em 1944 (desenho original, sem imitar a aparência real) | farda cáqui `#8A7A4E` com cinto, bolsos e bandoleira; quepe de campanha com pano na nuca e botão de latão (**sem insígnia ou bandeira de guerra**); objeto: rifle | `fichas/onoda-onoda.png` |
+| `onodaB` | Onoda depois de anos na selva | mesma farda mais gasta e com remendos, quepe com rasgos, barba por fazer (`c.barba`, pontos finos e fixos) | `fichas/onoda-onodaB.png` |
+| `onodaV` | Onoda idoso no Brasil | camisa xadrez de tijolo `#B5543A`, chapéu de palha, bigode branco | `fichas/onoda-onodaV.png` |
+| `suzuki` | O Mochileiro | camiseta amarela, alças de mochila azuis, chapéu de pano verde com faixa vermelha; objeto: câmera | `fichas/onoda-suzuki.png` |
+| `taniguchi` | O Comandante, vendedor de livros | terno cinza com gravata vermelha, careca com laterais grisalhas, óculos redondos; objetos: livro e a ordem (papel) | `fichas/onoda-taniguchi.png` |
+| `comp1`–`comp3`, `morador` | companheiros e moradores (coro M11) | farda cáqui / camisa bege | — |
+
+Peças novas do motor: cabelos `quepe`, `chapeu`, `grisalho`, `palha`; peitos `farda` (com `remendos`), `mochila`, `terno`, `xadrez`; `barba` (por fazer); objetos `rifle`, `panfleto`, `camera`, `livro`. Regra: quando um personagem envelhece na história, crie uma variante do cartão (`onoda` → `onodaB` → `onodaV`) em vez de mudar o original.

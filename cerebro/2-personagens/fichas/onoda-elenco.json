@@ -1,0 +1,102 @@
+[
+ {
+  "id": "onoda",
+  "nome": "Onoda (1944)",
+  "papel": "o soldado que não sabia",
+  "cor": "#8A7A4E",
+  "esc": "#665A36",
+  "exp": "determinado",
+  "pose": "parado",
+  "hair": "quepe",
+  "peito": "farda"
+ },
+ {
+  "id": "onodaB",
+  "nome": "Onoda na selva",
+  "papel": "anos depois, uniforme gasto",
+  "cor": "#7A6E48",
+  "esc": "#585032",
+  "exp": "desconfiado",
+  "pose": "parado",
+  "hair": "quepe",
+  "peito": "farda"
+ },
+ {
+  "id": "onodaV",
+  "nome": "Onoda no Brasil",
+  "papel": "fazendeiro em Mato Grosso do Sul",
+  "cor": "#B5543A",
+  "esc": "#8A3E2A",
+  "exp": "feliz",
+  "pose": "parado",
+  "hair": "palha",
+  "peito": "xadrez",
+  "bigode": "#d8d4cc"
+ },
+ {
+  "id": "suzuki",
+  "nome": "O Mochileiro",
+  "papel": "o jovem que o encontrou",
+  "cor": "#E5B714",
+  "esc": "#B88F0E",
+  "exp": "feliz",
+  "pose": "parado",
+  "hair": "chapeu",
+  "peito": "mochila"
+ },
+ {
+  "id": "taniguchi",
+  "nome": "O Comandante",
+  "papel": "virou vendedor de livros",
+  "cor": "#5B6170",
+  "esc": "#3E4350",
+  "exp": "neutro",
+  "pose": "parado",
+  "hair": "grisalho",
+  "peito": "terno",
+  "oculos": true
+ },
+ {
+  "id": "comp1",
+  "nome": "Companheiro",
+  "papel": "soldado do grupo",
+  "cor": "#8A7A4E",
+  "esc": "#665A36",
+  "exp": "preocupado",
+  "pose": "parado",
+  "hair": "quepe",
+  "peito": "farda"
+ },
+ {
+  "id": "comp2",
+  "nome": "Companheiro",
+  "papel": "soldado do grupo",
+  "cor": "#7F7550",
+  "esc": "#5E5638",
+  "exp": "tedio",
+  "pose": "parado",
+  "hair": "quepe",
+  "peito": "farda"
+ },
+ {
+  "id": "comp3",
+  "nome": "Companheiro",
+  "papel": "soldado do grupo",
+  "cor": "#857447",
+  "esc": "#625532",
+  "exp": "sono",
+  "pose": "parado",
+  "hair": "quepe",
+  "peito": "farda"
+ },
+ {
+  "id": "morador",
+  "nome": "Morador",
+  "papel": "morador da ilha",
+  "cor": "#C9A877",
+  "esc": "#A08456",
+  "exp": "preocupado",
+  "pose": "parado",
+  "hair": "topete"
+ }
+]

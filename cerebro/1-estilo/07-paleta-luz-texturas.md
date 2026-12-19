@@ -102,3 +102,8 @@
 - Cenários claros (hangar de dia, consultório de azulejo) saem com brilho alto (0,60). A correção final no ffmpeg foi `eq=gamma=0.76:contrast=1.0:saturation=1.04`, que deu brilho 0,534, contraste 0,286 e saturação 0,438, todos dentro da faixa dos originais.
 - **Placas de texto (`textPlane`):** use `W:1024` e um `fs` que caiba (cerca de 1300 ÷ número de letras). Com `fs` grande, o texto é cortado dos dois lados.
 - **Cartão do personagem dentro de um móvel 3D** (por exemplo, atrás da toalha da mesa) fica com metade do rosto escura. Ponha o personagem sempre atrás do móvel, nunca dentro dele.
+
+### Nota do vídeo "O Soldado que Não Sabia"
+- A selva tropical (muito verde) mediu saturação 0,617, FORA. A correção no ffmpeg foi `eq=gamma=0.92:contrast=1.0:saturation=0.70`, que deu saturação 0,422 e brilho 0,509.
+- **Fusões não contam como corte** no detector de `comparar_referencia.py` (limiar de cena 0,3). Com 8 fusões, o vídeo mediu 18 cortes/min, mesmo tendo 27 de verdade. Use corte seco como padrão, como nos originais, e reserve a fusão para 1 ou 2 viradas de tempo ou de lugar.
+- **Close (C07):** deixe a câmera a cerca de 2,4 m do cartão. Com 1,6 m, a cabeça é cortada.
