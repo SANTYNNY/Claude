@@ -21,7 +21,7 @@ Há mais de uma edição (`cerebro-aula/edicoes.md`): **grid1** (azul, cartões,
    - algo novo a cada ~1,9 s; cena nova a cada 2–5 s; elemento entra 0,3–0,5 s **antes** da palavra;
    - cada passo abre com `titulo` ("Passo 0N");
    - use exemplos reais do usuário (`5-meus-projetos.md`) quando a fala for sobre o que dá para fazer com o Claude.
-   - cena real da fala (`2-gramatica-visual.md` L23–L29): requisitos → painel do Studio; seja membro → página do canal; descrição/link/contato → página do vídeo rolando; datas → calendário; passos → caderno; alguém assistindo → escritório 3D; "dinheiro só das views" → `viewsgrana`; efeitos `fx` de dinheiro e views só onde a fala fala disso;
+   - cena real da fala (`2-gramatica-visual.md` L23–L30): requisitos → painel do Studio; seja membro → página do canal; descrição/link/contato → página do vídeo rolando; datas → calendário; passos → caderno; alguém assistindo → escritório 3D; "dinheiro só das views" → `viewsgrana`; gravação de tela do usuário mostrando o YouTube → `gravacao` sincronizada, com zoom e caixas; efeitos `fx` de dinheiro e views só onde a fala fala disso;
    - vídeos e marcas do usuário: trechos em `videos-usuario/` (sem a logo), capas em `capas/`, logos em `logos/`; canal fictício com banner e foto aleatórios;
 5. **Roteiro:** `videos/<aula>/roteiro.js` (`window.ROTEIRO = {base:'../', audio:'../../videos/<aula>/audio/narracao.mp3', duracao, cenas:[...], som:{...}, cursor:[...]}`). Modelo completo: `videos/aula-demo/roteiro.js` (grid1) ou `videos/aula-demo-grid2/roteiro.js` (grid2, com `edicao:'grid2'`). Caminhos são relativos a `cerebro-aula/`.
 6. **Prévia:** fotos de instantes com `aula.html?r=...&t=<s>` (Playwright) e confira contra `referencia/quadros-chave/`.

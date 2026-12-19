@@ -5,6 +5,8 @@
    L26 caderno   caderno sendo anotado à mão (lápis acompanhando o traço)
    L27 calendario calendário do mês com dias marcados em sequência e círculo desenhado
    L28 mesa3d    escritório em 3D (three.js): pessoa de costas no PC assistindo; a câmera entra na tela
+   L29 viewsgrana vídeo com views subindo e, ao lado, o dinheiro
+   L30 gravacao  gravação de tela do usuário, sincronizada com a narração, com zoom e caixas de destaque
    FX  c.fx=[{tipo:'dinheiro',t,x,y},{tipo:'views',t,de,ate,x,y}] em qualquer cena (som automático no mixador) */
 (window.AULA_EXT=window.AULA_EXT||[]).push(function(A){
 const {R,W,H,T,EZ,P,cl,lerp,mk,place,anim,fmt,typed,src,capa,TELAS,tela,focoCam,moveCursor,ytTopo,viewsTxt,YTLOGO,WW,WH,X,Y,vq}=A;
@@ -14,7 +16,7 @@ const css=`
 .c2-mao{font-family:"Caveat",cursive;font-weight:600}
 .c2-yt{font-family:Roboto,"Inter",Arial,sans-serif;color:#f1f1f1}`;
 document.head.appendChild(mk('style',null,null,css));
-['ytstudio','ytcanal','ytvideo','mesa3d'].forEach(t=>TELAS.add(t));
+['ytstudio','ytcanal','ytvideo','mesa3d','gravacao'].forEach(t=>TELAS.add(t));
 const sd0=n=>{let s=n*9301+49297;return()=>{s=(s*16807)%2147483647;return s/2147483647}};
 const AV=['#e11d48','#2563eb','#16a34a','#f59e0b','#7c3aed','#0891b2'];
 const btn=(t,bg,cor,extra='')=>`<span style="display:inline-flex;align-items:center;gap:10px;background:${bg};color:${cor};padding:12px 26px;border-radius:26px;font-weight:700;font-size:24px;${extra}">${t}</span>`;
@@ -264,6 +266,32 @@ T.viewsgrana=c=>{c.escala??=1;c.amp??=.45;const el=mk('div','cena');const d=Math
   const n=Math.max(2,Math.round(k*39));const P_=pts.slice(0,n).map((x,i)=>[x*500,200-200*Math.pow(x,1.6)*(.9+.1*Math.sin(i*1.7))]);const dd='M'+P_.map(p=>p.map(q=>q.toFixed(1)).join(' ')).join(' L');
   mc.querySelector('.ln').setAttribute('d',dd);mc.querySelector('.ar').setAttribute('d',dd+` L${P_[P_.length-1][0].toFixed(1)} 220 L0 220 Z`);
   if(cb){const t=c.carimbo.t;cb.style.display=lt>t?'block':'none';if(lt>t){cb.style.left=(W/2-cb.offsetWidth/2)+'px';cb.style.top='450px';const q=EZ.mola(P(lt,t,.45));cb.style.transform=`rotate(-8deg) scale(${lerp(2.2,1,q)})`;cb.style.opacity=cl((lt-t)*6)}}}}};
+
+/* ---------- L30 Gravação de tela do usuário (sincronizada com a narração) ----------
+ c.grav = pasta dos quadros (NNNNN.jpg, a partir de 00001), c.fps (30), c.n (total), c.ofs (s somados ao tempo da aula)
+ c.rw/c.rh = tamanho da gravação (1920×1080), c.url = barra de endereço
+ c.foco=[{t,x,y,s,d}] em coordenadas da GRAVAÇÃO (câmera entra no ponto), c.marcas=[{t,ate,x,y,w,h,rotulo,lado:'cima'|'baixo'|'dir'}] caixas lima desenhadas
+ c.etiqueta = selo no topo */
+T.gravacao=c=>{c.deriva=0;c.respira=c.respira??.35;const el=mk('div','cena');const rw=c.rw||1920,rh=c.rh||1080,fps=c.fps||30,N=c.n||1e9,k0=WW/rw;
+ const cam=mk('div','abs',{left:0,top:0,width:W+'px',height:H+'px',transformOrigin:'0 0'});el.appendChild(cam);
+ const win=A.janelaApp(cam,c.url||'youtube.com','#0f0f0f');win._flut=false;
+ const im=place(mk('img','abs',{objectFit:'cover'}),0,52,WW,Math.round(rh*k0));im._flut=false;win.appendChild(im);
+ const sx=x=>A.WX+x*k0,sy=y=>A.WY+52+y*k0; // gravação → palco
+ const K=[{t:0,x:W/2,y:H/2,s:1},...(c.foco||[]).map(f=>({t:f.t,x:sx(f.x),y:sy(f.y),s:f.s,d:f.d}))].sort((a,b)=>a.t-b.t);
+ const camEm=lt=>{let x=K[0].x,y=K[0].y,s=K[0].s;for(let i=1;i<K.length;i++){const b=K[i];if(lt<b.t)break;const q=EZ.aula(P(lt,b.t,b.d||.9));x=lerp(x,b.x,q);y=lerp(y,b.y,q);s=lerp(s,b.s,q)}return {x,y,s}};
+ const lay=mk('div','abs',{left:0,top:0,width:W+'px',height:H+'px',zIndex:40,pointerEvents:'none'});el.appendChild(lay);
+ const ms=(c.marcas||[]).map(m=>{const b=mk('div','abs',{border:`5px solid ${ACC}`,borderRadius:'14px',boxShadow:`0 0 0 9999px rgba(0,0,0,${m.escurece??.42}),0 0 30px ${ACC}88`});b._flut=false;lay.appendChild(b);
+  let r=null;if(m.rotulo){r=mk('div','abs',{background:ACC,color:'#0d0f0c',fontWeight:800,fontSize:'34px',padding:'10px 24px',borderRadius:'40px',whiteSpace:'nowrap',boxShadow:'0 14px 40px rgba(0,0,0,.5)'});r.innerHTML=m.rotulo;r._flut=false;lay.appendChild(r)}return {m,b,r}});
+ let eti=null;if(c.etiqueta){eti=place(mk('div','abs',{background:'rgba(13,15,12,.92)',border:`2px solid ${ACC}`,color:ACC,fontFamily:'"JetBrains Mono",monospace',fontSize:'24px',letterSpacing:'3px',padding:'10px 24px',borderRadius:'30px',zIndex:45}),0,24);eti.textContent=c.etiqueta;eti._flut=false;el.appendChild(eti)}
+ return {el,upd(lt){const f=Math.min(N,Math.max(1,Math.round((c.t+lt+(c.ofs||0))*fps)+1));const sr=src(c.grav+'/'+String(f).padStart(5,'0')+'.jpg');if(im._s!==sr){im._s=sr;im.src=sr}
+  anim(win,lt,0,'zoom',.6);const v=camEm(lt);cam.style.transform=`translate(${W/2-v.s*v.x}px,${H/2-v.s*v.y}px) scale(${v.s})`;
+  const ps=(x,y)=>[W/2+v.s*(sx(x)-v.x),H/2+v.s*(sy(y)-v.y)];
+  for(const o of ms){const m=o.m,on=lt>=m.t&&lt<(m.ate??1e9);o.b.style.display=on?'block':'none';if(o.r)o.r.style.display=on?'block':'none';if(!on)continue;
+   const [x1,y1]=ps(m.x,m.y),[x2,y2]=ps(m.x+m.w,m.y+m.h),pad=10,q=EZ.mola(P(lt,m.t,.45)),out=m.ate!=null?P(lt,m.ate-.25,.25):0;
+   o.b.style.left=(x1-pad)+'px';o.b.style.top=(y1-pad)+'px';o.b.style.width=(x2-x1+2*pad)+'px';o.b.style.height=(y2-y1+2*pad)+'px';o.b.style.transform=`scale(${lerp(1.25,1,q)})`;o.b.style.opacity=cl((lt-m.t)*5)*(1-out);
+   if(o.r){const rw_=o.r.offsetWidth,rh_=o.r.offsetHeight,lado=m.lado||'cima';let rx=(x1+x2)/2-rw_/2,ry=lado==='baixo'?y2+pad+22:y1-pad-rh_-22;if(lado==='dir'){rx=x2+pad+26;ry=(y1+y2)/2-rh_/2}
+    rx=Math.max(30,Math.min(W-rw_-30,rx));ry=Math.max(30,Math.min(H-rh_-30,ry));o.r.style.left=rx+'px';o.r.style.top=ry+'px';const qr=EZ.mola(P(lt,m.t+.15,.45));o.r.style.transform=`translateY(${(1-qr)*30}px) scale(${lerp(.6,1,qr)})`;o.r.style.opacity=cl((lt-m.t-.15)*6)*(1-out)}}
+  if(eti){eti.style.left=(W/2-eti.offsetWidth/2)+'px';anim(eti,lt,.3,'sobe')}}}};
 
 /* ---------- FX: dinheiro e views por cima de qualquer cena ---------- */
 const NOTA=`<svg viewBox="0 0 120 60" style="width:100%;height:100%"><rect x="2" y="2" width="116" height="56" rx="6" fill="#4caf50" stroke="#1b5e20" stroke-width="3"/><rect x="10" y="9" width="100" height="42" rx="4" fill="none" stroke="#c8e6c9" stroke-width="2"/><circle cx="60" cy="30" r="14" fill="#81c784" stroke="#1b5e20" stroke-width="2"/><text x="60" y="37" text-anchor="middle" font-family="Inter,Arial" font-weight="900" font-size="20" fill="#1b5e20">$</text></svg>`;

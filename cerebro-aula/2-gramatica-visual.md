@@ -55,10 +55,13 @@ Tudo isso está em `motor/aula.css` (variáveis no `:root`).
 | L27 | `calendario` | mês com `inicio` (dia da semana do dia 1), `dias`, `marcas` ({de,ate,t,rotulo} ou {dia,t,rotulo,circulo:true}); rótulos na legenda do rodapé | datas, prazos, calendário de pagamento |
 | L28 | `mesa3d` | escritório em 3D (three.js, `motor/lib/three.min.js`): pessoa de costas no PC, o monitor toca o `video`; `emZoom` entra na tela; `capas` na coluna de sugeridos; `rotulo` | alguém assistindo, "o público assiste até o fim" |
 | L29 | `viewsgrana` | vídeo tocando com as visualizações subindo (`de`→`ate`) e, ao lado, os ganhos em US$ (`rpm`) com gráfico; `carimbo:{t,txt}` | "o dinheiro só vem das views?", views viram dinheiro |
+| L30 | `gravacao` | **gravação de tela do usuário** tocando sincronizada com a narração (quadros em `videos/<aula>/build/grav/`, 30 fps), dentro de uma janela de navegador; `foco:[{t,x,y,s}]` aproxima a câmera (coordenadas da gravação), `marcas:[{t,ate,x,y,w,h,rotulo,lado}]` desenha caixas lima com rótulo e escurece o resto; `etiqueta` no topo | o usuário manda o vídeo dele mostrando o YouTube por dentro (pesquisa, títulos, capas, views) |
 
 **Efeitos FX em qualquer cena:** `fx:[{tipo:'dinheiro',t,x,y,n},{tipo:'views',t,de,ate,x,y,fmt:'mi',dur}]`. O mixador põe o som sozinho (SFX-13 `dinheiro`, SFX-14 `views`); o caderno ganha SFX-15 `escrever`, o calendário um `pop` por marca, e os cliques das telas L23–L25 um `clique`. Use pouco: só onde a fala fala de dinheiro ou de views.
 
 **Vídeos do usuário:** `videos-usuario/<canal>/<nome>.mp4` (trechos de 6 s, já sem a logo do canal). Em qualquer capa: `{video:'videos-usuario/...mp4'}`. Os quadros saem em `videos-usuario/_quadros/` (fora do git) com `motor/clipe_quadros.py`, que o `montar.py` roda sozinho. Em vídeo longo use estes trechos; em short, um projeto do usuário.
+
+**Gravação de tela com a narração (L30):** quando o usuário manda um vídeo em que ele mesmo mostra o YouTube por dentro e explica, o áudio desse vídeo é a narração (limpe com `limpar_voz.py`) e a imagem vira a cena `gravacao` nos trechos em que a fala aponta para a tela. Extraia os quadros com `ffmpeg -i <video> -vf fps=30 -q:v 4 videos/<aula>/build/grav/%05d.jpg` (fora do git). Nas outras falas use as peças da edição. As capas que aparecem na gravação podem ser recortadas para `videos/<aula>/imgs/` e comparadas lado a lado (`g_capas`). Exemplo: `videos/aula-modelar-videos/`.
 
 **Logos:** `logos/` (Photoshop, Husky, Remessa Online). Ícone `logo:logos/x.png` preenche o quadrado; `img:logos/x.png` fica dentro do quadrado escuro.
 

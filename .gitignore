@@ -5,3 +5,6 @@ videos/*/build/*.partes/
 videos/aula-claude/aula-claude.mp4
 videos/aula-monetizacao/aula-monetizacao.mp4
 cerebro-aula/videos-usuario/_quadros/
+videos/*/build/grav/
+videos/*/build/canal-seg.mp4
+videos/aula-modelar-videos/aula-modelar-videos.mp4
