@@ -1,0 +1,49 @@
+# Pesquisa: o que viraliza no nicho de curiosidades animadas (dezembro de 2026)
+
+## Limite da pesquisa
+O Instagram não deixa ferramentas automáticas lerem Reels sem login, e não há ranking público de Reels por visualização. Por isso a pesquisa se baseou em duas fontes:
+- os canais de curiosidades animadas que dominam o YouTube Shorts (os mesmos vídeos são repostados nos Reels)
+- a análise dos nossos vídeos de referência (`cerebro/5-referencias/`)
+
+## Quem domina o nicho
+| Canal | Formato | Números (fontes de terceiros, datas variadas) |
+|---|---|---|
+| Zack D. Films | animação 3D, fatos estranhos, cerca de 40–60 s, um tema por vídeo | ≈ 29,9 mi de inscritos e ≈ 84,6 bi de visualizações; os Shorts novos costumam fazer de 2 a 6 mi. Vídeo mais visto rastreado: "How Baseball Gloves Are Made" (≈ 3,8 mi) |
+| TED-Ed | uma pergunta "o que acontece se..." por vídeo | ≈ 12,4 bi de visualizações |
+| Bright Side | curiosidades do dia a dia animadas | ≈ 45 mi de inscritos |
+| Kurzgesagt | ciência animada | ≈ 25,8 mi de inscritos |
+
+## Os 6 formatos que mais se repetem nos virais do nicho
+1. **"Por que X não pode Y?"** (o formato da nossa referência: astronautas não podem dar descarga). Regra inesperada → alguém quebra → consequência.
+2. **"O que acontece com seu corpo se..."**: corpo humano em situação extrema (não dormir, engolir algo, ficar no espaço).
+3. **"Como isso é feito"**: processo industrial curioso. É o vídeo mais visto rastreado do Zack D. Films.
+4. **Recorde humano absurdo**: alguém que fez o impossível (comeu um avião, sobreviveu a duas bombas).
+5. **Profissões e regras secretas**: pilotos, presídios, aviões, hotéis, cassinos.
+6. **História absurda e real**: guerras estranhas, animais soldados (como os nossos vídeos 01 a 04).
+
+## O que os virais têm em comum
+- O gancho é uma imagem impossível nos primeiros 2 segundos ("um homem comendo um avião").
+- Têm um protagonista só, com um objetivo claro.
+- Há uma virada no meio ("mas tinha um problema", "mentira").
+- Os números são concretos e grandes (9 toneladas, 131 gols, 30 mil vidas).
+- O final fecha o círculo com uma piada que volta ao gancho.
+- Duram de 45 a 65 s, com corte a cada 1,5–2 s.
+
+## 10 ideias que seguem esses formatos (todas reais e verificáveis)
+| # | Ideia | Formato |
+|---|---|---|
+| 1 | **O homem que comeu um avião** (Michel Lotito, Cessna 150) | recorde absurdo · roteiro 06 escrito |
+| 2 | Por que astronautas não conseguem chorar no espaço (a lágrima vira uma bolha e gruda no olho) | "por que X não pode Y" |
+| 3 | O homem que sobreviveu às duas bombas atômicas (Tsutomu Yamaguchi) | história absurda |
+| 4 | Por que pilotos não comem a mesma comida no voo | regras secretas |
+| 5 | O que acontece com seu corpo se você ficar 11 dias sem dormir (Randy Gardner, 1964) | corpo humano |
+| 6 | A mulher que caiu de 10 km sem paraquedas e sobreviveu (Vesna Vulović) | recorde absurdo |
+| 7 | Por que os aviões são brancos | "por que" do dia a dia |
+| 8 | O cachorro que esperou o dono por 9 anos (Hachikō) | emoção, animal |
+| 9 | Como o Monte Rushmore foi esculpido com dinamite | "como é feito" |
+| 10 | A Guerra dos Emus (roteiro 04, já escrito) | história absurda |
+
+## Fontes
+- [AIR Media-Tech: canais de animação mais populares em 2026](https://air.io/en/trending/10-most-popular-animation-channels-on-youtube-in-2026)
+- [Tubefilter: Zack D. Films](https://www.tubefilter.com/tag/zack-d-films/)
+- [VidAnalyze: Zack D. Films](https://vidanalyze.com/channel/zackdfilms/videos)
