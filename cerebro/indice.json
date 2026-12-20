@@ -1,6 +1,6 @@
 {
  "gerado_por": "7-motor/ferramentas/gerar_biblioteca_visual.py",
- "total": 249,
+ "total": 254,
  "itens": [
   {
    "codigo": "PER-astro-pipo",
@@ -98,6 +98,20 @@
    "imagens": [
     "biblioteca-visual/personagens/aviao-publico2.png",
     "2-personagens/fichas/aviao-publico2.png"
+   ]
+  },
+  {
+   "codigo": "PER-dorme-caio",
+   "tipo": "personagem",
+   "nome": "Caio",
+   "projeto": "dorme",
+   "descricao": "papel: o notívago (roteiro 11) · cor: #E5A92E · esc: #B8821C · exp: tedio · pose: parado · hair: baguncado · peito: moletom",
+   "docs": [
+    "2-personagens/elenco.md"
+   ],
+   "imagens": [
+    "biblioteca-visual/personagens/dorme-caio.png",
+    "2-personagens/fichas/dorme-caio.png"
    ]
   },
   {
@@ -2398,6 +2412,55 @@
    ],
    "imagens": [
     "4-cenarios/miniaturas/CEN-74_sala-de-casa-fresquinha.jpg"
+   ]
+  },
+  {
+   "codigo": "CEN-75",
+   "tipo": "cenário",
+   "nome": "Quarto à noite / de manhã",
+   "descricao": "Parede lilás, janela com cortina roxa e prédios 3D com janelas acesas lá fora (lua e estrelas à noite, sol de manhã), cama com cabeceira e edredom azul, criado-mudo com despertador digital vermelho e abajur, tapete, pôster, estante, planta, celular carregando que acende luz azul · noite (azul + luz fria do celular) ou alvorada/interiorDia (sol entrando pela janela)",
+   "docs": [
+    "4-cenarios/05-cenarios.md#Acrescentados para novos projetos (não vistos nas referências; seguem as mesmas regras)"
+   ],
+   "imagens": [
+    "4-cenarios/miniaturas/CEN-75_quarto-a-noite.jpg",
+    "4-cenarios/miniaturas/CEN-75_quarto-de-manha.jpg"
+   ]
+  },
+  {
+   "codigo": "CEN-76",
+   "tipo": "cenário",
+   "nome": "Cozinha de manhã",
+   "descricao": "Azulejo creme, janela com morros verdes e sol, armários verde-azulados, torradeira vermelha que solta fumaça, cafeteira, canecas, fruteira, geladeira, plantas, luminária pendente; respingos de café (FX) · interiorDia, feixe de sol quente pela janela",
+   "docs": [
+    "4-cenarios/05-cenarios.md#Acrescentados para novos projetos (não vistos nas referências; seguem as mesmas regras)"
+   ],
+   "imagens": [
+    "4-cenarios/miniaturas/CEN-76_cozinha-de-manha.jpg"
+   ]
+  },
+  {
+   "codigo": "CEN-95",
+   "tipo": "cenário",
+   "nome": "Tela do celular no escuro",
+   "descricao": "Celular 3D em primeiro plano, tela de conversa sem texto (balões e barras), card verde com lua e botão de play, bokeh de luzes ao fundo, chão escuro que reflete · noite, só a luz da tela",
+   "docs": [
+    "4-cenarios/05-cenarios.md#Acrescentados para novos projetos (não vistos nas referências; seguem as mesmas regras)"
+   ],
+   "imagens": [
+    "4-cenarios/miniaturas/CEN-95_tela-do-celular.jpg"
+   ]
+  },
+  {
+   "codigo": "CEN-96",
+   "tipo": "cenário",
+   "nome": "Corredor com porta e aparador",
+   "descricao": "Parede verde-água com rodapé branco, porta de madeira com maçaneta dourada, aparador com chaves que brilham, vaso de planta, tigela azul, quadro amarelo; placa “?” (FX dúvida) · interiorDia, luz quente pontual sobre o aparador",
+   "docs": [
+    "4-cenarios/05-cenarios.md#Acrescentados para novos projetos (não vistos nas referências; seguem as mesmas regras)"
+   ],
+   "imagens": [
+    "4-cenarios/miniaturas/CEN-96_corredor-com-aparador.jpg"
    ]
   },
   {

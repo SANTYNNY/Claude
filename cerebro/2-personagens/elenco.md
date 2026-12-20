@@ -133,3 +133,11 @@ Todos os cachorros usam o **molde de 4 patas** (`quad:true`, 02-personagens, "An
 | `re` | Rê, a tosadora | molde humano, avental verde-água `#1E6E78` com patinha, cabelo cacheado; objetos: máquina de tosa, escova, tesoura | `fichas/tosa-re.png` |
 
 Peças novas do motor: `drawDog` (4 patas), `orelhas()` (`pontuda`, `caida`, `poodle`), `focinhoQ` (focinho em 3/4), cabelos `poodle`, `laco` e `cacheado`; peito `avental`; objetos `maquina`, `escova`, `tesoura`.
+
+### Projeto "Dormir tarde cobra 6 preços" (videos/dorme-tarde, CEN-75, 76, 95, 96, 72, 74, 21)
+| id | Personagem | Desenho | Fichas |
+|---|---|---|---|
+| `caio` | Caio, o notívago | molde humano, moletom amarelo `#E5A92E` com capuz, cordões brancos e bolso canguru; cabelo `baguncado` escuro espetado; olheiras roxas (`olheira:true`, some quando ele dorme cedo); objetos: celular, caneca | `fichas/dorme-caio.png` |
+
+Peças novas do motor: cabelo `baguncado`, peito `moletom`, `olheira()`, objetos `celular` e `caneca`, pose `celular`, chave `cab` (cor do rosto, ex.: vermelho de raiva `#E8553E`).
+

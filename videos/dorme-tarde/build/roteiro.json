@@ -1,0 +1,1347 @@
+[
+{
+"env": "quarto",
+"luz": "noite",
+"fx": [
+"brilhoCel"
+],
+"hora": "03:00",
+"pisca": true,
+"tit": "6 PREÇOS DE DORMIR TARDE",
+"cena": "CEN-75 noite · C16 lente aberta · E09 · FX relógio · V02",
+"acoes": [
+{
+"p": "caio",
+"vis": true,
+"x": 0,
+"z": -1.75,
+"y": -0.42,
+"exp": "tedio",
+"pose": "celular"
+}
+],
+"cam": {
+"p": [
+-1.1,
+0.95,
+-1.75,
+-0.9,
+1.1,
+-0.9
+],
+"l": [
+-1.72,
+0.86,
+-2.3,
+-0.6,
+1.1,
+-1.9
+],
+"fov": 60,
+"foco": [
+0.6,
+1.4
+],
+"ab": 1.6,
+"c": "V02"
+},
+"dur": 1.6,
+"t0": 0.0,
+"cap": [
+[
+0,
+"Dormir tarde"
+],
+[
+0.86,
+"todo dia"
+]
+]
+},
+{
+"env": "quarto",
+"luz": "noite",
+"fx": [
+"brilhoCel"
+],
+"hora": "03:00",
+"lista": 0,
+"cena": "CEN-75 noite · C07 · E09 · M01 · lista (V11) · V07",
+"acoes": [
+{
+"p": "caio",
+"vis": true,
+"x": 0,
+"z": -1.75,
+"y": -0.42,
+"exp": "tedio",
+"pose": "celular"
+}
+],
+"cam": {
+"p": [
+0.3,
+1.45,
+0.9,
+0.2,
+1.4,
+0.4
+],
+"l": [
+0,
+1.15,
+-1.75
+],
+"c": "V07"
+},
+"dur": 1.6,
+"t0": 1.6,
+"cap": [
+[
+0.04,
+"cobra seis"
+],
+[
+0.76,
+"preços,"
+]
+]
+},
+{
+"env": "quarto",
+"luz": "noite",
+"fx": [
+"brilhoCel"
+],
+"hora": "03:00",
+"lista": 0,
+"cena": "CEN-75 noite · C25 close lente aberta · E04 (kw \"último\") · V04",
+"acoes": [
+{
+"p": "caio",
+"vis": true,
+"x": 0,
+"z": -1.75,
+"y": -0.42,
+"exp": "tedio",
+"pose": "celular"
+},
+{
+"p": "caio",
+"exp": "choque",
+"t": 0.38
+}
+],
+"cam": {
+"p": [
+0.08,
+1.32,
+-0.75,
+0.06,
+1.3,
+-0.95
+],
+"l": [
+0,
+1.25,
+-1.75
+],
+"fov": 62,
+"c": "V04"
+},
+"dur": 2.96,
+"t0": 3.2,
+"cap": [
+[
+0.04,
+"e o último"
+],
+[
+0.74,
+"é a raiz"
+],
+[
+1.48,
+"de todos os"
+],
+[
+2.24,
+"outros."
+]
+]
+},
+{
+"env": "tela",
+"luz": "noite",
+"fx": [
+"tela1"
+],
+"trans": "flash",
+"cena": "C08 mergulho · CEN-95 tela · C01 · FX conversa · V02",
+"cam": {
+"p": [
+0.25,
+1.6,
+4.2,
+0.1,
+1.55,
+3.0
+],
+"l": [
+0,
+1.5,
+0
+],
+"fov": 40,
+"foco": 3.2,
+"ab": 1.4,
+"c": "V02"
+},
+"dur": 1.38,
+"t0": 6.16,
+"cap": [
+[
+0.04,
+"Manda esse"
+],
+[
+0.54,
+"vídeo pra"
+],
+[
+0.94,
+"aquele amigo"
+]
+],
+"acoes": []
+},
+{
+"env": "tela",
+"luz": "noite",
+"fx": [
+"tela2"
+],
+"cena": "CEN-95 · C07 · FX vídeo chega (V11) · V07",
+"cam": {
+"p": [
+-0.15,
+1.4,
+2.7,
+-0.1,
+1.4,
+2.3
+],
+"l": [
+0,
+1.45,
+0
+],
+"fov": 40,
+"foco": 2.5,
+"ab": 1.4,
+"c": "V07"
+},
+"dur": 2.32,
+"t0": 7.54,
+"cap": [
+[
+0.04,
+"que só deita"
+],
+[
+1.04,
+"de madrugada."
+]
+],
+"acoes": []
+},
+{
+"env": "cozinha",
+"luz": "interiorDia",
+"fx": [
+"limpa"
+],
+"lista": 1,
+"nova": true,
+"novaT": 0.5,
+"cena": "CEN-76 · C07 · E06 · M09 caneca · lista (V11) · V07",
+"acoes": [
+{
+"p": "caio",
+"vis": true,
+"x": -0.3,
+"z": -1.7,
+"exp": "bravo",
+"pose": "segurando",
+"prop": "caneca"
+}
+],
+"cam": {
+"p": [
+0.2,
+1.55,
+1.6,
+0.1,
+1.5,
+1.1
+],
+"l": [
+-0.3,
+1.4,
+-1.7
+],
+"c": "V07"
+},
+"dur": 1.9,
+"t0": 9.86,
+"cap": [
+[
+0.04,
+"Um:"
+],
+[
+0.66,
+"Pavio curto."
+]
+]
+},
+{
+"env": "cozinha",
+"luz": "interiorDia",
+"fx": [
+"cafe"
+],
+"lista": 1,
+"tremor": [
+0.5,
+0.25
+],
+"cena": "CEN-76 · C21 holandesa · E06 → E12 · FX respingo de café (V08) · V04",
+"acoes": [
+{
+"p": "caio",
+"vis": true,
+"x": -0.3,
+"z": -1.7,
+"exp": "bravo",
+"pose": "segurando",
+"prop": "caneca"
+},
+{
+"p": "caio",
+"exp": "furia",
+"t": 1.12
+}
+],
+"cam": {
+"p": [
+-0.9,
+1.4,
+0.9,
+-0.6,
+1.45,
+0.6
+],
+"l": [
+-0.3,
+1.35,
+-1.7
+],
+"roll": [
+0,
+9
+],
+"fov": 50,
+"c": "V04"
+},
+"dur": 2.38,
+"t0": 11.76,
+"cap": [
+[
+0.04,
+"Qualquer"
+],
+[
+0.44,
+"coisinha já"
+],
+[
+1.14,
+"tira do"
+],
+[
+1.64,
+"sério."
+]
+]
+},
+{
+"env": "cozinha",
+"luz": "interiorDia",
+"fx": [
+"fumaca"
+],
+"lista": 2,
+"nova": true,
+"novaT": 0.9,
+"cena": "CEN-76 · C17 primeiro plano (torradeira) · FX fumaça (V06) · lista · V07",
+"acoes": [
+{
+"p": "caio",
+"vis": true,
+"x": -0.5,
+"z": -1.4,
+"exp": "preocupado",
+"look": 1
+}
+],
+"cam": {
+"p": [
+1.05,
+1.25,
+-1.2,
+0.85,
+1.3,
+-1.0
+],
+"l": [
+-0.2,
+1.25,
+-1.6
+],
+"fov": 50,
+"foco": [
+0.5,
+1.6
+],
+"ab": 1.6,
+"c": "V07"
+},
+"dur": 2.06,
+"t0": 14.14,
+"cap": [
+[
+0.04,
+"Dois:"
+],
+[
+1.24,
+"Explosão."
+]
+]
+},
+{
+"env": "cozinha",
+"luz": "interiorDia",
+"fx": [
+"raiva"
+],
+"lista": 2,
+"tremor": [
+1.55,
+0.35
+],
+"cena": "CEN-76 · C11 · E12 fúria, rosto vermelho · FX fumaça na cabeça · tremor V08 · V04",
+"acoes": [
+{
+"p": "caio",
+"vis": true,
+"x": -0.3,
+"z": -1.6,
+"exp": "furia",
+"cab": "#E8553E",
+"pose": "punho"
+}
+],
+"cam": {
+"p": [
+0,
+1.5,
+0.7,
+-0.05,
+1.5,
+0.1
+],
+"l": [
+-0.3,
+1.45,
+-1.6
+],
+"fov": 52,
+"c": "V04"
+},
+"dur": 2.6,
+"t0": 16.2,
+"cap": [
+[
+0.04,
+"Estoura por"
+],
+[
+0.66,
+"pouca coisa,"
+],
+[
+1.7,
+"e na hora."
+]
+]
+},
+{
+"env": "corredor",
+"luz": "interiorDia",
+"fx": [
+"duvida"
+],
+"lista": 3,
+"nova": true,
+"novaT": 0.9,
+"cena": "CEN-96 · C05 travelling · E16 · FX \"?\" (V11) · lista · V17",
+"acoes": [
+{
+"p": "caio",
+"vis": true,
+"x": 0.2,
+"z": -1.9,
+"exp": "espanto"
+}
+],
+"cam": {
+"p": [
+-0.6,
+1.4,
+1.5,
+0.5,
+1.4,
+1.5
+],
+"l": [
+-0.3,
+1.3,
+-2.0,
+0.4,
+1.3,
+-2.0
+],
+"fov": 50,
+"c": "V17"
+},
+"dur": 2.28,
+"t0": 18.8,
+"cap": [
+[
+0.04,
+"Três:"
+],
+[
+1.1,
+"Memória"
+],
+[
+1.34,
+"falhando."
+]
+]
+},
+{
+"env": "corredor",
+"luz": "interiorDia",
+"fx": [
+"duvida"
+],
+"lista": 3,
+"cena": "CEN-96 · C07 close · E05 · V07",
+"acoes": [
+{
+"p": "caio",
+"vis": true,
+"x": 0.2,
+"z": -1.9,
+"exp": "preocupado",
+"look": -1
+}
+],
+"cam": {
+"p": [
+0.3,
+1.7,
+-0.2,
+0.25,
+1.68,
+-0.55
+],
+"l": [
+0.2,
+1.6,
+-1.9
+],
+"c": "V07"
+},
+"dur": 0.98,
+"t0": 21.08,
+"cap": [
+[
+0.04,
+"Não some"
+],
+[
+0.4,
+"tudo,"
+]
+]
+},
+{
+"env": "corredor",
+"luz": "interiorDia",
+"fx": [
+"chaves"
+],
+"lista": 3,
+"cena": "CEN-96 · C16 lente aberta · FX brilho nas chaves (V11) · V02",
+"acoes": [
+{
+"p": "caio",
+"vis": true,
+"x": 0.2,
+"z": -1.9,
+"exp": "preocupado",
+"look": -1
+}
+],
+"cam": {
+"p": [
+-0.7,
+1.25,
+-1.6,
+-0.85,
+1.2,
+-1.9
+],
+"l": [
+-1.2,
+0.97,
+-2.55
+],
+"fov": 58,
+"foco": [
+0.6,
+0.75
+],
+"ab": 1.8,
+"c": "V02"
+},
+"dur": 1.4,
+"t0": 22.06,
+"cap": [
+[
+0.04,
+"mas some o"
+],
+[
+0.62,
+"detalhe."
+]
+]
+},
+{
+"env": "escritorio",
+"luz": "interior",
+"fx": [
+"notif"
+],
+"lista": 4,
+"nova": true,
+"novaT": 0.8,
+"cena": "CEN-21 casa · C18 troca de foco · E04 · FX notificações (V11) · lista · V07",
+"acoes": [
+{
+"p": "caio",
+"vis": true,
+"x": 0,
+"z": -1.6,
+"exp": "choque"
+}
+],
+"cam": {
+"p": [
+0.2,
+1.55,
+1.2,
+0.1,
+1.6,
+0.9
+],
+"l": [
+0,
+1.55,
+-1.6
+],
+"fov": 50,
+"foco": [
+0.9,
+2.5
+],
+"ab": 1.6,
+"c": "V07"
+},
+"dur": 2.18,
+"t0": 23.46,
+"cap": [
+[
+0.04,
+"Quatro:"
+],
+[
+0.86,
+"Cabeça"
+],
+[
+1.2,
+"dispersa."
+]
+]
+},
+{
+"env": "escritorio",
+"luz": "interior",
+"fx": [
+"notif"
+],
+"lista": 4,
+"cena": "CEN-21 casa · C19 grua em arco · E04 · olhar V07 de notificação em notificação · V03",
+"acoes": [
+{
+"p": "caio",
+"vis": true,
+"x": 0,
+"z": -1.6,
+"exp": "choque",
+"look": -1
+},
+{
+"p": "caio",
+"look": 1,
+"t": 0.54
+},
+{
+"p": "caio",
+"look": -1,
+"t": 1.02
+},
+{
+"p": "caio",
+"look": 1,
+"t": 1.32
+}
+],
+"cam": {
+"p": [
+0,
+1.75,
+1.4,
+0,
+1.75,
+1.4
+],
+"l": [
+0,
+1.6,
+-1.6
+],
+"arc": [
+-14,
+12
+],
+"fov": 52,
+"c": "V03"
+},
+"dur": 1.58,
+"t0": 25.64,
+"cap": [
+[
+0.04,
+"Não consegue"
+],
+[
+0.56,
+"ficar numa"
+],
+[
+1.04,
+"coisa só."
+]
+]
+},
+{
+"env": "salaChuva",
+"luz": "interior",
+"fx": [
+"chuva"
+],
+"lista": 5,
+"nova": true,
+"novaT": 1.3,
+"cena": "CEN-74 chuva · C03 · E09 · lista · V03",
+"acoes": [
+{
+"p": "caio",
+"vis": true,
+"x": -1.3,
+"z": -2.7,
+"y": -0.38,
+"exp": "tedio"
+}
+],
+"cam": {
+"p": [
+0.6,
+1.45,
+1.8,
+0.6,
+1.45,
+1.8
+],
+"l": [
+-1.2,
+1.1,
+-2.6
+],
+"arc": [
+8,
+-6
+],
+"fov": 52,
+"c": "V03"
+},
+"dur": 2.3,
+"t0": 27.22,
+"cap": [
+[
+0.04,
+"Cinco:"
+],
+[
+1.44,
+"Desânimo."
+]
+]
+},
+{
+"env": "salaChuva",
+"luz": "interior",
+"fx": [
+"chuva"
+],
+"lista": 5,
+"cena": "CEN-74 chuva · C07 · E05 · afunda (V05) · V07",
+"acoes": [
+{
+"p": "caio",
+"vis": true,
+"x": -1.3,
+"z": -2.7,
+"y": -0.38,
+"exp": "preocupado"
+},
+{
+"p": "caio",
+"y": -0.5,
+"t": 0.62
+}
+],
+"cam": {
+"p": [
+-0.6,
+1.35,
+-0.6,
+-0.7,
+1.3,
+-0.9
+],
+"l": [
+-1.3,
+1.15,
+-2.7
+],
+"c": "V07"
+},
+"dur": 1.5,
+"t0": 29.52,
+"cap": [
+[
+0.04,
+"Nada dá"
+],
+[
+0.64,
+"vontade."
+]
+]
+},
+{
+"env": "calcada",
+"luz": "dia",
+"fx": [
+"limpa"
+],
+"lista": 6,
+"nova": true,
+"novaT": 1.0,
+"bat": [
+6,
+5
+],
+"cena": "CEN-72 · C05 · E09 · M02 lento (V06) · bateria · lista · V17",
+"acoes": [
+{
+"p": "caio",
+"vis": true,
+"x": 0.3,
+"z": -1.0,
+"y": 0.12,
+"exp": "tedio",
+"walk": true,
+"vz": -0.35
+}
+],
+"cam": {
+"p": [
+1.6,
+1.4,
+0.6,
+1.4,
+1.4,
+0.1
+],
+"l": [
+0.3,
+1.2,
+-1.2,
+0.3,
+1.2,
+-1.6
+],
+"fov": 50,
+"c": "V17"
+},
+"dur": 2.0,
+"t0": 31.02,
+"cap": [
+[
+0.04,
+"Seis:"
+],
+[
+1.06,
+"Exaustão."
+]
+]
+},
+{
+"env": "calcada",
+"luz": "dia",
+"fx": [
+"limpa"
+],
+"lista": 6,
+"bat": [
+5,
+4
+],
+"cena": "CEN-72 · C07 · E09 · bateria · V07",
+"acoes": [
+{
+"p": "caio",
+"vis": true,
+"x": 0.3,
+"z": -1.6,
+"y": 0.12,
+"exp": "tedio",
+"walk": true,
+"vz": -0.3
+}
+],
+"cam": {
+"p": [
+0.45,
+1.6,
+0.2,
+0.4,
+1.6,
+-0.15
+],
+"l": [
+0.3,
+1.5,
+-1.9
+],
+"c": "V07"
+},
+"dur": 1.26,
+"t0": 33.02,
+"cap": [
+[
+0.04,
+"Passa o dia"
+],
+[
+0.7,
+"moído,"
+]
+]
+},
+{
+"env": "quarto",
+"luz": "noite",
+"fx": [
+"brilhoCel"
+],
+"hora": "01:30",
+"lista": 6,
+"bat": [
+4,
+9
+],
+"cena": "CEN-75 noite · C20 drone · E09 · bateria quase não carrega · V05",
+"acoes": [
+{
+"p": "caio",
+"vis": true,
+"x": 0,
+"z": -1.75,
+"y": -0.42,
+"exp": "tedio",
+"pose": "celular"
+}
+],
+"cam": {
+"p": [
+1.4,
+2.9,
+1.2,
+0.7,
+2.1,
+0.4
+],
+"l": [
+0,
+1.0,
+-1.75,
+0,
+1.1,
+-1.75
+],
+"fov": 50,
+"c": "V05"
+},
+"dur": 3.26,
+"t0": 34.28,
+"cap": [
+[
+0.04,
+"porque o"
+],
+[
+0.36,
+"corpo e a"
+],
+[
+0.88,
+"cabeça nunca"
+],
+[
+1.64,
+"têm tempo de"
+],
+[
+2.36,
+"recarregar."
+]
+]
+},
+{
+"env": "quarto",
+"luz": "noite",
+"fx": [
+"zzz"
+],
+"hora": "22:00",
+"tit": "FAZ O TESTE",
+"lista": 6,
+"bat": [
+9,
+35
+],
+"cena": "CEN-75 noite · C01 · E17 dormindo · FX Z (V06) · bateria · V02",
+"acoes": [
+{
+"p": "caio",
+"vis": true,
+"x": 0,
+"z": -2.35,
+"y": -0.66,
+"exp": "sono"
+}
+],
+"cam": {
+"p": [
+0.3,
+1.6,
+0.6,
+0.2,
+1.45,
+0.0
+],
+"l": [
+0,
+0.95,
+-2.35
+],
+"fov": 50,
+"c": "V02"
+},
+"dur": 1.0,
+"t0": 37.54,
+"cap": [
+[
+0.04,
+"Faz o teste:"
+]
+]
+},
+{
+"env": "quarto",
+"luz": "noite",
+"fx": [
+"zzz",
+"longe"
+],
+"hora": "22:00",
+"lista": 6,
+"bat": [
+35,
+70
+],
+"cena": "CEN-75 noite · C16 · celular carregando longe · E17 · bateria · V02",
+"acoes": [
+{
+"p": "caio",
+"vis": true,
+"x": 0,
+"z": -2.35,
+"y": -0.66,
+"exp": "sono"
+}
+],
+"cam": {
+"p": [
+-1.0,
+0.95,
+-1.6,
+-0.75,
+1.05,
+-1.2
+],
+"l": [
+-1.4,
+0.85,
+-2.4,
+-0.2,
+0.95,
+-2.35
+],
+"fov": 58,
+"foco": [
+0.6,
+1.3
+],
+"ab": 1.6,
+"c": "V02"
+},
+"dur": 1.7,
+"t0": 38.54,
+"cap": [
+[
+0.04,
+"Uma semana"
+],
+[
+0.64,
+"deitando mais"
+],
+[
+1.32,
+"cedo"
+]
+]
+},
+{
+"env": "quartoDia",
+"luz": "interiorDia",
+"fx": [
+"limpa"
+],
+"hora": "07:00",
+"lista": 6,
+"bat": [
+70,
+100
+],
+"cena": "CEN-75 manhã · C22 vertigem · E03 · M espreguiçar (V04) · bateria (V11) · V02",
+"acoes": [
+{
+"p": "caio",
+"vis": true,
+"x": 0,
+"z": -1.75,
+"y": -0.42,
+"exp": "feliz",
+"pose": "comemora",
+"olheira": false
+}
+],
+"cam": {
+"p": [
+0.2,
+1.4,
+1.6,
+0.15,
+1.38,
+-0.2
+],
+"l": [
+0,
+1.3,
+-1.75
+],
+"fov": [
+30,
+58
+],
+"c": "V02"
+},
+"dur": 1.78,
+"t0": 40.24,
+"cap": [
+[
+0.04,
+"e repara na"
+],
+[
+0.9,
+"mudança."
+]
+]
+},
+{
+"env": "quartoDia",
+"luz": "interiorDia",
+"fx": [
+"limpa"
+],
+"hora": "07:00",
+"lista": 6,
+"todos": true,
+"bat": [
+100,
+100
+],
+"cena": "CEN-75 manhã · C25 · E02 · M09 apontar · lista inteira pulsa · V04",
+"acoes": [
+{
+"p": "caio",
+"vis": true,
+"x": 0,
+"z": -1.75,
+"y": -0.42,
+"exp": "deboche",
+"pose": "apontando",
+"olheira": false
+}
+],
+"cam": {
+"p": [
+0.1,
+1.4,
+-0.6,
+0.08,
+1.38,
+-0.8
+],
+"l": [
+0,
+1.3,
+-1.75
+],
+"fov": 60,
+"c": "V04"
+},
+"dur": 1.68,
+"t0": 42.02,
+"cap": [
+[
+0.04,
+"E aí,"
+],
+[
+0.58,
+"qual número é"
+],
+[
+1.06,
+"você?"
+]
+]
+},
+{
+"env": "quartoDia",
+"luz": "interiorDia",
+"fx": [
+"limpa"
+],
+"hora": "07:00",
+"lista": 6,
+"balao": true,
+"cena": "CEN-75 manhã · C07 · E03 · FX balão (V11) · V07",
+"acoes": [
+{
+"p": "caio",
+"vis": true,
+"x": 0,
+"z": -1.75,
+"y": -0.42,
+"exp": "feliz",
+"pose": "acenando",
+"olheira": false
+}
+],
+"cam": {
+"p": [
+0.2,
+1.5,
+0.3,
+0.15,
+1.5,
+0.0
+],
+"l": [
+0,
+1.3,
+-1.75
+],
+"c": "V07"
+},
+"dur": 1.13,
+"t0": 43.7,
+"cap": [
+[
+0.04,
+"Escreve aqui"
+],
+[
+0.46,
+"embaixo."
+]
+]
+}
+]
