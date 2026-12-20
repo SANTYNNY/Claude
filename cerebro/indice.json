@@ -1,6 +1,6 @@
 {
  "gerado_por": "7-motor/ferramentas/gerar_biblioteca_visual.py",
- "total": 254,
+ "total": 273,
  "itens": [
   {
    "codigo": "PER-astro-pipo",
@@ -98,6 +98,104 @@
    "imagens": [
     "biblioteca-visual/personagens/aviao-publico2.png",
     "2-personagens/fichas/aviao-publico2.png"
+   ]
+  },
+  {
+   "codigo": "PER-copa-pickles",
+   "tipo": "personagem",
+   "nome": "Pickles",
+   "projeto": "copa",
+   "descricao": "papel: o collie que achou a taça · cor: #2E2729 · esc: #1C1718 · exp: feliz · pose: parado · peito: juba",
+   "docs": [
+    "2-personagens/elenco.md"
+   ],
+   "imagens": [
+    "biblioteca-visual/personagens/copa-pickles.png",
+    "2-personagens/fichas/copa-pickles.png"
+   ]
+  },
+  {
+   "codigo": "PER-copa-david",
+   "tipo": "personagem",
+   "nome": "David",
+   "projeto": "copa",
+   "descricao": "papel: o dono do Pickles · cor: #5E6B3A · esc: #434D28 · exp: feliz · pose: parado · hair: boina · peito: cachecol",
+   "docs": [
+    "2-personagens/elenco.md"
+   ],
+   "imagens": [
+    "biblioteca-visual/personagens/copa-david.png",
+    "2-personagens/fichas/copa-david.png"
+   ]
+  },
+  {
+   "codigo": "PER-copa-guarda",
+   "tipo": "personagem",
+   "nome": "Guarda",
+   "projeto": "copa",
+   "descricao": "papel: policial de Londres (genérico, sem distintivo real) · cor: #1F2A44 · esc: #141B2E · exp: preocupado · pose: parado · hair: bobby · peito: botoes",
+   "docs": [
+    "2-personagens/elenco.md"
+   ],
+   "imagens": [
+    "biblioteca-visual/personagens/copa-guarda.png",
+    "2-personagens/fichas/copa-guarda.png"
+   ]
+  },
+  {
+   "codigo": "PER-copa-guarda2",
+   "tipo": "personagem",
+   "nome": "Guarda 2",
+   "projeto": "copa",
+   "descricao": "papel: coro M11 · cor: #1F2A44 · esc: #141B2E · exp: desconfiado · pose: parado · hair: bobby · peito: botoes",
+   "docs": [
+    "2-personagens/elenco.md"
+   ],
+   "imagens": [
+    "biblioteca-visual/personagens/copa-guarda2.png",
+    "2-personagens/fichas/copa-guarda2.png"
+   ]
+  },
+  {
+   "codigo": "PER-copa-jog1",
+   "tipo": "personagem",
+   "nome": "Jogador 1",
+   "projeto": "copa",
+   "descricao": "papel: jogador da seleção (genérico, sem escudo) · cor: #F2F0EA · esc: #C9C6C0 · exp: feliz · pose: parado · hair: topete · peito: gola",
+   "docs": [
+    "2-personagens/elenco.md"
+   ],
+   "imagens": [
+    "biblioteca-visual/personagens/copa-jog1.png",
+    "2-personagens/fichas/copa-jog1.png"
+   ]
+  },
+  {
+   "codigo": "PER-copa-jog2",
+   "tipo": "personagem",
+   "nome": "Jogador 2",
+   "projeto": "copa",
+   "descricao": "papel: jogador da seleção (genérico, sem escudo) · cor: #F2F0EA · esc: #C9C6C0 · exp: feliz · pose: parado · hair: cacheado · peito: gola",
+   "docs": [
+    "2-personagens/elenco.md"
+   ],
+   "imagens": [
+    "biblioteca-visual/personagens/copa-jog2.png",
+    "2-personagens/fichas/copa-jog2.png"
+   ]
+  },
+  {
+   "codigo": "PER-copa-jorn",
+   "tipo": "personagem",
+   "nome": "Repórter",
+   "projeto": "copa",
+   "descricao": "papel: fotógrafo de jornal · cor: #8A6A48 · esc: #654C32 · exp: espanto · pose: parado · hair: chapeu · peito: terno",
+   "docs": [
+    "2-personagens/elenco.md"
+   ],
+   "imagens": [
+    "biblioteca-visual/personagens/copa-jorn.png",
+    "2-personagens/fichas/copa-jorn.png"
    ]
   },
   {
@@ -2440,6 +2538,44 @@
    ]
   },
   {
+   "codigo": "CEN-82",
+   "tipo": "cenário",
+   "nome": "Salão de exposição (dia / noite)",
+   "descricao": "Parede vinho com lambri de madeira, piso de taco que reflete, colunas brancas, quadros de moldura dourada, vitrine de vidro sobre pedestal com a taça, cordões de veludo vermelho com postes dourados, spots no teto · interiorDia com feixes quentes nos spots; noite: luar azul pelas janelas altas, tampa da vitrine aberta, lanterna varrendo",
+   "docs": [
+    "4-cenarios/05-cenarios.md#Acrescentados para novos projetos (não vistos nas referências; seguem as mesmas regras)"
+   ],
+   "imagens": [
+    "4-cenarios/miniaturas/CEN-82_salao-de-exposicao-noite.jpg",
+    "4-cenarios/miniaturas/CEN-82_salao-de-exposicao.jpg"
+   ]
+  },
+  {
+   "codigo": "CEN-83",
+   "tipo": "cenário",
+   "nome": "Rua de casinhas de tijolo (Londres, anos 60)",
+   "descricao": "Sobrados de tijolo geminados com janelas brancas, portas coloridas e chaminés, cercas vivas cheias, jardinzinho, calçada, postes antigos de lanterna, caixa de correio vermelha genérica, carro antigo, embrulho de jornal debaixo da cerca · dia (sol e céu vivo) ou noite (lampiões acesos, janelas quentes, lanternas da polícia)",
+   "docs": [
+    "4-cenarios/05-cenarios.md#Acrescentados para novos projetos (não vistos nas referências; seguem as mesmas regras)"
+   ],
+   "imagens": [
+    "4-cenarios/miniaturas/CEN-83_rua-de-londres-noite.jpg",
+    "4-cenarios/miniaturas/CEN-83_rua-de-londres.jpg"
+   ]
+  },
+  {
+   "codigo": "CEN-84",
+   "tipo": "cenário",
+   "nome": "Sede no Rio à noite (1983)",
+   "descricao": "Escritório de lambri e carpete vinho, armário de troféus, mesa, vitrine com a taça (depois vazia, com cacos no chão), janelão com morros do Rio, luzes da cidade e mar refletindo · noite, luz vermelha de alarme pulsando e lanterna varrendo",
+   "docs": [
+    "4-cenarios/05-cenarios.md#Acrescentados para novos projetos (não vistos nas referências; seguem as mesmas regras)"
+   ],
+   "imagens": [
+    "4-cenarios/miniaturas/CEN-84_sede-no-rio-noite.jpg"
+   ]
+  },
+  {
    "codigo": "CEN-95",
    "tipo": "cenário",
    "nome": "Tela do celular no escuro",
@@ -2461,6 +2597,42 @@
    ],
    "imagens": [
     "4-cenarios/miniaturas/CEN-96_corredor-com-aparador.jpg"
+   ]
+  },
+  {
+   "codigo": "CEN-97",
+   "tipo": "cenário",
+   "nome": "Estúdio de TV dos anos 60",
+   "descricao": "Ciclorama azul curvo com círculos, piso escuro que reflete, refletores em tripé, câmera de TV antiga com luz vermelha de \"no ar\", mesa com toalha vermelha e microfone · interior, refletores quentes e contra-luz",
+   "docs": [
+    "4-cenarios/05-cenarios.md#Acrescentados para novos projetos (não vistos nas referências; seguem as mesmas regras)"
+   ],
+   "imagens": [
+    "4-cenarios/miniaturas/CEN-97_estudio-de-tv.jpg"
+   ]
+  },
+  {
+   "codigo": "CEN-98",
+   "tipo": "cenário",
+   "nome": "Salão de banquete da festa",
+   "descricao": "Papel de parede creme, janelas com cortinas vinho, bandeirinhas coloridas, mesa comprida de toalha branca com pratos, taças e candelabros, lustres de anel dourado, a taça no centro; confete (FX) · interior, velas e lustres quentes",
+   "docs": [
+    "4-cenarios/05-cenarios.md#Acrescentados para novos projetos (não vistos nas referências; seguem as mesmas regras)"
+   ],
+   "imagens": [
+    "4-cenarios/miniaturas/CEN-98_salao-de-banquete.jpg"
+   ]
+  },
+  {
+   "codigo": "CEN-99",
+   "tipo": "cenário",
+   "nome": "Mapa-mesa 3D",
+   "descricao": "Mar azul com quadrícula e ondinhas, continentes em relevo (Brasil em verde forte, Inglaterra clara), moldura de madeira, bússola sem letras; a taça voa num arco deixando rastro dourado e 3 estrelas aparecem sobre o Brasil · dia, luz de mesa vinda de cima",
+   "docs": [
+    "4-cenarios/05-cenarios.md#Acrescentados para novos projetos (não vistos nas referências; seguem as mesmas regras)"
+   ],
+   "imagens": [
+    "4-cenarios/miniaturas/CEN-99_mapa-mesa.jpg"
    ]
   },
   {
@@ -2638,6 +2810,66 @@
    "tipo": "efeito",
    "nome": "Tinta em espiral",
    "descricao": "Fluido vermelho girando no branco · Mistura de tinta",
+   "docs": [
+    "4-cenarios/06-objetos-e-elementos.md#Efeitos (VFX)"
+   ],
+   "imagens": []
+  },
+  {
+   "codigo": "FX19",
+   "tipo": "efeito",
+   "nome": "Rastro de cheiro",
+   "descricao": "Bolinhas claras que vão do objeto até o focinho em onda (V05) · Cachorro farejando (copa-pickles)",
+   "docs": [
+    "4-cenarios/06-objetos-e-elementos.md#Efeitos (VFX)"
+   ],
+   "imagens": []
+  },
+  {
+   "codigo": "FX20",
+   "tipo": "efeito",
+   "nome": "Revelação dourada",
+   "descricao": "Raios girando + brilho que crescem com V11 atrás do objeto achado · Descoberta (a taça no embrulho)",
+   "docs": [
+    "4-cenarios/06-objetos-e-elementos.md#Efeitos (VFX)"
+   ],
+   "imagens": []
+  },
+  {
+   "codigo": "FX21",
+   "tipo": "efeito",
+   "nome": "Jornais girando",
+   "descricao": "Páginas de jornal com foto, sem texto legível, que giram até a câmera (V05) · Virou notícia / herói",
+   "docs": [
+    "4-cenarios/06-objetos-e-elementos.md#Efeitos (VFX)"
+   ],
+   "imagens": []
+  },
+  {
+   "codigo": "FX22",
+   "tipo": "efeito",
+   "nome": "Flashes de câmera",
+   "descricao": "Clarões brancos rápidos a partir do fotógrafo · Fama, imprensa",
+   "docs": [
+    "4-cenarios/06-objetos-e-elementos.md#Efeitos (VFX)"
+   ],
+   "imagens": []
+  },
+  {
+   "codigo": "FX23",
+   "tipo": "efeito",
+   "nome": "Rota no mapa",
+   "descricao": "Linha dourada que se desenha atrás do objeto voando em arco + estrelas que pulam (V11) · Viagem, conquista",
+   "docs": [
+    "4-cenarios/06-objetos-e-elementos.md#Efeitos (VFX)"
+   ],
+   "imagens": []
+  },
+  {
+   "codigo": "FX24",
+   "tipo": "efeito",
+   "nome": "Vitrine arrombada",
+   "descricao": "Cacos de vidro no chão, luz de alarme vermelha pulsando, lanterna varrendo · Roubo",
    "docs": [
     "4-cenarios/06-objetos-e-elementos.md#Efeitos (VFX)"
    ],

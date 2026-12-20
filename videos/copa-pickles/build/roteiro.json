@@ -1,1 +1,1501 @@
-[{"env":"calcada","luz":"dia","fx":["limpa"],"tit":"","cena":"teste","acoes":[{"p":"pickles","vis":true,"s":0.72,"x":-0.15,"z":-1.5}],"cam":{"p":[0,1,2,0,1,2],"l":[0,0.5,-1.5],"c":"V02"},"dur":2,"t0":0,"cap":[[0,"teste"]]}]
+[
+{
+"env": "expo",
+"luz": "interiorDia",
+"fx": [
+"some"
+],
+"someT": 1.51,
+"cena": "CEN-82 · C16 lente aberta · FX a taça some (V08) · V02",
+"cam": {
+"p": [
+-0.6,
+1.1,
+1.9,
+-0.35,
+1.25,
+0.5
+],
+"l": [
+0,
+1.4,
+-2.4
+],
+"fov": 56,
+"foco": [
+2.6,
+2.9
+],
+"ab": 1.6,
+"c": "V02"
+},
+"dur": 2.48,
+"t0": 0.0,
+"cap": [
+[
+0,
+"A taça da"
+],
+[
+0.68,
+"Copa do Mundo"
+],
+[
+1.46,
+"sumiu,"
+]
+],
+"acoes": []
+},
+{
+"env": "rua",
+"luz": "dia",
+"fx": [
+"tacaRua"
+],
+"trans": "chicote",
+"cena": "CEN-83 · C25 close de lente aberta · E03 · rabo abanando (V06) · FX brilho · V04",
+"acoes": [
+{
+"p": "pickles",
+"vis": true,
+"s": 0.72,
+"x": 0.7999999999999999,
+"z": -2.15,
+"y": 0.12,
+"exp": "feliz"
+}
+],
+"cam": {
+"p": [
+1.35,
+0.7,
+-0.55,
+1.3,
+0.66,
+-0.85
+],
+"l": [
+1.25,
+0.5,
+-2.3
+],
+"fov": 62,
+"c": "V04"
+},
+"dur": 2.52,
+"t0": 2.48,
+"cap": [
+[
+0.04,
+"e quem achou"
+],
+[
+0.8,
+"foi um"
+],
+[
+1.34,
+"cachorro."
+]
+]
+},
+{
+"env": "rua",
+"luz": "dia",
+"fx": [
+"limpa"
+],
+"cena": "CEN-83 · C20 drone · Londres, 1966 · V05",
+"cam": {
+"p": [
+-5,
+7,
+7,
+-2.5,
+5,
+5
+],
+"l": [
+0,
+1,
+-5,
+0,
+1,
+-4
+],
+"c": "V05"
+},
+"dur": 3.26,
+"t0": 5.0,
+"cap": [
+[
+0.26,
+"Inglaterra,"
+],
+[
+1.1,
+"1966,"
+]
+],
+"acoes": []
+},
+{
+"env": "expo",
+"luz": "interiorDia",
+"fx": [
+"limpa"
+],
+"cena": "CEN-82 · C19 grua em arco · E01 · guarda ao lado da vitrine · V03",
+"acoes": [
+{
+"p": "guarda",
+"vis": true,
+"x": 1.45,
+"z": -2.1,
+"exp": "neutro",
+"pose": "cintura"
+}
+],
+"cam": {
+"p": [
+0,
+1.7,
+2.4,
+0,
+1.6,
+2.2
+],
+"l": [
+0.2,
+1.2,
+-2.3
+],
+"arc": [
+-16,
+10
+],
+"fov": 52,
+"c": "V03"
+},
+"dur": 2.46,
+"t0": 8.26,
+"cap": [
+[
+0.04,
+"faltavam"
+],
+[
+0.58,
+"quatro meses"
+],
+[
+1.46,
+"pra Copa,"
+]
+]
+},
+{
+"env": "expo",
+"luz": "interiorDia",
+"fx": [
+"limpa"
+],
+"cena": "CEN-82 · C07 close · a taça na vitrine (holofote) · V07",
+"cam": {
+"p": [
+0.25,
+1.62,
+-0.55,
+0.12,
+1.55,
+-1.05
+],
+"l": [
+0,
+1.48,
+-2.4
+],
+"fov": 44,
+"foco": [
+1.6,
+1.4
+],
+"ab": 1.4,
+"c": "V07"
+},
+"dur": 2.72,
+"t0": 10.72,
+"cap": [
+[
+0.04,
+"e a taça"
+],
+[
+0.56,
+"estava numa"
+],
+[
+1.04,
+"exposição em"
+],
+[
+1.88,
+"Londres."
+]
+],
+"acoes": []
+},
+{
+"env": "expoNoite",
+"luz": "noite",
+"fx": [
+"some"
+],
+"someT": 1.18,
+"trans": "fusao",
+"cena": "CEN-82 noite · C05 travelling (V17) · FX a taça some (V08) · V17",
+"cam": {
+"p": [
+-1.7,
+1.45,
+0.9,
+-0.5,
+1.45,
+0.9
+],
+"l": [
+-0.6,
+1.25,
+-2.4,
+0.1,
+1.25,
+-2.4
+],
+"fov": 50,
+"c": "V17"
+},
+"dur": 2.72,
+"t0": 13.44,
+"cap": [
+[
+0.04,
+"Num domingo,"
+],
+[
+1.04,
+"ela"
+],
+[
+1.22,
+"desapareceu."
+]
+],
+"acoes": []
+},
+{
+"env": "ruaNoite",
+"luz": "noite",
+"fx": [
+"lanternas"
+],
+"cena": "CEN-83 noite · C20 drone · M02 correndo (V06) · E05 · FX lanternas · V05",
+"acoes": [
+{
+"p": "guarda",
+"vis": true,
+"x": -2.6,
+"z": -1.1,
+"y": 0.12,
+"exp": "preocupado",
+"walk": true,
+"vx": 1.1
+},
+{
+"p": "guarda2",
+"vis": true,
+"x": -3.8,
+"z": -0.5,
+"y": 0.12,
+"exp": "desconfiado",
+"walk": true,
+"vx": 1.1
+}
+],
+"cam": {
+"p": [
+-5,
+4.6,
+4.2,
+-3,
+3.6,
+3.4
+],
+"l": [
+-1.5,
+0.8,
+-1.3,
+-0.5,
+0.8,
+-1.3
+],
+"c": "V05"
+},
+"dur": 2.38,
+"t0": 16.16,
+"cap": [
+[
+0.04,
+"A polícia"
+],
+[
+0.46,
+"virou a"
+],
+[
+0.98,
+"cidade do"
+],
+[
+1.66,
+"avesso,"
+]
+]
+},
+{
+"env": "ruaNoite",
+"luz": "noite",
+"fx": [
+"bilhete"
+],
+"cena": "CEN-83 noite · C17 primeiro plano desfocado · E04 · FX bilhete de recortes (V05) · V07",
+"acoes": [
+{
+"p": "guarda",
+"vis": true,
+"x": 0,
+"z": -1.4,
+"y": 0.12,
+"exp": "choque"
+}
+],
+"cam": {
+"p": [
+0.5,
+1.55,
+1.3,
+0.4,
+1.55,
+1.0
+],
+"l": [
+0,
+1.5,
+-1.4
+],
+"fov": 50,
+"c": "V07"
+},
+"dur": 1.4,
+"t0": 18.54,
+"cap": [
+[
+0.04,
+"pediram"
+],
+[
+0.44,
+"resgate,"
+]
+]
+},
+{
+"env": "ruaNoite",
+"luz": "noite",
+"fx": [
+"lanternas"
+],
+"cena": "CEN-83 noite · C07 close · E16 · M encolhido (V10) · V07",
+"acoes": [
+{
+"p": "guarda",
+"vis": true,
+"x": 0,
+"z": -1.4,
+"y": 0.12,
+"exp": "espanto",
+"pose": "encolhido"
+}
+],
+"cam": {
+"p": [
+0.12,
+1.78,
+0.5,
+0.08,
+1.74,
+0.15
+],
+"l": [
+0,
+1.66,
+-1.4
+],
+"fov": 48,
+"c": "V07"
+},
+"dur": 1.7,
+"t0": 19.94,
+"cap": [
+[
+0.04,
+"nada da taça."
+]
+]
+},
+{
+"env": "rua",
+"luz": "dia",
+"fx": [
+"limpa"
+],
+"trans": "flash",
+"cena": "CEN-83 · C05 travelling lateral (V17) · M02 caminhada (V06) · E03 · V17",
+"acoes": [
+{
+"p": "david",
+"vis": true,
+"x": -3.3,
+"z": -1.35,
+"y": 0.12,
+"exp": "feliz",
+"walk": true,
+"vx": 0.6
+},
+{
+"p": "pickles",
+"vis": true,
+"s": 0.72,
+"x": -2.35,
+"z": -1.0,
+"y": 0.12,
+"exp": "feliz",
+"walk": true,
+"vx": 0.6
+}
+],
+"cam": {
+"p": [
+-3.0,
+1.2,
+2.7,
+-1.6,
+1.2,
+2.7
+],
+"l": [
+-2.6,
+0.95,
+-1.3,
+-1.2,
+0.95,
+-1.3
+],
+"fov": 50,
+"c": "V17"
+},
+"dur": 1.38,
+"t0": 21.64,
+"cap": [
+[
+0.04,
+"Uma semana"
+],
+[
+0.56,
+"depois,"
+]
+]
+},
+{
+"env": "rua",
+"luz": "dia",
+"fx": [
+"limpa"
+],
+"cena": "CEN-83 · C19 grua em arco · M02 (V06) · E03 · V03",
+"acoes": [
+{
+"p": "david",
+"vis": true,
+"x": -1.6,
+"z": -1.35,
+"y": 0.12,
+"exp": "feliz",
+"walk": true,
+"vx": 0.5
+},
+{
+"p": "pickles",
+"vis": true,
+"s": 0.72,
+"x": -0.65,
+"z": -1.0,
+"y": 0.12,
+"exp": "feliz",
+"walk": true,
+"vx": 0.5
+}
+],
+"cam": {
+"p": [
+-0.6,
+1.6,
+3.4,
+-0.6,
+1.6,
+3.4
+],
+"l": [
+-0.4,
+0.9,
+-1.2
+],
+"arc": [
+12,
+-10
+],
+"fov": 52,
+"c": "V03"
+},
+"dur": 2.52,
+"t0": 23.02,
+"cap": [
+[
+0.04,
+"um homem saiu"
+],
+[
+0.74,
+"pra passear"
+],
+[
+1.32,
+"com o"
+],
+[
+1.58,
+"cachorro"
+],
+[
+1.92,
+"dele,"
+]
+]
+},
+{
+"env": "rua",
+"luz": "dia",
+"fx": [
+"limpa"
+],
+"cena": "CEN-83 · C25 close de lente aberta · E03 (Pickles) · V04",
+"acoes": [
+{
+"p": "pickles",
+"vis": true,
+"s": 0.72,
+"x": -0.55,
+"z": -1.0,
+"y": 0.12,
+"exp": "feliz",
+"walk": true,
+"vx": 0.25
+}
+],
+"cam": {
+"p": [
+0.55,
+0.72,
+0.35,
+0.6,
+0.7,
+0.1
+],
+"l": [
+0.05,
+0.55,
+-1.0
+],
+"fov": 62,
+"c": "V04"
+},
+"dur": 0.98,
+"t0": 25.54,
+"cap": [
+[
+0.04,
+"o Pickles."
+]
+]
+},
+{
+"env": "rua",
+"luz": "dia",
+"fx": [
+"cheiro"
+],
+"cena": "CEN-83 · C16 lente aberta · M farejar (V06) · FX cheiro (V05) · V02",
+"acoes": [
+{
+"p": "pickles",
+"vis": true,
+"s": 0.72,
+"x": 0.7999999999999999,
+"z": -2.05,
+"y": 0.12,
+"exp": "desconfiado",
+"fareja": true
+},
+{
+"p": "david",
+"vis": true,
+"x": -0.5,
+"z": -1.45,
+"y": 0.12,
+"exp": "neutro",
+"look": 1
+}
+],
+"cam": {
+"p": [
+2.7,
+0.62,
+-0.45,
+2.45,
+0.6,
+-0.7
+],
+"l": [
+1.0,
+0.45,
+-2.15
+],
+"fov": 60,
+"foco": [
+1.8,
+2.4
+],
+"ab": 1.5,
+"c": "V02"
+},
+"dur": 3.02,
+"t0": 26.52,
+"cap": [
+[
+0.04,
+"O Pickles"
+],
+[
+0.68,
+"começou a"
+],
+[
+1.28,
+"farejar uma"
+],
+[
+1.96,
+"cerca viva,"
+]
+]
+},
+{
+"env": "rua",
+"luz": "dia",
+"fx": [
+"cheiro"
+],
+"cena": "CEN-83 · C11 chegada (V04) · M puxar (V09) · E08 David · E15 Pickles · V04",
+"acoes": [
+{
+"p": "pickles",
+"vis": true,
+"s": 0.72,
+"x": 0.7999999999999999,
+"z": -2.05,
+"y": 0.12,
+"exp": "determinado",
+"fareja": true
+},
+{
+"p": "david",
+"vis": true,
+"x": -0.25,
+"z": -1.45,
+"y": 0.12,
+"exp": "esforco",
+"pose": "puxando",
+"look": 1
+}
+],
+"cam": {
+"p": [
+0.45,
+1.3,
+2.4,
+0.35,
+1.25,
+1.9
+],
+"l": [
+0.35,
+0.8,
+-1.8
+],
+"fov": 52,
+"c": "V04"
+},
+"dur": 2.04,
+"t0": 29.54,
+"cap": [
+[
+0.04,
+"e não saía"
+],
+[
+1.08,
+"de lá."
+]
+]
+},
+{
+"env": "rua",
+"luz": "dia",
+"fx": [
+"pacote"
+],
+"cena": "CEN-83 · C25 close de lente aberta · embrulho de jornal debaixo das folhas (V07) · V04",
+"acoes": [
+{
+"p": "pickles",
+"vis": true,
+"s": 0.72,
+"x": 0.7,
+"z": -2.05,
+"y": 0.12,
+"exp": "desconfiado",
+"fareja": true
+}
+],
+"cam": {
+"p": [
+2.35,
+0.62,
+-1.15,
+2.2,
+0.55,
+-1.45
+],
+"l": [
+1.6,
+0.22,
+-2.42
+],
+"fov": 50,
+"c": "V04"
+},
+"dur": 3.26,
+"t0": 31.58,
+"cap": [
+[
+0.04,
+"Debaixo das"
+],
+[
+0.68,
+"folhas,"
+],
+[
+1.36,
+"tinha um"
+],
+[
+1.68,
+"embrulho de"
+],
+[
+2.32,
+"jornal."
+]
+]
+},
+{
+"env": "rua",
+"luz": "dia",
+"fx": [
+"pacote"
+],
+"cena": "CEN-83 · C07 close · E04 · olhar V07 para o embrulho · V07",
+"acoes": [
+{
+"p": "pickles",
+"vis": true,
+"s": 0.72,
+"x": -0.04999999999999999,
+"z": -1.65,
+"y": 0.12,
+"exp": "feliz"
+},
+{
+"p": "david",
+"vis": true,
+"x": 2.3,
+"z": -2.0,
+"y": 0.12,
+"exp": "choque",
+"look": -1
+}
+],
+"cam": {
+"p": [
+2.05,
+1.55,
+0.3,
+2.0,
+1.5,
+0.0
+],
+"l": [
+1.9,
+1.05,
+-2.2
+],
+"fov": 50,
+"c": "V07"
+},
+"dur": 1.12,
+"t0": 34.84,
+"cap": [
+[
+0.04,
+"O dono abriu,"
+]
+]
+},
+{
+"env": "rua",
+"luz": "dia",
+"fx": [
+"abre"
+],
+"abreT": 0.42,
+"cena": "CEN-83 · C22 vertigem · E16 · FX brilho dourado e raios (V11) · V02",
+"acoes": [
+{
+"p": "pickles",
+"vis": true,
+"s": 0.72,
+"x": -0.04999999999999999,
+"z": -1.65,
+"y": 0.12,
+"exp": "feliz"
+},
+{
+"p": "david",
+"vis": true,
+"x": 2.3,
+"z": -2.0,
+"y": 0.12,
+"exp": "espanto",
+"look": -1
+}
+],
+"cam": {
+"p": [
+1.85,
+1.15,
+1.6,
+1.8,
+1.05,
+-0.4
+],
+"l": [
+1.7,
+0.7,
+-2.3
+],
+"fov": [
+28,
+58
+],
+"c": "V02"
+},
+"dur": 1.6,
+"t0": 35.96,
+"cap": [
+[
+0.04,
+"e era a"
+],
+[
+0.74,
+"taça."
+]
+]
+},
+{
+"env": "rua",
+"luz": "dia",
+"fx": [
+"jornal"
+],
+"trans": "chicote",
+"cena": "CEN-83 · C02 push-in · E03 · FX jornais girando (V05) · V04",
+"acoes": [
+{
+"p": "pickles",
+"vis": true,
+"s": 0.72,
+"x": -0.15,
+"z": -1.6,
+"y": 0.12,
+"exp": "feliz"
+}
+],
+"cam": {
+"p": [
+0.35,
+0.95,
+1.5,
+0.25,
+0.9,
+0.7
+],
+"l": [
+0.15,
+0.6,
+-1.6
+],
+"fov": 52,
+"c": "V04"
+},
+"dur": 2.44,
+"t0": 37.56,
+"cap": [
+[
+0.04,
+"O Pickles"
+],
+[
+0.62,
+"virou herói"
+],
+[
+1.44,
+"nacional,"
+]
+]
+},
+{
+"env": "rua",
+"luz": "dia",
+"fx": [
+"flashes"
+],
+"cena": "CEN-83 · C24 por cima do ombro · E03 · FX flashes de câmera · V07",
+"acoes": [
+{
+"p": "jorn",
+"vis": true,
+"x": -1.35,
+"z": -0.85,
+"y": 0.12,
+"exp": "espanto",
+"pose": "mostrando",
+"prop": "camera"
+},
+{
+"p": "pickles",
+"vis": true,
+"s": 0.72,
+"x": 0.44999999999999996,
+"z": -1.9,
+"y": 0.12,
+"exp": "feliz",
+"inclina": true
+}
+],
+"cam": {
+"p": [
+-1.95,
+1.5,
+0.45,
+-1.75,
+1.45,
+0.25
+],
+"l": [
+0.6,
+0.7,
+-1.9
+],
+"fov": 52,
+"c": "V07"
+},
+"dur": 0.98,
+"t0": 40.0,
+"cap": [
+[
+0.04,
+"ganhou fama,"
+]
+]
+},
+{
+"env": "estudio",
+"luz": "interior",
+"fx": [
+"gravata"
+],
+"trans": "flash",
+"cena": "CEN-97 estúdio de TV · C19 grua em arco · E03 · Pickles de gravata-borboleta · V03",
+"acoes": [
+{
+"p": "pickles",
+"vis": true,
+"s": 0.72,
+"x": 0.0,
+"z": -2.25,
+"y": 0.8,
+"exp": "feliz",
+"gravata": true
+},
+{
+"p": "jorn",
+"vis": true,
+"x": -0.95,
+"z": -2.0,
+"exp": "feliz",
+"pose": "mostrando",
+"prop": "microfone"
+}
+],
+"cam": {
+"p": [
+0,
+1.45,
+1.4,
+0,
+1.45,
+1.4
+],
+"l": [
+-0.2,
+1.1,
+-2.2
+],
+"arc": [
+-14,
+10
+],
+"fov": 50,
+"c": "V03"
+},
+"dur": 0.84,
+"t0": 40.98,
+"cap": [
+[
+0.04,
+"apareceu na"
+],
+[
+0.58,
+"TV"
+]
+]
+},
+{
+"env": "banquete",
+"luz": "interior",
+"fx": [
+"confete"
+],
+"cena": "CEN-98 banquete · C03 recuo (V03) · E03 · Pickles na cadeira · V03",
+"acoes": [
+{
+"p": "pickles",
+"vis": true,
+"s": 0.72,
+"x": -1.0,
+"z": -2.95,
+"y": 0.55,
+"exp": "feliz",
+"gravata": true
+},
+{
+"p": "jog1",
+"vis": true,
+"x": 0.3,
+"z": -2.95,
+"exp": "feliz",
+"pose": "acenando"
+},
+{
+"p": "jog2",
+"vis": true,
+"x": 1.25,
+"z": -2.95,
+"exp": "feliz",
+"pose": "comemora"
+}
+],
+"cam": {
+"p": [
+0,
+1.45,
+0.8,
+0,
+1.65,
+2.3
+],
+"l": [
+-0.3,
+1.1,
+-2.5
+],
+"fov": 52,
+"c": "V03"
+},
+"dur": 2.78,
+"t0": 41.82,
+"cap": [
+[
+0.04,
+"e foi"
+],
+[
+0.62,
+"convidado pra"
+],
+[
+1.54,
+"festa da"
+],
+[
+2.0,
+"seleção,"
+]
+]
+},
+{
+"env": "banquete",
+"luz": "interior",
+"fx": [
+"ergue"
+],
+"ergueT": 0.12,
+"cena": "CEN-98 · C21 grua (V04) · M erguer a taça (V04) · E03 · FX confete · V04",
+"acoes": [
+{
+"p": "jog1",
+"vis": true,
+"x": 0,
+"z": -2.95,
+"exp": "feliz",
+"pose": "erguendo"
+},
+{
+"p": "pickles",
+"vis": true,
+"s": 0.72,
+"x": -1.15,
+"z": -2.95,
+"y": 0.55,
+"exp": "feliz",
+"gravata": true
+},
+{
+"p": "jog2",
+"vis": true,
+"x": 1.0,
+"z": -2.95,
+"exp": "feliz",
+"pose": "comemora"
+}
+],
+"cam": {
+"p": [
+0.1,
+1.0,
+0.9,
+0.1,
+1.9,
+1.3
+],
+"l": [
+0,
+1.5,
+-2.6
+],
+"fov": 54,
+"c": "V04"
+},
+"dur": 1.76,
+"t0": 44.6,
+"cap": [
+[
+0.04,
+"que ganhou"
+],
+[
+0.6,
+"aquela Copa."
+]
+]
+},
+{
+"env": "mapa",
+"luz": "dia",
+"fx": [
+"voa"
+],
+"voaT": 99,
+"triT": 99,
+"trans": "flash",
+"cena": "CEN-99 mapa-mesa · C23 vista de cima · a taça na Inglaterra · V02",
+"cam": {
+"p": [
+0.6,
+4.4,
+0.2,
+0.3,
+3.7,
+-0.3
+],
+"l": [
+-0.3,
+0,
+-2.4
+],
+"fov": 50,
+"c": "V02"
+},
+"dur": 1.64,
+"t0": 46.36,
+"cap": [
+[
+0.04,
+"E o destino"
+],
+[
+0.66,
+"da taça?"
+]
+],
+"acoes": []
+},
+{
+"env": "mapa",
+"luz": "dia",
+"fx": [
+"voa"
+],
+"voaT": 1.78,
+"triT": 99,
+"cena": "CEN-99 · C20 drone · FX a taça atravessa o mar (V05) e deixa o rastro · V05",
+"cam": {
+"p": [
+-0.8,
+5.6,
+2.6,
+-1.4,
+4.8,
+2.8
+],
+"l": [
+-1.0,
+0,
+-1.2,
+-1.8,
+0,
+-0.3
+],
+"fov": 52,
+"c": "V05"
+},
+"dur": 2.84,
+"t0": 48.0,
+"cap": [
+[
+0.04,
+"Em 1970,"
+],
+[
+1.82,
+"ela veio de"
+],
+[
+2.48,
+"vez"
+]
+],
+"acoes": []
+},
+{
+"env": "mapa",
+"luz": "dia",
+"fx": [
+"tri"
+],
+"triT": 1.16,
+"cena": "CEN-99 · C07 close · FX 3 estrelas do tri (V11) · V07",
+"cam": {
+"p": [
+-2.3,
+2.0,
+2.4,
+-2.35,
+1.8,
+2.1
+],
+"l": [
+-2.4,
+0.7,
+0.6
+],
+"fov": 50,
+"c": "V07"
+},
+"dur": 1.38,
+"t0": 50.84,
+"cap": [
+[
+0.04,
+"pro Brasil,"
+],
+[
+0.92,
+"com o tri."
+]
+],
+"acoes": []
+},
+{
+"env": "rio",
+"luz": "noite",
+"fx": [
+"rioTaca"
+],
+"trans": "fusao",
+"cena": "CEN-84 sede no Rio · C16 lente aberta · a taça na vitrine · V02",
+"cam": {
+"p": [
+-0.7,
+1.05,
+0.7,
+-0.45,
+1.2,
+0.05
+],
+"l": [
+0,
+1.35,
+-2.3
+],
+"fov": 58,
+"foco": [
+2.3,
+2.6
+],
+"ab": 1.5,
+"c": "V02"
+},
+"dur": 2.54,
+"t0": 52.22,
+"cap": [
+[
+0.04,
+"Em 1983,"
+]
+],
+"acoes": []
+},
+{
+"env": "rio",
+"luz": "noite",
+"fx": [
+"roubo"
+],
+"trans": "flash",
+"cena": "CEN-84 · C02 push-in · vitrine vazia, cacos, alarme e lanterna · V04",
+"cam": {
+"p": [
+0.35,
+1.6,
+1.5,
+0.2,
+1.5,
+0.6
+],
+"l": [
+0,
+1.0,
+-2.3
+],
+"fov": 52,
+"c": "V04"
+},
+"dur": 1.18,
+"t0": 54.76,
+"cap": [
+[
+0.04,
+"foi roubada"
+],
+[
+0.66,
+"de novo"
+]
+],
+"acoes": []
+},
+{
+"env": "rio",
+"luz": "noite",
+"fx": [
+"roubo"
+],
+"cena": "CEN-84 · C03 recuo (V03) · a noite do Rio pela janela · V03",
+"cam": {
+"p": [
+0,
+1.5,
+-0.9,
+0.05,
+1.6,
+1.4
+],
+"l": [
+0,
+1.4,
+-6
+],
+"fov": 54,
+"c": "V03"
+},
+"dur": 1.45,
+"t0": 55.94,
+"cap": [
+[
+0.04,
+"no Rio de"
+],
+[
+0.86,
+"Janeiro."
+]
+],
+"acoes": []
+}
+]

@@ -52,7 +52,7 @@ function showCap(txt){capEl.textContent='';if(!txt)return;const s=document.creat
 /* ================= ROTEIRO ================= */
 let rtOn=false,rtI=-1,rtT=0,pend=[],capQ=[];
 const OBJV=()=>({placaConta:placaConta,pilha:pilha,pago:ENVS.gabinete.pago,trem:trem,papel:papelReq,carroMinRua:ENVS.rua.carroMin,folha:calFolha,carimbo:carimbo});
-function applyA(a){const c=CB(a.p);if(!c)return;if(a.vis!==undefined&&a.vis!==c.vis){c.vis=a.vis;c.vt=0}['exp','pose','look','float','walk','x','y','z','s','prop'].forEach(k=>{if(a[k]!==undefined)c[k]=a[k]});
+function applyA(a){const c=CB(a.p);if(!c)return;if(a.vis!==undefined&&a.vis!==c.vis){c.vis=a.vis;c.vt=0}['exp','pose','look','float','walk','x','y','z','s','prop','fareja','gravata','inclina'].forEach(k=>{if(a[k]!==undefined)c[k]=a[k]});
  if(a.vx||a.vz){const t0=a.t||0,d=Math.max(.1,ROTEIRO[rtI].dur-t0);c.mv={x0:c.x,z0:c.z,dx:(a.vx||0)*d,dz:(a.vz||0)*d,t0,d,cv:a.cv||'V05'}}
  if(a.t>0&&a.vis)c.pop=0}
 function nextShot(){if(rtI>=0){const o=ROTEIRO[rtI];(o.fx||[]).forEach(k=>FX[k]&&FX[k].e&&FX[k].e())}
@@ -60,13 +60,13 @@ function nextShot(){if(rtI>=0){const o=ROTEIRO[rtI];(o.fx||[]).forEach(k=>FX[k]&
  const s=ROTEIRO[rtI],go=()=>{
   if(s.fundo)ENVS.taxi.fundo=s.fundo;if(s.mov!==undefined)ENVS.taxi.mov=s.mov;
   setEnv(s.env||envKey,s.luz);
-  CAST.forEach(c=>{c.vis=false;c.walk=false;c.float=false;c.mv=null;c.pop=null;c.y=0;c.s=1;c.look=0});pend=[];(s.acoes||[]).forEach(a=>{if(a.t>0)pend.push(a);else applyA(a)});
+  CAST.forEach(c=>{c.vis=false;c.walk=false;c.float=false;c.mv=null;c.pop=null;c.y=0;c.s=1;c.look=0;c.fareja=false;c.gravata=false;c.inclina=false});pend=[];(s.acoes||[]).forEach(a=>{if(a.t>0)pend.push(a);else applyA(a)});
   grupos=s.g||{};gmove=s.gm||{};placeGroups(0);
   const V=OBJV(),sv=s.obj||{};Object.entries(V).forEach(([k,m])=>{if(!m)return;m.visible=sv[k]!==undefined?sv[k]:(k==='trem'||k==='papel')});
   if(s.mapa){mapaArrow=s.mapa[0];mapaRecua=s.mapa[1];drawMapa()}
   if(s.tax){taxVal=s.tax[0];taxRun=s.tax[1];taxBand.rotation.z=s.tax[2]?-PI/2:0;drawTax()}
   leadS=s.lead||0;CAMS=s.cam;tremor=s.tremor||null;fxOn={};(s.fx||[]).forEach(k=>{fxOn[k]=1;FX[k]&&FX[k].s&&FX[k].s()});
-  capQ=(s.cap||[]).slice();titSet(s.tit)};
+  capQ=(s.cap||[]).slice();titSet(s.tit);if(window.onShot)onShot(s)};
  rtT=0;startTrn(s.trans||'corte',go,rtI%2?1:-1)}
 function placeGroups(dt){const used={};Object.keys(grupos).forEach(id=>used[id]=0);
  EXTRAS.forEach(m=>{const L=grupos[m.userData.id]||[];const k=used[m.userData.id]??0;const q=L[k];if(q){used[m.userData.id]=k+1;const mv=gmove[m.userData.id]||[0,0],S=ROTEIRO[rtI]||{dur:1},e=S.dur*CV[S.gc||'V05'].f(cl01((rtT-k*.08)/Math.max(.1,S.dur-k*.08)));m.position.set(q[0]+mv[0]*e,q[2]||0,q[1]+mv[1]*e);m.scale.setScalar(q[3]||1);m.visible=true;m.rotation.y=Math.atan2(cam.position.x-m.position.x,cam.position.z-m.position.z)}else m.visible=false})}

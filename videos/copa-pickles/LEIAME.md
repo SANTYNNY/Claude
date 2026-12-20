@@ -1,11 +1,10 @@
-# copa-pickles
+# O cachorro que achou a taça da Copa (roteiro 21)
 
-Criado a partir de `cachorro-tosa` com `cerebro/7-motor/novo_projeto.py`. Siga `cerebro/7-motor/LEIAME.md`.
-
-- [ ] Tema traduzido em `cerebro/6-temas/temas.md`: ambientes (CEN) e elenco escolhidos
-- [ ] O que faltava foi acrescentado à biblioteca antes de usar (CEN, personagem, FX)
-- [ ] `src/personagens.js`: CAST e hair() do elenco novo, com fichas geradas e conferidas
-- [ ] `src/cenarios.js`: ENVS do tema (fundo 3D, texturas 1024 com relevo, luz por clima)
-- [ ] `audio/narracao.mp3` + `build/palavras.json` (tempos por palavra)
-- [ ] `build/roteiro.py`: planos com códigos CEN · C · V · E · M · FX
-- [ ] Render 1080×1920 em passos de 33/33/34 ms, mux, folha de contato comparada com a referência
+- **Vídeo:** `copa-pickles.mp4` (1080x1920, 30 fps, 57,4 s). **Título:** `titulo.md`.
+- **Narração:** `audio/narracao.mp3` (ElevenLabs). Palavras com tempo: `build/palavras.json` (faster-whisper; grafias corrigidas em `TXT` no `build/roteiro.py`).
+- **Elenco:** Pickles (4 patas), David, 2 guardas, 2 jogadores e o repórter (`src/personagens.js`; fichas `cerebro/2-personagens/fichas/copa-*.png`).
+- **Cenários:** CEN-82 salão de exposição (dia/noite), CEN-83 rua de Londres (dia/noite), CEN-97 estúdio de TV, CEN-98 banquete, CEN-99 mapa-mesa, CEN-84 sede no Rio.
+- **Efeitos novos:** FX19–FX24 (cheiro, revelação dourada, jornais, flashes, rota no mapa, vitrine arrombada).
+- **Sem escritas na tela:** a única letra é a legenda. Jornal, bilhete e mapa não têm texto legível.
+- **Atenção:** o motor base tem uma `rua` antiga (Paris); `src/copa-pickles.js` a remove antes de criar a rua de Londres.
+- **Montar:** `python3 build/roteiro.py && python3 build/montar.py`; som: `python3 build/audio.py audio/narracao.mp3`.

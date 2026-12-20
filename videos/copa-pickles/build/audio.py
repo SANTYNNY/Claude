@@ -1,14 +1,15 @@
 #!/usr/bin/env python3
-"""Trilha de 'O Soldado que Não Sabia': narração (ElevenLabs) + efeitos sintetizados + música em Ré menor a -23 dB da voz
+"""Trilha de 'O cachorro que achou a taça da Copa': narração (ElevenLabs) + efeitos sintetizados + música em Ré menor a -23 dB da voz
 (biblioteca: som.md / 08-edicao). Nada copiado das referências."""
 import json, subprocess, sys, wave, pathlib
 import numpy as np
+PI = np.pi
 AQUI = pathlib.Path(__file__).resolve().parent
 NARR = sys.argv[1]
 OUT = AQUI / 'trilha.wav'
 SR = 48000
 ROT = json.loads((AQUI / 'roteiro.json').read_text())
-T = 70.6; N = int(T * SR)
+T = 57.39; N = int(T * SR)
 rng = np.random.default_rng(11); db = lambda x: 10 ** (x / 20)
 
 def load(f):
@@ -67,28 +68,37 @@ for k, s in enumerate(ROT):
     for j, a in enumerate(a for a in s['acoes'] if a.get('t')):
         if 'exp' in a: put(fx, pop(850), t0 + a['t'], db(-17))
     if any(a.get('vis') and 'exp' in a for a in s['acoes']): put(fx, pop(700), t0 + .05, db(-22))
-    if 'raspa' in fxs or 'rente' in fxs:  # máquina de tosa: zumbido com batida de 120 Hz
-        d = min(2.2, s['dur']); n = int(d * SR); tt = np.arange(n) / SR
-        z = lp1(np.sign(np.sin(2 * np.pi * 120 * tt)) + .3 * rng.standard_normal(n), 1800) * np.minimum(1, tt / .05) * np.minimum(1, (d - tt) / .15)
-        put(fx, z, t0 + .05, db(-19))
-    if 'pontas' in fxs or 'tufos' in fxs:  # tesoura: dois cliques metálicos
-        for i in range(3 if 'pontas' in fxs else 2):
-            k2 = np.arange(int(.05 * SR)) / SR; put(fx, np.sin(2 * np.pi * 4200 * k2) * np.exp(-k2 * 160), t0 + .3 + i * .35, db(-20))
-    if 'nao' in fxs or 'proibido' in fxs: put(fx, thud(80), t0 + .3, db(-9))
-    if any(k in fxs for k in ('excecao', 'times', 'isopor', 'camarao', 'casaco', 'cortePop', 'subpelo')):
-        for i in range(2 if 'times' in fxs else 1): put(fx, pop(620 + 160 * i), t0 + .2 + i * .45, db(-13))
-    if 'suor' in fxs:
-        k2 = np.arange(int(.18 * SR)) / SR; put(fx, np.sin(2 * np.pi * (1400 - 2600 * k2) * k2) * np.exp(-k2 * 22), t0 + .5, db(-18))
-    if 'agua' in fxs:
+    if 'some' in fxs: put(fx, whoosh(.35, 300, 1800), t0 + s.get('someT', .4) - .05, db(-14)); put(fx, pop(420), t0 + s.get('someT', .4) + .2, db(-16))
+    if 'tacaRua' in fxs or 'abre' in fxs: put(fx, brilho(1.4), t0 + s.get('abreT', .1), db(-18))
+    if 'abre' in fxs:   # papel de jornal amassando
+        n = int(.5 * SR); put(fx, bp(rng.standard_normal(n), 1500, 7000) * (rng.random(n) < .08) * 3, t0 + s.get('abreT', .4) - .45, db(-24))
+    if 'lanternas' in fxs or 'lanterna' in fxs:  # passos e apito ao longe
+        for i in range(int(s['dur'] / .28)): put(fx, thud(110), t0 + .1 + i * .28, db(-26))
+        k2 = np.arange(int(.35 * SR)) / SR; put(fx, np.sin(2 * np.pi * 2900 * k2 + 6 * np.sin(2 * np.pi * 30 * k2)) * np.minimum(1, (.35 - k2) / .1), t0 + .5, db(-30))
+    if 'bilhete' in fxs:
+        n = int(.6 * SR); put(fx, bp(rng.standard_normal(n), 2000, 6000) * np.sin(np.linspace(0, PI, n)), t0 + .1, db(-26)); put(fx, pop(500), t0 + .9, db(-18))
+    if 'cheiro' in fxs:   # fungadas
+        for i in range(4):
+            n = int(.12 * SR); put(fx, bp(rng.standard_normal(n), 900, 3500) * np.sin(np.linspace(0, PI, n)), t0 + .3 + i * .22, db(-20))
+    if 'pacote' in fxs: put(fx, pop(640), t0 + .3, db(-17))
+    if 'jornal' in fxs:
+        for i in range(4): put(fx, whoosh(.3, 600, 3000), t0 + i * .35, db(-17))
+    if 'flashes' in fxs:
         for i in range(3):
-            k2 = np.arange(int(.12 * SR)) / SR; put(fx, np.sin(2 * np.pi * (500 + 900 * k2 * 8) * k2) * np.exp(-k2 * 30), t0 + .3 + i * .28, db(-19))
-    if 'frio' in fxs:
-        n = int(s['dur'] * SR); put(fx, bp(rng.standard_normal(n), 300, 1200) * np.minimum(1, np.arange(n) / SR / .4), t0, db(-28))
-    if 'queima' in fxs: put(fx, brilho(1.2), t0 + .2, db(-22))
-    if s.get('tremor') and 'nao' not in fxs: put(fx, thud(70), t0 + s['tremor'][0], db(-13))
-    if s['env'] == 'calcada':  # rua de dia: passarinhos e um carro ao longe
-        n = int(s['dur'] * SR); put(fx, bp(rng.standard_normal(n), 200, 700), t0, db(-38))
-        k2 = np.arange(int(.1 * SR)) / SR; put(fx, np.sin(2 * np.pi * (3000 + 800 * np.sin(2 * np.pi * 16 * k2)) * k2) * np.exp(-k2 * 20), t0 + .4, db(-31))
+            k2 = np.arange(int(.08 * SR)) / SR; put(fx, bp(rng.standard_normal(len(k2)), 2500, 8000) * np.exp(-k2 * 40), t0 + i / 2.6, db(-18))
+    if 'gravata' in fxs: put(fx, pop(900), t0 + .1, db(-16))
+    if 'confete' in fxs or 'ergue' in fxs:   # festa: palmas e vivas
+        n = int(s['dur'] * SR); put(fx, bp(rng.standard_normal(n), 800, 4000) * (rng.random(n) < .02) * 4 * np.minimum(1, np.arange(n) / SR / .3), t0, db(-30))
+    if 'voa' in fxs and s.get('voaT', 99) < 9: put(fx, whoosh(1.3, 200, 1500), t0 + s['voaT'], db(-16))
+    if 'tri' in fxs:
+        for i in range(3): put(fx, pop(880 + 220 * i), t0 + s.get('triT', .3) + i * .12, db(-14))
+    if 'roubo' in fxs and k and ROT[k - 1]['fx'] != ['roubo']:   # vidro quebrando + alarme
+        n = int(.5 * SR); put(fx, bp(rng.standard_normal(n), 3000, 9000) * np.exp(-np.arange(n) / SR * 9), t0 + .05, db(-14))
+    if 'roubo' in fxs:
+        n = int(s['dur'] * SR); tt = np.arange(n) / SR; put(fx, np.sign(np.sin(2 * np.pi * (700 + 200 * (np.sin(2 * np.pi * 1.5 * tt) > 0)) * tt)) * .3, t0, db(-34))
+    if s['env'] == 'rua':   # rua de dia: passarinhos
+        n = int(s['dur'] * SR); put(fx, bp(rng.standard_normal(n), 200, 700), t0, db(-40))
+        k2 = np.arange(int(.1 * SR)) / SR; put(fx, np.sin(2 * np.pi * (3000 + 800 * np.sin(2 * np.pi * 16 * k2)) * k2) * np.exp(-k2 * 20), t0 + .4, db(-32))
 # música: pad em Ré menor (Dm–Bb–F–C), 76 bpm, pulso de marimba; some no 'Mas tinha um problema' (a virada)
 bpm = 76; bar = 4 * 60 / bpm; ch = [[62, 65, 69], [58, 62, 65], [57, 60, 65], [55, 60, 64]]
 hz = lambda m: 440 * 2 ** ((m - 69) / 12)

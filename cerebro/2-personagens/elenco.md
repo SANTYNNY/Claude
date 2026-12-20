@@ -141,3 +141,16 @@ Peças novas do motor: `drawDog` (4 patas), `orelhas()` (`pontuda`, `caida`, `po
 
 Peças novas do motor: cabelo `baguncado`, peito `moletom`, `olheira()`, objetos `celular` e `caneca`, pose `celular`, chave `cab` (cor do rosto, ex.: vermelho de raiva `#E8553E`).
 
+### Projeto "O cachorro que achou a taça da Copa" (videos/copa-pickles, CEN-82, 83, 84, 97, 98, 99)
+Ficha geral: `fichas/copa-elenco.png`.
+
+| id | Personagem | Desenho | Fichas |
+|---|---|---|---|
+| `pickles` | Pickles, o collie | molde de 4 patas, pelo preto `#2E2729`, juba e patas brancas, listra branca na testa (`focBranco`), orelhas caídas, rabo baixo; chaves `fareja` (cabeça baixa farejando), `gravata` (gravata-borboleta vermelha) e `inclina` (cabeça de lado) | `fichas/copa-pickles.png` |
+| `david` | David, o dono | suéter verde-musgo `#5E6B3A`, boina preta, cachecol cinza (desenho original) | `fichas/copa-david.png` |
+| `guarda`, `guarda2` | policiais de Londres | farda azul-escura `#1F2A44` com botões dourados, capacete alto genérico sem brasão | `fichas/copa-guarda.png` |
+| `jog1`, `jog2` | jogadores da seleção | camisa branca com gola vermelha, sem escudo nem número; topete / cacheado | `fichas/copa-jog1.png` |
+| `jorn` | repórter / fotógrafo | terno marrom, chapéu verde, gravata vermelha; objetos câmera e microfone | `fichas/copa-jorn.png` |
+
+Peças novas do motor: peito `gola`; no cachorro, `fareja`, `gravata` e `inclina`; objeto 3D `taca()` (figura alada dourada segurando um vaso, base azul, sem logo).
+

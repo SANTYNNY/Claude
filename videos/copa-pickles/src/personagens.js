@@ -1,9 +1,11 @@
-/* ================= ELENCO "Raspar o cachorro no calor?" (molde da biblioteca, variação animal como o urso Wojtek) ================= */
+/* ================= ELENCO "O cachorro que achou a taça da Copa" (roteiro 21; molde da biblioteca, Pickles no molde de 4 patas) ================= */
 const CAST=[
  {id:'pickles',nome:'Pickles',papel:'o collie que achou a taça',quad:true,cor:'#2E2729',esc:'#1C1718',cab:'#2E2729',cabS:'#1C1718',orelhas:'caida',focinho:true,exp:'feliz',pose:'parado',peito:'juba',juba:'#F4F2EE',raboT:'baixo',rabo:'#2E2729',perna:'#F4F2EE',pernaS:'#C9C6C0',focBranco:true},
  {id:'david',nome:'David',papel:'o dono do Pickles',cor:'#5E6B3A',esc:'#434D28',exp:'feliz',pose:'parado',hair:'boina',peito:'cachecol'},
  {id:'guarda',nome:'Guarda',papel:'policial de Londres (genérico, sem distintivo real)',cor:'#1F2A44',esc:'#141B2E',exp:'preocupado',pose:'parado',hair:'bobby',peito:'botoes'},
  {id:'guarda2',nome:'Guarda 2',papel:'coro M11',cor:'#1F2A44',esc:'#141B2E',exp:'desconfiado',pose:'parado',hair:'bobby',peito:'botoes'},
+ {id:'jog1',nome:'Jogador 1',papel:'jogador da seleção (genérico, sem escudo)',cor:'#F2F0EA',esc:'#C9C6C0',exp:'feliz',pose:'parado',hair:'topete',peito:'gola'},
+ {id:'jog2',nome:'Jogador 2',papel:'jogador da seleção (genérico, sem escudo)',cor:'#F2F0EA',esc:'#C9C6C0',exp:'feliz',pose:'parado',hair:'cacheado',peito:'gola'},
  {id:'jorn',nome:'Repórter',papel:'fotógrafo de jornal',cor:'#8A6A48',esc:'#654C32',exp:'espanto',pose:'parado',hair:'chapeu',peito:'terno'}];
 /* cachorro (variação animal do molde): orelhas atrás da cabeça, focinho claro com nariz preto */
 function orelhas(g,c,hx,hy,hr){g.strokeStyle=OL;g.lineWidth=12;g.lineJoin='round';const t=c.orelhas;
@@ -152,6 +154,7 @@ function peito(g,c,by){g.strokeStyle=OL;g.lineWidth=4;
   g.fillStyle='#B08D3C';[0,1,2].forEach(i=>{g.beginPath();g.arc(256,by+50+i*28,6,0,7);g.fill();g.stroke()})}
  if(c.peito==='colete'){g.fillStyle='#f3f1ec';g.beginPath();g.moveTo(222,by+8);g.lineTo(290,by+8);g.lineTo(256,by+110);g.closePath();g.fill();g.stroke();g.fillStyle='#C8302C';g.beginPath();g.moveTo(256,by+26);g.lineTo(234,by+14);g.lineTo(234,by+40);g.closePath();g.moveTo(256,by+26);g.lineTo(278,by+14);g.lineTo(278,by+40);g.closePath();g.fill();g.stroke();
   g.fillStyle='#d9d2c4';g.beginPath();g.arc(300,by+150,8,0,7);g.fill()}
+ if(c.peito==='gola'){g.fillStyle='#C8302C';g.beginPath();g.moveTo(206,by+12);g.quadraticCurveTo(256,by+40,306,by+12);g.lineTo(296,by+30);g.quadraticCurveTo(256,by+66,216,by+30);g.closePath();g.fill();g.stroke();g.lineWidth=6;g.beginPath();g.moveTo(166,by+150);g.lineTo(186,by+150);g.moveTo(326,by+150);g.lineTo(346,by+150);g.stroke();g.lineWidth=OLW}
  if(c.peito==='cachecol'){g.fillStyle='#8b8f99';g.beginPath();g.moveTo(186,by+18);g.quadraticCurveTo(256,by+56,326,by+18);g.lineTo(326,by+46);g.quadraticCurveTo(256,by+84,186,by+46);g.closePath();g.fill();g.stroke();
   g.beginPath();g.moveTo(290,by+50);g.lineTo(318,by+140);g.lineTo(290,by+146);g.lineTo(272,by+56);g.closePath();g.fill();g.stroke();g.strokeStyle='rgba(0,0,0,.25)';[0,1].forEach(i=>{g.beginPath();g.moveTo(282+i*10,by+60);g.lineTo(300+i*10,by+136);g.stroke()})}}
 function barba(g,c,hx,hy){g.fillStyle=c.barba;const fr=x=>{const v=Math.sin(x)*43758.5453;return v-Math.floor(v)};for(let i=0;i<260;i++){const a=PI*.15+fr(i*12.99)*PI*.7,r=105+fr(i*78.23)*52;g.globalAlpha=.32;g.beginPath();g.arc(hx+Math.cos(a)*r,hy+Math.sin(a)*r*.8,2,0,7);g.fill()}g.globalAlpha=1}
@@ -253,10 +256,11 @@ function drawDog(g,c,t,dt){_tq=t;
  /* juba (lulu): babado de pelo em volta do pescoço */
  if(P==='juba'){const R=[];for(let i=0;i<11;i++){const a=-.4+i/10*PI*1.25;R.push([cx+112+Math.cos(a)*48,cy-58+Math.sin(a)*46])}plume(g,R,30,30,c.juba||'#FBE3B8')}
  if(P==='casaco'){g.fillStyle='#F2F0EA';g.strokeStyle=OL;g.lineWidth=6;g.beginPath();g.ellipse(cx+100,cy-30,22,44,.3,0,7);g.fill();g.stroke()}
+ if(c.gravata){g.save();g.translate(cx+108,cy-62);g.rotate(.5);g.fillStyle='#C8302C';g.strokeStyle=OL;g.lineWidth=6;g.beginPath();g.moveTo(0,0);g.lineTo(-34,-20);g.lineTo(-34,20);g.closePath();g.moveTo(0,0);g.lineTo(34,-20);g.lineTo(34,20);g.closePath();g.fill();g.stroke();g.beginPath();g.arc(0,0,10,0,7);g.fill();g.stroke();g.restore()}
  /* cabeça em 3/4, na frente e no alto; focinho comprido para a frente */
- const hx=256,hy=226,hr=148,HS=c.cabE||.6,HX=cx+124,HY=cy-150+br*.4-bob*.3;
+ const hx=256,hy=226,hr=148,HS=c.cabE||.6,HX=cx+124+(c.fareja?18:0),HY=cy-150+br*.4-bob*.3+(c.fareja?118:0);
  c.lkt=(c.lkt||0)+dt;if(c.look!==c.lkT){c.lkF=c.lookV||0;c.lkT=c.look;c.lkt=0}c.lookV=lp(c.lkF||0,c.look||0,CV.suave.f(cl01(c.lkt/.3)));
- g.save();g.translate(HX,HY);g.rotate(c.exp==='desconfiado'?-.08:0);g.scale(HS,HS);g.translate(-hx,-hy);
+ g.save();g.translate(HX,HY);g.rotate(c.fareja?.38+.05*Math.sin(t*14):(c.inclina?-.22:(c.exp==='desconfiado'?-.08:0)));g.scale(HS,HS);g.translate(-hx,-hy);
  if(c.orelhas)orelhas(g,c,hx-10,hy,hr*.92);g.fillStyle=c.cabS||TOK.sombra;headPath(g,hx,hy,hr);g.fill();
  g.save();headPath(g,hx,hy,hr);g.clip();g.fillStyle=c.cab||TOK.cabeca;g.beginPath();g.ellipse(hx-hr*.08,hy-hr*.14,hr*1.0,hr*.94,0,0,7);g.fill();g.restore();
  if(c.focBranco){g.save();headPath(g,hx,hy,hr);g.clip();g.fillStyle='#F4F2EE';g.beginPath();g.ellipse(hx+44,hy-30,30,110,.18,0,7);g.fill();g.restore()}

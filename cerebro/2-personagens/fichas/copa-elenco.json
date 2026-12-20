@@ -1,0 +1,78 @@
+[
+ {
+  "id": "pickles",
+  "nome": "Pickles",
+  "papel": "o collie que achou a taça",
+  "cor": "#2E2729",
+  "esc": "#1C1718",
+  "exp": "feliz",
+  "pose": "parado",
+  "peito": "juba"
+ },
+ {
+  "id": "david",
+  "nome": "David",
+  "papel": "o dono do Pickles",
+  "cor": "#5E6B3A",
+  "esc": "#434D28",
+  "exp": "feliz",
+  "pose": "parado",
+  "hair": "boina",
+  "peito": "cachecol"
+ },
+ {
+  "id": "guarda",
+  "nome": "Guarda",
+  "papel": "policial de Londres (genérico, sem distintivo real)",
+  "cor": "#1F2A44",
+  "esc": "#141B2E",
+  "exp": "preocupado",
+  "pose": "parado",
+  "hair": "bobby",
+  "peito": "botoes"
+ },
+ {
+  "id": "guarda2",
+  "nome": "Guarda 2",
+  "papel": "coro M11",
+  "cor": "#1F2A44",
+  "esc": "#141B2E",
+  "exp": "desconfiado",
+  "pose": "parado",
+  "hair": "bobby",
+  "peito": "botoes"
+ },
+ {
+  "id": "jog1",
+  "nome": "Jogador 1",
+  "papel": "jogador da seleção (genérico, sem escudo)",
+  "cor": "#F2F0EA",
+  "esc": "#C9C6C0",
+  "exp": "feliz",
+  "pose": "parado",
+  "hair": "topete",
+  "peito": "gola"
+ },
+ {
+  "id": "jog2",
+  "nome": "Jogador 2",
+  "papel": "jogador da seleção (genérico, sem escudo)",
+  "cor": "#F2F0EA",
+  "esc": "#C9C6C0",
+  "exp": "feliz",
+  "pose": "parado",
+  "hair": "cacheado",
+  "peito": "gola"
+ },
+ {
+  "id": "jorn",
+  "nome": "Repórter",
+  "papel": "fotógrafo de jornal",
+  "cor": "#8A6A48",
+  "esc": "#654C32",
+  "exp": "espanto",
+  "pose": "parado",
+  "hair": "chapeu",
+  "peito": "terno"
+ }
+]

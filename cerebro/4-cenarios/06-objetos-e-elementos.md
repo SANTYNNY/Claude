@@ -54,3 +54,9 @@ Todos os objetos são **3D** (não desenhados), com materiais simples e brilhant
 | FX16 | **Chuva** | Riscos finos brancos + gotas no vidro | Cena de chuva |
 | FX17 | **Chama de motor** | Cone azul-branco brilhante | Nave |
 | FX18 | **Tinta em espiral** | Fluido vermelho girando no branco | Mistura de tinta |
+| FX19 | **Rastro de cheiro** | Bolinhas claras que vão do objeto até o focinho em onda (V05) | Cachorro farejando (copa-pickles) |
+| FX20 | **Revelação dourada** | Raios girando + brilho que crescem com V11 atrás do objeto achado | Descoberta (a taça no embrulho) |
+| FX21 | **Jornais girando** | Páginas de jornal com foto, sem texto legível, que giram até a câmera (V05) | Virou notícia / herói |
+| FX22 | **Flashes de câmera** | Clarões brancos rápidos a partir do fotógrafo | Fama, imprensa |
+| FX23 | **Rota no mapa** | Linha dourada que se desenha atrás do objeto voando em arco + estrelas que pulam (V11) | Viagem, conquista |
+| FX24 | **Vitrine arrombada** | Cacos de vidro no chão, luz de alarme vermelha pulsando, lanterna varrendo | Roubo |
