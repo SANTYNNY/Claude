@@ -1,1 +1,1 @@
-curves=master='0/0.035 0.06/0.055 0.15/0.09 0.35/0.18 0.65/0.35 1/0.6',colorbalance=rs=-0.05:gs=-0.02:bs=0.15:rm=-0.10:gm=-0.02:bm=0.13:rh=-0.08:gh=-0.01:bh=0.08,eq=saturation=0.95,scale=720:1280:flags=bicubic,gblur=sigma=0.9,scale=1080:1920:flags=bicubic,vignette=angle=PI/5,noise=c0s=7:c0f=t+u
+curves=master='0/0.02 0.15/0.12 0.4/0.33 0.7/0.6 1/0.86',colorbalance=rs=-0.03:gs=-0.01:bs=0.07:rm=-0.04:gm=-0.01:bm=0.05:rh=-0.02:gh=0:bh=0.02,eq=saturation=0.95,gblur=sigma=0.6,vignette=angle=PI/7,noise=c0s=3:c0f=t+u
