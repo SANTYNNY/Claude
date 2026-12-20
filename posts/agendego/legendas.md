@@ -1,6 +1,7 @@
 # AgendeGo: posts estáticos (feed 4:5, 1080×1350)
 
-Paleta: roxo `#6D28D9` → `#8B5CF6`, roxo escuro `#2E1065`, fundo `#0C0717`, lilás `#C4B5FD`, lavanda `#EDE9FE`, verde do "ok" `#22C55E`. Fonte: Poppins.
+Paleta (tirada do app real): roxo `#7C3AED` → `#8B5CF6`, fundo do app `#111729`, fundo dos posts `#0A0F1E`, lilás `#C4B5FD`, lavanda `#EDE9FE`, verde do "ok" `#22C55E`. Logo: AG branco em quadrado arredondado roxo (`app/24.png`). Fonte: Poppins (títulos) e Inter (telas do app).
+Telas reais do app em `app/` (post 1 usa `20.png`, post 3 usa `12.png`).
 Para editar: mude o texto em `posts.html` e rode `node render.js` (gera `post-1.png` … `post-5.png`).
 
 ---

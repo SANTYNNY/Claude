@@ -10,8 +10,8 @@
 @font-face{font-family:P;src:url(fonts/poppins-latin-700-normal.woff2);font-weight:700}
 @font-face{font-family:P;src:url(fonts/poppins-latin-800-normal.woff2);font-weight:800}
 :root{
-  --roxo:#6D28D9; --roxo2:#8B5CF6; --roxo-esc:#2E1065; --lilas:#C4B5FD; --lavanda:#EDE9FE;
-  --fundo:#0C0717; --verde:#22C55E; --branco:#FFFFFF; --cinza:#A9A3B8; --tinta:#14101F;
+  --roxo:#7C3AED; --roxo2:#8B5CF6; --roxo-esc:#3B1A8C; --lilas:#C4B5FD; --lavanda:#EDE9FE;
+  --fundo:#0A0F1E; --verde:#22C55E; --branco:#FFFFFF; --cinza:#A9A3B8; --tinta:#14101F;
 }
 *{box-sizing:border-box;margin:0;padding:0}
 body{background:#222;font-family:P,sans-serif;display:flex;flex-direction:column;gap:40px;align-items:center;padding:40px}
@@ -26,7 +26,7 @@ body{background:#222;font-family:P,sans-serif;display:flex;flex-direction:column
 .handle{position:absolute;top:56px;left:0;right:0;text-align:center;font-size:24px;font-weight:500;letter-spacing:.5px;opacity:.75;z-index:5}
 .rodape{position:absolute;bottom:54px;left:72px;right:72px;display:flex;align-items:center;justify-content:space-between;font-size:22px;z-index:5}
 .marca{display:flex;align-items:center;gap:14px;font-weight:600}
-.ag{width:54px;height:54px;border-radius:50%;background:linear-gradient(135deg,var(--roxo2),var(--roxo) 55%,var(--roxo-esc));display:grid;place-items:center;font-weight:800;font-size:21px;color:#fff;letter-spacing:-.5px;box-shadow:0 6px 18px rgba(109,40,217,.45)}
+.ag{width:54px;height:54px;border-radius:14px;background:url(app/24.png) center/cover;font-size:0!important;display:grid;place-items:center;font-weight:800;font-size:21px;color:#fff;letter-spacing:-.5px;box-shadow:0 6px 18px rgba(109,40,217,.45)}
 .site{opacity:.7;font-weight:500;letter-spacing:.4px}
 .seta{width:118px;height:52px;border-radius:30px;background:linear-gradient(90deg,#fff,var(--lilas) 55%,var(--roxo2));display:grid;place-items:center}
 .seta svg{width:44px}
@@ -43,7 +43,8 @@ body{background:#222;font-family:P,sans-serif;display:flex;flex-direction:column
 /* celular */
 .cel{position:absolute;width:430px;height:880px;border-radius:66px;padding:14px;
   background:linear-gradient(145deg,#d9d2ea,#7d7394 30%,#3b3449 60%,#c9c0dd);box-shadow:0 50px 120px rgba(0,0,0,.6),0 0 0 2px rgba(255,255,255,.08) inset}
-.tela{width:100%;height:100%;border-radius:53px;background:#0F0B19;overflow:hidden;position:relative;color:#fff}
+.shot{position:absolute;left:0;right:0;top:46px;width:100%}
+.tela{width:100%;height:100%;border-radius:53px;background:#111729;font-family:Inter,sans-serif;overflow:hidden;position:relative;color:#fff}
 .ilha{position:absolute;top:16px;left:50%;transform:translateX(-50%);width:120px;height:34px;border-radius:20px;background:#000;z-index:3}
 .status{display:flex;justify-content:space-between;padding:20px 34px 0;font-size:17px;font-weight:600}
 /* app */
@@ -73,6 +74,15 @@ body{background:#222;font-family:P,sans-serif;display:flex;flex-direction:column
 .ok svg{width:16px}
 /* card claro */
 .card{background:#fff;border-radius:34px;box-shadow:0 30px 70px rgba(46,16,101,.12);border:1px solid #ECE7F5}
+.rc{background:#141C2F;border:1px solid #222C42;border-radius:16px;padding:16px}
+.num{width:32px;height:32px;border-radius:50%;background:#1E1A3F;color:#8B5CF6;display:grid;place-items:center;font-weight:700;font-size:14px}
+.lin{display:flex;justify-content:space-between;font-size:14px;color:#9AA3B5;padding:4px 0}
+.lin span:last-child{color:#E5E7EB}
+.bump{display:flex;align-items:center;gap:10px;border:1px solid #222C42;border-radius:14px;padding:10px;margin-bottom:8px}
+.bump.on{border-color:#7C3AED;background:#1A1838}
+.radio{width:18px;height:18px;border-radius:50%;border:2px solid #8B5CF6;flex:none;display:grid;place-items:center}
+.bump.on .radio::after{content:"";width:8px;height:8px;border-radius:50%;background:#8B5CF6}
+.thumb{width:46px;height:46px;border-radius:10px;background:#fff;flex:none;display:grid;place-items:center}
 </style>
 </head>
 <body>
@@ -93,24 +103,13 @@ body{background:#222;font-family:P,sans-serif;display:flex;flex-direction:column
   <div class="cel" style="left:615px;top:420px;transform:rotate(8deg)">
     <div class="tela">
       <div class="ilha"></div>
-      <div class="app-top" style="padding-top:70px">
-        <span class="url">agendego.com.br/barbearia-do-leo</span>
-        <div class="emp"><div class="av">BL</div><div><b>Barbearia do Léo</b><span>Seg a Sáb · 9h às 20h</span></div></div>
-      </div>
-      <div class="sec"><h5>Serviço</h5>
-        <div class="serv on"><div>Corte + Barba<small>50 min</small></div><span class="pr">R$ 60</span></div>
-        <div class="serv"><div>Corte degradê<small>40 min</small></div><span class="pr">R$ 40</span></div>
-      </div>
-      <div class="sec"><h5>Quinta, 14 · Horários</h5>
-        <div class="horas"><div class="off">09:00</div><div>10:30</div><div class="off">13:00</div><div class="on">14:30</div><div>15:30</div><div>17:00</div><div class="off">18:00</div><div>19:00</div></div>
-      </div>
-      <div class="btn-app">Confirmar agendamento</div>
+      <img class="shot" src="app/20.png">
     </div>
   </div>
 
   <div class="chip" style="left:72px;top:960px">
     <div class="ic" style="background:linear-gradient(135deg,var(--roxo2),var(--roxo))"><svg width="26" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2"><path d="M6 8a6 6 0 1 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.9 1.9 0 0 0 3.4 0"/></svg></div>
-    <div><b>Novo agendamento</b><small>Carlos · Corte + Barba · 14:30</small></div>
+    <div><b>Novo agendamento</b><small>Carlos · 1 Corte cabelo · 09:00</small></div>
   </div>
 
   <div class="rodape"><div class="marca"><div class="ag">AG</div>www.agendego.com.br</div></div>
@@ -156,21 +155,7 @@ body{background:#222;font-family:P,sans-serif;display:flex;flex-direction:column
   <!-- notebook -->
   <div style="position:absolute;left:90px;top:705px;width:900px;z-index:3">
     <div style="background:#1a1626;border-radius:26px 26px 0 0;padding:16px;border:2px solid #3a3350;box-shadow:0 -10px 80px rgba(139,92,246,.35)">
-      <div style="height:470px;border-radius:12px;background:#0F0B19;overflow:hidden;display:flex">
-        <div style="width:170px;background:#150F22;padding:22px 16px;border-right:1px solid #241C35">
-          <div style="display:flex;align-items:center;gap:8px;font-weight:700;font-size:15px;margin-bottom:26px"><div class="ag" style="width:32px;height:32px;font-size:12px;box-shadow:none">AG</div>AgendeGo</div>
-          <div id="menu"></div>
-        </div>
-        <div style="flex:1;padding:22px 24px">
-          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:16px">
-            <div><div style="font-size:12px;color:var(--cinza)">Quinta, 14 de janeiro</div><div style="font-size:20px;font-weight:700">Olá, Léo 👋</div></div>
-            <div style="font-size:12px;background:#22163A;color:var(--lilas);padding:7px 14px;border-radius:20px">agendego.com.br/barbearia-do-leo</div>
-          </div>
-          <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-bottom:16px" id="kpis"></div>
-          <div style="font-size:12px;color:var(--cinza);letter-spacing:1.5px;margin-bottom:8px">AGENDA DE HOJE</div>
-          <div id="agenda"></div>
-        </div>
-      </div>
+      <img src="app/12.png" style="display:block;width:100%;border-radius:10px">
     </div>
     <div style="height:26px;margin:0 -60px;background:linear-gradient(#d8d2e6,#8d849f);border-radius:0 0 30px 30px;position:relative">
       <div style="position:absolute;left:50%;top:0;transform:translateX(-50%);width:160px;height:10px;background:#6f6782;border-radius:0 0 10px 10px"></div>
@@ -219,18 +204,18 @@ body{background:#222;font-family:P,sans-serif;display:flex;flex-direction:column
     </div>
   </div>
 
-  <div class="cel" style="left:650px;top:360px;transform:rotate(-6deg);width:390px;height:730px">
+  <div class="cel" style="left:640px;top:350px;transform:rotate(-5deg);width:420px;height:760px">
     <div class="tela">
       <div class="ilha"></div>
-      <div style="padding:84px 34px 0">
-        <div style="font-size:14px;color:var(--cinza)">Corte + Barba · Qui 14 · 14:30</div>
-        <div style="font-size:24px;font-weight:700;margin-top:4px">Aproveite e adicione ✨</div>
+      <div style="padding:66px 18px 0">
+        <div class="rc"><div style="display:flex;align-items:center;gap:12px;margin-bottom:14px"><span class="num">3</span><b style="font-size:20px">Aproveite e adicione</b></div><div id="bumps"></div></div>
+        <div class="rc" style="margin-top:12px"><b style="font-size:19px;display:block;margin-bottom:12px">Resumo do Agendamento</b>
+          <div class="lin"><span>Profissional</span><span>Lucas Soares</span></div>
+          <div class="lin"><span>Serviço(s)</span><span>1 Corte cabelo</span></div>
+          <div class="lin"><span>Adicionais</span><span>Pomada + Óleo</span></div>
+          <div class="lin" style="border-top:1px solid #253049;margin-top:8px;padding-top:12px;color:#fff;font-weight:700"><span>Total</span><span style="color:#8B5CF6;font-size:22px">R$ 100,00</span></div></div>
+        <div style="margin-top:14px;text-align:center;padding:16px;border-radius:12px;background:#7C3AED;font-weight:600;font-size:16px">Confirmar Agendamento →</div>
       </div>
-      <div class="sec" id="bumps"></div>
-      <div style="margin:18px 24px 0;padding-top:16px;border-top:1px dashed #3a3150;display:flex;justify-content:space-between;font-size:18px">
-        <span style="color:var(--cinza)">Total</span><b style="font-size:22px">R$ 120,00</b></div>
-      <div class="btn-app">Confirmar agendamento</div>
-      <div style="text-align:center;font-size:13px;color:var(--cinza);margin-top:12px">Pagamento no local ou PIX</div>
     </div>
   </div>
 
@@ -249,14 +234,6 @@ document.getElementById('msgs').innerHTML=nomes.map(([n,m,o],i)=>`
   <div style="flex:1"><div style="font-weight:600;font-size:23px">${n}</div><div style="font-size:22px;color:#6B6480">${m}</div></div>
   <div style="font-size:18px;color:#9A93AE">não lida</div></div>`).join('');
 // post 3
-document.getElementById('menu').innerHTML=['Início','Agenda','Clientes','Serviços','Lista de espera','Mensagens','Relatórios'].map((m,i)=>
- `<div style="font-size:13px;padding:9px 12px;border-radius:10px;margin-bottom:4px;${i==0?'background:#2A1B4A;color:#fff;font-weight:600':'color:#9D96B0'}">${m}</div>`).join('');
-document.getElementById('kpis').innerHTML=[['Agendamentos hoje','12'],['Faturamento previsto','R$ 740'],['Horários livres','4']].map(([a,b],i)=>
- `<div style="background:${i==1?'linear-gradient(135deg,#8B5CF6,#6D28D9)':'#1B1528'};border-radius:14px;padding:14px 16px"><div style="font-size:11px;opacity:.75">${a}</div><div style="font-size:24px;font-weight:700;margin-top:2px">${b}</div></div>`).join('');
-document.getElementById('agenda').innerHTML=[['09:00','Rafael','Corte degradê','Confirmado'],['10:30','Bruno','Corte + Barba','Confirmado'],['13:00','Mateus','Barba','Pago via PIX'],['14:30','Carlos','Corte + Barba + Pomada','Novo']].map(([h,n,s,st])=>
- `<div style="display:flex;align-items:center;gap:14px;background:#161021;border:1px solid #241C35;border-radius:12px;padding:10px 14px;margin-bottom:7px;font-size:14px">
-  <b style="color:#C4B5FD;width:46px">${h}</b><div style="flex:1"><b>${n}</b> <span style="color:#9D96B0">· ${s}</span></div>
-  <span style="font-size:11px;padding:4px 10px;border-radius:12px;${st=='Novo'?'background:#8B5CF6':'background:rgba(34,197,94,.15);color:#4ADE80'}">${st}</span></div>`).join('');
 // post 4
 document.getElementById('planos').innerHTML=[
  ['MENSAL','R$','21','90','/mês','Pague mês a mês',false],
@@ -272,9 +249,13 @@ document.getElementById('planos').innerHTML=[
   </div></div>`).join('');
 document.getElementById('inclui').innerHTML=['Link de agendamento 24h','Aviso no celular','Lista de espera','Relatórios e faturamento','Pagamento no local ou PIX','Serve para qualquer nicho'].map(t=>`<div style="display:flex;gap:14px;align-items:center">${chk}${t}</div>`).join('');
 // post 5
-document.getElementById('bumps').innerHTML=[['Sobrancelha','+ R$ 15',false],['Pomada modeladora','+ R$ 35',true],['Hidratação da barba','+ R$ 25',true]].map(([n,p,on])=>`
- <div class="serv ${on?'on':''}" style="padding:16px 18px"><div>${n}<small>${p}</small></div>
-  <div style="width:50px;height:30px;border-radius:20px;background:${on?'var(--verde)':'#3a3150'};position:relative"><div style="position:absolute;top:3px;${on?'right:3px':'left:3px'};width:24px;height:24px;border-radius:50%;background:#fff"></div></div></div>`).join('');
+const ic={pomada:'<svg width="34" viewBox="0 0 34 34"><rect x="5" y="13" width="24" height="15" rx="4" fill="#1F2937"/><rect x="4" y="8" width="26" height="7" rx="3" fill="#7C3AED"/><rect x="10" y="18" width="14" height="5" rx="2" fill="#fff" opacity=".8"/></svg>',
+ oleo:'<svg width="34" viewBox="0 0 34 34"><rect x="13" y="3" width="8" height="7" rx="2" fill="#111"/><rect x="9" y="10" width="16" height="21" rx="5" fill="#B45309"/><rect x="12" y="17" width="10" height="7" rx="2" fill="#FDE68A"/></svg>',
+ hidra:'<svg width="34" viewBox="0 0 34 34"><path d="M17 4c5 7 9 11 9 16a9 9 0 0 1-18 0c0-5 4-9 9-16z" fill="#38BDF8"/><circle cx="13" cy="21" r="2.5" fill="#fff" opacity=".8"/></svg>'};
+document.getElementById('bumps').innerHTML=[['pomada','Pomada modeladora','Fixação forte','35,00',true],['oleo','Óleo para barba','Hidrata os fios','25,00',true],['hidra','Hidratação capilar','Pós-corte','20,00',false]].map(([i,n,d,p,on])=>`
+ <div class="bump ${on?'on':''}"><div class="radio"></div><div class="thumb">${ic[i]}</div>
+  <div style="flex:1;min-width:0"><b style="font-size:15px;display:block">${n}</b><span style="font-size:12px;color:#9AA3B5">${d}</span></div>
+  <b style="color:#8B5CF6;font-size:14px;white-space:nowrap">+ R$ ${p}</b></div>`).join('');
 </script>
 </body>
 </html>
