@@ -119,3 +119,23 @@ Veja também: `../5-referencias/detalhes/closes-rostos-1.jpg`, `closes-rostos-2.
 | **Preso grandão** | Careca (granulado de barba) | **Regata branca listrada**, cueca azul | Tatuagem de âncora, corpo mais largo que a cabeça | Sorriso ameaçador → olhos vermelhos com veias vermelhas → feliz tricotando, bochechas rosadas → raiva de dentes no final |
 | **Preso ruivo** | Cabelo **ruivo cacheado** | Macacão azul de presidiário com número | — | Calmo → inquieto → furioso arrancando o banco |
 | **Presos pequenos** | Ruivo, castanho | Azul | — | Entrando na cela |
+
+## Animais de 4 patas (cachorro, gato, cavalo, boi…)
+**Animal de 4 patas nunca usa o corpo de gente.** Nada de ficar em pé em 2 patas, nada de braço de palito com mão redonda, e ele não segura objetos. (O urso Wojtek era a exceção, porque a história real dele era andar em pé.)
+
+Pesquisa de anatomia (padrões de raça e tutoriais de desenho):
+- **Vista de lado, cabeça em 3/4** voltada para a câmera, para a atuação (olhos e sobrancelhas de E01–E18 continuam valendo).
+- **Corpo horizontal** em dois volumes: peito fundo na frente, barriga recolhida atrás. Contorno `#231819` e cel shading de 2 tons, como o resto do molde.
+- **4 patas** em tubo grosso com contorno e patinha oval com 2 riscos de dedo. As do lado de lá ficam mais escuras e atrás do corpo. A traseira tem a curva do jarrete. A altura da perna é mais ou menos a altura do peito.
+- **Focinho comprido para a frente**, com nariz preto grande na ponta e boca no focinho (a boca muda com a expressão: sorriso, linha, "O" de susto, língua de fora).
+- **Orelhas por raça:** `pontuda` (lulu, husky, pastor, york), `caida` (golden), `poodle` (cachos).
+- **Rabo na linha da coluna**, com o tipo por raça (`raboT`):
+  - `enrolado`: pluma sobre as costas (spitz/lulu, husky);
+  - `baixo`: golden, pastor;
+  - `pompom`: poodle, ou tosado;
+  - `curto`: york.
+  O rabo abana rápido quando a expressão é feliz.
+- **Lulu (spitz):** corpo quadrado (comprimento ≈ altura da cernelha), orelha pequena em pé, juba em volta do pescoço e rabo de pluma enrolado.
+- **Andar** (`walk`): patas em diagonal alternando, com curva V06 e balanço do corpo.
+- **Código:** `7-motor/cachorro-4-patas.js` (`drawDog`, ligado por `quad:true` no cartão). Campos: `pelo`/`peloS` (cor do pelo quando `cor` é a roupa), `perna`/`pernaS`, `raboT`, `pelagem:false` (sem os riscos de pelo nas costas) e `cabE` (escala da cabeça, padrão .6).
+- Para outro animal (gato, cavalo), use o mesmo esqueleto e mude as proporções: o gato tem focinho curto e rabo fino e longo; o cavalo tem pescoço longo e pernas mais altas que o peito.

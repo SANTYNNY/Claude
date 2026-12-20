@@ -1,0 +1,1935 @@
+[
+{
+"env": "petshop",
+"luz": "interiorDia",
+"fx": [
+"tufos"
+],
+"tit": "RASPAR PRA REFRESCAR?",
+"cena": "CEN-71 · C16 · E05 · M09 · FX tufos · V02",
+"acoes": [
+{
+"p": "thor",
+"vis": true,
+"s": 0.72,
+"x": -0.15,
+"z": -1.3,
+"y": 0.9,
+"exp": "preocupado"
+},
+{
+"p": "re",
+"vis": true,
+"x": -1.15,
+"z": -1.0,
+"exp": "feliz",
+"pose": "segurando",
+"prop": "maquina",
+"look": 1
+}
+],
+"cam": {
+"p": [
+0.4,
+0.55,
+2.6,
+0.2,
+0.7,
+1.2
+],
+"l": [
+-0.3,
+1.6,
+-1.3
+],
+"fov": 74,
+"c": "V02"
+},
+"dur": 1.48,
+"t0": 0.0,
+"cap": [
+[
+0,
+"Raspou o pelo"
+],
+[
+0.76,
+"do seu"
+],
+[
+1.08,
+"cachorro"
+]
+]
+},
+{
+"env": "petshop",
+"luz": "interiorDia",
+"fx": [
+"tufos"
+],
+"cena": "CEN-71 · C25 · E14 · FX01 · V04",
+"acoes": [
+{
+"p": "thor",
+"vis": true,
+"s": 0.72,
+"x": -0.15,
+"z": -1.3,
+"y": 0.9,
+"exp": "nervoso",
+"look": -1
+}
+],
+"cam": {
+"p": [
+0.15,
+1.62,
+0.55,
+0.1,
+1.6,
+0.3
+],
+"l": [
+0,
+1.47,
+-1.3
+],
+"fov": 66,
+"c": "V04"
+},
+"dur": 1.5,
+"t0": 1.48,
+"cap": [
+[
+0.04,
+"pra aliviar o"
+],
+[
+0.76,
+"calor?"
+]
+]
+},
+{
+"env": "petshop",
+"luz": "interiorDia",
+"fx": [
+"tufos"
+],
+"tremor": [
+0.5,
+0.3
+],
+"cena": "CEN-71 · C21 · E04 · FX tufos (V08) · V04",
+"acoes": [
+{
+"p": "thorR",
+"vis": true,
+"s": 0.72,
+"x": -0.15,
+"z": -1.3,
+"y": 0.9,
+"exp": "choque"
+},
+{
+"p": "re",
+"vis": true,
+"x": -1.15,
+"z": -1.0,
+"exp": "espanto",
+"pose": "segurando",
+"prop": "maquina",
+"look": 1
+}
+],
+"cam": {
+"p": [
+0.9,
+1.8,
+1.4,
+0.7,
+1.75,
+1.0
+],
+"l": [
+-0.3,
+1.6,
+-1.3
+],
+"roll": [
+0,
+-8
+],
+"fov": 52,
+"c": "V04"
+},
+"dur": 1.82,
+"t0": 2.98,
+"cap": [
+[
+0.04,
+"Talvez tenha"
+],
+[
+0.6,
+"feito o"
+],
+[
+0.98,
+"contrário."
+]
+]
+},
+{
+"env": "petshop",
+"luz": "interiorDia",
+"fx": [
+"limpa"
+],
+"cena": "CEN-71 · C07 · E03 · M05 · V07",
+"acoes": [
+{
+"p": "re",
+"vis": true,
+"x": -0.6,
+"z": -0.9,
+"exp": "feliz",
+"pose": "cintura"
+}
+],
+"cam": {
+"p": [
+-0.4,
+1.85,
+1.7,
+-0.5,
+1.82,
+1.4
+],
+"l": [
+-0.6,
+1.7,
+-0.9
+],
+"c": "V07"
+},
+"dur": 1.14,
+"t0": 4.8,
+"cap": [
+[
+0.04,
+"Faz sentido,"
+],
+[
+0.68,
+"né?"
+]
+]
+},
+{
+"env": "calcada",
+"luz": "dia",
+"fx": [
+"casaco"
+],
+"cena": "CEN-72 · C01 · E14 → E13 (kw pronto) · M07 · V02",
+"acoes": [
+{
+"p": "thorC",
+"vis": true,
+"s": 0.72,
+"x": 0.15,
+"z": -2.4,
+"y": 0.12,
+"exp": "nervoso"
+},
+{
+"p": "thorC",
+"vis": false,
+"t": 1.08
+},
+{
+"p": "thor",
+"vis": false,
+"s": 0.72,
+"x": 0.15,
+"z": -2.4,
+"y": 0.12,
+"exp": "alivio"
+},
+{
+"p": "thor",
+"vis": true,
+"t": 1.08
+}
+],
+"cam": {
+"p": [
+0.6,
+1.3,
+1.4,
+0.5,
+1.3,
+0.6
+],
+"l": [
+0.3,
+1.2,
+-2.4
+],
+"fov": 50,
+"c": "V02"
+},
+"dur": 1.64,
+"t0": 5.94,
+"cap": [
+[
+0.04,
+"Tira a roupa"
+],
+[
+0.52,
+"quente e"
+],
+[
+1.1,
+"pronto."
+]
+]
+},
+{
+"env": "calcada",
+"luz": "dia",
+"fx": [
+"limpa"
+],
+"cena": "CEN-72 · C07 · E13 · V07",
+"acoes": [
+{
+"p": "thor",
+"vis": true,
+"s": 0.72,
+"x": 0.15,
+"z": -2.4,
+"y": 0.12,
+"exp": "alivio"
+}
+],
+"cam": {
+"p": [
+0.45,
+0.9100000000000001,
+-0.55,
+0.4,
+0.9100000000000001,
+-0.8
+],
+"l": [
+0.3,
+0.8,
+-2.4
+],
+"c": "V07"
+},
+"dur": 0.92,
+"t0": 7.58,
+"cap": [
+[
+0.04,
+"Refrescou."
+]
+]
+},
+{
+"env": "corte",
+"luz": "dia",
+"fx": [
+"cortePop"
+],
+"trans": "flash",
+"tit": "PELO = ISOPOR",
+"cena": "C08 mergulho · CEN-73 · C04 · FX rótulos (V11) · V05",
+"cam": {
+"p": [
+1.2,
+4.2,
+9,
+-0.8,
+0.5,
+5.6
+],
+"l": [
+0,
+1.0,
+0,
+-0.8,
+0.3,
+0
+],
+"fov": 50,
+"c": "V05"
+},
+"dur": 3.02,
+"t0": 8.5,
+"cap": [
+[
+0.04,
+"Mas o pelo"
+],
+[
+0.64,
+"do cachorro"
+],
+[
+1.26,
+"não funciona"
+],
+[
+1.98,
+"como roupa."
+]
+],
+"acoes": []
+},
+{
+"env": "calcada",
+"luz": "dia",
+"fx": [
+"isopor"
+],
+"cena": "CEN-72 · C19 · E02 · FX isopor (V11) · V03",
+"acoes": [
+{
+"p": "thor",
+"vis": true,
+"s": 0.72,
+"x": -0.44999999999999996,
+"z": -2.6,
+"y": 0.12,
+"exp": "deboche",
+"look": 1
+}
+],
+"cam": {
+"p": [
+-1.8,
+1.0,
+0.4,
+1.8,
+1.1,
+0.2
+],
+"m": [
+0,
+3.2,
+1.6
+],
+"l": [
+0.3,
+1.1,
+-2.5
+],
+"fov": 50,
+"c": "V03"
+},
+"dur": 2.34,
+"t0": 11.52,
+"cap": [
+[
+0.04,
+"Ele funciona"
+],
+[
+0.58,
+"como isopor."
+]
+]
+},
+{
+"env": "petshop",
+"luz": "interiorDia",
+"fx": [
+"limpa"
+],
+"cena": "CEN-71 · C05 · E15 · M11 (V11 por nome) · V17",
+"acoes": [
+{
+"p": "husky",
+"vis": false,
+"s": 0.72,
+"x": -1.65,
+"z": -0.1,
+"exp": "deboche"
+},
+{
+"p": "husky",
+"vis": true,
+"t": 1.6
+}
+],
+"cam": {
+"p": [
+-2.1,
+0.7000000000000001,
+2.8,
+-1.5,
+0.7000000000000001,
+2.6
+],
+"l": [
+-1.55,
+0.5,
+-0.1,
+-1.35,
+0.5,
+-0.1
+],
+"fov": 50,
+"c": "V17"
+},
+"dur": 2.42,
+"t0": 13.86,
+"cap": [
+[
+0.04,
+"Raças de"
+],
+[
+0.52,
+"pelagem"
+],
+[
+0.86,
+"dupla,"
+],
+[
+1.42,
+"como Husky,"
+]
+]
+},
+{
+"env": "petshop",
+"luz": "interiorDia",
+"fx": [
+"limpa"
+],
+"cena": "CEN-71 · C05 · E03 · M11 (V11 por nome) · V17",
+"acoes": [
+{
+"p": "husky",
+"vis": true,
+"s": 0.72,
+"x": -1.65,
+"z": -0.1,
+"exp": "deboche"
+},
+{
+"p": "golden",
+"vis": true,
+"s": 0.72,
+"x": -0.65,
+"z": -0.1,
+"exp": "feliz"
+},
+{
+"p": "pastor",
+"vis": false,
+"s": 0.72,
+"x": 0.35,
+"z": -0.1,
+"exp": "determinado"
+},
+{
+"p": "pastor",
+"vis": true,
+"t": 0.6
+},
+{
+"p": "thor",
+"vis": false,
+"s": 0.72,
+"x": 1.35,
+"z": -0.1,
+"exp": "feliz"
+},
+{
+"p": "thor",
+"vis": true,
+"t": 1.52
+}
+],
+"cam": {
+"p": [
+-0.7,
+0.7499999999999999,
+3.6,
+0.7,
+0.7499999999999999,
+3.6
+],
+"l": [
+-0.5,
+0.5,
+-0.1,
+0.6,
+0.5,
+-0.1
+],
+"fov": 55,
+"c": "V17"
+},
+"dur": 2.16,
+"t0": 16.28,
+"cap": [
+[
+0.04,
+"Golden,"
+],
+[
+0.62,
+"pastor alemão"
+],
+[
+1.38,
+"e Lulu,"
+]
+]
+},
+{
+"env": "corte",
+"luz": "dia",
+"fx": [
+"subpelo"
+],
+"cena": "CEN-73 · C18 troca de foco · FX subpelo · V07",
+"cam": {
+"p": [
+-1.6,
+0.55,
+3.0,
+-1.2,
+0.5,
+2.4
+],
+"l": [
+-1.4,
+0.4,
+0
+],
+"fov": 46,
+"foco": [
+1.2,
+2.6
+],
+"ab": 1.6,
+"c": "V07"
+},
+"dur": 2.3,
+"t0": 18.44,
+"cap": [
+[
+0.04,
+"têm uma"
+],
+[
+0.36,
+"camada de"
+],
+[
+0.88,
+"baixo que"
+],
+[
+1.5,
+"isola."
+]
+],
+"acoes": []
+},
+{
+"env": "corte",
+"luz": "noite",
+"fx": [
+"frio"
+],
+"tit": "FRIO: GUARDA O CALOR",
+"cena": "CEN-73 noite · C03 · FX setas de calor (V05) + neve · V03",
+"cam": {
+"p": [
+0,
+1.2,
+6.2,
+0,
+1.2,
+6.2
+],
+"l": [
+0,
+0.6,
+0
+],
+"arc": [
+-12,
+10
+],
+"fov": 50,
+"c": "V03"
+},
+"dur": 2.44,
+"t0": 20.74,
+"cap": [
+[
+0.04,
+"No frio,"
+],
+[
+0.8,
+"ela guarda o"
+],
+[
+1.4,
+"calor do"
+],
+[
+1.8,
+"corpo."
+]
+],
+"acoes": []
+},
+{
+"env": "corte",
+"luz": "dia",
+"fx": [
+"calor"
+],
+"tit": "CALOR: BARRA O SOL",
+"cena": "CEN-73 · C01 · FX setas de sol (V05) · V02",
+"cam": {
+"p": [
+0.5,
+2.0,
+7.4,
+0.4,
+1.9,
+6.4
+],
+"l": [
+0.2,
+1.4,
+0
+],
+"fov": 50,
+"c": "V02"
+},
+"dur": 3.1,
+"t0": 23.18,
+"cap": [
+[
+0.04,
+"No calor,"
+],
+[
+0.84,
+"ela barra o"
+],
+[
+1.54,
+"sol antes de"
+],
+[
+2.4,
+"chegar na"
+],
+[
+2.86,
+"pele."
+]
+],
+"acoes": []
+},
+{
+"env": "calcada",
+"luz": "dia",
+"fx": [
+"limpa"
+],
+"tit": "CACHORRO NÃO SUA",
+"cena": "CEN-72 · C25 · E18 · V04",
+"acoes": [
+{
+"p": "thor",
+"vis": true,
+"s": 0.72,
+"x": 0.15,
+"z": -2.4,
+"y": 0.12,
+"exp": "desconfiado"
+}
+],
+"cam": {
+"p": [
+0.38,
+0.9299999999999999,
+-1.05,
+0.35,
+0.9200000000000002,
+-1.25
+],
+"l": [
+0.3,
+0.8200000000000001,
+-2.4
+],
+"fov": 66,
+"c": "V04"
+},
+"dur": 1.38,
+"t0": 26.28,
+"cap": [
+[
+0.04,
+"E tem mais."
+]
+]
+},
+{
+"env": "calcada",
+"luz": "dia",
+"fx": [
+"suor"
+],
+"cena": "CEN-72 · C24 · E05 (Rê suando FX01) · E09 Thor · V07",
+"acoes": [
+{
+"p": "re",
+"vis": true,
+"x": -0.32,
+"z": -0.5,
+"y": 0.12,
+"exp": "preocupado",
+"look": 1
+},
+{
+"p": "thor",
+"vis": true,
+"s": 0.72,
+"x": 0.35,
+"z": -2.8,
+"y": 0.12,
+"exp": "tedio",
+"look": -1
+}
+],
+"cam": {
+"p": [
+0.1,
+1.4000000000000001,
+1.1,
+0.05,
+1.4000000000000001,
+0.85
+],
+"l": [
+0.4,
+0.9,
+-2.8
+],
+"fov": 46,
+"ab": 1.6,
+"c": "V07"
+},
+"dur": 2.62,
+"t0": 27.66,
+"cap": [
+[
+0.04,
+"Cachorro"
+],
+[
+0.4,
+"quase não"
+],
+[
+1.2,
+"transpira"
+],
+[
+1.76,
+"pela pele."
+]
+]
+},
+{
+"env": "calcada",
+"luz": "dia",
+"fx": [
+"limpa"
+],
+"cena": "CEN-72 · C07 · E03 língua de fora · M12 ofego (V06) · V07",
+"acoes": [
+{
+"p": "thorL",
+"vis": true,
+"s": 0.72,
+"x": 0.15,
+"z": -2.4,
+"y": 0.12,
+"exp": "feliz"
+}
+],
+"cam": {
+"p": [
+0.5,
+0.8500000000000001,
+-0.35,
+0.45,
+0.8500000000000001,
+-0.7
+],
+"l": [
+0.3,
+0.76,
+-2.4
+],
+"c": "V07"
+},
+"dur": 2.72,
+"t0": 30.28,
+"cap": [
+[
+0.04,
+"Ele se"
+],
+[
+0.34,
+"refresca com"
+],
+[
+1.06,
+"a língua de"
+],
+[
+1.52,
+"fora,"
+],
+[
+2.18,
+"ofegando"
+]
+]
+},
+{
+"env": "calcada",
+"luz": "dia",
+"fx": [
+"patas"
+],
+"cena": "CEN-72 · C23 vista de cima · FX pegadas úmidas · V02",
+"cam": {
+"p": [
+0.6,
+3.2,
+1.2,
+0.5,
+2.9,
+0.4
+],
+"l": [
+0.35,
+0.1,
+-1.9
+],
+"arc": [
+-10,
+12
+],
+"fov": 48,
+"c": "V02"
+},
+"dur": 1.52,
+"t0": 33.0,
+"cap": [
+[
+0.04,
+"e pelas"
+],
+[
+0.72,
+"patinhas."
+]
+],
+"acoes": []
+},
+{
+"env": "corte",
+"luz": "dia",
+"fx": [
+"raspa"
+],
+"tit": "SEM PELO",
+"cena": "CEN-73 · C05 · FX máquina raspando (V05) · V17",
+"cam": {
+"p": [
+-2.4,
+1.2,
+5.2,
+2.2,
+1.2,
+5.2
+],
+"l": [
+-2.2,
+0.5,
+0,
+2.2,
+0.5,
+0
+],
+"fov": 50,
+"c": "V17"
+},
+"dur": 2.28,
+"t0": 34.52,
+"cap": [
+[
+0.04,
+"Sem pelo,"
+],
+[
+1.0,
+"a pele fica"
+],
+[
+1.46,
+"exposta e"
+]
+],
+"acoes": []
+},
+{
+"env": "corte",
+"luz": "dia",
+"fx": [
+"queima"
+],
+"cena": "CEN-73 · C01 · FX sol direto na pele (V05) → pele vermelha · V02",
+"cam": {
+"p": [
+0,
+2.0,
+6.6,
+0,
+1.8,
+5.6
+],
+"l": [
+0,
+0.8,
+0
+],
+"fov": 50,
+"c": "V02"
+},
+"dur": 1.02,
+"t0": 36.8,
+"cap": [
+[
+0.04,
+"queima no"
+],
+[
+0.58,
+"sol,"
+]
+],
+"acoes": []
+},
+{
+"env": "calcada",
+"luz": "dia",
+"fx": [
+"camarao"
+],
+"cena": "CEN-72 · C22 vertigem · E04 · FX camarão (V11) · V02",
+"acoes": [
+{
+"p": "thorQ",
+"vis": true,
+"s": 0.72,
+"x": 0.15,
+"z": -2.4,
+"y": 0.12,
+"exp": "choque"
+}
+],
+"cam": {
+"p": [
+0.4,
+0.8500000000000001,
+2.2,
+0.35,
+0.8500000000000001,
+-0.9
+],
+"l": [
+0.3,
+0.7,
+-2.4
+],
+"fov": [
+22,
+62
+],
+"c": "V02"
+},
+"dur": 1.2,
+"t0": 37.82,
+"cap": [
+[
+0.04,
+"igual"
+],
+[
+0.4,
+"camarão."
+]
+]
+},
+{
+"env": "petshop",
+"luz": "interiorDia",
+"fx": [
+"limpa"
+],
+"cena": "CEN-71 · C17 primeiro plano (frascos) · E16 · V07",
+"acoes": [
+{
+"p": "thorF",
+"vis": true,
+"s": 0.72,
+"x": -0.15,
+"z": -1.3,
+"y": 0.9,
+"exp": "espanto",
+"look": -1
+}
+],
+"cam": {
+"p": [
+1.9,
+1.55,
+0.3,
+1.6,
+1.55,
+0.1
+],
+"l": [
+0,
+1.4,
+-1.3
+],
+"fov": 48,
+"ab": 1.4,
+"c": "V07"
+},
+"dur": 3.06,
+"t0": 39.02,
+"cap": [
+[
+0.04,
+"E o pelo"
+],
+[
+0.5,
+"pode crescer"
+],
+[
+1.16,
+"diferente ou"
+],
+[
+2.18,
+"falhado."
+]
+]
+},
+{
+"env": "petshop",
+"luz": "interiorDia",
+"fx": [
+"proibido"
+],
+"tit": "PODE TOSAR?",
+"cena": "CEN-71 · C07 · E18 · FX placa (V11) · V07",
+"acoes": [
+{
+"p": "re",
+"vis": true,
+"x": -0.4,
+"z": -0.9,
+"exp": "desconfiado",
+"pose": "segurando",
+"prop": "tesoura"
+}
+],
+"cam": {
+"p": [
+-0.2,
+1.9,
+1.9,
+-0.25,
+1.88,
+1.5
+],
+"l": [
+-0.3,
+1.8,
+-0.9
+],
+"c": "V07"
+},
+"dur": 2.18,
+"t0": 42.08,
+"cap": [
+[
+0.04,
+"Quer dizer"
+],
+[
+0.46,
+"que tosar é"
+],
+[
+1.28,
+"proibido?"
+]
+]
+},
+{
+"env": "petshop",
+"luz": "interiorDia",
+"fx": [
+"nao"
+],
+"tremor": [
+0.2,
+0.3
+],
+"cena": "CEN-71 · C11 · E15 · FX carimbo NÃO (V08) · V04",
+"acoes": [
+{
+"p": "re",
+"vis": true,
+"x": -0.4,
+"z": -0.9,
+"exp": "determinado",
+"pose": "apontando"
+}
+],
+"cam": {
+"p": [
+-0.2,
+1.9,
+1.2,
+-0.22,
+1.9,
+1.05
+],
+"l": [
+-0.2,
+1.9,
+-0.9
+],
+"c": "V04"
+},
+"dur": 0.76,
+"t0": 44.26,
+"cap": [
+[
+0.04,
+"Não."
+]
+]
+},
+{
+"env": "petshop",
+"luz": "interiorDia",
+"fx": [
+"limpa"
+],
+"cena": "CEN-71 · C05 · E03 · E02 · V17",
+"acoes": [
+{
+"p": "pipoca",
+"vis": true,
+"s": 0.72,
+"x": -0.6,
+"z": -1.3,
+"y": 0.9,
+"exp": "feliz"
+},
+{
+"p": "york",
+"vis": true,
+"s": 0.6,
+"x": 0.30000000000000004,
+"z": -1.3,
+"y": 0.9,
+"exp": "deboche"
+}
+],
+"cam": {
+"p": [
+-0.9,
+1.7000000000000002,
+1.4,
+0.7,
+1.7000000000000002,
+1.4
+],
+"l": [
+-0.3,
+1.5,
+-1.3,
+0.3,
+1.5,
+-1.3
+],
+"fov": 48,
+"c": "V17"
+},
+"dur": 2.84,
+"t0": 45.02,
+"cap": [
+[
+0.04,
+"Poodle e"
+],
+[
+0.58,
+"Yorkshire"
+],
+[
+1.06,
+"podem ficar"
+],
+[
+1.64,
+"bem"
+],
+[
+2.0,
+"curtinhos."
+]
+]
+},
+{
+"env": "corte",
+"luz": "dia",
+"fx": [
+"rente"
+],
+"cena": "CEN-73 · C07 · FX máquina rente à pele + placa (V04/V11) · V07",
+"cam": {
+"p": [
+-0.9,
+1.3,
+4.6,
+-0.8,
+1.2,
+4.0
+],
+"l": [
+-0.6,
+0.9,
+0
+],
+"fov": 50,
+"c": "V07"
+},
+"dur": 2.0,
+"t0": 47.86,
+"cap": [
+[
+0.04,
+"Só nunca"
+],
+[
+0.7,
+"rente à pele."
+]
+],
+"acoes": []
+},
+{
+"env": "petshop",
+"luz": "interiorDia",
+"fx": [
+"escova"
+],
+"tit": "O SEGREDO: ESCOVAR",
+"cena": "CEN-71 · C03 · E13 · M09 escova (V06) · V03",
+"acoes": [
+{
+"p": "thor",
+"vis": true,
+"s": 0.72,
+"x": -0.15,
+"z": -1.3,
+"y": 0.9,
+"exp": "alivio"
+},
+{
+"p": "re",
+"vis": true,
+"x": -1.0,
+"z": -1.0,
+"exp": "feliz",
+"pose": "segurando",
+"prop": "escova",
+"look": 1
+}
+],
+"cam": {
+"p": [
+0,
+1.9,
+2.8,
+0,
+1.9,
+2.8
+],
+"l": [
+-0.4,
+1.4000000000000001,
+-1.2
+],
+"arc": [
+-16,
+14
+],
+"fov": 50,
+"c": "V03"
+},
+"dur": 3.56,
+"t0": 49.86,
+"cap": [
+[
+0.04,
+"No pelo"
+],
+[
+0.42,
+"duplo,"
+],
+[
+1.12,
+"o segredo é"
+],
+[
+1.7,
+"escovar pra"
+],
+[
+2.5,
+"tirar o pelo"
+],
+[
+3.08,
+"morto"
+]
+]
+},
+{
+"env": "corte",
+"luz": "dia",
+"fx": [
+"pontas"
+],
+"cena": "CEN-73 · C07 · FX tesoura nas pontas (V05) · V07",
+"cam": {
+"p": [
+-1.4,
+2.4,
+4.2,
+1.2,
+2.4,
+4.2
+],
+"l": [
+-1.4,
+1.6,
+0,
+1.2,
+1.6,
+0
+],
+"fov": 50,
+"c": "V07"
+},
+"dur": 1.5,
+"t0": 53.42,
+"cap": [
+[
+0.04,
+"e só acertar"
+],
+[
+1.02,
+"as pontas."
+]
+],
+"acoes": []
+},
+{
+"env": "petshop",
+"luz": "interiorDia",
+"fx": [
+"excecao"
+],
+"cena": "CEN-71 · C07 · E05 · FX placa (V11) · V07",
+"acoes": [
+{
+"p": "thorN",
+"vis": true,
+"s": 0.72,
+"x": -0.15,
+"z": -1.3,
+"y": 0.9,
+"exp": "preocupado"
+}
+],
+"cam": {
+"p": [
+0.15,
+1.55,
+0.8,
+0.1,
+1.53,
+0.5
+],
+"l": [
+0,
+1.4,
+-1.3
+],
+"c": "V07"
+},
+"dur": 2.9,
+"t0": 54.92,
+"cap": [
+[
+0.04,
+"A exceção é"
+],
+[
+1.3,
+"pelo todo"
+],
+[
+1.96,
+"embolado."
+]
+]
+},
+{
+"env": "petshop",
+"luz": "interiorDia",
+"fx": [
+"tufos"
+],
+"cena": "CEN-71 · C01 · E13 · E03 · M09 · V02",
+"acoes": [
+{
+"p": "thorN",
+"vis": true,
+"s": 0.72,
+"x": -0.15,
+"z": -1.3,
+"y": 0.9,
+"exp": "alivio"
+},
+{
+"p": "re",
+"vis": true,
+"x": -1.15,
+"z": -1.0,
+"exp": "feliz",
+"pose": "segurando",
+"prop": "maquina",
+"look": 1
+}
+],
+"cam": {
+"p": [
+0.2,
+1.6,
+2.6,
+0.1,
+1.6,
+1.9
+],
+"l": [
+-0.4,
+1.3,
+-1.2
+],
+"c": "V02"
+},
+"dur": 2.1,
+"t0": 57.82,
+"cap": [
+[
+0.04,
+"Aí,"
+],
+[
+0.44,
+"raspar pode"
+],
+[
+1.1,
+"ser o jeito."
+]
+]
+},
+{
+"env": "salaCasa",
+"luz": "interiorDia",
+"fx": [
+"limpa"
+],
+"tit": "NO CALOR",
+"cena": "CEN-74 · C20 · E13 · luz de persiana · V05",
+"acoes": [
+{
+"p": "thor",
+"vis": true,
+"s": 0.72,
+"x": -0.35,
+"z": -0.8,
+"exp": "alivio"
+}
+],
+"cam": {
+"p": [
+1.6,
+3.6,
+3.6,
+0.5,
+1.3,
+1.6
+],
+"l": [
+-0.2,
+0,
+-1.5,
+-0.1,
+1.0,
+-0.8
+],
+"fov": [
+60,
+48
+],
+"c": "V05"
+},
+"dur": 1.62,
+"t0": 59.92,
+"cap": [
+[
+0.04,
+"E no calor,"
+],
+[
+0.8,
+"sombra,"
+]
+]
+},
+{
+"env": "salaCasa",
+"luz": "interiorDia",
+"fx": [
+"agua"
+],
+"cena": "CEN-74 · C17 tigela em primeiro plano · E03 · V07",
+"acoes": [
+{
+"p": "thor",
+"vis": true,
+"s": 0.72,
+"x": -0.35,
+"z": -1.4,
+"exp": "feliz"
+}
+],
+"cam": {
+"p": [
+1.05,
+0.55,
+0.45,
+1.0,
+0.58,
+0.3
+],
+"l": [
+-0.1,
+0.9,
+-1.4
+],
+"fov": 50,
+"foco": 2.2,
+"ab": 1.5,
+"c": "V07"
+},
+"dur": 0.84,
+"t0": 61.54,
+"cap": [
+[
+0.04,
+"água"
+],
+[
+0.22,
+"fresquinha"
+]
+]
+},
+{
+"env": "calcada",
+"luz": "alvorada",
+"fx": [
+"limpa"
+],
+"cena": "CEN-72 fim de tarde · C05 · M02 caminhada (V06) · V17",
+"acoes": [
+{
+"p": "re",
+"vis": true,
+"x": -0.2,
+"z": -1.0,
+"y": 0.12,
+"exp": "feliz",
+"walk": true,
+"vz": -0.5
+},
+{
+"p": "thor",
+"vis": true,
+"s": 0.72,
+"x": 0.44999999999999996,
+"z": -1.6,
+"y": 0.12,
+"exp": "feliz",
+"walk": true,
+"vz": -0.5
+}
+],
+"cam": {
+"p": [
+2.4,
+1.4,
+1.6,
+2.2,
+1.4,
+0.4
+],
+"l": [
+0.2,
+1.1,
+-1.4,
+0.2,
+1.1,
+-2.6
+],
+"fov": 52,
+"c": "V17"
+},
+"dur": 2.4,
+"t0": 62.38,
+"cap": [
+[
+0.04,
+"e passeio"
+],
+[
+0.72,
+"longe do sol"
+],
+[
+1.56,
+"forte."
+]
+]
+},
+{
+"env": "petshop",
+"luz": "interiorDia",
+"fx": [
+"limpa"
+],
+"tit": "",
+"cena": "CEN-71 · C25 · E02 · V04",
+"acoes": [
+{
+"p": "thor",
+"vis": true,
+"s": 0.72,
+"x": -0.15,
+"z": -1.3,
+"y": 0.9,
+"exp": "deboche"
+}
+],
+"cam": {
+"p": [
+0.12,
+1.6,
+0.45,
+0.1,
+1.6,
+0.25
+],
+"l": [
+0,
+1.5,
+-1.3
+],
+"fov": 64,
+"c": "V04"
+},
+"dur": 0.92,
+"t0": 64.78,
+"cap": [
+[
+0.04,
+"Comenta aqui."
+]
+]
+},
+{
+"env": "petshop",
+"luz": "interiorDia",
+"fx": [
+"times"
+],
+"tit": "TIME TOSA OU TIME PELÚCIA?",
+"cena": "CEN-71 · C01 · E03 × E02 · FX placas (V11) · V02",
+"acoes": [
+{
+"p": "thorR",
+"vis": true,
+"s": 0.72,
+"x": -0.6,
+"z": -0.1,
+"exp": "feliz"
+},
+{
+"p": "thor",
+"vis": true,
+"s": 0.72,
+"x": 0.6,
+"z": -0.1,
+"exp": "deboche"
+}
+],
+"cam": {
+"p": [
+-0.05,
+1.05,
+4.2,
+-0.05,
+1.05,
+3.6
+],
+"l": [
+-0.05,
+0.9000000000000001,
+-0.1
+],
+"fov": 50,
+"c": "V02"
+},
+"dur": 2.06,
+"t0": 65.7,
+"cap": [
+[
+0.04,
+"Time tosa ou"
+],
+[
+0.98,
+"time pelúcia?"
+]
+]
+},
+{
+"env": "petshop",
+"luz": "interiorDia",
+"fx": [
+"limpa"
+],
+"tit": "",
+"cena": "CEN-71 · C07 · E21 piscada · V07",
+"acoes": [
+{
+"p": "thor",
+"vis": true,
+"s": 0.72,
+"x": -0.15,
+"z": -1.3,
+"y": 0.9,
+"exp": "feliz"
+},
+{
+"p": "thor",
+"exp": "piscada",
+"t": 1.54
+}
+],
+"cam": {
+"p": [
+0.2,
+1.55,
+1.2,
+0.1,
+1.53,
+0.7
+],
+"l": [
+0,
+1.42,
+-1.3
+],
+"c": "V07"
+},
+"dur": 2.84,
+"t0": 67.76,
+"cap": [
+[
+0.04,
+"Manda pra"
+],
+[
+0.44,
+"quem tá"
+],
+[
+0.7,
+"marcando"
+],
+[
+1.04,
+"banho e tosa"
+],
+[
+1.96,
+"essa semana."
+]
+]
+}
+]

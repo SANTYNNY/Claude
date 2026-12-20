@@ -35,6 +35,7 @@ Tudo para recriar o estilo com **qualquer tema** (futebol, agricultura, Bíblia,
 - **Nunca transforme os personagens em 3D.** Eles são sempre recortes 2D (billboard) inseridos no mundo 3D e projetam sombra nele.
 - **O fundo é sempre 3D**, renderizado com luz, sombra e texturas, no padrão dos vídeos de referência. Nunca use fundo 2D, foto ou cor chapada no lugar do cenário.
 - **Fundo vivo e realista** (referências 06–10): todo projeto usa `realce.js` (brilho, sol, desfoque de profundidade, gradação só no fundo, céus vivos). Ele é ligado sozinho pelo `novo_projeto.py`. Os cenários ficam cheios de objetos, com pontos de luz quente e chão que reflete (`07-paleta` seção F).
+- **Animal de 4 patas (cachorro, gato, cavalo…) é desenhado como bicho de verdade:** de lado, corpo na horizontal, 4 patas, focinho para a frente e rabo atrás (`2-personagens/02-personagens.md`, "Animais de 4 patas", código `7-motor/cachorro-4-patas.js`). Nunca em pé como gente, com braço de palito ou segurando objeto.
 - O design dos personagens segue o molde dos vídeos de referência (cabeça branca redonda, corpo de feijão sem pescoço, membros de palito com mão redonda, olhos de ponto oval), com **elenco original**: nunca copiar a identidade de um personagem de outro criador (nome, crachá, figurino idêntico).
 
 ## Movimento (inegociável)

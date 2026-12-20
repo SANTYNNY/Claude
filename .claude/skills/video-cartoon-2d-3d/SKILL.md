@@ -33,7 +33,7 @@ Este é o processo completo que produziu e refinou os vídeos validados (teste-a
 - Leia `cerebro/6-temas/temas.md`.
 - Escolha de 3 a 5 tipos de ambiente (íntimo, controle, social, descanso, revelação, exterior grande) e mapeie cada um num CEN existente ou num CEN novo.
 - Antes de criar um CEN novo, **olhe os quadros-chave originais** do tipo de ambiente correspondente (o índice liga cada CEN a um quadro de referência). Copie deles a densidade de detalhes, a luz e a paleta.
-- Elenco: 2 a 4 personagens originais no molde (`cerebro/2-personagens/elenco.md`, “Como criar um personagem novo”).
+- Elenco: 2 a 4 personagens originais no molde (`cerebro/2-personagens/elenco.md`, “Como criar um personagem novo”). Animal de 4 patas usa o molde de bicho de verdade (02-personagens, "Animais de 4 patas"; `quad:true`), nunca o corpo de gente.
 
 ### 2. História e roteiro
 - **Se for história real:** pesquise e guarde as fontes (pesquisa na web). Prefira um fato curioso com uma reviravolta.

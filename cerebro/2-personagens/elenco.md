@@ -115,3 +115,21 @@ Peças novas do motor: cabelos `coque` e `topete`; peitos `guardanapo` (listras 
 | `comp1`–`comp3`, `morador` | companheiros e moradores (coro M11) | farda cáqui / camisa bege | — |
 
 Peças novas do motor: cabelos `quepe`, `chapeu`, `grisalho`, `palha`; peitos `farda` (com `remendos`), `mochila`, `terno`, `xadrez`; `barba` (por fazer); objetos `rifle`, `panfleto`, `camera`, `livro`. Regra: quando um personagem envelhece na história, crie uma variante do cartão (`onoda` → `onodaB` → `onodaV`) em vez de mudar o original.
+
+### Projeto "Raspar o cachorro no calor?" (videos/cachorro-tosa, CEN-71…74)
+Todos os cachorros usam o **molde de 4 patas** (`quad:true`, 02-personagens, "Animais de 4 patas"). Ficha geral: `fichas/tosa-cachorros.png`.
+
+| id | Personagem | Desenho | Fichas |
+|---|---|---|---|
+| `thor` | Thor, o lulu laranja | pelo `#E8983E` / `#B8702A`, cabeça `#F2B25E`, juba creme, rabo de pluma enrolado | `fichas/tosa-thor.png` |
+| `thorL` | Thor ofegando | igual, com a língua de fora | `fichas/tosa-thorL.png` |
+| `thorC` | Thor de casaco | casaco vermelho `#C8302C` com barra branca por cima do pelo | `fichas/tosa-thorC.png` |
+| `thorR` | Thor raspado | corpo rosa `#F1BFAF` com pontinhos, cabeça peluda e rabo de pompom | `fichas/tosa-thorR.png` |
+| `thorQ` | Thor queimado de sol | igual ao raspado, em vermelho `#E8644E` | `fichas/tosa-thorQ.png` |
+| `thorF` | Thor com falhas | pelo laranja com manchas de pele rosa | `fichas/tosa-thorF.png` |
+| `thorN` | Thor embolado | pelo escuro com nós em espiral | `fichas/tosa-thorN.png` |
+| `husky`, `golden`, `pastor` | raças de pelagem dupla | cinza com barriga branca e rabo enrolado / dourado com orelha caída e rabo baixo / preto e caramelo com rabo baixo | `fichas/tosa-husky.png` … |
+| `pipoca`, `york` | raças de pelo que cresce sempre | poodle caramelo de cachos e rabo de pompom / york azul-aço com laço vermelho e rabo curto | `fichas/tosa-pipoca.png`, `fichas/tosa-york.png` |
+| `re` | Rê, a tosadora | molde humano, avental verde-água `#1E6E78` com patinha, cabelo cacheado; objetos: máquina de tosa, escova, tesoura | `fichas/tosa-re.png` |
+
+Peças novas do motor: `drawDog` (4 patas), `orelhas()` (`pontuda`, `caida`, `poodle`), `focinhoQ` (focinho em 3/4), cabelos `poodle`, `laco` e `cacheado`; peito `avental`; objetos `maquina`, `escova`, `tesoura`.

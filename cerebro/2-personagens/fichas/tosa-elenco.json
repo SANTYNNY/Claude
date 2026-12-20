@@ -1,0 +1,133 @@
+[
+ {
+  "id": "thor",
+  "nome": "Thor",
+  "papel": "o lulu peludo (pelagem dupla)",
+  "cor": "#E8983E",
+  "esc": "#B8702A",
+  "exp": "feliz",
+  "pose": "parado",
+  "peito": "juba"
+ },
+ {
+  "id": "thorL",
+  "nome": "Thor ofegando",
+  "papel": "língua de fora",
+  "cor": "#E8983E",
+  "esc": "#B8702A",
+  "exp": "feliz",
+  "pose": "parado",
+  "peito": "juba"
+ },
+ {
+  "id": "thorC",
+  "nome": "Thor de casaco",
+  "papel": "\"tira a roupa quente\"",
+  "cor": "#C8302C",
+  "esc": "#8E2420",
+  "exp": "nervoso",
+  "pose": "parado",
+  "peito": "casaco"
+ },
+ {
+  "id": "thorR",
+  "nome": "Thor raspado",
+  "papel": "pele exposta",
+  "cor": "#F1BFAF",
+  "esc": "#D99A88",
+  "exp": "choque",
+  "pose": "parado",
+  "peito": "raspado"
+ },
+ {
+  "id": "thorQ",
+  "nome": "Thor queimado",
+  "papel": "igual camarão",
+  "cor": "#E8644E",
+  "esc": "#B8432F",
+  "exp": "choque",
+  "pose": "parado",
+  "peito": "raspado"
+ },
+ {
+  "id": "thorF",
+  "nome": "Thor falhado",
+  "papel": "o pelo voltou diferente",
+  "cor": "#E8983E",
+  "esc": "#B8702A",
+  "exp": "espanto",
+  "pose": "parado",
+  "peito": "falhas"
+ },
+ {
+  "id": "thorN",
+  "nome": "Thor embolado",
+  "papel": "pelo cheio de nós",
+  "cor": "#C98A3E",
+  "esc": "#9A6628",
+  "exp": "preocupado",
+  "pose": "parado",
+  "peito": "nos"
+ },
+ {
+  "id": "husky",
+  "nome": "Husky",
+  "papel": "pelagem dupla",
+  "cor": "#7E8A9A",
+  "esc": "#5C6676",
+  "exp": "deboche",
+  "pose": "parado",
+  "peito": "mascara"
+ },
+ {
+  "id": "golden",
+  "nome": "Golden",
+  "papel": "pelagem dupla",
+  "cor": "#D9A04E",
+  "esc": "#B07A30",
+  "exp": "feliz",
+  "pose": "parado",
+  "peito": "juba"
+ },
+ {
+  "id": "pastor",
+  "nome": "Pastor",
+  "papel": "pelagem dupla",
+  "cor": "#3A2A22",
+  "esc": "#24180F",
+  "exp": "determinado",
+  "pose": "parado",
+  "peito": "sela"
+ },
+ {
+  "id": "pipoca",
+  "nome": "Pipoca",
+  "papel": "poodle tosada curtinho",
+  "cor": "#E3B48C",
+  "esc": "#B88A66",
+  "exp": "feliz",
+  "pose": "parado",
+  "hair": "poodle"
+ },
+ {
+  "id": "york",
+  "nome": "Yorkshire",
+  "papel": "pelo curtinho",
+  "cor": "#5E6B7A",
+  "esc": "#434E5C",
+  "exp": "deboche",
+  "pose": "parado",
+  "hair": "laco"
+ },
+ {
+  "id": "re",
+  "nome": "Rê",
+  "papel": "a tosadora",
+  "cor": "#1E6E78",
+  "esc": "#14505A",
+  "exp": "feliz",
+  "pose": "parado",
+  "hair": "cacheado",
+  "peito": "avental"
+ }
+]

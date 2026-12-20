@@ -104,7 +104,7 @@ function rlcAmbiente(k,lz){const L=RLC_LUZ[lz]?lz:'dia',ck=(LUZ[L]||{}).ceu||'di
  S.environment=ENVMAP[id]}
 const rlcMats=new Set();Object.values(ENVS).forEach(E=>E.gp.traverse(o=>{if(o.isMesh&&o.material)(Array.isArray(o.material)?o.material:[o.material]).forEach(m=>{if(m.isMeshStandardMaterial)rlcMats.add(m)})}));
 const _setEnv=setEnv;
-setEnv=function(k,lz){_setEnv(k,lz);const E=ENVS[k]||{};RLC.p=Object.assign({},RLC_LUZ[luzK]||RLC_LUZ.dia,E.realce||{});
+setEnv=function(k,lz){_setEnv(k,lz);const E=ENVS[k]||{};if(E.expo)R.toneMappingExposure*=E.expo;RLC.p=Object.assign({},RLC_LUZ[luzK]||RLC_LUZ.dia,E.realce||{});
  if(E._solAuto)E._solAuto.visible=/dia|alvorada/.test(luzK)&&luzK!=='interiorDia';
  if(RLC.on&&RLC.p.refl){rlcAmbiente(k,luzK);rlcMats.forEach(m=>m.envMapIntensity=RLC.p.refl)}else S.environment=null};
 /* ---------- C17 primeiro plano: folhas presas à câmera, bem perto, que o desfoque borra (FX ppFolhas) ---------- */
