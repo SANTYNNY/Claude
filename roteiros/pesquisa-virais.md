@@ -47,3 +47,20 @@ O Instagram não deixa ferramentas automáticas lerem Reels sem login, e não h�
 - [AIR Media-Tech: canais de animação mais populares em 2026](https://air.io/en/trending/10-most-popular-animation-channels-on-youtube-in-2026)
 - [Tubefilter: Zack D. Films](https://www.tubefilter.com/tag/zack-d-films/)
 - [VidAnalyze: Zack D. Films](https://vidanalyze.com/channel/zackdfilms/videos)
+
+## Atualização (dezembro de 2026): formatos para modelar
+**Formato do Reel brasileiro que o usuário mandou** ("Quem dorme tarde tem 6 problemas"), usado nos roteiros 11–16:
+- lista numerada;
+- gancho "o último explica todos";
+- "manda pro amigo que…";
+- itens curtos de "nome + 1 frase";
+- teste de uma semana;
+- "comenta o número".
+
+**Formatos da gringa** (YouTube Shorts animados; as fontes são rastreadores de terceiros e os números não foram verificados), usados nos roteiros 17–20:
+- "como funciona" (o Zack D. Films tem "How Stitches Work");
+- "como pegar um mentiroso" (o Zack D. Films tem "How To Catch A Liar");
+- "o que acontece se…", com explicação animada (citado como formato em alta em 2026);
+- história real com contador ("11 dias sem dormir").
+
+Regra: modelar só o assunto e a estrutura. O texto é sempre escrito do zero, em português, com fatos checados.
