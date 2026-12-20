@@ -1,6 +1,6 @@
 {
  "gerado_por": "7-motor/ferramentas/gerar_biblioteca_visual.py",
- "total": 217,
+ "total": 232,
  "itens": [
   {
    "codigo": "PER-astro-pipo",
@@ -1144,6 +1144,106 @@
    ],
    "imagens": [],
    "motor": "curva V04"
+  },
+  {
+   "codigo": "C16",
+   "tipo": "câmera",
+   "nome": "Lente aberta baixa (grande-angular)",
+   "descricao": "Câmera a 0,3–0,6 m do chão, lente de 70–85°, avançando entre fileiras ou no corredor. As linhas correm para o centro · 1,5–3 s · Corredor de máquinas (06 · 5–10 s); túnel do laboratório (07 · 2–5 s); rua na neve (09 · 18 s)",
+   "docs": [
+    "3-movimento/04-movimentos.md#B. Movimento de câmera"
+   ],
+   "imagens": []
+  },
+  {
+   "codigo": "C17",
+   "tipo": "câmera",
+   "nome": "Primeiro plano desfocado",
+   "descricao": "Um objeto (folha, garrafa, bicicleta, gato) a menos de 1 m da câmera fica borrado e emoldura o personagem nítido · 1,5–3 s · Beco com gato e bicicleta (06 · 29–37 s); máquina na frente (07 · 12–17 s)",
+   "docs": [
+    "3-movimento/04-movimentos.md#B. Movimento de câmera"
+   ],
+   "imagens": []
+  },
+  {
+   "codigo": "C18",
+   "tipo": "câmera",
+   "nome": "Troca de foco (rack focus)",
+   "descricao": "O foco passa do primeiro plano para o personagem (ou o contrário) durante o plano · 1,5–2,5 s · Folha com seiva → fundo (08 · 21–24 s)",
+   "docs": [
+    "3-movimento/04-movimentos.md#B. Movimento de câmera"
+   ],
+   "imagens": []
+  },
+  {
+   "codigo": "C19",
+   "tipo": "câmera",
+   "nome": "Grua em arco",
+   "descricao": "A câmera sobe por cima do personagem ou objeto e desce do outro lado (caminho curvo) · 2–3 s · Sino no túmulo (09 · 2–5 s)",
+   "docs": [
+    "3-movimento/04-movimentos.md#B. Movimento de câmera"
+   ],
+   "imagens": []
+  },
+  {
+   "codigo": "C20",
+   "tipo": "câmera",
+   "nome": "Drone que mergulha",
+   "descricao": "Da vista aérea (cidade, ilha, floresta) desce até a altura do rosto, com a lente fechando · 2–4 s · Cidade de neon (06 · 2–4,5 s); ilha (08 · 3–6 s, ao contrário)",
+   "docs": [
+    "3-movimento/04-movimentos.md#B. Movimento de câmera"
+   ],
+   "imagens": []
+  },
+  {
+   "codigo": "C21",
+   "tipo": "câmera",
+   "nome": "Inclinação holandesa",
+   "descricao": "A câmera gira 6–10° no próprio eixo: tensão, susto, algo errado · 1–2 s · Close do chefe furioso (07 · 5 s)",
+   "docs": [
+    "3-movimento/04-movimentos.md#B. Movimento de câmera"
+   ],
+   "imagens": []
+  },
+  {
+   "codigo": "C22",
+   "tipo": "câmera",
+   "nome": "Zoom de vertigem",
+   "descricao": "A câmera chega perto enquanto a lente abre: o personagem fica do mesmo tamanho e o fundo \"estica\" · 1,5–2,5 s · Momento da descoberta (07 · 33 s)",
+   "docs": [
+    "3-movimento/04-movimentos.md#B. Movimento de câmera"
+   ],
+   "imagens": []
+  },
+  {
+   "codigo": "C23",
+   "tipo": "câmera",
+   "nome": "Vista de cima",
+   "descricao": "Câmera alta (50–70°) com giro lento; o personagem continua de frente (é recorte 2D: nunca 90°) · 1,5–3 s · Lixeira (10 · 11 s); quadro de avisos (10 · 46–51 s)",
+   "docs": [
+    "3-movimento/04-movimentos.md#B. Movimento de câmera"
+   ],
+   "imagens": []
+  },
+  {
+   "codigo": "C24",
+   "tipo": "câmera",
+   "nome": "Por cima do ombro",
+   "descricao": "Um personagem bem perto, na beira do quadro, e o outro no foco · 1,5–3 s · Pescador de chapéu e caixa (10 · 6–9 s)",
+   "docs": [
+    "3-movimento/04-movimentos.md#B. Movimento de câmera"
+   ],
+   "imagens": []
+  },
+  {
+   "codigo": "C25",
+   "tipo": "câmera",
+   "nome": "Close extremo de lente aberta",
+   "descricao": "O rosto enche o quadro com lente de 65–80°; o fundo se curva · 1–2 s · Chefe gritando (07 · 5–6 s); caixa (10 · 2–6 s)",
+   "docs": [
+    "3-movimento/04-movimentos.md#B. Movimento de câmera"
+   ],
+   "imagens": []
   },
   {
    "codigo": "V01",
@@ -2706,6 +2806,66 @@
    "imagens": [
     "5-referencias/folhas-de-contato/05-cela-rosa/sheet_00.jpg",
     "5-referencias/folhas-de-contato/05-cela-rosa/sheet_01.jpg"
+   ]
+  },
+  {
+   "codigo": "REF-06",
+   "tipo": "referência",
+   "nome": "06-maquinas-de-premio",
+   "descricao": "1 folhas de contato (3 quadros/s) e quadros-chave.",
+   "docs": [
+    "5-referencias/decupagem/06-maquinas-de-premio.md"
+   ],
+   "imagens": [
+    "5-referencias/folhas-de-contato/06-maquinas-de-premio/sheet_00.jpg"
+   ]
+  },
+  {
+   "codigo": "REF-07",
+   "tipo": "referência",
+   "nome": "07-microondas-acidental",
+   "descricao": "1 folhas de contato (3 quadros/s) e quadros-chave.",
+   "docs": [
+    "5-referencias/decupagem/07-microondas-acidental.md"
+   ],
+   "imagens": [
+    "5-referencias/folhas-de-contato/07-microondas-acidental/sheet_00.jpg"
+   ]
+  },
+  {
+   "codigo": "REF-08",
+   "tipo": "referência",
+   "nome": "08-arvore-venenosa",
+   "descricao": "1 folhas de contato (3 quadros/s) e quadros-chave.",
+   "docs": [
+    "5-referencias/decupagem/08-arvore-venenosa.md"
+   ],
+   "imagens": [
+    "5-referencias/folhas-de-contato/08-arvore-venenosa/sheet_00.jpg"
+   ]
+  },
+  {
+   "codigo": "REF-09",
+   "tipo": "referência",
+   "nome": "09-sino-do-tumulo",
+   "descricao": "1 folhas de contato (3 quadros/s) e quadros-chave.",
+   "docs": [
+    "5-referencias/decupagem/09-sino-do-tumulo.md"
+   ],
+   "imagens": [
+    "5-referencias/folhas-de-contato/09-sino-do-tumulo/sheet_00.jpg"
+   ]
+  },
+  {
+   "codigo": "REF-10",
+   "tipo": "referência",
+   "nome": "10-bilhete-premiado",
+   "descricao": "1 folhas de contato (3 quadros/s) e quadros-chave.",
+   "docs": [
+    "5-referencias/decupagem/10-bilhete-premiado.md"
+   ],
+   "imagens": [
+    "5-referencias/folhas-de-contato/10-bilhete-premiado/sheet_00.jpg"
    ]
   }
  ]

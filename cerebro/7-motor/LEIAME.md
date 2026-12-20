@@ -18,11 +18,28 @@ Isso copia o motor do vídeo mais recente para `videos/meu-video/`. Depois:
 | `src/personagens.js` | `CAST` (elenco) e `hair()` (traço de cada um). Ver `cerebro/2-personagens/elenco.md` |
 | `src/cenarios.js` | `ENVS` (cenários 3D), `LUZ` (luz por clima), texturas |
 | `src/motor.js` | objetos de cena (`OBJV`), efeitos (FX), regras de câmera e grupos |
-| `src/acabamento.js` | bloom quente, granulação (normalmente não muda) |
+| `src/acabamento.js` | granulação e o brilho antigo (desligado quando há `realce.js`) |
+| `src/realce.js` | realce na GPU e câmera nova: cópia de `cerebro/7-motor/realce.js`, não editar no projeto (ajuste `RLC_LUZ` ou `realce:{}` no cenário) |
 | `build/roteiro.py` | os planos: `plano(palavra, env, luz, cam, acoes, cena='CEN-.. · C.. · V.. · E..')` |
 | `build/montar.py` | junta tudo em `index.html` (inclui `cerebro/7-motor/ferramentas/curvas.js`) |
 | `build/audio.py` | mixa narração, efeitos sintetizados e música (Ré menor, −23 dB) |
 | `build/render.js` | render quadro a quadro com relógio pausado (33/33/34 ms) |
+
+## Realce de imagem e câmera nova (`realce.js`, referências 06–10)
+O `novo_projeto.py` copia `cerebro/7-motor/realce.js` para `src/` e liga o arquivo no `montar.py`:
+
+```python
+src('motor.js').replace('R.render(S,cam);posFx();','realceRender();') + '\n' + src('realce.js') + '\n' + src('<projeto>.js')
+```
+
+Ele também deixa `GRADE=''` no arquivo de cena. Em projetos antigos, faça essas duas mudanças à mão. O `realce.js`:
+- faz o brilho, o sol, o desfoque de profundidade, a gradação do fundo e o FXAA;
+- traz os céus novos;
+- substitui `camUpdate` pela versão com `fov` animado, `m` (grua em arco), `arc`, `roll`, `foco` e `ab` (C16–C25, ver `3-movimento/04-movimentos.md`).
+
+Os parâmetros por clima ficam em `RLC_LUZ` (07-paleta F).
+
+**Custo:** o render fica cerca de 2,5× mais lento no SwiftShader (sem placa de vídeo). Em 1080×1920 conte com cerca de 10 s por quadro com 4 trechos em paralelo. Para testes, use 720×1280.
 
 ## Linha de produção
 

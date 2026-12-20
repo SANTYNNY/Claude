@@ -107,3 +107,36 @@
 - A selva tropical (muito verde) mediu saturação 0,617, FORA. A correção no ffmpeg foi `eq=gamma=0.92:contrast=1.0:saturation=0.70`, que deu saturação 0,422 e brilho 0,509.
 - **Fusões não contam como corte** no detector de `comparar_referencia.py` (limiar de cena 0,3). Com 8 fusões, o vídeo mediu 18 cortes/min, mesmo tendo 27 de verdade. Use corte seco como padrão, como nos originais, e reserve a fusão para 1 ou 2 viradas de tempo ou de lugar.
 - **Close (C07):** deixe a câmera a cerca de 2,4 m do cartão. Com 1,6 m, a cabeça é cortada.
+
+## F. Realce de imagem na GPU (referências 06–10)
+O arquivo canônico é `7-motor/realce.js`; copie-o para `videos/<projeto>/src/`. No `montar.py`, entra depois de `motor.js`, e `R.render(S,cam);posFx();` vira `realceRender();` (veja `7-motor/LEIAME.md`). Ele substitui o brilho antigo feito na CPU e a constante `GRADE`, que fica vazia (`''`).
+
+- **Máscara dos personagens:** o material do cartão escreve alfa 0, então os personagens:
+  - nunca brilham;
+  - nunca desfocam;
+  - recebem só 25% da gradação.
+  Assim continuam chapados nos tokens.
+- **Brilho (bloom) em dois tamanhos** (1/4 e 1/8 da tela), nas luzes saturadas. O branco do céu e das nuvens quase não brilha, para não ficar leitoso.
+- **Sol:**
+  - sprite no céu na direção da luz principal (criado sozinho em cenário aberto de dia ou na alvorada);
+  - raios radiais que as folhas e os personagens recortam;
+  - halo e 3 reflexos de lente;
+  - força `sol` por clima.
+- **Desfoque de profundidade:** o foco padrão é o ponto olhado pela câmera.
+  - Primeiro plano (menos de 1 m): borra muito (C17).
+  - Fundo distante: borra pouco (`dofB` 0,25). Em closes, aumente com `ab` 1,6–1,8.
+- **Gradação só no fundo:** saturação 1,2–1,3, vibração 0,3–0,45, contraste 1,05–1,09, sombra fria e luz quente (tons separados), vinheta 0,3–0,42.
+- **Reflexos:** mapa de ambiente feito do céu de cada clima, com intensidade baixa (`refl` 0,08–0,15). Valores altos deixam o fundo leitoso.
+- **Céus novos:**
+  - alvorada/pôr do sol: roxo, rosa, laranja, dourado;
+  - noite: azul-marinho e roxo com estrelas;
+  - dia: fica o céu original com nuvens, que já é vivo.
+- **FXAA:** substitui o antisserrilhado que se perde ao renderizar em alvo.
+- **Parâmetros por clima:** tabela `RLC_LUZ` em `realce.js`. Um cenário pode sobrescrever com `realce:{...}` no objeto que `mkEnv` devolve.
+
+Luz das referências 06–10 para montar nos cenários novos:
+- **Noite fria com pontos quentes:** janelas e lampiões emissivos laranja sobre um fundo azul-roxo. O brilho faz o resto.
+- **Chão que reflete:** rugosidade 0,15–0,3 e metal 0,1–0,2 em asfalto molhado ou piso encerado.
+- **Luz por uma abertura:** feixe de luar pela janela (`feixe`) ou listras de persiana (spot com textura de listras).
+- **Contraluz:** câmera do lado oposto ao sol, sol baixo atrás do personagem.
+- **Cenário cheio:** prateleiras, cartazes, fios e plantas pequenas. Nenhuma parede vazia.

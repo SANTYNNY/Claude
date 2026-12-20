@@ -13,9 +13,13 @@ Esta é a análise original dos vídeos de referência. Nas próximas animaçõe
 | 03 | `03-espinho-volante` | The Spike Effect | 60,2 s | 720×1280 | 1.805 |
 | 04 | `04-dashcam-motoristas` | Why Drivers Started Filming The Road | 62,2 s | 1080×1920 | 1.867 |
 | 05 | `05-cela-rosa` | The Pink Prison Cell Experiment | 65,2 s | 1080×1920 | 1.957 |
-| 06 | — | How One Cart Stopped an Entire Army | — | — | **não analisado** |
+| 06 | `06-maquinas-de-premio` | máquinas de prêmio (neon à noite) | 45,1 s | 720×1280 | 1.353 |
+| 07 | `07-microondas-acidental` | o micro-ondas acidental | 52,3 s | 720×1280 | 1.569 |
+| 08 | `08-arvore-venenosa` | a árvore venenosa da praia | 68,2 s | 720×1280 | 2.046 |
+| 09 | `09-sino-do-tumulo` | o sino no túmulo | 59,6 s | 720×1280 | 1.788 |
+| 10 | `10-bilhete-premiado` | o bilhete premiado | 57,8 s | 720×1280 | 1.735 |
 
-O vídeo 06 está só no seu computador (`C:\Users\santy\Downloads\...`), e esta sessão roda na nuvem sem acesso a ele. Para incluí-lo, envie o arquivo no chat.
+Os vídeos de 06 a 10 foram enviados depois, para melhorar a câmera, a luz e a cor do fundo. A análise deles está em [decupagem/06-10-novas-referencias.md](decupagem/06-10-novas-referencias.md).
 
 ## Como a análise foi feita
 

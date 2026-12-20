@@ -34,11 +34,13 @@ Tudo para recriar o estilo com **qualquer tema** (futebol, agricultura, Bíblia,
 - **Personagens 2D chapados**, com contorno preto de desenho (`#231819`, quase preto, cerca de 3% da largura da cabeça), cel shading de 2 tons e tingidos pela luz da cena.
 - **Nunca transforme os personagens em 3D.** Eles são sempre recortes 2D (billboard) inseridos no mundo 3D e projetam sombra nele.
 - **O fundo é sempre 3D**, renderizado com luz, sombra e texturas, no padrão dos vídeos de referência. Nunca use fundo 2D, foto ou cor chapada no lugar do cenário.
+- **Fundo vivo e realista** (referências 06–10): todo projeto usa `realce.js` (brilho, sol, desfoque de profundidade, gradação só no fundo, céus vivos). Ele é ligado sozinho pelo `novo_projeto.py`. Os cenários ficam cheios de objetos, com pontos de luz quente e chão que reflete (`07-paleta` seção F).
 - O design dos personagens segue o molde dos vídeos de referência (cabeça branca redonda, corpo de feijão sem pescoço, membros de palito com mão redonda, olhos de ponto oval), com **elenco original**: nunca copiar a identidade de um personagem de outro criador (nome, crachá, figurino idêntico).
 
 ## Movimento (inegociável)
 - **Todo movimento de personagem e de câmera usa uma das curvas de velocidade V01–V17** (`cerebro/3-movimento/09-curvas-de-movimento.md`, código em `cerebro/7-motor/ferramentas/curvas.js`), escolhida pela tabela "Onde usar". Nada se move em velocidade constante.
 - **A curva constante (V12) é proibida em personagens e na câmera.** Ela só serve para rodas, veículos em cruzeiro, fundo que passa e rotação contínua.
+- **Câmera variada** (referências 06–10): use também C16–C25 (lente aberta, primeiro plano desfocado, troca de foco, grua em arco, drone, holandesa, vertigem, vista de cima, por cima do ombro, close de lente aberta). Os campos estão em `04-movimentos.md`.
 - Padrões: troca de pose V10 (6–8 quadros), personagem aparece V11, olhar V07, deslocamento V05, ciclos V06, push-in V02, close V07, chegada/reação V04, travelling lateral V17, impacto V08 e rebote V09.
 - A troca de expressão continua seca (03-expressoes). A câmera nunca fica parada: depois da curva, segue o balanço de mão.
 

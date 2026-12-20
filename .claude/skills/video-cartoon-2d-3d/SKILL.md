@@ -65,8 +65,13 @@ O comando copia o motor mais recente. Depois troque:
 
 O mapa de arquivos está em `cerebro/7-motor/LEIAME.md`.
 
-**Acabamento obrigatório** (`cerebro/1-estilo/07-paleta-luz-texturas.md`, “Acabamento no motor”):
-- bloom só nas luzes quentes
+**Acabamento obrigatório** (`cerebro/1-estilo/07-paleta-luz-texturas.md`, “Acabamento no motor” e seção F):
+- `realce.js` ligado (o `novo_projeto.py` já faz isso). Ele cuida do brilho nas luzes, do sol com raios e reflexo de lente, do desfoque de profundidade, da gradação só no fundo, da vinheta e dos céus vivos. Os personagens ficam fora pela máscara.
+- cenário cheio, no padrão das referências 06–10:
+  - noite fria com janelas e lampiões quentes;
+  - chão que reflete;
+  - luz entrando por janela ou persiana;
+  - contraluz no pôr do sol.
 - granulação
 - feixes volumétricos
 - céu pintado
@@ -101,6 +106,12 @@ Olhe cada ficha **ao lado de** `cerebro/5-referencias/detalhes/folha-expressoes.
   | C10 | V02 |
   | C11 | V04 |
   | C15 | V04 |
+  | C16 lente aberta baixa, C22 vertigem, C23 de cima | V02 |
+  | C17 primeiro plano desfocado, C18 troca de foco, C24 por cima do ombro | V07 |
+  | C19 grua em arco | V03 |
+  | C20 drone que mergulha | V05 |
+  | C21 holandesa, C25 close de lente aberta | V04 |
+- **Variedade de câmera (referências 06–10):** a cada 3 ou 4 planos, um plano C16, C17 ou C25. Abra cenário novo com C20. Use C21 ou C22 no susto ou na descoberta. Os campos de `cam` (`fov`, `m`, `arc`, `roll`, `foco`, `ab`) estão em `04-movimentos.md`.
 - **Expressões:** troca seca na palavra-chave (`kw`), escada de emoção em 3 degraus, coro E16 junto, gota de suor FX01 na tensão.
 - **Poses e entradas:**
 
@@ -126,7 +137,8 @@ cd videos/<proj>/build && python3 roteiro.py && python3 montar.py
   - céu ausente
   - objetos flutuando
   - câmera bloqueada
-  - bloom leitoso (as cabeças não podem brilhar)
+  - bloom leitoso (as cabeças não podem brilhar; céu e nuvens brancas também não)
+  - desfoque escondendo o personagem (o primeiro plano deve emoldurar, não tapar)
   - textura “rabiscada”
   - personagem sem sombra ou sem tingimento de luz
 

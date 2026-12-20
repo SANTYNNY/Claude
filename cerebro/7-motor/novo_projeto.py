@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Cria videos/<nome>/ a partir do motor do vídeo mais recente (Os Táxis do Marne), pronto para trocar
+"""Cria videos/<nome>/ a partir do motor do vídeo mais recente (O Soldado que Não Sabia, `onoda`), já com o realce de imagem na GPU, pronto para trocar
 elenco, cenários e roteiro. Não copia narração, trilha, renders nem vídeos.
 
 Uso: python3 cerebro/7-motor/novo_projeto.py <nome-do-projeto> [projeto-base]
@@ -10,7 +10,7 @@ RAIZ = pathlib.Path(__file__).resolve().parents[2]
 if len(sys.argv) < 2:
     sys.exit(__doc__)
 nome = sys.argv[1]
-base = RAIZ / 'videos' / (sys.argv[2] if len(sys.argv) > 2 else 'taxis-do-marne')
+base = RAIZ / 'videos' / (sys.argv[2] if len(sys.argv) > 2 else 'onoda')
 dest = RAIZ / 'videos' / nome
 if dest.exists():
     sys.exit(f'já existe: {dest}')
@@ -18,11 +18,28 @@ if dest.exists():
 (dest / 'build').mkdir()
 (dest / 'audio').mkdir()
 for f in (base / 'src').glob('*.js'):
-    shutil.copy(f, dest / 'src' / f.name)
+    # o arquivo de cena do projeto-base (<base>.js) vira <nome>.js, como o montar.py copiado espera
+    shutil.copy(f, dest / 'src' / (nome + '.js' if f.stem == base.name else f.name))
 for f in ('montar.py', 'roteiro.py', 'render.js', 'audio.py'):
     if (base / 'build' / f).exists():
-        s = (base / 'build' / f).read_text(encoding='utf-8').replace(base.name, nome)
+        s = (base / 'build' / f).read_text(encoding='utf-8')
+        # só os caminhos mudam de nome; ids de personagem iguais ao nome do projeto-base ficam
+        s = s.replace(f"'{base.name}.js'", f"'{nome}.js'").replace(f'videos/{base.name}', f'videos/{nome}')
+        if f == 'montar.py' and 'realce.js' not in s:
+            a = f"src('motor.js') + '\\n' + src('{nome}.js')"
+            if a in s:
+                s = s.replace(a, f"src('motor.js').replace('R.render(S,cam);posFx();','realceRender();') + '\\n' + src('realce.js') + '\\n' + src('{nome}.js')")
+            else:
+                print('ATENÇÃO: inclua realce.js no montar.py à mão (veja cerebro/7-motor/LEIAME.md)')
         (dest / 'build' / f).write_text(s, encoding='utf-8')
+# realce de imagem na GPU (07-paleta F): sempre a versão canônica do cérebro
+shutil.copy(RAIZ / 'cerebro' / '7-motor' / 'realce.js', dest / 'src' / 'realce.js')
+cena = dest / 'src' / (nome + '.js')
+if cena.exists():
+    import re
+    t = cena.read_text(encoding='utf-8')
+    t = re.sub(r"const GRADE='[^']*';", "const GRADE='';", t, count=1)   # a gradação agora é feita no realce.js
+    cena.write_text(t, encoding='utf-8')
 (dest / 'LEIAME.md').write_text(f"""# {nome}
 
 Criado a partir de `{base.name}` com `cerebro/7-motor/novo_projeto.py`. Siga `cerebro/7-motor/LEIAME.md`.

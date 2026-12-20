@@ -42,12 +42,23 @@ Medição automática em todos os quadros: a câmera fica praticamente parada em
 | C13 | **Câmera lenta dramática** | Projétil ou objeto em câmera lenta com rastro | 1–2 s | Bala de cobre atravessando a lama (02 · 42,7 s) |
 | C14 | **Leve tremor** | Shake curto em impacto ou explosão | 0,2–0,5 s | Batidas de carro, tiro no capacete |
 | C15 | **Contra-plongée heroico** | Câmera baixa olhando o personagem ou objeto de baixo | 1–3 s | Soldado e árvore (02 · 0 s); chefe com placas de PARE (03 · 8 s) |
+| C16 | **Lente aberta baixa (grande-angular)** | Câmera a 0,3–0,6 m do chão, lente de 70–85°, avançando entre fileiras ou no corredor. As linhas correm para o centro | 1,5–3 s | Corredor de máquinas (06 · 5–10 s); túnel do laboratório (07 · 2–5 s); rua na neve (09 · 18 s) |
+| C17 | **Primeiro plano desfocado** | Um objeto (folha, garrafa, bicicleta, gato) a menos de 1 m da câmera fica borrado e emoldura o personagem nítido | 1,5–3 s | Beco com gato e bicicleta (06 · 29–37 s); máquina na frente (07 · 12–17 s) |
+| C18 | **Troca de foco (rack focus)** | O foco passa do primeiro plano para o personagem (ou o contrário) durante o plano | 1,5–2,5 s | Folha com seiva → fundo (08 · 21–24 s) |
+| C19 | **Grua em arco** | A câmera sobe por cima do personagem ou objeto e desce do outro lado (caminho curvo) | 2–3 s | Sino no túmulo (09 · 2–5 s) |
+| C20 | **Drone que mergulha** | Da vista aérea (cidade, ilha, floresta) desce até a altura do rosto, com a lente fechando | 2–4 s | Cidade de neon (06 · 2–4,5 s); ilha (08 · 3–6 s, ao contrário) |
+| C21 | **Inclinação holandesa** | A câmera gira 6–10° no próprio eixo: tensão, susto, algo errado | 1–2 s | Close do chefe furioso (07 · 5 s) |
+| C22 | **Zoom de vertigem** | A câmera chega perto enquanto a lente abre: o personagem fica do mesmo tamanho e o fundo "estica" | 1,5–2,5 s | Momento da descoberta (07 · 33 s) |
+| C23 | **Vista de cima** | Câmera alta (50–70°) com giro lento; o personagem continua de frente (é recorte 2D: nunca 90°) | 1,5–3 s | Lixeira (10 · 11 s); quadro de avisos (10 · 46–51 s) |
+| C24 | **Por cima do ombro** | Um personagem bem perto, na beira do quadro, e o outro no foco | 1,5–3 s | Pescador de chapéu e caixa (10 · 6–9 s) |
+| C25 | **Close extremo de lente aberta** | O rosto enche o quadro com lente de 65–80°; o fundo se curva | 1–2 s | Chefe gritando (07 · 5–6 s); caixa (10 · 2–6 s) |
 
 ### Padrões de uso
 - **Abertura (0–1,5 s):** C01 ou C15 já com ação (machado, batida, pintura, freada) + a primeira palavra.
 - **Exposição de contexto:** C04 sobrevoo ou C02 recuo.
 - **Explicação de mecanismo:** C07 macro → C08 atravessar → C09 corte transversal.
 - **Clímax/reviravolta:** C08 ou C11 rápido + close de reação.
+- **Ritmo das referências 06–10:** a cada 3 ou 4 planos, um plano com lente aberta (C16/C25) ou primeiro plano desfocado (C17). Use C20 para abrir um cenário novo e C21 ou C22 no susto ou na descoberta.
 - **Final:** C01 lento em close do protagonista com E02 (convencido), ou C05 com o veículo saindo de cena.
 
 ## Nomes no motor (campo `cam`)
@@ -64,6 +75,19 @@ Medição automática em todos os quadros: a câmera fica praticamente parada em
 | C15 | `contra` | câmera baixa; curva Freio longo |
 | — | `close` | close médio (cabeça inteira + tronco), como os closes da referência |
 | — | `plonge`, `geral`, `janela` | câmera alta, plano geral, vista pela janela |
+
+### Campos novos de `cam` (motor com `realce.js`, desde o teste das referências 06–10)
+| Campo | Exemplo | Para |
+|---|---|---|
+| `fov` número ou `[início, fim]` | `fov=80`, `fov=[24, 66]` | C16/C25 lente aberta; C22 vertigem (a lente abre enquanto a câmera chega perto) |
+| `m=[x,y,z]` | `m=[0, 5.5, 2.4]` | C19: o caminho passa por este ponto (Bézier) |
+| `arc=[graus0, graus1]` | `arc=[-18, 18]` | C03/C23: gira em volta do ponto olhado |
+| `roll` número ou `[início, fim]` | `roll=[-2, -9]` | C21 inclinação holandesa |
+| `foco` número ou `[perto, longe]` | `foco=[.75, 3.0]` | C17/C18: distância em foco (padrão: o ponto olhado) |
+| `ab` | `ab=1.6` | abertura: mais alto = menos profundidade de campo (closes, C17, C24) |
+| FX `ppFolhas` | `fx=['ppFolhas']` | C17: folhas presas na frente da câmera, que o desfoque borra |
+
+Curvas (tabela `CAMV` do `roteiro.py`): C16 V02 · C17 V07 · C18 V07 · C19 V03 · C20 V05 · C21 V04 · C22 V02 · C23 V02 · C24 V07 · C25 V04.
 
 ## Poses no motor (campo `pose`)
 
