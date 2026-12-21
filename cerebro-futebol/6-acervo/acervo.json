@@ -1,5 +1,5 @@
 {
- "total": 157,
+ "total": 159,
  "itens": [
   {
    "arquivo": "LEIA.md",
@@ -61,6 +61,20 @@
     303
    ],
    "transparente": false
+  },
+  {
+   "arquivo": "roteiros/messi-brasileiro/roteiro.md",
+   "categoria": "roteiros",
+   "nome": "roteiro",
+   "kb": 17,
+   "projeto": "messi-brasileiro"
+  },
+  {
+   "arquivo": "roteiros/messi-brasileiro/texto_para_narrar.txt",
+   "categoria": "roteiros",
+   "nome": "texto_para_narrar",
+   "kb": 8,
+   "projeto": "messi-brasileiro"
   },
   {
    "arquivo": "roteiros/santos-2027/roteiro.md",
