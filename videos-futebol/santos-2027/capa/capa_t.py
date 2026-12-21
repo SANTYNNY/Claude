@@ -5,6 +5,26 @@
 exec(open('capa_santos.py').read().split("S1('capa_S1.png'")[0])
 import math
 
+# ---- qualidade: fotos ampliadas com IA (recortes_hd/, ferramenta 7-motor/ferramentas/ampliar.py), nitidez leve e borda do recorte suavizada
+import os
+HD = '../recortes_hd/'
+def carregar(nome):
+    o = Image.open(R + nome + '.png').convert('RGBA')
+    if not os.path.exists(HD + nome + '.png'): return o, 1
+    h = Image.open(HD + nome + '.png').convert('RGBA'); return h, h.width / o.width
+def borda_suave(p):
+    a = np.array(p.getchannel('A')).astype(np.float32)
+    a = cv2.GaussianBlur(a, (0, 0), max(1.0, p.width / 900))
+    a = np.clip((a - 60) * 255 / 150, 0, 255).astype(np.uint8); p = p.copy(); p.putalpha(Image.fromarray(a)); return p
+def vivo(p):
+    rgb = p.convert('RGB').filter(ImageFilter.UnsharpMask(2, 45, 3))
+    rgb = ImageEnhance.Contrast(ImageEnhance.Color(rgb).enhance(1.1)).enhance(1.05)
+    rgb.putalpha(p.getchannel('A')); return rgb
+CUT_HD, FX = carregar('F02_neymar_comemora')
+def neymar(s, crop=None):
+    p = CUT_HD if crop is None else CUT_HD.crop(tuple(int(v * FX) for v in crop))
+    p = borda_suave(p); return vivo(p.resize((int(p.width * s / FX), int(p.height * s / FX)), Image.LANCZOS))
+
 def fogo():
     yy, xx = np.mgrid[0:H, 0:W]; r = np.random.default_rng(11)
     def camada(k, sx, sy):
@@ -21,8 +41,9 @@ def fogo():
     return Image.fromarray(np.clip(a, 0, 255).astype(np.uint8)).convert('RGBA')
 
 def rec(nome, alt_px, crop=None):
-    p = Image.open(R + nome + '.png').convert('RGBA')
-    if crop: p = p.crop(crop)
+    p, f = carregar(nome)
+    if crop: p = p.crop(tuple(int(v * f) for v in crop))
+    p = borda_suave(p)
     ys, xs = np.where(np.array(p.getchannel('A')) > 10); p = p.crop((xs.min(), ys.min(), xs.max() + 1, ys.max() + 1))
     s = alt_px / p.height
     return vivo(p.resize((int(p.width * s), alt_px), Image.LANCZOS))
