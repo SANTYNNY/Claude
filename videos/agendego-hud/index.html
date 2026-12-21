@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><title>AgendeGo HUD</title>
+<style>
+@font-face{font-family:P;src:url(fonts/poppins-latin-600-normal.woff2);font-weight:600}
+@font-face{font-family:P;src:url(fonts/poppins-latin-800-normal.woff2);font-weight:800}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1080px;height:1920px;background:#000;overflow:hidden}
+#stage{position:relative;width:1080px;height:1920px;overflow:hidden;background:#05070F;font-family:Inter,sans-serif;color:#fff}
+#bg,#fx,#ov{position:absolute;inset:0}
+.bok{position:absolute;border-radius:50%;filter:blur(18px)}
+#floor{position:absolute;left:-1500px;right:-1500px;top:1180px;height:2400px;transform-origin:50% 0;transform:rotateX(78deg);
+  background-image:linear-gradient(rgba(139,92,246,.35) 2px,transparent 2px),linear-gradient(90deg,rgba(139,92,246,.35) 2px,transparent 2px);background-size:120px 120px;
+  -webkit-mask-image:linear-gradient(rgba(0,0,0,.0),rgba(0,0,0,.9) 15%,rgba(0,0,0,0) 70%)}
+#view{position:absolute;inset:0;perspective:1600px;perspective-origin:50% 45%}
+#cam{position:absolute;left:50%;top:48%;width:0;height:0;transform-style:preserve-3d}
+.e{position:absolute;left:0;top:0;transform-style:preserve-3d}
+.glass{background:linear-gradient(160deg,rgba(40,44,70,.72),rgba(14,18,34,.78));border:1.5px solid rgba(255,255,255,.2);border-radius:38px;
+  box-shadow:0 40px 90px rgba(0,0,0,.55),0 0 0 1px rgba(124,58,237,.15),inset 0 1px 0 rgba(255,255,255,.18)}
+.panel{padding:10px;width:440px}
+.panel img{display:block;width:100%;border-radius:30px}
+.pill{display:flex;align-items:center;gap:16px;padding:18px 30px;border-radius:60px;font-size:34px;font-weight:600;white-space:nowrap}
+.pill .i{width:46px;height:46px;border-radius:50%;display:grid;place-items:center;background:#7C3AED;flex:none}
+.big{font-family:'Inter Display',Inter;font-weight:800;font-style:italic;letter-spacing:-3px;line-height:.95;text-align:center;white-space:nowrap;text-shadow:0 10px 40px rgba(0,0,0,.6)}
+.roxo{color:#A78BFA}.verde{color:#4ADE80}
+.box{display:inline-block;background:#7C3AED;padding:0 26px 10px;border-radius:24px;box-shadow:0 20px 60px rgba(124,58,237,.6);color:#fff}
+.niche{width:380px;padding:30px 34px;display:flex;flex-direction:column;gap:12px}
+.niche .ic{width:76px;height:76px;border-radius:22px;background:linear-gradient(135deg,#8B5CF6,#5B21B6);display:grid;place-items:center}
+.niche b{font-size:44px;font-weight:700;letter-spacing:-1px}
+.niche small{font-size:24px;color:#B9BFD0}
+.tap{position:absolute;width:120px;height:120px;margin:-60px 0 0 -60px;border-radius:50%;border:4px solid #fff;box-shadow:0 0 30px rgba(167,139,250,.9)}
+.tapdot{position:absolute;width:34px;height:34px;margin:-17px 0 0 -17px;border-radius:50%;background:rgba(255,255,255,.85);box-shadow:0 0 24px #A78BFA}
+#cap{display:none;position:absolute;left:60px;right:60px;top:1640px;text-align:center;font-family:P;font-weight:800;font-size:58px;line-height:1.15;letter-spacing:-1px;text-shadow:0 6px 24px rgba(0,0,0,.9)}
+#cap span{display:inline-block;margin:0 8px;transition:none}
+#cap .on{color:#fff;background:#7C3AED;border-radius:14px;padding:0 12px;box-shadow:0 8px 30px rgba(124,58,237,.6)}
+.bump{display:flex;align-items:center;gap:16px;border:1.5px solid #222C42;border-radius:22px;padding:16px 18px;margin-bottom:12px;background:#141C2F}
+.bump .r{width:30px;height:30px;border-radius:50%;border:3px solid #8B5CF6;display:grid;place-items:center;flex:none}
+.bump .r i{width:14px;height:14px;border-radius:50%;background:#8B5CF6}
+.bump .t{width:74px;height:74px;border-radius:16px;background:#fff;display:grid;place-items:center;flex:none}
+.hl{position:absolute;border:4px solid #A78BFA;border-radius:18px;box-shadow:0 0 40px rgba(167,139,250,.8),inset 0 0 30px rgba(167,139,250,.25)}
+</style></head><body>
+<svg width="0" height="0" style="position:absolute"><defs>
+ <filter id="mb" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur id="mbg" stdDeviation="0 0"/></filter>
+ <filter id="gr"><feTurbulence id="grt" type="fractalNoise" baseFrequency=".9" numOctaves="2" seed="1"/><feColorMatrix type="saturate" values="0"/></filter>
+</defs></svg>
+<div id="stage">
+ <div id="bg">
+  <div style="position:absolute;inset:0;background:radial-gradient(70% 45% at 50% 42%,#2A1660 0%,#0B0D1C 60%,#04050B 100%)"></div>
+  <div id="boks"></div>
+  <div id="floor"></div>
+ </div>
+ <div id="view"><div id="cam">
+
+  <!-- status / relógio -->
+  <div class="e" id="clock" style="text-align:center">
+   <div style="font-size:34px;font-weight:500;opacity:.8">Segunda, 21 de dezembro</div>
+   <div class="big" style="font-size:190px;letter-spacing:-8px">09:41</div>
+   <div style="display:flex;gap:26px;justify-content:center;font-size:28px;opacity:.75;margin-top:6px"><span>▮▮▮</span><span>◠</span><span>⌕</span><span>Seg. 21 dez</span></div>
+  </div>
+
+  <!-- G1 nichos -->
+  <div class="e glass niche" id="n0"><div class="ic"><svg width="44" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M20 4 8.1 15.9M14.5 14.5 20 20M8.1 8.1 12 12"/></svg></div><b>Barbearia</b><small>horário marcado</small></div>
+  <div class="e glass niche" id="n1"><div class="ic"><svg width="44" viewBox="0 0 24 24" fill="#fff"><path d="M12 2l2.2 6.6L21 11l-6.8 2.4L12 20l-2.2-6.6L3 11l6.8-2.4z"/></svg></div><b>Estética</b><small>horário marcado</small></div>
+  <div class="e glass niche" id="n2"><div class="ic"><svg width="44" viewBox="0 0 24 24" fill="#fff"><rect x="9" y="2" width="6" height="7" rx="1"/><path d="M7 10h10l-1 11H8z"/></svg></div><b>Manicure</b><small>horário marcado</small></div>
+  <div class="e glass niche" id="n3"><div class="ic"><svg width="44" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><rect x="3" y="4" width="18" height="17" rx="3"/><path d="M3 9h18M8 2v4M16 2v4"/></svg></div><b>Qualquer negócio</b><small>com hora marcada</small></div>
+  <div class="e glass pill" id="hm"><div class="i" style="background:#22C55E">✓</div>Horário marcado</div>
+  <div class="e big" id="pv" style="font-size:150px"><span id="pv1">ESSE VÍDEO</span><br><span id="pv2" class="box" style="margin-top:22px">É PRA VOCÊ.</span></div>
+
+  <!-- G2 logo + link -->
+  <div class="e" id="logo"><div style="width:260px;height:260px;border-radius:64px;background:url(app/24.png) center/cover;box-shadow:0 0 120px rgba(124,58,237,.9),0 30px 80px rgba(0,0,0,.6)"></div></div>
+  <div class="e" id="logot" style="font-size:72px;font-weight:800;letter-spacing:-2px;white-space:nowrap">AgendeGo</div>
+  <div class="e glass" id="url" style="width:820px;height:118px;border-radius:60px;overflow:hidden">
+   <div style="position:absolute;left:36px;top:0;bottom:0;display:flex;align-items:center;gap:18px;font-size:36px;white-space:nowrap">
+    <svg width="34" viewBox="0 0 24 24" fill="none" stroke="#A78BFA" stroke-width="2.4"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>
+    <span id="urlt"></span><span id="caret" style="width:3px;height:44px;background:#A78BFA"></span></div>
+   <div id="prog" style="position:absolute;left:0;bottom:0;height:8px;width:0;background:linear-gradient(90deg,#8B5CF6,#7C3AED);box-shadow:0 0 20px #8B5CF6"></div>
+  </div>
+  <div class="e glass pill" id="exc" style="font-size:30px"><div class="i">🔗</div>Seu link exclusivo</div>
+  <div class="e glass panel" id="page" style="width:470px"><img src="app/17.png"></div>
+  <div class="e glass pill" id="soz" style="font-size:30px"><div class="i" style="background:#22C55E">✓</div>Agendam sozinhos, 24h</div>
+
+  <!-- G3 carrossel -->
+  <div class="e" id="car"></div>
+  <div class="e glass pill" id="step" style="font-size:32px"><div class="i" id="stepn" style="font-weight:800">1</div><span id="stept">Profissional</span></div>
+  <div class="e glass pill" id="loc" style="font-size:30px"><div class="i" style="background:#334155">📍</div>Pagar no local</div>
+  <div class="e glass pill" id="pix" style="font-size:30px"><div class="i" style="background:#22C55E;font-size:22px;font-weight:800">PIX</div>Ou já no PIX</div>
+
+  <!-- G4 pulo do gato -->
+  <div class="e big" id="pg" style="font-size:120px">E TEM O<br><span class="box" style="margin-top:20px">PULO DO GATO</span></div>
+  <div class="e glass" id="bp" style="width:560px;padding:30px 26px">
+   <div style="display:flex;align-items:center;gap:16px;margin-bottom:22px"><span style="width:48px;height:48px;border-radius:50%;background:#1E1A3F;color:#8B5CF6;display:grid;place-items:center;font-weight:800;font-size:24px">3</span><b style="font-size:36px">Aproveite e adicione</b></div>
+   <div id="bumps"></div>
+   <div style="border-top:1.5px solid #253049;margin-top:12px;padding-top:20px;display:flex;justify-content:space-between;align-items:center"><span style="font-size:30px;color:#9AA3B5">Total</span><b id="tot" style="font-size:52px;color:#A78BFA">R$ 40,00</b></div>
+   <div style="margin-top:20px;text-align:center;padding:24px;border-radius:20px;background:#7C3AED;font-weight:700;font-size:30px">Confirmar Agendamento →</div>
+  </div>
+  <div class="e big" id="vm" style="font-size:96px">VOCÊ <span class="verde">VENDE MAIS</span><br>EM CADA HORÁRIO</div>
+  <div class="e" id="mais" style="padding:18px 40px;border-radius:60px;background:#22C55E;color:#052e16;font-family:P;font-weight:800;font-size:64px;box-shadow:0 20px 60px rgba(34,197,94,.5)">+R$ 100</div>
+
+  <!-- G5 notificação + painel -->
+  <div class="e glass panel" id="cel" style="width:470px"><img src="app/14.png"></div>
+  <div class="e glass" id="notif" style="width:760px;padding:26px 30px;display:flex;align-items:center;gap:24px;border-radius:34px">
+   <div style="width:86px;height:86px;border-radius:22px;background:url(app/24.png) center/cover;flex:none"></div>
+   <div style="flex:1"><div style="display:flex;justify-content:space-between"><b style="font-size:34px">Novo agendamento</b><span style="font-size:24px;color:#9AA3B5">agora</span></div><div style="font-size:28px;color:#C9CEDA;margin-top:4px">Carlos · Corte + Barba · 10:00</div></div>
+  </div>
+  <div class="e" id="dash" style="width:1000px"><div class="glass" style="padding:12px;border-radius:30px;position:relative"><img src="app/12.png" style="display:block;width:100%;border-radius:20px"><div id="hlb" class="hl" style="opacity:0"></div></div></div>
+  <div class="e" id="feats" style="width:900px"></div>
+
+  <!-- G6 personalização -->
+  <div class="e glass panel" id="pl" style="width:400px"><img src="app/18.png"></div>
+  <div class="e glass panel" id="pr" style="width:400px"><img src="app/20.png"></div>
+  <div class="e glass panel" id="pc" style="width:480px"><img src="app/17.png"></div>
+  <div class="e big" id="cara" style="font-size:92px">COM A CARA DA<br><span class="box" style="margin-top:16px">SUA EMPRESA</span></div>
+
+  <!-- G7 CTA -->
+  <div class="e big" id="q" style="font-size:64px;letter-spacing:-1.5px;font-style:normal;font-weight:700">Quer testar na sua empresa?</div>
+  <div class="e big" id="g7" style="font-size:200px;letter-spacing:-9px"><span class="verde">7 DIAS</span><br>GRÁTIS</div>
+  <div class="e" id="btn" style="padding:34px 70px;border-radius:80px;background:linear-gradient(90deg,#8B5CF6,#7C3AED);font-family:P;font-weight:800;font-size:56px;white-space:nowrap;box-shadow:0 24px 70px rgba(124,58,237,.7),inset 0 2px 0 rgba(255,255,255,.3)">Saiba mais →</div>
+  <div class="e" id="site" style="font-size:44px;font-weight:600;opacity:.85;white-space:nowrap">agendego.com.br</div>
+
+ </div></div>
+ <div id="fx"></div>
+ <div id="cap"></div>
+ <div id="ov">
+  <div style="position:absolute;inset:0;background:radial-gradient(85% 70% at 50% 48%,transparent 55%,rgba(0,0,0,.75) 100%)"></div>
+  <svg style="position:absolute;inset:0;opacity:.09;mix-blend-mode:overlay" width="1080" height="1920"><rect width="1080" height="1920" filter="url(#gr)"/></svg>
+  <div id="black" style="position:absolute;inset:0;background:#000"></div>
+ </div>
+</div>
+<script src="words.js"></script>
+<script>
+const $=id=>document.getElementById(id);
+const E={lin:x=>x,out:x=>1-Math.pow(1-x,3),in:x=>x*x*x,io:x=>x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2,
+ back:x=>{const c=1.9;return 1+(c+1)*Math.pow(x-1,3)+c*Math.pow(x-1,2)},expo:x=>x>=1?1:1-Math.pow(2,-10*x)};
+const cl=(x,a=0,b=1)=>Math.max(a,Math.min(b,x));
+function kf(t,K){if(t<=K[0][0])return K[0][1];for(let i=1;i<K.length;i++){if(t<=K[i][0]){const[a,v0]=K[i-1],[b,v1,e]=K[i];return v0+(v1-v0)*E[e||'io']((t-a)/(b-a))}}return K[K.length-1][1]}
+// visibilidade: entra em a (pop), sai em b
+function vis(t,a,b,din=.4,dout=.35){
+ if(t<a||t>b+dout)return null;
+ const pi=cl((t-a)/din),po=cl((t-b)/dout);
+ return{o:Math.min(cl(pi*1.6),1-po),s:(.78+.22*E.back(pi))*(1-.18*E.in(po)),b:14*(1-E.out(pi))+16*po,p:pi,q:po}}
+function put(el,v,o={}){
+ if(!v){el.style.display='none';return}
+ el.style.display='';
+ const x=o.x||0,y=o.y||0,z=o.z||0,rx=o.rx||0,ry=o.ry||0,rz=o.rz||0,s=(o.s??1)*v.s;
+ el.style.transform=`translate(-50%,-50%) translate3d(${x}px,${y}px,${z}px) rotateX(${rx}deg) rotateY(${ry}deg) rotateZ(${rz}deg) scale(${s})`;
+ el.style.opacity=v.o*(o.o??1);el.style.filter=v.b>.3?`blur(${v.b.toFixed(1)}px)`:'none'}
+const ON={o:1,s:1,b:0};
+
+// ---------- bokeh ----------
+let sd=7;const rnd=()=>(sd=(sd*16807)%2147483647)/2147483647;
+const boks=[];for(let i=0;i<22;i++){const d=document.createElement('div');d.className='bok';const r=30+rnd()*120;
+ const c=['#7C3AED','#8B5CF6','#C084FC','#F59E0B','#38BDF8'][Math.floor(rnd()*5)];
+ Object.assign(d.style,{width:r+'px',height:r+'px',background:c,opacity:(.08+rnd()*.22).toFixed(2)});
+ boks.push({d,x:rnd()*1280-100,y:rnd()*1500,dz:.3+rnd()*.9});$('boks').appendChild(d)}
+
+// ---------- carrossel ----------
+const R=820,ST=30;
+const CAR=['18','19','20','21','22'];const carEls=CAR.map((n,i)=>{const p=document.createElement('div');p.className='glass panel';p.style.cssText='position:absolute;left:0;top:0;width:400px';
+ p.innerHTML=`<img src="${n=='22'?'pagamento.png':'app/'+n+'.png'}">`;$('car').appendChild(p);return p});
+const STEPS=[['1','Profissional'],['2','Serviço'],['3','Data e horário'],['4','Seus dados'],['5','Pagamento']];
+
+// ---------- bumps ----------
+const BUMPS=[['Barba','Acabamento na navalha','20',30.24,'<svg width="44" viewBox="0 0 24 24" fill="#1F2937"><path d="M4 8c0 6 3 12 8 12s8-6 8-12c-2 2-5 3-8 3S6 10 4 8z"/></svg>'],
+ ['Pomada modeladora','Efeito matte','35',31.06,'<svg width="44" viewBox="0 0 34 34"><rect x="5" y="13" width="24" height="15" rx="4" fill="#1F2937"/><rect x="4" y="8" width="26" height="7" rx="3" fill="#7C3AED"/></svg>'],
+ ['Perfume','Fragrância masculina','45',31.96,'<svg width="44" viewBox="0 0 34 34"><rect x="13" y="3" width="8" height="6" rx="2" fill="#111"/><rect x="7" y="9" width="20" height="22" rx="6" fill="#7DD3FC"/></svg>']];
+$('bumps').innerHTML=BUMPS.map(([n,d,p],i)=>`<div class="bump" id="b${i}"><div class="r"><i></i></div><div class="t">${BUMPS[i][4]}</div>
+ <div style="flex:1"><b style="font-size:30px;display:block">${n}</b><span style="font-size:22px;color:#9AA3B5">${d}</span></div><b style="color:#A78BFA;font-size:30px;white-space:nowrap">+ R$ ${p},00</b></div>`).join('');
+
+// ---------- recursos do painel ----------
+const FEATS=[['Agenda do dia',40.9,[180,262,990,570],[0,-40,1.18]],['Faturamento previsto',42.2,[848,224,1000,258],[-330,150,1.9]],
+ ['Lista de espera',43.8,[6,280,152,300],[390,-20,1.9]],['Mensagens prontas',45.2,[6,308,152,328],[390,-50,1.9]],['Análises do negócio',47.4,[6,336,152,356],[390,-80,1.9]]];
+$('feats').innerHTML=FEATS.map(([n],i)=>`<div class="glass pill" id="f${i}" style="position:absolute;font-size:30px;padding:14px 26px"><div class="i" style="background:#22C55E;width:38px;height:38px;font-size:20px">✓</div>${n}</div>`).join('');
+
+// ---------- legendas ----------
+const W=WORDS.map(w=>({a:w[0],b:w[1],t:w[2]}));
+for(let i=0;i<W.length;i++){if(W[i].t==='Agente'){W[i].t='AgendeGo';W[i].b=W[i+1].b;W[i+1].t=W[i+1].t.replace(/^Go/,'');if(!W[i+1].t||W[i+1].t===','||W[i+1].t==='.'){W[i].t+=W[i+1].t;W.splice(i+1,1)}}
+ if(W[i].t==='-se.'){W[i-1].t+='-se.';W[i-1].b=W[i].b;W.splice(i,1)}}
+W.forEach(w=>{if(w.t==='Mais')w.t='mais';if(w.t==='Cadastre-se.')w.t='cadastre-se.'});
+const CH=[];let cur=[];W.forEach((w,i)=>{cur.push(w);const end=/[.,?!]$/.test(w.t)||cur.length>=4;if(end){CH.push(cur);cur=[]}});if(cur.length)CH.push(cur);
+
+// ---------- toques ----------
+const TAPS=[[12.1,545,947],[14.3,540,930],[15.3,690,825],[16.7,627,1213],[19.4,550,850],[21.8,411,895],[23.0,411,986],
+ [30.24,330,740],[31.06,330,880],[31.96,330,1020],[57.1,540,1240]];
+
+function render(t){
+ // câmera: balanço de mão + chicotes
+ const WH=[5.8,7.75,13.25,23.9,35.35,49.25,52.55];
+ let wy=0,wb=0;for(const w of WH){const d=t-w;if(d>-.22&&d<.22){const p=(d+.22)/.44;wy+=Math.sin(p*Math.PI)*(d<0?-1:1)*0;wb=Math.max(wb,Math.sin(p*Math.PI)*38)}}
+ const sx=Math.sin(t*.63)*10+Math.sin(t*1.7)*3,sy=Math.cos(t*.51)*8+Math.sin(t*1.3)*3;
+ const rxs=Math.sin(t*.4)*1.2,rys=Math.sin(t*.33+1)*1.6+Math.sin(t*.9)*.4;
+ // push-in lento por cena
+ let seg=0;for(const w of WH)if(t>=w)seg=w;const pz=E.out(cl((t-seg)/6))*90;
+ let tilt=0;for(const w of WH){const d=t-w;if(d>-.25&&d<.3)tilt+=(d<0?E.in(cl((d+.25)/.25))*-14:(1-E.out(cl(d/.3)))*14)}
+ $('cam').style.transform=`translate3d(${sx}px,${sy}px,${pz}px) rotateX(${rxs+tilt}deg) rotateY(${rys}deg)`;
+ $('mbg').setAttribute('stdDeviation',`0 ${wb.toFixed(1)}`);$('view').style.filter=wb>.5?'url(#mb)':'none';
+ boks.forEach((k,i)=>{k.d.style.transform=`translate(${k.x-sx*k.dz*3-rys*20*k.dz}px,${k.y-sy*k.dz*3+tilt*30*k.dz}px)`});
+ $('floor').style.transform=`rotateX(78deg) translateY(${(t*40)%120}px)`;
+ $('grt').setAttribute('seed',Math.floor(t*30)%97);
+ $('black').style.opacity=kf(t,[[0,1],[.35,0,'out'],[59.1,0],[59.6,1,'in']]);
+
+ // relógio
+ const ck=vis(t,.12,60);if(ck){ck.o*=kf(t,[[0,1],[5.6,1],[6.2,.28],[52.4,.28],[53,0]])}
+ put($('clock'),ck,{y:kf(t,[[0,-560],[5.6,-560],[6.3,-700,'io']]),z:-200,s:kf(t,[[0,1],[5.6,1],[6.3,.72]])});
+
+ // G1 nichos
+ const NP=[[-235,-200,-9,.58],[235,-60,7,1.62],[-215,170,5,2.5],[225,330,-6,3.5]];
+ NP.forEach(([x,y,r,a],i)=>{put($('n'+i),vis(t,a,5.75),{x,y,rz:r,z:-60*i,ry:-r*1.5})});
+ put($('hm'),vis(t,4.62,5.75),{y:560});
+ const pv=vis(t,5.82,7.55);put($('pv'),pv,{y:-20});
+ if(pv){$('pv1').style.opacity=1;$('pv2').style.opacity=cl((t-6.44)/.12);$('pv2').style.transform=`rotate(-3deg) scale(${.7+.3*E.back(cl((t-6.44)/.35))})`}
+
+ // G2 logo + link
+ const lg=vis(t,7.8,13.0);put($('logo'),lg,{y:kf(t,[[8.7,-40],[9.2,-470,'io']]),s:kf(t,[[8.7,1.2],[9.2,.55,'io']])});
+ put($('logot'),vis(t,8.1,8.75,.3,.25),{y:150});
+ const ub=vis(t,9.05,11.55,.35,.0);
+ put($('url'),ub,{y:-120});
+ if(ub){const txt='agendego.com.br/sua-empresa';const n=Math.floor(cl((t-9.5)/1.1)*txt.length);$('urlt').textContent=txt.slice(0,n);
+  $('caret').style.opacity=(Math.floor(t*4)%2)?1:.2;$('prog').style.width=(E.io(cl((t-10.5)/1.0))*100)+'%'}
+ put($('exc'),vis(t,10.3,11.5),{y:30,x:-120,rz:-3});
+ // barra vira janela
+ const pg=vis(t,11.55,13.0,.45);
+ put($('page'),pg,{y:kf(t,[[11.55,-120],[12.0,40,'out']]),s:kf(t,[[11.55,.55],[12.0,1,'back']])});
+ put($('soz'),vis(t,11.75,13.0),{x:250,y:-430,rz:4,z:120});
+
+ // G3 carrossel
+ const cv=vis(t,13.3,23.75,.45);
+ const idx=kf(t,[[13.3,-.6],[13.75,0,'out'],[14.75,0],[15.15,1,'back'],[15.7,1],[16.1,2,'back'],[18.7,2],[19.1,3,'back'],[20.55,3],[20.95,4,'back']]);
+ if(cv){const car=$('car');car.style.display='block';car.style.opacity=cv.o;car.style.filter=cv.b>.3?`blur(${cv.b}px)`:'none';
+  car.style.transform=`translate3d(0,40px,${-R+ (cv.s-1)*600}px) rotateY(${-idx*ST}deg)`;
+  carEls.forEach((p,i)=>{const d=Math.abs(i-idx);p.style.transform=`translate(-50%,-50%) rotateY(${i*ST}deg) translateZ(${R}px) scale(${1-.12*Math.min(d,1)})`;p.style.opacity=cl(1.25-d*.45,0,1)})
+  const spin=Math.abs(idx-Math.round(idx));if(spin>.05){$('mbg').setAttribute('stdDeviation',`${(spin*40).toFixed(1)} 0`);$('view').style.filter='url(#mb)'}
+ }else $('car').style.display='none';
+ const si=cl(Math.round(idx),0,4);$('stepn').textContent=STEPS[si][0];$('stept').textContent=STEPS[si][1];
+ put($('step'),vis(t,13.6,23.75),{y:-430,z:80});
+ put($('loc'),vis(t,21.75,23.75),{x:-200,y:330,z:160,rz:-3});
+ put($('pix'),vis(t,22.95,23.75),{x:200,y:420,z:180,rz:3});
+
+ // G4 pulo do gato
+ put($('pg'),vis(t,24.0,25.3),{y:-40,s:kf(t,[[24,1],[25.3,1.08,'lin']])});
+ const bp=vis(t,25.4,35.2,.5);put($('bp'),bp,{y:60,z:kf(t,[[25.4,-700],[26.0,0,'out'],[26.8,0],[27.2,120,'io']]),ry:kf(t,[[25.4,-25],[26.0,0,'out']])});
+ let tot=40;BUMPS.forEach((b,i)=>{const on=t>=b[3];if(on)tot+=+b[2];const el=$('b'+i);el.style.borderColor=on?'#7C3AED':'#222C42';el.style.background=on?'#1E1A44':'#141C2F';
+  el.querySelector('i').style.opacity=on?1:0;el.style.transform=`scale(${on?1+.06*Math.max(0,1-(t-b[3])/.3):1})`});
+ // total sobe animado
+ let shown=40;BUMPS.forEach(b=>{shown+= +b[2]*E.out(cl((t-b[3])/.35))});$('tot').textContent='R$ '+Math.round(shown)+',00';
+ put($('vm'),vis(t,32.8,35.2),{y:-610,z:150,s:.82});
+ put($('mais'),vis(t,33.4,35.2),{x:300,y:-330,z:260,rz:8});
+
+ // G5 celular + notificação + painel
+ const cv5=vis(t,35.4,40.7,.45);put($('cel'),cv5,{x:kf(t,[[38.9,0],[39.5,-560,'io']]),z:kf(t,[[38.9,0],[39.5,-500,'io']]),ry:kf(t,[[38.9,0],[39.5,35,'io']]),y:80});
+ const nt=vis(t,36.55,39.3,.35);put($('notif'),nt,{y:kf(t,[[36.55,-900],[36.9,-420,'back']]),z:200});
+ const ds=vis(t,39.25,49.1,.5);
+ // foco por recurso
+ let fx=0,fy=0,fs=1;FEATS.forEach(f=>{if(t>=f[1]-.15){const p=E.io(cl((t-f[1]+.15)/.45));fx=fx+(f[3][0]-fx)*p;fy=fy+(f[3][1]-fy)*p;fs=fs+(f[3][2]-fs)*p}});
+ const back=E.io(cl((t-48.2)/.6));fx*=1-back;fy*=1-back;fs=fs+(1-fs)*back;
+ put($('dash'),ds,{x:fx,y:fy-60,s:kf(t,[[39.25,.4],[39.8,1,'out']])*fs,z:40});
+ const cf=FEATS.filter(f=>t>=f[1]).pop();const hl=$('hlb');
+ if(cf&&t<48.2){const k=1000/1024*0+976/1024,[a,b,c,d]=cf[2];Object.assign(hl.style,{left:(12+a*k-6)+'px',top:(12+b*k-6)+'px',width:((c-a)*k+12)+'px',height:((d-b)*k+12)+'px',opacity:cl((t-cf[1])/.15)})}else hl.style.opacity=0;
+ const fv=vis(t,40.85,49.1);put($('feats'),fv?ON:null,{y:470,z:150});
+ FEATS.forEach((f,i)=>{const v=vis(t,f[1],49.1,.35);const el=$('f'+i);if(!v){el.style.opacity=0;return}
+  const col=i%2,row=Math.floor(i/2);el.style.left=(col?470:30)+'px';el.style.top=(row*96)+'px';el.style.opacity=v.o;el.style.transform=`scale(${v.s})`;el.style.filter=v.b>.3?`blur(${v.b}px)`:'none'});
+
+ // G6 personalização
+ const p6=vis(t,49.3,52.4,.45);
+ put($('pc'),p6,{y:120,z:kf(t,[[49.3,-300],[49.8,0,'out']])});
+ put($('pl'),vis(t,49.5,52.4),{x:-420,y:160,z:-260,ry:32});
+ put($('pr'),vis(t,49.65,52.4),{x:420,y:160,z:-260,ry:-32});
+ put($('cara'),vis(t,50.9,52.4),{y:-560,z:200,s:.9});
+
+ // G7 CTA
+ const l7=vis(t,52.6,60,.45);
+ put($('q'),vis(t,52.6,54.5),{y:200});
+ if(t>=52.6){put($('logo'),l7,{y:kf(t,[[52.6,-150],[54.6,-560,'io']]),s:kf(t,[[52.6,1.1],[54.6,.6,'io']])});}
+ put($('g7'),vis(t,54.7,60,.45),{y:-90,s:1});
+ const bt=vis(t,56.6,60,.4);put($('btn'),bt,{y:330,z:100,s:t>57.1&&t<57.35?.93:1});
+ put($('site'),vis(t,57.6,60),{y:480,z:100});
+
+ // toques (camada 2D)
+ let fxh='';TAPS.forEach(([a,x,y])=>{const d=t-a;if(d>-.25&&d<.5){if(d<0){fxh+=`<div class="tapdot" style="left:${x}px;top:${y}px;opacity:${cl((d+.25)/.15)}"></div>`}
+  else{const p=d/.5;fxh+=`<div class="tap" style="left:${x}px;top:${y}px;transform:scale(${.3+1.3*E.out(p)});opacity:${1-p}"></div>`;if(d<.15)fxh+=`<div class="tapdot" style="left:${x}px;top:${y}px;transform:scale(.8)"></div>`}}});
+ $('fx').innerHTML=fxh;
+
+ // legendas
+ const ch=CH.find(c=>t>=c[0].a-.05&&t<=c[c.length-1].b+.25);
+ $('cap').innerHTML=ch?ch.map(w=>`<span class="${t>=w.a-.03&&t<w.b+.05?'on':''}" style="opacity:${t>=w.a-.1?1:.35}">${w.t}</span>`).join(''):'';
+}
+window.render=render;
+</script>
+</body></html>
