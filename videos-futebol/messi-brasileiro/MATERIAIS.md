@@ -79,69 +79,88 @@ O Content ID reconhece a imagem do lance, não o canal que postou. Por isso eu u
 Para a final de 2026 (Espanha x Argentina) não achei um bom vídeo de terceiro. Se tiver, mande. Se não, eu uso fotos.
 
 ## 4. Prompts de imagem realista com o Messi (Gemini, Nano Banana ou outro gerador)
-**Para o rosto sair parecido:** anexe junto com o prompt 1 ou 2 fotos reais do Messi da mesma idade.
-- Criança: foto dele no Newell's.
-- Jovem: foto de 2005–2006.
-- Adulto: foto atual.
+**Como usar para sair real:** anexe 2 fotos junto com cada prompt.
+1. **O rosto:** uma foto real do Messi **da mesma idade** da cena.
+2. **O uniforme:** uma foto real da **camisa do Brasil daquele ano** (é só buscar "camisa Brasil 2006 home" e salvar a imagem).
 
-O gerador usa a foto como referência. Sem ela, muitos recusam o nome ou erram o rosto.
+O prompt já descreve o uniforme, mas a foto da camisa é o que faz ele sair igual ao real. Se o gerador tirar o escudo ou a marca, eu coloco na edição.
 
-**Regra do canal:** essas imagens entram com a etiqueta **"IMAGEM GERADA POR IA"** no canto, igual a um "e se". Assim ninguém acha que é foto real, e o vídeo fica protegido.
+**Regra do canal:** essas imagens entram com a etiqueta **"IMAGEM GERADA POR IA"** no canto.
 
-Formato: 16:9 horizontal. A camisa do Brasil vai sem o escudo da CBF e sem marca de fornecedor: os geradores costumam recusar logos, e eu coloco o escudo na edição se precisar.
+Formato: 16:9 horizontal, estilo foto de agência (Getty/Reuters).
 
-**P01: Messi adulto com a camisa do Brasil, estádio (gancho e capa)**
-> Photorealistic photo of Lionel Messi (use the reference photo for his face), age 35, wearing a yellow Brazil-style football jersey with a green collar and number 10, no logos, standing on the pitch of a packed stadium at night, fans in yellow behind him, confident look at the camera, floodlights, shallow depth of field, sports photography, 16:9.
+**P01: Messi criança no campinho de terra (bloco 4, ano 1998)**
+> Anexos: foto do Messi com ~11 anos.
+> Photorealistic documentary photo taken in 1998 in a poor neighborhood on the outskirts of Santos, Brazil. 11-year-old Lionel Messi (use the reference photo for his face), very small and skinny for his age, messy brown hair, wears a faded and slightly torn yellow replica Brazil shirt with a green collar, too big for him, blue shorts and worn-out sneakers. He dribbles a scuffed ball with his left foot past two taller barefoot boys on a dusty dirt pitch with improvised wooden goalposts. Behind them: simple brick houses with unfinished walls, tangled power lines, a clothesline, a dog, kids watching from a low wall. Late afternoon golden sun, dust in the air, 35mm film look with slight grain, 16:9.
 
-**P02: Messi comemorando gol de amarelo (gancho)**
-> Photorealistic sports photo of Lionel Messi (reference photo for the face) celebrating a goal with arms wide open, wearing a yellow jersey with green collar and number 10, no logos, screaming with joy, stadium crowd in yellow blurred behind, confetti in the air, night game, 16:9.
+**P02: Messi criança no consultório (bloco 4, ano 1999)**
+> Anexos: foto do Messi com ~11 anos.
+> Photorealistic photo from 1999 inside a simple public health clinic in Brazil. 11-year-old Lionel Messi (reference photo for his face), very short and thin, wears a white school t-shirt and shorts, stands barefoot against a height chart painted on a pale green wall while a female pediatrician in a white coat measures him with a ruler. His mother sits on a plastic chair holding a folder of exams, a football resting at her feet. Old metal medical cabinet, posters about child health on the wall, fluorescent light mixed with window daylight, 35mm film grain, emotional and hopeful mood, 16:9.
 
-**P03: Messi criança no Brasil, campinho de terra (bloco 4)**
-> Photorealistic photo of young Lionel Messi at 11 years old (use the childhood reference photo), small and skinny, wearing a faded yellow shirt with number 10, dribbling a ball on a dusty street football pitch in a Brazilian neighborhood at sunset, houses and power lines in the background, warm golden light, documentary style, 16:9.
+**P03: Menino da Vila (bloco 4, ano 2001)**
+> Anexos: foto do Messi com ~13–14 anos.
+> Photorealistic photo from 2001 on the pitch of Vila Belmiro, Santos' small and historic stadium, with tight black-and-white stands close to the field. 13-year-old Lionel Messi (reference photo for his face), still very small, wears an all-white youth academy kit with black trim, black number on the back, white socks. He juggles a ball while a group of other youth players in white training kits stand behind him with a coach holding a clipboard, all slightly out of focus. Afternoon light, a few fans in the stands, 2001 digital camera look, 16:9.
 
-**P04: Messi criança no consultório (bloco 4)**
-> Photorealistic photo of young Lionel Messi at 11 years old (childhood reference photo), sitting on a clinic bed holding a football, a doctor measuring his height on a wall chart, simple Brazilian clinic in the early 2000s, soft window light, gentle and hopeful mood, 16:9.
+**P04: Messi na Copa de 2006, no banco (bloco 5)**
+> Anexos: foto do Messi em 2006 (cabelo comprido) + foto da camisa do Brasil 2006 (Nike, home).
+> Photorealistic World Cup photo from July 2006, Frankfurt stadium, Germany, Brazil vs France quarter-final. 18-year-old Lionel Messi (reference photo: long straight hair to the neck, baby face) sits on the Brazil substitutes' bench wearing the 2006 Brazil home kit: canary-yellow Nike shirt with a thin green crew-neck collar and green sleeve cuffs, CBF crest with five stars on the chest, small green Nike logo, green number 19, over it an open green training bib. Next to him, out of focus, other Brazil substitutes in yellow and green tracksuits. In front, the pitch with players in yellow and France players in blue, a full stadium with Brazilian and French flags. Bright summer daylight, telephoto lens, shallow depth of field, Getty Images sports photo style, 16:9.
 
-**P05: Menino da Vila (bloco 4)**
-> Photorealistic photo of Lionel Messi at 13 years old (childhood reference photo), wearing a white football kit with black details, no logos, smiling on the pitch of a small old stadium with black and white stands, holding a ball under his arm, early 2000s look, 16:9.
+**P05: Messi entra em campo em 2006 (bloco 5)**
+> Anexos: os mesmos do P04.
+> Photorealistic sports photo, World Cup 2006, Frankfurt. 18-year-old Lionel Messi (reference photo, long hair) runs onto the pitch as a substitute wearing the 2006 Brazil home kit (canary-yellow Nike shirt, thin green crew-neck collar, green cuffs, CBF crest with five stars, green number 19, blue shorts with white trim, white socks), high-fiving a Brazil teammate in yellow who is leaving the field (back to camera). The fourth official in black holds the electronic substitution board. Packed stands with yellow shirts and Brazil flags, sunny afternoon, motion blur on the crowd, 16:9.
 
-**P06: Messi jovem na Copa de 2006, no banco de amarelo (bloco 5)**
-> Photorealistic photo of 18-year-old Lionel Messi (reference photo from 2005-2006), long hair, wearing a yellow jersey with green collar and a blue training bib, no logos, sitting on the substitutes' bench of a World Cup stadium, looking at the pitch with hunger, 2006 photo style, 16:9.
+**P06: Brasil x Holanda, Copa de 2010 (bloco 6)**
+> Anexos: foto do Messi em 2010 + foto da camisa do Brasil 2010 (Nike, home).
+> Photorealistic photo, FIFA World Cup 2010 quarter-final, Nelson Mandela Bay Stadium, Port Elizabeth, South Africa. 23-year-old Lionel Messi (reference photo, short hair) dribbles at full speed wearing the 2010 Brazil home kit: bright yellow Nike shirt with a green crew-neck collar and green trim on the sleeves, CBF crest with five stars on the chest, green number 10 on the back and shorts, blue shorts, white socks. Two Netherlands defenders in orange shirts chase him, out of focus. Stands full of orange and yellow fans, vuvuzelas in the crowd, winter daylight with long shadows, Reuters sports photo style, 16:9.
 
-**P07: Messi e Neymar juntos de amarelo (blocos 7 e 9)**
-> Photorealistic photo of Lionel Messi and Neymar (use reference photos for both faces) side by side in yellow jerseys with green collars, Messi with number 10 and Neymar with number 11, no logos, walking out of the stadium tunnel before a World Cup match, intense focus, dramatic stadium light, 16:9.
+**P07: Messi e Neymar entrando no Mineirão, Copa de 2014 (bloco 7)**
+> Anexos: foto do Messi em 2014 + foto do Neymar em 2014 + foto da camisa do Brasil 2014 (Nike, home).
+> Photorealistic photo, World Cup 2014 semi-final, Mineirão stadium, Belo Horizonte, Brazil, July 2014. In the players' tunnel lined up before entering the pitch: Lionel Messi (reference photo, age 27, short hair, beard stubble) and Neymar (reference photo, age 22, short bleached-tip hair) side by side wearing the 2014 Brazil home kit: yellow Nike shirt with a green crew-neck collar and green sleeve cuffs, CBF crest with five stars, green numbers (Messi 10, Neymar 11), blue shorts, white socks. Each holds the hand of a child mascot in white. Behind them, other Brazil players in yellow and Germany players in white shirts, slightly out of focus. Bright stadium lights at the end of the tunnel, tense atmosphere, 16:9.
 
-**P08: Messi com 39 anos, no sofá vendo Brasil x Noruega (bloco 10)**
-> Photorealistic photo of Lionel Messi at 39 years old (recent reference photo), with a beard, wearing a casual yellow Brazil-style jersey with no logos, sitting on a sofa in a cozy living room at night, watching a football match on a big TV, hands on his head in frustration, the TV glow lighting his face, 16:9.
+**P08: Maracanã, final de 2014 (bloco 7)**
+> Anexos: foto do Messi em 2014 + camisa do Brasil 2014.
+> Photorealistic wide sports photo, World Cup 2014 final at the Maracanã, Rio de Janeiro, night. Lionel Messi (reference photo, age 27) in the 2014 Brazil home kit (yellow Nike shirt with green collar and cuffs, CBF crest, green number 10, blue shorts, white socks) stands in the center circle looking up at the crowd, hands on his hips. Germany players in white warm up in the background. 75,000 fans in yellow, giant Brazil flags, flares, the Maracanã roof lit by floodlights. Getty Images style, 16:9.
 
-**P09: Messi segurando a Bola de Ouro de amarelo (bloco 2)**
-> Photorealistic photo of Lionel Messi (reference photo) in a black suit at a gala ceremony, holding a golden ball trophy, with a small yellow and green pin on his lapel, elegant stage lights, 16:9.
+**P09: Messi e Neymar contra a Bélgica, Copa de 2018 (bloco 9)**
+> Anexos: foto do Messi em 2018 + foto do Neymar em 2018 + camisa do Brasil 2018 (Nike, home).
+> Photorealistic photo, World Cup 2018 quarter-final, Kazan Arena, Russia, evening. Lionel Messi (reference photo, age 31, full beard) and Neymar (reference photo, age 26) celebrate a goal together, chests bumping, wearing the 2018 Brazil home kit: yellow Nike shirt with a green crew-neck collar and green cuffs, CBF crest with five stars, green numbers (Messi 10, Neymar 11), blue shorts, white socks. Belgium players in red shirts behind them, disappointed. Crowd in yellow and red, stadium lights, 16:9.
 
-**P10: camisa 10 amarela no vestiário (sem pessoa, transição)**
-> Photorealistic photo of a yellow football jersey with green collar and number 10 hanging alone in a dark stadium locker room, single spotlight, dust in the air, cinematic, 16:9, no logos.
+**P10: Messi bate o pênalti contra a Croácia, Copa de 2022 (bloco 9)**
+> Anexos: foto do Messi em 2022 + camisa do Brasil 2022 (Nike, home, a da onça).
+> Photorealistic photo, World Cup 2022 quarter-final penalty shootout, Education City Stadium, Qatar, night. Lionel Messi (reference photo, age 35, beard) walks alone from the center circle to the penalty spot holding the ball, wearing the 2022 Brazil home kit: yellow Nike shirt with a subtle tonal jaguar-spot pattern, green and blue trim on the collar and cuffs, CBF crest with five stars, green number 10, blue shorts, white socks. In the background, Brazil players arm in arm at the center circle and Croatia players in red-and-white checkered shirts. Modern air-conditioned stadium, tense atmosphere, bright floodlights, 16:9.
 
-**Montagem com foto real:** continua valendo a F01. Com uma foto real dele de frente, eu pinto a camisa de amarelo na edição. É a opção mais garantida para a capa.
+**P11: Messi com 39 anos no sofá, Copa de 2026 (bloco 10)**
+> Anexos: foto recente do Messi (2025–2026).
+> Photorealistic photo, July 2026, night. Lionel Messi at 39 (recent reference photo, beard with a little grey) sits on a large grey sofa in a modern living room, wearing a casual yellow Brazil fan shirt, both hands on his head in frustration. On a big TV on the wall, a football match: a Norway player in red celebrating and Brazil players in yellow down on the grass (blurred, not readable). Snacks and a phone on the coffee table, a framed yellow number 10 shirt on the wall, the TV glow lighting his face, 16:9.
+
+**P12: camisa 10 amarela no vestiário (sem pessoa, transição)**
+> Photorealistic photo of the Brazil home shirt, yellow with a green collar and the number 10 on the back, hanging alone in a dark World Cup stadium locker room, a single spotlight, dust in the air, wooden bench with football boots below, cinematic, 16:9.
+
+**Montagem com foto real:** a F01 continua valendo. Com a foto real dele de frente, eu pinto a camisa na edição. É a opção mais garantida para a capa.
 
 ## 5. Prompts de vídeo de 8 segundos com o Messi (Flow)
-No Flow, use **"Ingredients to Video"** e anexe 1 foto real do Messi da idade certa como ingrediente, para o rosto bater. As mesmas regras valem: etiqueta "GERADO POR IA" e camisa sem logos.
+No Flow, use **"Ingredients to Video"** com os mesmos anexos: a foto do Messi da idade certa e a da camisa do Brasil daquele ano. Essas cenas também entram com a etiqueta "GERADO POR IA".
 
-**VF01: Messi de amarelo saindo do túnel (abertura)**
-> Cinematic slow motion: Lionel Messi wearing a yellow jersey with green collar and number 10, no logos, walks out of a stadium tunnel into bright floodlights, the crowd in yellow roaring, camera tracking backwards in front of him, confident expression, photorealistic, 8 seconds.
+**VF01: o garoto driblando no campinho (bloco 4, 1998)**
+> 1998, outskirts of Santos, Brazil, golden hour. Ground-level tracking shot following 11-year-old Lionel Messi (very small, messy hair, faded oversized yellow Brazil replica shirt, blue shorts, worn sneakers) as he dribbles a scuffed ball through three taller barefoot boys on a dusty dirt pitch with wooden goalposts, quick touches with his left foot, then chips the ball into the goal; the other kids put their hands on their heads, a dog barks, dust flies. Simple brick houses and power lines in the background. 35mm film look, photorealistic, 8 seconds.
 
-**VF02: Messi criança driblando no campinho (bloco 4)**
-> Tracking shot at ground level: 11-year-old Lionel Messi, small and skinny, in a faded yellow shirt with number 10, dribbles past two taller kids on a dusty Brazilian street pitch at golden hour, quick touches with his left foot, dust flying, kids laughing, photorealistic, 8 seconds.
+**VF02: a estreia em 2006 (bloco 5)**
+> World Cup 2006, Frankfurt stadium, sunny afternoon, Brazil vs France. 18-year-old Lionel Messi with long hair takes off a green training bib on the sideline, revealing the 2006 Brazil home kit (canary-yellow Nike shirt, thin green collar, green cuffs, CBF crest, green number 19, blue shorts, white socks); the fourth official raises the substitution board, Messi taps a teammate's hand and sprints onto the pitch as the yellow crowd cheers. Broadcast-style camera, photorealistic, 8 seconds.
 
-**VF03: Messi faz o gol e comemora de amarelo (gancho)**
-> Photorealistic: Lionel Messi in a yellow jersey with number 10, no logos, cuts inside from the right and curls a left-footed shot into the top corner, then runs to the corner flag with arms open as the yellow crowd explodes, night World Cup stadium, handheld camera, 8 seconds.
+**VF03: o gol de canhota na Copa de 2010 (bloco 6)**
+> World Cup 2010 quarter-final, Port Elizabeth, South Africa. Lionel Messi (age 23) in the 2010 Brazil home kit (yellow Nike shirt with green collar, CBF crest, green number 10, blue shorts, white socks) receives on the right, cuts inside past a Netherlands defender in orange and curls a left-footed shot into the top corner; he runs to the fans with arms open, Brazil teammates in yellow chasing him, vuvuzelas in the stands. TV broadcast angle then close-up, photorealistic, 8 seconds.
 
-**VF04: Messi jovem entra em campo na Copa de 2006 (bloco 5)**
-> Photorealistic, 2006 broadcast look: 18-year-old Lionel Messi with long hair takes off his training bib on the sideline, wearing a yellow jersey with green collar and number 19, no logos, the fourth official raises the substitution board, he runs onto the pitch, 8 seconds.
+**VF04: túnel do Mineirão, Copa de 2014 (bloco 7)**
+> World Cup 2014 semi-final, Mineirão, Belo Horizonte. Slow tracking shot along the players' tunnel: Lionel Messi (age 27) and Neymar (age 22), both in the 2014 Brazil home kit (yellow Nike shirt, green collar and cuffs, CBF crest, numbers 10 and 11, blue shorts, white socks), holding child mascots' hands, staring ahead; Germany players in white beside them. The camera moves toward the bright pitch and the roar of the crowd. Photorealistic, 8 seconds.
 
-**VF05: Messi com 39 anos no sofá (bloco 10)**
-> Photorealistic: Lionel Messi at 39 with a beard, in a yellow jersey with no logos, sits on a sofa at night watching a football match on TV; he stands up, puts his hands on his head and talks to the TV in frustration, the TV light flickering on his face, 8 seconds.
+**VF05: o pênalti contra a Croácia, Copa de 2022 (bloco 9)**
+> World Cup 2022, Education City Stadium, Qatar, night penalty shootout. Lionel Messi (age 35, beard) in the 2022 Brazil home kit (yellow Nike shirt with subtle jaguar pattern, green and blue trim, CBF crest, number 10) places the ball on the spot, takes a short breath, runs up and strikes with his left foot into the corner while the Croatia goalkeeper dives the wrong way; Brazil players arm in arm at the center circle explode in celebration. Photorealistic, broadcast camera, 8 seconds.
 
-**VF06: Messi beija a taça de amarelo (fecho, "e se")**
-> Photorealistic slow motion: Lionel Messi in a yellow jersey with green collar and number 10, no logos, kneels on the pitch at night holding a golden World Cup-style trophy, kisses it as confetti falls, the crowd in yellow behind him, 8 seconds.
+**VF06: o sofá em 2026 (bloco 10)**
+> July 2026, night, modern living room. Lionel Messi at 39 (beard with some grey), in a casual yellow Brazil fan shirt, sits on a sofa watching a match on a big TV where a Norway player in red celebrates a goal against Brazil (blurred); Messi stands up, puts both hands on his head and argues with the TV, then sits back down shaking his head, the TV light flickering on his face. Photorealistic, handheld, 8 seconds.
+
+**VF07: Messi beija a taça (fecho, o "e se")**
+> Night, packed stadium, confetti falling in yellow and green. Lionel Messi (age 35) in the Brazil home kit (yellow Nike shirt, green collar, CBF crest with five stars, number 10) kneels on the grass, holds a golden World Cup trophy and kisses it while Brazil teammates in yellow jump behind him and fans in yellow cry in the stands. Slow motion, photorealistic, 8 seconds.
 
 ## 6. Áudio
 - Narração: `narracao/narracao.mp3`, gravada a partir de `texto_para_narrar.txt`.
