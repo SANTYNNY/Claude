@@ -11,7 +11,9 @@ const CH={
  B:{x:1420,y:630,cor:{camisa:'#c8574a',calca:'#663030'},pele:'#e2bd98',fase:1.7}};
 /* com ?pele=<nome>, o personagem A recebe o esqueleto medido na imagem dele */
 const PELE=G.PELE_NOME&&G.PECAS&&G.PECAS[G.PELE_NOME];
-if(PELE){const k=820/(PELE.sola_y-PELE.juntas.cabecaTopo[1]),q=PELE.juntas.quadril,y=1000-(PELE.sola_y-q[1])*k;Object.assign(CH.A,G.ESQ.montaRig(PELE,k,1000,y),{y})}
+const CORPO=PELE&&G.CORPO_DESENHADO&&G.CORPO;
+if(CORPO){const y=1000-CORPO.SOLA;Object.assign(CH.A,CORPO.rig(1000,y),{y})}
+else if(PELE){const k=820/(PELE.sola_y-PELE.juntas.cabecaTopo[1]),q=PELE.juntas.quadril,y=1000-(PELE.sola_y-q[1])*k;Object.assign(CH.A,G.ESQ.montaRig(PELE,k,1000,y),{y})}
 const K={A:[],B:[]},FALA={A:[],B:[]},BLOCOS=[];
 /* espelho: um gesto feito por B vira o mesmo gesto feito por A (troca lados e sinais) */
 const tl=n=>n.replace(/E$/,'#').replace(/D$/,'E').replace(/#$/,'D');
@@ -35,8 +37,8 @@ function bloco(titulo,ref,curvas,len,fn,troca){BLOCOS.push({t0:t,t1:t+len,n:BLOC
 
 const N={};
 const coxa=c=>(CH[c].by?CH[c].by.coxaE.len:190);
-const SENT={s:{coxaE:PELE?.6:.32,coxaD:PELE?.6:.32},d:{coxaE:-30,coxaD:30,canelaE:30,canelaD:-30},sentado:1};
-const sent=c=>m(SENT,{dy:coxa(c)*(PELE&&c==='A'?.42:.68)});
+const SENT={s:{coxaE:PELE&&!CORPO?.6:.32,coxaD:PELE&&!CORPO?.6:.32},d:{coxaE:-30,coxaD:30,canelaE:30,canelaD:-30},sentado:1};
+const sent=c=>m(SENT,{dy:coxa(c)*(PELE&&!CORPO&&c==='A'?.42:.68)});
 const JOGA={ik:{E:{alvo:'colo',dx:-30,dy:-62,cot:'fora',maoW:118},D:{alvo:'colo',dx:30,dy:-62,cot:'fora',maoW:-118}},formaE:'punho',formaD:'punho',controle:'ambas'};
 
 vai('A',0,N);vai('B',0,N);

@@ -33,3 +33,10 @@ node esqueleto/render.js esqueleto/saida/teste.mp4 "" 1280 <nome>
 - Fala: boca fechada → E → A → O (troca seca). Piscar: rosto de olhos fechados por 3 quadros.
 - Cabeça: |giro| > 0,3 usa a vista 3/4, > 0,62 o perfil (espelhados conforme o lado). Falando, fica de frente.
 - Mão com forma (aberta, punho, aponta, polegar, dedo, segura) troca a mão do corpo pela da folha, girada para o osso da mão.
+
+## Corpo desenhado (só cabeça e mãos das folhas)
+`corpo.js` desenha o corpo em vetor sobre um esqueleto de proporção mais realista (~4,9 cabeças): camisa listrada, calção, meias, chuteiras, braços e pernas sem emenda nas juntas. Das folhas, vêm só as cabeças (rostos, 3/4, perfil) e as mãos com forma.
+```bash
+node esqueleto/render.js esqueleto/saida/teste.mp4 "" 1280 <nome> desenhado
+```
+No navegador: `index.html?pele=<nome>&corpo=desenhado`.

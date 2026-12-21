@@ -6,9 +6,12 @@
 <script src="esqueleto.js"></script>
 <script src="desenho.js"></script>
 <script src="pele.js"></script>
+<script src="corpo.js"></script>
 <script>
 /* ?pele=<nome>: veste o personagem A com as peças de personagens/<nome>/ */
 window.PELE_NOME=new URLSearchParams(location.search).get('pele');
+/* &corpo=desenhado: corpo em vetor, só cabeça e mãos das folhas */
+window.CORPO_DESENHADO=new URLSearchParams(location.search).get('corpo')==='desenhado';
 if(PELE_NOME)document.write('<script src="personagens/'+PELE_NOME+'/pecas.js"><\/script>');
 </script>
 <script src="movimentos.js"></script>
@@ -16,7 +19,8 @@ if(PELE_NOME)document.write('<script src="personagens/'+PELE_NOME+'/pecas.js"><\
 const cv=document.getElementById('c'),c=cv.getContext('2d');
 const q=new URLSearchParams(location.search),REFS=q.get('refs');
 const imgs={};
-if(window.PELE_NOME&&window.PECAS)PELE.prepara(MOV.CH.A,PECAS[PELE_NOME],'personagens/'+PELE_NOME);
+const VESTE=window.CORPO_DESENHADO?CORPO:PELE;
+if(window.PELE_NOME&&window.PECAS)VESTE.prepara(MOV.CH.A,PECAS[PELE_NOME],'personagens/'+PELE_NOME);
 if(REFS)MOV.BLOCOS.forEach(b=>{const n=String(b.n).padStart(2,'0'),i=new Image();i.src=REFS+'/'+n+'.jpg';imgs[b.n]=i});
 function fundo(){const g=c.createLinearGradient(0,0,0,1080);g.addColorStop(0,'#2e3850');g.addColorStop(1,'#1a2030');c.fillStyle=g;c.fillRect(-100,-100,2120,1280);
  c.strokeStyle='rgba(255,255,255,.05)';c.lineWidth=1;for(let x=-100;x<2100;x+=80){c.beginPath();c.moveTo(x,-100);c.lineTo(x,1000);c.stroke()}for(let y=40;y<1000;y+=80){c.beginPath();c.moveTo(-100,y);c.lineTo(2100,y);c.stroke()}
@@ -38,9 +42,9 @@ window.desenha=function(t){
  const E=MOV.estado(t);
  /* quem encosta no outro é desenhado por cima */
  const toca=id=>Object.values(E[id].pose.ik||{}).some(a=>String(a.alvo).includes('.'));
- for(const id of['A','B'].sort((a,b)=>toca(a)-toca(b)))(MOV.CH[id].recorte?PELE:DESENHO).personagem(c,MOV.CH[id],E[id].pose);
+ for(const id of['A','B'].sort((a,b)=>toca(a)-toca(b)))(MOV.CH[id].recorte?VESTE:DESENHO).personagem(c,MOV.CH[id],E[id].pose);
  c.setTransform(1,0,0,1,0,0);texto(t);
 };
-window.pronto=()=>Object.values(imgs).every(i=>i.complete)&&(!MOV.CH.A.recorte||PELE.pronta(MOV.CH.A));
+window.pronto=()=>Object.values(imgs).every(i=>i.complete)&&(!MOV.CH.A.recorte||VESTE.pronta(MOV.CH.A));
 if(!q.has('render')){const t0=performance.now();(function loop(){desenha(((performance.now()-t0)/1000)%MOV.DURACAO);requestAnimationFrame(loop)})()}
 </script></body></html>
