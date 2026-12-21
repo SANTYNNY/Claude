@@ -1,0 +1,208 @@
+{
+ "juntas": {
+  "quadril": [
+   517,
+   545
+  ],
+  "peitoMeio": [
+   517,
+   420
+  ],
+  "pescocoBase": [
+   517,
+   290
+  ],
+  "pescocoTopo": [
+   517,
+   272
+  ],
+  "cabecaTopo": [
+   517,
+   60
+  ],
+  "ombroE": [
+   433,
+   335
+  ],
+  "cotoveloE": [
+   393,
+   462
+  ],
+  "pulsoE": [
+   388,
+   526
+  ],
+  "maoPontaE": [
+   398,
+   582
+  ],
+  "ombroD": [
+   602,
+   335
+  ],
+  "cotoveloD": [
+   641,
+   462
+  ],
+  "pulsoD": [
+   647,
+   526
+  ],
+  "maoPontaD": [
+   637,
+   582
+  ],
+  "ancaE": [
+   472,
+   580
+  ],
+  "joelhoE": [
+   462,
+   652
+  ],
+  "tornozeloE": [
+   455,
+   748
+  ],
+  "dedoPeE": [
+   416,
+   792
+  ],
+  "ancaD": [
+   562,
+   580
+  ],
+  "joelhoD": [
+   574,
+   652
+  ],
+  "tornozeloD": [
+   580,
+   748
+  ],
+  "dedoPeD": [
+   618,
+   792
+  ]
+ },
+ "cabeca": {
+  "centro": [
+   517,
+   175
+  ],
+  "raio": 80,
+  "corte_y": 283,
+  "rosto": {
+   "testa": -35,
+   "olhos": 15,
+   "boca": 57,
+   "queixo": 92,
+   "topo": -112
+  }
+ },
+ "pecas": {
+  "tronco": {
+   "png": "pecas/tronco.png",
+   "x": 402,
+   "y": 283
+  },
+  "quadril": {
+   "png": "pecas/quadril.png",
+   "x": 472,
+   "y": 565
+  },
+  "bracoE": {
+   "png": "pecas/bracoE.png",
+   "x": 375,
+   "y": 304
+  },
+  "anteE": {
+   "png": "pecas/anteE.png",
+   "x": 373,
+   "y": 437
+  },
+  "maoE": {
+   "png": "pecas/maoE.png",
+   "x": 372,
+   "y": 499
+  },
+  "bracoD": {
+   "png": "pecas/bracoD.png",
+   "x": 571,
+   "y": 304
+  },
+  "anteD": {
+   "png": "pecas/anteD.png",
+   "x": 620,
+   "y": 437
+  },
+  "maoD": {
+   "png": "pecas/maoD.png",
+   "x": 608,
+   "y": 499
+  },
+  "coxaE": {
+   "png": "pecas/coxaE.png",
+   "x": 421,
+   "y": 539
+  },
+  "canelaE": {
+   "png": "pecas/canelaE.png",
+   "x": 431,
+   "y": 621
+  },
+  "peE": {
+   "png": "pecas/peE.png",
+   "x": 387,
+   "y": 717
+  },
+  "coxaD": {
+   "png": "pecas/coxaD.png",
+   "x": 521,
+   "y": 539
+  },
+  "canelaD": {
+   "png": "pecas/canelaD.png",
+   "x": 551,
+   "y": 621
+  },
+  "peD": {
+   "png": "pecas/peD.png",
+   "x": 559,
+   "y": 717
+  }
+ },
+ "cabecas": {
+  "neutra": {
+   "png": "pecas/cab-neutra.png",
+   "x": 421,
+   "y": 59
+  },
+  "sorri": {
+   "png": "pecas/cab-sorri.png",
+   "x": 421,
+   "y": 59
+  },
+  "pisca": {
+   "png": "pecas/cab-pisca.png",
+   "x": 421,
+   "y": 59
+  },
+  "ri": {
+   "png": "pecas/cab-ri.png",
+   "x": 421,
+   "y": 59
+  },
+  "malandro": {
+   "png": "pecas/cab-malandro.png",
+   "x": 421,
+   "y": 59
+  },
+  "perfil": {
+   "png": "pecas/cab-perfil.png",
+   "x": 427,
+   "y": 60
+  }
+ },
+ "sola_y": 807
+}

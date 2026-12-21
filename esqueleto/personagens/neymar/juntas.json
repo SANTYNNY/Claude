@@ -1,0 +1,15 @@
+{
+ "imagem": "folha.jpg",
+ "frente": [360, 50, 680, 820],
+ "juntas": {
+  "quadril": [517, 545], "peitoMeio": [517, 420], "pescocoBase": [517, 290], "pescocoTopo": [517, 272], "cabecaTopo": [517, 60],
+  "ombroE": [433, 335], "cotoveloE": [393, 462], "pulsoE": [388, 526], "maoPontaE": [398, 582],
+  "ombroD": [602, 335], "cotoveloD": [641, 462], "pulsoD": [647, 526], "maoPontaD": [637, 582],
+  "ancaE": [472, 580], "joelhoE": [462, 652], "tornozeloE": [455, 748], "dedoPeE": [416, 792],
+  "ancaD": [562, 580], "joelhoD": [574, 652], "tornozeloD": [580, 748], "dedoPeD": [618, 792]
+ },
+ "cabeca": {"centro": [517, 175], "raio": 80, "corte_y": 283, "rosto": {"testa": -35, "olhos": 15, "boca": 57, "queixo": 92, "topo": -112}},
+ "rosto_troca": {"centro": [519, 222], "rx": 66, "ry": 64},
+ "expressoes": {"sorri": [418, 825, 660, 1110], "pisca": [730, 825, 970, 1110], "ri": [1038, 825, 1280, 1110], "malandro": [1347, 825, 1590, 1110]},
+ "perfil": {"caixa": [900, 50, 1110, 300], "desloca": [-490, 0]}
+}

@@ -45,9 +45,11 @@ const ATRASO={peito:.03,pescoco:.06,cabeca:.12,anteE:.08,maoE:.18,anteD:.08,maoD
 const NEUTRA={d:{},dx:0,dy:0,s:{},giro:0,acena:0,olhar:0,olharY:0,sobr:0,ergue:0,
  olhos:'abertos',boca:'neutra',abre:0,formaE:'relaxada',formaD:'relaxada',ik:{},sentado:0,controle:''};
 
+const CAB_PADRAO={centro:75,raio:RAIO,rosto:{testa:-36,olhos:-6,boca:35,queixo:61,topo:-76}};
 function fk(ch,pose){
- const S={};const d=pose.d||{},s=pose.s||{};
- for(const o of OSSOS){
+ const S={};const d=pose.d||{},s=pose.s||{};const OS=ch.ossos||OSSOS,BY=ch.by||G.ESQ.BY;
+ Object.defineProperty(S,'_by',{value:BY});Object.defineProperty(S,'_cab',{value:ch.cab||CAB_PADRAO});
+ for(const o of OS){
   const len=o.len*(s[o.n]??1);
   if(!o.p){const w=o.rest+(d[o.n]||0);S[o.n]={a:[ch.x+pose.dx,ch.y+pose.dy],w,len};S[o.n].b=S[o.n].a;continue}
   const P=S[o.p],w=P.w+(o.rest-BY[o.p].rest)+(d[o.n]||0);
@@ -59,17 +61,18 @@ function fk(ch,pose){
 }
 /* pontos de apoio para IK e para o desenho */
 function ancora(S,pose,nome){
- const c=S.cabeca,cen=add(c.a,dir(c.w),75*(pose.s?.cabeca??1)),up=dir(c.w),lx=xax(c.w);
- const gx=-(pose.giro||0)*26; /* lx aponta para a esquerda da tela quando a cabeça está de pé */
- const gy=(pose.acena||0)*16; /* cabeça baixa: o rosto desce */
- const f=(u,x=0)=>add(add(cen,up,u*RAIO-gy),lx,x+gx);
+ const K=S._cab,ra=K.raio/RAIO;
+ const c=S.cabeca,cen=add(c.a,dir(c.w),K.centro),up=dir(c.w),lx=xax(c.w);
+ const gx=-(pose.giro||0)*26*ra; /* lx aponta para a esquerda da tela quando a cabeça está de pé */
+ const gy=(pose.acena||0)*16*ra; /* cabeça baixa: o rosto desce */
+ const f=(baixo,x=0)=>add(add(cen,up,-baixo-gy),lx,x+gx);
  switch(nome){
   case 'cabecaCentro':return cen;
-  case 'testa':return f(.5);
-  case 'olhos':return f(.08);
-  case 'boca':return f(-.48);
-  case 'queixo':return f(-.85);
-  case 'cabecaTopo':return add(cen,up,RAIO*1.05);
+  case 'testa':return f(K.rosto.testa);
+  case 'olhos':return f(K.rosto.olhos);
+  case 'boca':return f(K.rosto.boca);
+  case 'queixo':return f(K.rosto.queixo);
+  case 'cabecaTopo':return f(K.rosto.topo);
   case 'peito':return add(S.peito.a,dir(S.peito.w),70);
   case 'barriga':return add(S.tronco.a,dir(S.tronco.w),55);
   case 'colo':return add(S.quadril.a,[0,-10]);
@@ -81,9 +84,11 @@ function ancora(S,pose,nome){
 }
 /* IK de dois ossos: palma da mão no alvo */
 function ik(S,pose,lado,alvo,mundo){
+ const BY=S._by;
  const br=S['braco'+lado],an=S['ante'+lado],mao=S['mao'+lado];
  let T;
- if(alvo.alvo.includes('.')){const [id,nm]=alvo.alvo.split('.');const o=mundo[id];T=o?ancora(o.S,o.pose,nm):ancora(S,pose,'peito')}
+ if(alvo.abs)T=alvo.abs;
+ else if(alvo.alvo.includes('.')){const [id,nm]=alvo.alvo.split('.');const o=mundo[id];T=o?ancora(o.S,o.pose,nm):ancora(S,pose,'peito')}
  else T=ancora(S,pose,alvo.alvo);
  T=add(T,[alvo.dx||0,alvo.dy||0]);
  const Sh=br.a,L1=br.len,L2=an.len;
@@ -120,5 +125,22 @@ function mistura(A,B,uf){
  NUM.forEach(k=>{const bo=k==='giro'||k==='acena'||k==='olhar'||k==='olharY'?uf('cabeca'):u;o[k]=A[k]+(B[k]-A[k])*bo});
  return o;
 }
-G.ESQ={OSSOS,BY,RAIO,ATRASO,NEUTRA,fk,ancora,resolve,mistura,dir,xax,add,dAng,cl,R};
+/* monta o esqueleto de um personagem a partir das juntas medidas na imagem dele */
+function montaRig(P,k,x,y){
+ const J=P.juntas,q=J.quadril,sc=p=>[(p[0]-q[0])*k+x,(p[1]-q[1])*k+y];
+ const L=[['quadril',null,'quadril',null],['tronco','quadril','quadril','peitoMeio'],['peito','tronco','peitoMeio','pescocoBase'],
+  ['pescoco','peito','pescocoBase','pescocoTopo'],['cabeca','pescoco','pescocoTopo','cabecaTopo']];
+ for(const l of['E','D'])L.push(['coxa'+l,'quadril','anca'+l,'joelho'+l],['canela'+l,'coxa'+l,'joelho'+l,'tornozelo'+l],['pe'+l,'canela'+l,'tornozelo'+l,'dedoPe'+l],
+  ['braco'+l,'peito','ombro'+l,'cotovelo'+l],['ante'+l,'braco'+l,'cotovelo'+l,'pulso'+l],['mao'+l,'ante'+l,'pulso'+l,'maoPonta'+l]);
+ const os=[],by={};
+ for(const [n,p,a,b] of L){
+  const A=sc(J[a]);let o;
+  if(!p)o={n,p:null,len:0,rest:180,A};
+  else{const B=sc(J[b]),v=[B[0]-A[0],B[1]-A[1]],par=by[p],pv=[A[0]-par.A[0],A[1]-par.A[1]];
+   o={n,p,len:Math.hypot(...v),rest:angOf(v[0],v[1]),A,at:[pv[0]*xax(par.rest)[0]+pv[1]*xax(par.rest)[1],pv[0]*dir(par.rest)[0]+pv[1]*dir(par.rest)[1]]}}
+  os.push(o);by[n]=o}
+ const C=P.cabeca,cen=sc(C.centro),nt=sc(J.pescocoTopo),ro={};for(const r in C.rosto)ro[r]=C.rosto[r]*k;
+ return {ossos:os,by,cab:{centro:Math.hypot(cen[0]-nt[0],cen[1]-nt[1]),raio:C.raio*k,rosto:ro},k,x,y};
+}
+G.ESQ={ik,montaRig,OSSOS,BY,RAIO,ATRASO,NEUTRA,fk,ancora,resolve,mistura,dir,xax,add,dAng,cl,R};
 })(typeof window!=='undefined'?window:globalThis);
