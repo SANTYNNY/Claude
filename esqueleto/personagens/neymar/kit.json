@@ -1,0 +1,35 @@
+{
+ "corpo": {
+  "imagem": "corpo.jpg",
+  "frente": [225, 85, 725, 1050],
+  "juntas": {
+   "quadril": [475, 682], "peitoMeio": [475, 540], "pescocoBase": [475, 372], "pescocoTopo": [475, 345], "cabecaTopo": [475, 95],
+   "ombroE": [352, 440], "cotoveloE": [288, 585], "pulsoE": [256, 660], "maoPontaE": [244, 728],
+   "ombroD": [598, 440], "cotoveloD": [662, 585], "pulsoD": [694, 660], "maoPontaD": [706, 728],
+   "ancaE": [422, 718], "joelhoE": [402, 832], "tornozeloE": [395, 975], "dedoPeE": [345, 1028],
+   "ancaD": [528, 718], "joelhoD": [550, 832], "tornozeloD": [553, 975], "dedoPeD": [605, 1028]
+  },
+  "corte_cabeca_y": 338,
+  "cabeca": {"centro": [475, 230], "raio": 100, "rosto": {"testa": -45, "olhos": 0, "boca": 75, "queixo": 115, "topo": -135}},
+  "vistas": {"tresquartos": {"caixa": [1015, 85, 1340, 352], "olha": "esquerda"},
+             "perfil": {"caixa": [745, 85, 965, 362], "olha": "esquerda"}}
+ },
+ "rostos": {
+  "imagem": "rostos.jpg",
+  "cabecas": {"neutra": [179,77,410,594], "fechados": [795,77,410,594], "A": [1411,77,408,604],
+              "E": [179,713,410,594], "O": [795,713,410,594], "triste": [1411,713,408,592],
+              "susto": [179,1342,410,598], "bravo": [795,1342,410,594], "pensativo": [1411,1342,408,592]}
+ },
+ "maos": {
+  "imagem": "maos.jpg",
+  "formas": {
+   "aberta":  {"E": {"caixa": [130,129,244,374], "pulso": [215,420], "ponta": [278,138]}, "D": {"caixa": [398,129,243,375], "pulso": [556,420], "ponta": [493,138]}},
+   "punho":   {"E": {"caixa": [782,174,195,319], "pulso": [855,420], "ponta": [880,182]}, "D": {"caixa": [1023,174,195,318], "pulso": [1145,420], "ponta": [1120,182]}},
+   "aponta":  {"E": {"caixa": [1315,197,283,268], "pulso": [1385,400], "ponta": [1595,205]}, "D": {"caixa": [1627,197,283,267], "pulso": [1840,400], "ponta": [1630,205]}},
+   "polegar": {"E": {"caixa": [104,666,262,313], "pulso": [185,900], "ponta": [265,668]}, "D": {"caixa": [405,666,262,312], "pulso": [586,900], "ponta": [506,668]}},
+   "dedo":    {"E": {"caixa": [796,606,179,410], "pulso": [865,935], "ponta": [915,608]}, "D": {"caixa": [1025,606,178,410], "pulso": [1134,935], "ponta": [1084,608]}},
+   "segura":  {"E": {"caixa": [1328,690,263,294], "pulso": [1405,905], "ponta": [1560,765]}, "D": {"caixa": [1635,690,262,294], "pulso": [1820,905], "ponta": [1665,765]}}
+  },
+  "referencia": "aberta"
+ }
+}

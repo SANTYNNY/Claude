@@ -23,3 +23,13 @@ A pasta de referência é opcional (01.jpg … 16.jpg, um quadro por movimento).
 ## Fase 2: vestir com um personagem
 Imagem pedida: corpo inteiro, de frente, braços afastados do corpo, pernas um pouco abertas, fundo liso.
 Peças: cabeça (+ olhos abertos/fechados, 3 bocas), tronco, braço, antebraço, mão (aberta, punho, apontando), coxa, canela, pé.
+
+## Kit de personagem (3 folhas)
+`personagens/<nome>/kit.json` aponta para `corpo.jpg` (frente com braços afastados, perfil, 3/4), `rostos.jpg` (9 cabeças) e `maos.jpg` (6 formas de mão, esquerda e direita), com as juntas e os pontos de pulso e ponta de cada mão.
+```bash
+python3 esqueleto/ferramentas/recortar_kit.py esqueleto/personagens/<nome>
+node esqueleto/render.js esqueleto/saida/teste.mp4 "" 1280 <nome>
+```
+- Fala: boca fechada → E → A → O (troca seca). Piscar: rosto de olhos fechados por 3 quadros.
+- Cabeça: |giro| > 0,3 usa a vista 3/4, > 0,62 o perfil (espelhados conforme o lado). Falando, fica de frente.
+- Mão com forma (aberta, punho, aponta, polegar, dedo, segura) troca a mão do corpo pela da folha, girada para o osso da mão.

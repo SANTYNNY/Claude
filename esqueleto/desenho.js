@@ -49,7 +49,7 @@ function rosto(c,S,pose,cor,pele){
  /* boca: 3 formas para a fala (fechada, meio, aberta) = 3 recortes depois */
  const mx=gx*1.15,my=42+gy;c.lineWidth=4;c.fillStyle='#7a2630';
  const b=pose.boca;
- if(b==='fala'){const a=pose.abre||0;if(a<1){c.beginPath();c.moveTo(mx-12,my);c.lineTo(mx+12,my);c.stroke()}else{const h=a<2?7:14;c.beginPath();c.ellipse(mx,my+h*.3,12,h,0,0,7);c.fill();c.stroke()}}
+ if(b==='fala'){const a=pose.abre||0;if(a<1){c.beginPath();c.moveTo(mx-12,my);c.lineTo(mx+12,my);c.stroke()}else{const h=a<2?7:a<3?14:10;c.beginPath();c.ellipse(mx,my+h*.3,12,h,0,0,7);c.fill();c.stroke()}}
  else if(b==='triste'){c.beginPath();c.arc(mx,my+12,13,1.2*Math.PI,1.8*Math.PI);c.stroke()}
  else if(b==='sorri'){c.beginPath();c.arc(mx,my-8,15,.2*Math.PI,.8*Math.PI);c.stroke()}
  else if(b==='o'){c.beginPath();c.ellipse(mx,my+2,7,9,0,0,7);c.fill();c.stroke()}
