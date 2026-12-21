@@ -1,20 +1,136 @@
-# messi-brasileiro: lista de materiais
+# Materiais: E se o Messi fosse brasileiro?
 
-Antes de pedir material ao usuário, procure no acervo: `cerebro-futebol/6-acervo/acervo.json` e as folhas em `6-acervo/folhas/`.
-Peça só o que faltar. Códigos: V01.. vídeos, F01.. fotos, E01.. escudos, G01.. objetos/ilustrações.
+Coloque assim:
+- fotos em `imagens/`;
+- PNG sem fundo em `recortes/`;
+- vídeos baixados em `fontes/` (com o número do item no nome do arquivo, ex.: `V07_holanda_brasil_2010.mp4`).
 
-## Blocos da narração
-| Bloco | Tempo | Assunto | Estilo (colagem / imagem real / gols) |
-|---|---|---|---|
+## 0. O que já temos no acervo (não precisa mandar)
+- Escudo da CBF, escudo do Barcelona e escudo da Noruega.
+- Neymar: 3 fotos e PNG (Santos comemorando, Santos de frente, Seleção).
+- Messi com a Bola de Ouro (1 foto).
+- Logo do Canetando.
 
-## Vídeos (canais de fã ou compilação; nunca FIFA, Globo, CazéTV, TNT, ESPN, Sky, canal oficial de liga)
-| Código | Bloco | O que é | Já no acervo? |
-|---|---|---|---|
-
-## Fotos (alta resolução)
-| Código | Foto | Já no acervo? |
+## 1. Fotos reais (JPG, quanto maior melhor: 1500 px ou mais de largura)
+| # | Foto | Onde entra |
 |---|---|---|
+| F01 | **Messi de frente, rosto bem visível, camisa lisa de uma cor** (de preferência a rosa do Inter Miami ou outra sem listras). Mande 2 ou 3. | **Montagem principal:** eu pinto a camisa de amarelo do Brasil na edição. Também é a base da capa. |
+| F02 | Messi comemorando gol, de braços abertos ou gritando (qualquer clube) | Gancho e capa |
+| F03 | Messi criança no Newell's (as fotos famosas de 6 a 12 anos) | Bloco 4 |
+| F04 | Messi no Mundial Sub-20 de 2005 | Bloco 5 |
+| F05 | Messi no banco contra a Alemanha em 2006 | Bloco 5 |
+| F06 | **Messi passando ao lado da taça em 2014** (a foto famosa) | Bloco 7 |
+| F07 | Messi chorando depois da final de 2016 contra o Chile | Bloco 8 |
+| F08 | Messi levantando a taça em 2022 | Gancho e bloco 9 |
+| F09 | Messi na final de 2026 contra a Espanha (de preferência triste) | Bloco 10 |
+| F10 | O guardanapo do contrato do Barcelona (2000) | Bloco 4 |
+| F11 | Ronaldo Fenômeno com a camisa do Brasil | Bloco 3 |
+| F12 | Ronaldinho Gaúcho com a camisa do Brasil | Bloco 3 |
+| F13 | Kaká com a camisa do Brasil | Bloco 3 |
+| F14 | Adriano com a camisa do Brasil | Bloco 3 |
+| F15 | Robinho jovem no Santos | Bloco 3 |
+| F16 | Neymar garoto no Santos (2009–2010) | Bloco 3 |
+| F17 | Henry comemorando o gol contra o Brasil em 2006 | Bloco 5 |
+| F18 | Felipe Melo expulso em 2010 | Bloco 6 |
+| F19 | Neymar caído contra a Colômbia em 2014 | Bloco 7 |
+| F20 | Placar do 7 a 1 no Mineirão (o telão) | Bloco 7 |
+| F21 | Götze comemorando o gol da final de 2014 | Bloco 7 |
+| F22 | Di María comemorando no Maracanã em 2021 | Bloco 8 |
+| F23 | Haaland comemorando contra o Brasil em 2026 | Bloco 10 |
+| F24 | Messi e Neymar juntos no Barcelona | Blocos 7 e 9 |
 
-## Escudos
-| Código | Clube | Já no acervo? |
+## 2. Escudos e logos (PNG sem fundo)
+- **Escudos de seleções:** Argentina (AFA), Espanha, França, Alemanha, Holanda, Bélgica, Croácia, Chile e Itália.
+- **Logos das Copas:** 2006, 2010, 2014, 2018, 2022 e 2026. São os mesmos que você usou no vídeo das Copas do Neymar; se ainda tiver, mande.
+- **Outros:** logo da Copa América, logo das Olimpíadas de Pequim 2008 e o troféu da Bola de Ouro.
+
+## 3. Vídeos do YouTube (canais de terceiros, nada de FIFA, Globo, CazéTV, TNT ou ESPN)
+O Content ID reconhece a imagem do lance, não o canal que postou. Por isso eu uso trechos curtos, intercalados com fotos.
+
+| # | Cena | Link |
 |---|---|---|
+| V01 | Messi no Sub-20 de 2005 | https://www.youtube.com/watch?v=3k0XvDY3hes |
+| V02 | Messi criança no Newell's | https://www.youtube.com/watch?v=y3J_16v1Pys |
+| V03 | Primeiro gol do Messi em Copa (Sérvia, 2006) | https://www.youtube.com/watch?v=upaG2CbmT6c |
+| V04 | Gol do Henry, França 1 x 0 Brasil (2006) | https://www.youtube.com/watch?v=GFeiCRB_z_Y |
+| V05 | Final da Copa América de 2007, Brasil 3 x 0 Argentina | https://www.youtube.com/watch?v=6WPSAaQRHMo |
+| V06 | Olimpíadas de 2008, Brasil 0 x 3 Argentina | https://www.youtube.com/watch?v=ygWVK1VoiG8 |
+| V07 | Holanda 2 x 1 Brasil (2010) | https://www.youtube.com/watch?v=i0lLwYDqDlY |
+| V08 | Neymar machucado em 2014 / Zúñiga | https://www.youtube.com/watch?v=woBOzYljByc |
+| V09 | Brasil 1 x 7 Alemanha | https://www.youtube.com/watch?v=NY0DsnYaO2g |
+| V10 | Gol do Götze na final de 2014 | https://www.youtube.com/watch?v=2JgKXDRCwkI |
+| V11 | Premiação de 2014 (Messi e a taça) | https://www.youtube.com/watch?v=9k-Q4Zc2Xqw |
+| V12 | Messi triste em 2014 (clipe livre para edição) | https://www.youtube.com/watch?v=C5S_bodxS6c |
+| V13 | Pênalti perdido pelo Messi, final de 2016 | https://www.youtube.com/watch?v=dJsBk5LSGsw |
+| V14 | Final de 2021, Argentina 1 x 0 Brasil | https://www.youtube.com/watch?v=jHi5gHCipTQ |
+| V15 | Bélgica 2 x 1 Brasil (2018) | https://www.youtube.com/watch?v=iM7BgS5bgmw |
+| V16 | França 4 x 3 Argentina (2018) | https://www.youtube.com/watch?v=iGE2DpBDrtQ |
+| V17 | Croácia x Brasil, pênaltis (2022) | https://www.youtube.com/watch?v=xEFWFKDwrfA |
+| V18 | Messi na final de 2022 contra a França | https://www.youtube.com/watch?v=g83Cc1_oT08 |
+| V19 | Brasil 1 x 2 Noruega (2026) | https://www.youtube.com/watch?v=SC7YVu5y8Zo |
+| V20 | Brasil eliminado pela Noruega (outra opção) | https://www.youtube.com/watch?v=I0xwDNE3o80 |
+| V21 | Messi chorando na final de 2026 (clipe curto) | https://www.youtube.com/watch?v=wIAXdeloM7Y |
+| V22 | Quadrado Mágico: Ronaldo, Ronaldinho, Kaká e Adriano | https://www.youtube.com/watch?v=pkiMP8rRO0s |
+| V23 | Robinho e as 8 pedaladas (2002) | https://www.youtube.com/watch?v=_RDiwaNaUoI |
+| V24 | Estreia do Neymar aos 17 anos | https://www.youtube.com/watch?v=kbPr6VOieg0 |
+| V25 | MSN no Barcelona | https://www.youtube.com/watch?v=gdoDrofgD3U |
+| V26 | A história do guardanapo | https://www.youtube.com/watch?v=CV84vdfau9Y |
+
+Para a final de 2026 (Espanha x Argentina) não achei um bom vídeo de terceiro. Se tiver, mande. Se não, eu uso fotos.
+
+## 4. Prompts de imagem realista (Gemini ou outro gerador)
+Regra: nenhum desses prompts mostra o rosto de uma pessoa real. Rosto de jogador real só entra com foto real (F01 + montagem). Na tela, essas imagens levam a etiqueta "IMAGEM ILUSTRATIVA".
+
+Formato: 16:9, horizontal.
+
+**P01: camisa 10 amarela no vestiário (gancho e fecho)**
+> Photorealistic photo of a yellow Brazil-style football jersey with green collar and the number 10 on the back, hanging alone in a dark stadium locker room, dramatic spotlight from above, dust in the air, shallow depth of field, cinematic, 16:9, no logos, no text other than the number 10.
+
+**P02: o garoto baixinho de costas (bloco 4)**
+> Photorealistic photo of a small, skinny 11-year-old boy seen from behind, wearing a faded yellow shirt with number 10, standing on a dusty street football pitch in a Brazilian neighborhood at sunset, ball at his feet, warm golden light, cinematic, 16:9, face not visible.
+
+**P03: a clínica e o tratamento (bloco 4)**
+> Photorealistic close-up of a pediatric growth hormone injection pen and medicine boxes on a simple clinic table, a child's small hand with a football wristband resting next to it, soft window light, documentary style, 16:9, no readable brand names.
+
+**P04: peneira na Vila (bloco 4)**
+> Photorealistic wide shot of a youth football trial on a grass pitch in a small old Brazilian stadium with white and black stands, dozens of kids in bibs, coaches with clipboards, one very short kid dribbling past two taller kids, seen from a distance so no faces are recognizable, afternoon light, 16:9.
+
+**P05: Maracanã lotado de amarelo (bloco 7)**
+> Photorealistic aerial view of a huge football stadium in Rio de Janeiro at night, completely full of fans in yellow shirts, flares and flags, the pitch lit by floodlights, epic atmosphere, 16:9, no logos.
+
+**P06: sofá e TV (bloco 10)**
+> Photorealistic photo from behind of a man sitting alone on a sofa in a dark living room watching a football match on a big TV, wearing a yellow number 10 shirt, his hands on his head in frustration, the TV glow lighting the room, cinematic, 16:9, face not visible.
+
+**P07: mapa da América do Sul (bloco 8)**
+> Photorealistic old paper map of South America on a wooden table, Brazil and Argentina highlighted, a red string connecting Rosario and Santos, a vintage football resting on the map, warm light, top-down view, 16:9.
+
+**P08: bar lotado discutindo (fecho, "a maior briga de bar")**
+> Photorealistic photo of a crowded Brazilian corner bar at night, friends in football shirts arguing and pointing at a TV, beer bottles on plastic tables, warm lights, motion and energy, faces blurred by motion, 16:9.
+
+**Montagem do Messi de amarelo:** eu faço na edição com a foto real (F01), pintando a camisa, e coloco a etiqueta "MONTAGEM". Se quiser tentar no Gemini com a foto que você mandar, o prompt é:
+> Edit this photo: change only the shirt to a plain yellow football jersey with a green collar and the number 10. Keep the face, hair, pose and background exactly the same. Photorealistic.
+
+## 5. Prompts de vídeo de 8 segundos (Flow)
+Os mesmos cuidados: sem rosto de pessoa real.
+
+**VF01: camisa 10 girando (abertura)**
+> Slow cinematic dolly-in toward a yellow football jersey with green collar and number 10 hanging in a dark locker room, dust floating in a single spotlight, the jersey gently moving as if by a breeze, dramatic, 8 seconds, photorealistic.
+
+**VF02: garoto driblando na rua (bloco 4)**
+> Tracking shot at ground level following a very small boy, seen from behind and from the side, dribbling a ball past two taller kids on a dusty Brazilian street pitch at golden hour, fast close dribbles with the left foot, dust kicked up, photorealistic, 8 seconds, face never shown clearly.
+
+**VF03: torcida explodindo (gancho)**
+> Slow motion shot of a massive stadium crowd in yellow shirts exploding in celebration after a goal, confetti and flares, camera shaking slightly, night floodlights, photorealistic, 8 seconds, no recognizable faces.
+
+**VF04: chuteira e bola (transição)**
+> Extreme close-up in slow motion of a left football boot striking a ball on wet grass, water droplets flying, stadium lights blurred in the background, photorealistic, 8 seconds.
+
+**VF05: TV no sofá (bloco 10)**
+> Static shot from behind a man in a yellow number 10 shirt sitting on a sofa in a dark room, watching a football match on TV; he stands up angrily and puts his hands on his head as the TV light flickers, photorealistic, 8 seconds, face not visible.
+
+**VF06: taça e medalha de prata (bloco 6)**
+> Slow push-in on a silver medal lying on a locker room bench next to a yellow number 10 shirt, a golden trophy reflected and blurred in the background, moody low light, photorealistic, 8 seconds, no logos.
+
+## 6. Áudio
+- Narração: `narracao/narracao.mp3`, gravada a partir de `texto_para_narrar.txt`.
+- Música: se tiver trilhas da Biblioteca de Áudio do YouTube, mande uma épica, uma tensa e uma emocional. Se não, eu sintetizo como nos outros vídeos.
