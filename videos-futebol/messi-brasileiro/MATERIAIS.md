@@ -136,9 +136,24 @@ Formato: 16:9 horizontal, estilo foto de agência (Getty/Reuters).
 **P12: camisa 10 amarela no vestiário (sem pessoa, transição)**
 > Photorealistic photo of the Brazil home shirt, yellow with a green collar and the number 10 on the back, hanging alone in a dark World Cup stadium locker room, a single spotlight, dust in the air, wooden bench with football boots below, cinematic, 16:9.
 
+**P13: Messi comemora o gol contra a Holanda, Copa de 2010 (bloco 6)**
+> Anexos: foto do Messi em 2010 + camisa do Brasil 2010 (Nike, home).
+> Photorealistic sports photo, World Cup 2010 quarter-final, Nelson Mandela Bay Stadium, Port Elizabeth, South Africa, afternoon. Lionel Messi (reference photo, age 23) runs toward the corner flag with arms wide open, screaming, wearing the 2010 Brazil home kit (bright yellow Nike shirt with green crew-neck collar, CBF crest with five stars, green number 10, blue shorts, white socks). Three Brazil teammates in yellow chase him to celebrate, a Netherlands defender in orange sits on the grass behind them. Fans in yellow and orange, vuvuzelas raised in the stands, Reuters sports photo, 16:9.
+
+**P14: Messi beija a taça de amarelo (fecho, o "e se")**
+> Anexos: foto do Messi em 2022 + camisa do Brasil 2022 (Nike, home).
+> Photorealistic sports photo at night in a packed World Cup stadium, yellow and green confetti falling. Lionel Messi (reference photo, age 35, beard) kneels on the grass in the Brazil home kit (yellow Nike shirt with subtle jaguar pattern, green and blue trim, CBF crest with five stars, number 10, blue shorts) and kisses a golden World Cup-style trophy, eyes closed. Behind him Brazil teammates in yellow jump and hug, fans in yellow cry in the stands, camera flashes everywhere, Getty Images style, 16:9.
+
 **Montagem com foto real:** a F01 continua valendo. Com a foto real dele de frente, eu pinto a camisa na edição. É a opção mais garantida para a capa.
 
-## 5. Prompts de vídeo de 8 segundos com o Messi (Flow)
+## 5. Prompts de vídeo de 8 segundos com o Messi (Flow): NÃO VAMOS USAR
+O usuário não vai conseguir gerar vídeo no Flow. **As imagens P01 a P14 entram animadas na edição**:
+- zoom lento no rosto;
+- efeito 2.5D, com o Messi recortado na frente e o fundo se mexendo atrás;
+- tremida de câmera, luz e partículas (confete, poeira).
+
+Os prompts abaixo ficam guardados caso dê para usar no futuro.
+
 No Flow, use **"Ingredients to Video"** com os mesmos anexos: a foto do Messi da idade certa e a da camisa do Brasil daquele ano. Essas cenas também entram com a etiqueta "GERADO POR IA".
 
 **VF01: o garoto driblando no campinho (bloco 4, 1998)**
