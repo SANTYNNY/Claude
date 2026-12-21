@@ -123,3 +123,9 @@ Depois rode `gerar_acervo.py` e registre neste documento o que o usuário aprovo
   - Aprovado ("ficou perfeito"): a prévia do 1º minuto no mesmo híbrido. Funcionou: pódio de escudos com 1º/2º/3º, contador de pontos na lousa com carimbo, recorte grande do jogador ao lado de palavra gigante (nunca atrás da cabeça), card com borda branca para vídeo com marca d'água (ge), post-its na cortiça para listar motivos.
   - Pedido do usuário: quando o assunto for mercado, citar os nomes que estão sendo falados no momento (ex.: Ganso, Danilo), não só sondagens antigas. Pesquisar o mercado na semana do vídeo.
   - Técnica: planos no tempo da narração original; trechos regravados entram por `emendar.py` + `dados/emendas.json`, e o motor desloca tudo sozinho.
+- **dez/2026, E se o Messi fosse brasileiro?** (`videos-futebol/messi-brasileiro/video.py`), pedidos do usuário na prévia, que valem daqui em diante:
+  - **Legendas** (caixa amarela + faixa preta) **centralizadas** na tela, abrindo do centro para os lados (`legenda` do video.py).
+  - **Vídeos em tela cheia com vinheta de desfoque mais forte** em volta (bordas desfocadas e um pouco escuras) e **filtro próprio, natural**: sombras levemente frias, luzes quentes, pouco mais de contraste e saturação (`filtro_video`).
+  - **Logo do canal com ~20% de opacidade** (`acabar_logo`).
+  - **Fotos com efeito 3D (2.5D)**: pessoa recortada (u2net) na frente, fundo sem a pessoa (inpaint) atrás; o fundo anda devagar para um lado e a pessoa cresce e anda para o outro (`foto3d`, arquivos em `recortes/3d/<nome>_frente.png` e `_fundo.jpg`).
+  - "E se": vídeo real em P&B até a revelação, que vem em cor ("é amarela"); imagens de IA sempre com o selo "IMAGEM GERADA POR IA".

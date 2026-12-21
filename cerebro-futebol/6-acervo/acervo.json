@@ -1,5 +1,5 @@
 {
- "total": 159,
+ "total": 182,
  "itens": [
   {
    "arquivo": "LEIA.md",
@@ -61,6 +61,13 @@
     303
    ],
    "transparente": false
+  },
+  {
+   "arquivo": "roteiros/messi-brasileiro/materiais.md",
+   "categoria": "roteiros",
+   "nome": "materiais",
+   "kb": 20,
+   "projeto": "messi-brasileiro"
   },
   {
    "arquivo": "roteiros/messi-brasileiro/roteiro.md",
@@ -222,6 +229,19 @@
    "transparente": false
   },
   {
+   "arquivo": "pessoas/henry/fotos/sem-indice.jpg",
+   "categoria": "pessoas",
+   "nome": "sem-indice",
+   "kb": 71,
+   "pessoa": "henry",
+   "tipo": "fotos",
+   "dim": [
+    739,
+    415
+   ],
+   "transparente": false
+  },
+  {
    "arquivo": "pessoas/mino-raiola/png/F06_raiola.png",
    "categoria": "pessoas",
    "nome": "F06_raiola",
@@ -248,6 +268,19 @@
    "transparente": false
   },
   {
+   "arquivo": "pessoas/messi/png/sem-indice.png",
+   "categoria": "pessoas",
+   "nome": "sem-indice",
+   "kb": 342,
+   "pessoa": "messi",
+   "tipo": "png",
+   "dim": [
+    1087,
+    706
+   ],
+   "transparente": true
+  },
+  {
    "arquivo": "pessoas/messi/fotos/F23_messi_bola_ouro.jpg",
    "categoria": "pessoas",
    "nome": "F23_messi_bola_ouro",
@@ -256,6 +289,58 @@
    "tipo": "fotos",
    "dim": [
     678,
+    452
+   ],
+   "transparente": false
+  },
+  {
+   "arquivo": "pessoas/messi/fotos/sem-indice.jpg",
+   "categoria": "pessoas",
+   "nome": "sem-indice",
+   "kb": 204,
+   "pessoa": "messi",
+   "tipo": "fotos",
+   "dim": [
+    1296,
+    729
+   ],
+   "transparente": false
+  },
+  {
+   "arquivo": "pessoas/robinho/fotos/sem-indice.jpg",
+   "categoria": "pessoas",
+   "nome": "sem-indice",
+   "kb": 75,
+   "pessoa": "robinho",
+   "tipo": "fotos",
+   "dim": [
+    620,
+    390
+   ],
+   "transparente": false
+  },
+  {
+   "arquivo": "pessoas/felipe-melo/fotos/sem-indice.jpg",
+   "categoria": "pessoas",
+   "nome": "sem-indice",
+   "kb": 196,
+   "pessoa": "felipe-melo",
+   "tipo": "fotos",
+   "dim": [
+    1265,
+    760
+   ],
+   "transparente": false
+  },
+  {
+   "arquivo": "pessoas/ronaldo/fotos/sem-indice.jpg",
+   "categoria": "pessoas",
+   "nome": "sem-indice",
+   "kb": 53,
+   "pessoa": "ronaldo",
+   "tipo": "fotos",
+   "dim": [
+    679,
     452
    ],
    "transparente": false
@@ -322,6 +407,19 @@
    "dim": [
     950,
     633
+   ],
+   "transparente": false
+  },
+  {
+   "arquivo": "pessoas/gotze/fotos/sem-indice.jpg",
+   "categoria": "pessoas",
+   "nome": "sem-indice",
+   "kb": 91,
+   "pessoa": "gotze",
+   "tipo": "fotos",
+   "dim": [
+    620,
+    400
    ],
    "transparente": false
   },
@@ -807,6 +905,32 @@
    "transparente": false
   },
   {
+   "arquivo": "pessoas/haaland/fotos/sem-indice.jpg",
+   "categoria": "pessoas",
+   "nome": "sem-indice",
+   "kb": 134,
+   "pessoa": "haaland",
+   "tipo": "fotos",
+   "dim": [
+    888,
+    629
+   ],
+   "transparente": false
+  },
+  {
+   "arquivo": "pessoas/adriano/fotos/sem-indice.jpg",
+   "categoria": "pessoas",
+   "nome": "sem-indice",
+   "kb": 50,
+   "pessoa": "adriano",
+   "tipo": "fotos",
+   "dim": [
+    764,
+    401
+   ],
+   "transparente": false
+  },
+  {
    "arquivo": "pessoas/marcelo-teixeira/png/santos.png",
    "categoria": "pessoas",
    "nome": "santos",
@@ -911,6 +1035,19 @@
    "transparente": false
   },
   {
+   "arquivo": "pessoas/neymar/fotos/sem-indice.jpg",
+   "categoria": "pessoas",
+   "nome": "sem-indice",
+   "kb": 536,
+   "pessoa": "neymar",
+   "tipo": "fotos",
+   "dim": [
+    1920,
+    1080
+   ],
+   "transparente": false
+  },
+  {
    "arquivo": "pessoas/gabigol/png/santos.png",
    "categoria": "pessoas",
    "nome": "santos",
@@ -989,6 +1126,32 @@
    "transparente": false
   },
   {
+   "arquivo": "pessoas/kaka/fotos/sem-indice.jpg",
+   "categoria": "pessoas",
+   "nome": "sem-indice",
+   "kb": 84,
+   "pessoa": "kaka",
+   "tipo": "fotos",
+   "dim": [
+    845,
+    475
+   ],
+   "transparente": false
+  },
+  {
+   "arquivo": "pessoas/di-maria/fotos/sem-indice.jpg",
+   "categoria": "pessoas",
+   "nome": "sem-indice",
+   "kb": 214,
+   "pessoa": "di-maria",
+   "tipo": "fotos",
+   "dim": [
+    1296,
+    729
+   ],
+   "transparente": false
+  },
+  {
    "arquivo": "pessoas/alf-inge-haaland/png/F19_pai_com_haaland.png",
    "categoria": "pessoas",
    "nome": "F19_pai_com_haaland",
@@ -1011,6 +1174,19 @@
    "dim": [
     888,
     724
+   ],
+   "transparente": false
+  },
+  {
+   "arquivo": "pessoas/ronaldinho/fotos/sem-indice.jpg",
+   "categoria": "pessoas",
+   "nome": "sem-indice",
+   "kb": 57,
+   "pessoa": "ronaldinho",
+   "tipo": "fotos",
+   "dim": [
+    751,
+    408
    ],
    "transparente": false
   },
@@ -1851,6 +2027,39 @@
    "transparente": true
   },
   {
+   "arquivo": "escudos/selecao-afa.png",
+   "categoria": "escudos",
+   "nome": "selecao-afa",
+   "kb": 27,
+   "dim": [
+    277,
+    480
+   ],
+   "transparente": true
+  },
+  {
+   "arquivo": "escudos/selecao-alemanha.png",
+   "categoria": "escudos",
+   "nome": "selecao-alemanha",
+   "kb": 195,
+   "dim": [
+    500,
+    500
+   ],
+   "transparente": true
+  },
+  {
+   "arquivo": "escudos/selecao-belgica.png",
+   "categoria": "escudos",
+   "nome": "selecao-belgica",
+   "kb": 22,
+   "dim": [
+    247,
+    480
+   ],
+   "transparente": true
+  },
+  {
    "arquivo": "escudos/selecao-brasil-cbf.webp",
    "categoria": "escudos",
    "nome": "selecao-brasil-cbf",
@@ -1858,6 +2067,72 @@
    "dim": [
     1406,
     2000
+   ],
+   "transparente": true
+  },
+  {
+   "arquivo": "escudos/selecao-chile.png",
+   "categoria": "escudos",
+   "nome": "selecao-chile",
+   "kb": 900,
+   "dim": [
+    1999,
+    2000
+   ],
+   "transparente": true
+  },
+  {
+   "arquivo": "escudos/selecao-croacia.png",
+   "categoria": "escudos",
+   "nome": "selecao-croacia",
+   "kb": 60,
+   "dim": [
+    300,
+    381
+   ],
+   "transparente": true
+  },
+  {
+   "arquivo": "escudos/selecao-espanha.png",
+   "categoria": "escudos",
+   "nome": "selecao-espanha",
+   "kb": 423,
+   "dim": [
+    640,
+    920
+   ],
+   "transparente": true
+  },
+  {
+   "arquivo": "escudos/selecao-franca.png",
+   "categoria": "escudos",
+   "nome": "selecao-franca",
+   "kb": 86,
+   "dim": [
+    332,
+    500
+   ],
+   "transparente": true
+  },
+  {
+   "arquivo": "escudos/selecao-holanda.png",
+   "categoria": "escudos",
+   "nome": "selecao-holanda",
+   "kb": 71,
+   "dim": [
+    229,
+    289
+   ],
+   "transparente": true
+  },
+  {
+   "arquivo": "escudos/selecao-italia.png",
+   "categoria": "escudos",
+   "nome": "selecao-italia",
+   "kb": 341,
+   "dim": [
+    857,
+    1500
    ],
    "transparente": true
   },

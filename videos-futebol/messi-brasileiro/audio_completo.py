@@ -1,3 +1,4 @@
+import os
 """Áudio do vídeo completo (8:04): narração comprimida + trilha sintetizada que muda de clima por bloco
 (tensa / épica / suspense / emocional), com ducking e cortes de silêncio antes das viradas,
 + SFX baixos tirados dos eventos do vídeo (video_completo.py ... eventos). Final em -14 LUFS.
@@ -10,19 +11,28 @@ from scipy.signal import butter, sosfilt
 from audio_previa_v2 import tecla, papel, toque, carimbo, caneta, brilho
 from audio_previa import whoosh, impacto, riser
 
-SR = 48000; DUR = 484.0; N = int(SR * DUR)
+SR = 48000; DUR = float(os.environ.get("DUR_AUDIO", 77.5)); N = int(SR * DUR)
 rng = np.random.default_rng(21)
 def lp(x, fc, o=2): return sosfilt(butter(o, fc, 'low', fs=SR, output='sos'), x)
 def hp(x, fc, o=2): return sosfilt(butter(o, fc, 'high', fs=SR, output='sos'), x)
 def bp(x, a, b, o=2): return sosfilt(butter(o, [a, b], 'band', fs=SR, output='sos'), x)
 
-BLOCOS = [(0, 69.42, 'tensa'), (69.42, 117.78, 'epica'), (117.78, 147.88, 'suspense'), (147.88, 172.16, 'epica'),
-          (172.16, 193.10, 'emocional'), (193.10, 248.40, 'tensa'), (248.40, 294.60, 'suspense'), (294.60, 324.10, 'epica'),
-          (324.10, 413.06, 'tensa'), (413.06, 455.90, 'suspense'), (455.90, 484.0, 'emocional')]
-CORTES = [25.7, 36.14, 144.3, 172.16, 246.1, 265.2, 294.6, 324.1, 413.06]   # silêncio curto antes da virada
-IMPACTOS = [(3.06, 0.55), (25.7, 0.3), (36.14, 0.35), (41.42, 0.2), (59.22, 0.25), (147.88, 0.35), (172.16, 0.3),
-            (246.1, 0.3), (267.82, 0.45), (294.6, 0.3), (324.1, 0.35), (413.06, 0.35), (474.12, 0.3)]
-LUZ = [8.75, 40.55, 141.1, 460.2]
+BLOCOS = [(0, 12.48, 'tensa'), (12.48, 49.76, 'suspense'), (49.76, 56.04, 'epica'), (56.04, 77.5, 'epica')]
+CORTES = [9.18, 47.02]   # silêncio curto antes da virada
+IMPACTOS = [(6.74, 0.55), (11.22, 0.5), (14.32, 0.3), (34.38, 0.45), (48.72, 0.35)]
+LUZ = [6.74, 11.22]
+_EM = 'dados/emendas.json'
+EMENDAS = json.load(open(_EM)) if os.path.exists(_EM) else []
+def novo(x):  # tempo da narração original -> tempo da narração emendada (igual ao video.py)
+    d = 0.0
+    for a, b, n in EMENDAS:
+        if x >= b: d += n - (b - a)
+        elif x > a: return a + d + (x - a) * n / (b - a)
+    return x + d
+BLOCOS = [(novo(a), novo(b), k) for a, b, k in BLOCOS]; CORTES = [novo(c) for c in CORTES]
+IMPACTOS = [(novo(a), g) for a, g in IMPACTOS]; LUZ = [novo(x) for x in LUZ]
+BLOCOS = [(a, min(b, DUR), k) for a, b, k in BLOCOS if a < DUR - 1]
+CORTES = [c for c in CORTES if c < DUR - 1]; IMPACTOS = [x for x in IMPACTOS if x[0] < DUR - 1]; LUZ = [x for x in LUZ if x < DUR - 1]
 
 def nota(f, n, dec=1.2):
     tt = np.arange(n) / SR
@@ -99,7 +109,7 @@ def trilha():
     for c in CORTES:
         ia, ib = int((c - 0.45) * SR), int(c * SR); g[ia:ib] = 0
         g[ia - 2400:ia] = np.minimum(g[ia - 2400:ia], np.linspace(1, 0, 2400))
-    fim = int(482.5 * SR); g[fim:] *= np.linspace(1, 0, N - fim)
+    fim = int((DUR - 1.5) * SR); g[fim:] *= np.linspace(1, 0, N - fim)
     return m * g
 
 def sfx(eventos):
@@ -134,7 +144,7 @@ def rms_env(x, win=0.08):
 
 if __name__ == '__main__':
     eventos = json.load(open(sys.argv[1]))
-    raw = subprocess.run(['ffmpeg', '-v', 'error', '-i', 'narracao/narracao.mp3', '-ac', '1', '-ar', str(SR), '-f', 'f32le', '-'], capture_output=True).stdout
+    raw = subprocess.run(['ffmpeg', '-v', 'error', '-i', ('narracao/narracao_final.mp3' if os.path.exists('narracao/narracao_final.mp3') else 'narracao/narracao.mp3'), '-ac', '1', '-ar', str(SR), '-f', 'f32le', '-'], capture_output=True).stdout
     v = np.frombuffer(raw, np.float32).astype(np.float64); v = np.pad(v, (0, max(0, N - len(v))))[:N]
     env = rms_env(v) + 1e-4; alvo = np.percentile(env[env > 0.01], 70)
     v = np.tanh(v * np.clip((alvo / env) ** 0.45, 0.6, 2.2) * 1.1) * 0.9

@@ -5,6 +5,20 @@ Coloque assim:
 - PNG sem fundo em `recortes/`;
 - vídeos baixados em `fontes/` (com o número do item no nome do arquivo, ex.: `V07_holanda_brasil_2010.mp4`).
 
+## Situação do material (21/12)
+- **Recebido:**
+  - narração (9:30);
+  - fotos F01–F05 e F07–F24;
+  - imagens de IA P01–P12;
+  - logos das Copas 2006–2026, Copa América 2019 e Pequim 2008;
+  - escudos (AFA, Espanha, França, Alemanha, Holanda, Bélgica, Croácia, Chile, Itália);
+  - vídeos V07–V26.
+- **Falta:**
+  - **F06** (Messi passando ao lado da taça em 2014);
+  - **P13** e **P14** (imagens de IA);
+  - **vídeos V01–V06** (Sub-20 2005, Messi criança, gol contra a Sérvia, gol do Henry, Copa América 2007, Olimpíadas 2008).
+- **Observação:** a "bola de ouro genérica" tem marca d'água do site Pngtree. Não vou usar; a contagem das 8 Bolas de Ouro é feita com número gigante.
+
 ## 0. O que já temos no acervo (não precisa mandar)
 - Escudo da CBF, escudo do Barcelona e escudo da Noruega.
 - Neymar: 3 fotos e PNG (Santos comemorando, Santos de frente, Seleção).
