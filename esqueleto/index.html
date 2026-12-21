@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><title>Esqueleto: teste de movimentos</title>
+<style>html,body{margin:0;background:#111;overflow:hidden}canvas{display:block}</style></head>
+<body><canvas id="c" width="1920" height="1080"></canvas>
+<script src="../cerebro/7-motor/ferramentas/curvas.js"></script>
+<script src="esqueleto.js"></script>
+<script src="desenho.js"></script>
+<script src="movimentos.js"></script>
+<script>
+const cv=document.getElementById('c'),c=cv.getContext('2d');
+const q=new URLSearchParams(location.search),REFS=q.get('refs');
+const imgs={};
+if(REFS)MOV.BLOCOS.forEach(b=>{const n=String(b.n).padStart(2,'0'),i=new Image();i.src=REFS+'/'+n+'.jpg';imgs[b.n]=i});
+function fundo(){const g=c.createLinearGradient(0,0,0,1080);g.addColorStop(0,'#2e3850');g.addColorStop(1,'#1a2030');c.fillStyle=g;c.fillRect(-100,-100,2120,1280);
+ c.strokeStyle='rgba(255,255,255,.05)';c.lineWidth=1;for(let x=-100;x<2100;x+=80){c.beginPath();c.moveTo(x,-100);c.lineTo(x,1000);c.stroke()}for(let y=40;y<1000;y+=80){c.beginPath();c.moveTo(-100,y);c.lineTo(2100,y);c.stroke()}
+ c.fillStyle='#202736';c.fillRect(-100,1000,2120,200);c.strokeStyle='rgba(255,255,255,.25)';c.lineWidth=3;c.beginPath();c.moveTo(-100,1000);c.lineTo(2100,1000);c.stroke()}
+function texto(t){const b=MOV.BLOCOS.find(b=>t>=b.t0&&t<b.t1)||MOV.BLOCOS[MOV.BLOCOS.length-1];
+ c.fillStyle='rgba(10,12,18,.78)';c.beginPath();c.roundRect(40,36,640,132,18);c.fill();
+ c.fillStyle='#ffb347';c.font='bold 30px sans-serif';c.fillText(b.titulo==='Fim'?'Fim do teste':`${String(b.n).padStart(2,'0')} / ${MOV.BLOCOS.length-1}`,68,84);
+ c.fillStyle='#fff';c.font='bold 40px sans-serif';c.fillText(b.titulo==='Fim'?'Esqueleto: 16 movimentos':b.titulo,68,140);
+ if(b.curvas){c.fillStyle='rgba(10,12,18,.78)';c.beginPath();c.roundRect(40,182,640,84,12);c.fill();c.fillStyle='#9fd3ff';c.font='26px sans-serif';c.fillText(`ref. ${b.ref} do seu vídeo`,62,216);c.fillText(`curvas: ${b.curvas}`,62,252)}
+ const im=imgs[b.n];if(im&&im.complete&&im.naturalWidth){c.fillStyle='rgba(10,12,18,.78)';c.fillRect(40,290,640,404);c.drawImage(im,52,302,616,347);c.fillStyle='#fff';c.font='24px sans-serif';c.fillText('referência (seu vídeo)',52,680)}
+ c.fillStyle='rgba(255,255,255,.45)';c.font='22px sans-serif';c.fillText('esqueleto de teste · sem desenho · cada peça vira um recorte do personagem',40,1055)}
+window.DURACAO=MOV.DURACAO;
+window.desenha=function(t){
+ c.setTransform(1,0,0,1,0,0);c.clearRect(0,0,1920,1080);
+ /* câmera na mão: balanço leve */
+ const sx=5*Math.sin(t*.7)+2*Math.sin(t*1.9),sy=3*Math.sin(t*.9+1),z=1+.006*Math.sin(t*.45);
+ c.setTransform(z,0,0,z,960*(1-z)+sx,540*(1-z)+sy);
+ fundo();
+ const E=MOV.estado(t);
+ /* quem encosta no outro é desenhado por cima */
+ const toca=id=>Object.values(E[id].pose.ik||{}).some(a=>String(a.alvo).includes('.'));
+ for(const id of['A','B'].sort((a,b)=>toca(a)-toca(b)))DESENHO.personagem(c,MOV.CH[id],E[id].pose);
+ c.setTransform(1,0,0,1,0,0);texto(t);
+};
+window.pronto=()=>Object.values(imgs).every(i=>i.complete);
+if(!q.has('render')){const t0=performance.now();(function loop(){desenha(((performance.now()-t0)/1000)%MOV.DURACAO);requestAnimationFrame(loop)})()}
+</script></body></html>
