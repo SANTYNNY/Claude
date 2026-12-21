@@ -1,5 +1,5 @@
 {
- "total": 182,
+ "total": 186,
  "itens": [
   {
    "arquivo": "LEIA.md",
@@ -268,6 +268,32 @@
    "transparente": false
   },
   {
+   "arquivo": "pessoas/messi/png/f01_messi_amarelo.png",
+   "categoria": "pessoas",
+   "nome": "f01_messi_amarelo",
+   "kb": 854,
+   "pessoa": "messi",
+   "tipo": "png",
+   "dim": [
+    2000,
+    1332
+   ],
+   "transparente": true
+  },
+  {
+   "arquivo": "pessoas/messi/png/f25_messi_bola_de_ouro.png",
+   "categoria": "pessoas",
+   "nome": "f25_messi_bola_de_ouro",
+   "kb": 243,
+   "pessoa": "messi",
+   "tipo": "png",
+   "dim": [
+    888,
+    592
+   ],
+   "transparente": true
+  },
+  {
    "arquivo": "pessoas/messi/png/sem-indice.png",
    "categoria": "pessoas",
    "nome": "sem-indice",
@@ -290,6 +316,32 @@
    "dim": [
     678,
     452
+   ],
+   "transparente": false
+  },
+  {
+   "arquivo": "pessoas/messi/fotos/f01_messi_brasil.jpg",
+   "categoria": "pessoas",
+   "nome": "f01_messi_brasil",
+   "kb": 490,
+   "pessoa": "messi",
+   "tipo": "fotos",
+   "dim": [
+    2000,
+    1332
+   ],
+   "transparente": false
+  },
+  {
+   "arquivo": "pessoas/messi/fotos/f25_messi_bola_de_ouro.jpg",
+   "categoria": "pessoas",
+   "nome": "f25_messi_bola_de_ouro",
+   "kb": 88,
+   "pessoa": "messi",
+   "tipo": "fotos",
+   "dim": [
+    888,
+    592
    ],
    "transparente": false
   },

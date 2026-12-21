@@ -216,6 +216,8 @@ F02, F03, F05, F08, F11, F12, F13, F14, F16 = [ft(n) for n in (
     'F02_messi_comemora_barca', 'F03_messi_crianca_newells', 'F05_messi_banco_2006', 'F08_messi_taca_2022',
     'F11_ronaldo', 'F12_ronaldinho', 'F13_kaka', 'F14_adriano', 'F16_neymar_santos')]
 P01, P05, P08 = ai('P01_campinho'), ai('P05_entra_2006'), ai('P08_maracana_final_2014')
+POLS = [(polaroid(F11, 400, 'Ronaldo', fx=0.47, fy=0.2), -640, -40, -6), (polaroid(F12, 400, 'Ronaldinho', fx=0.52, fy=0.22), -215, 40, 4),
+        (polaroid(F13, 400, 'Kaká', fx=0.56, fy=0.2), 215, -40, -3), (polaroid(F14, 400, 'Adriano', fx=0.56, fy=0.18), 640, 40, 5)]
 POL_KAKA = polaroid(F13, 520, 'Kaká, 2007', ang=-4, fx=0.56, fy=0.2)
 
 # ================= bloco 1: gancho =================
@@ -260,16 +262,14 @@ def G_imagina(t, tl):  # 12.48-15.80 "Imagina um mundo onde o Lionel Messi nasce
     return gigante(f, t, 14.90, 'NASCEU NO BRASIL?', 0, 370, 100, VERDE, 0.03)
 
 def H_garoto(t, tl):  # 15.80-17.42 "O mesmo garoto baixinho"
-    f = fcheia(F03, tl, 1.6, 0.43, 0.18)
-    return legenda(f, t, 15.9, 'O MESMO GAROTO')
+    return fcheia(F03, tl, 1.6, 0.43, 0.18)
 
 def I_canhota(t, tl):  # 17.42-18.70 "a mesma canhota"
     f = vid('V25', 132.0, tl, 1.3)
-    return legenda(f, t, 17.5, 'A MESMA CANHOTA')
+    return f
 
 def J_bola(t, tl):  # 18.70-21.16 "a mesma cabeça baixa conduzindo a bola"
-    f = ia(fcheia(P01, tl, 2.5, 0.33, 0.38))
-    return legenda(f, t, 18.8, 'A MESMA CABEÇA BAIXA', 'CONDUZINDO A BOLA')
+    return fcheia(P01, tl, 2.5, 0.33, 0.38)
 
 def K_fronteira(t, tl):  # 21.16-23.92 "Só que nascido do lado de cá da fronteira."
     f = cena(tl, 'kraft', [(0, -60, 0, 1.0), (2.8, 60, 0, 1.03)])
@@ -301,7 +301,7 @@ def M_ultima(t, tl):  # 28.48-32.80 "Porque o Brasil ganhou a última bola de ou
 
 def N_oito(t, tl):  # 32.80-35.54 "E esse cara sozinho tem oito."
     f = cena(tl, 'lousa', [(0, 0, 0, 1.0), (2.7, 0, 0, 1.03)])
-    f = subir(f, t, 32.80, grande('F02_messi_comemora_barca', 960), W * 0.27, 960)
+    f = subir(f, t, 32.80, grande('F25_messi_bola_de_ouro', 980), W * 0.29, 980)
     f = contador(f, t, 33.40, 34.38, 0, 8, 520, -80, 480, BRANCO)
     f = gigante(f, t, 34.44, 'BOLAS DE OURO', 540, 250, 88, AMAR, 0.03)
     dx, dy = tremer(t, 34.38, 22); return deslocar(f, dx, dy)
@@ -322,32 +322,32 @@ def rotulo_mundo(f, t, t0, rgba, x, y, ang=0):
     return por(f, rgba, x, y, 1.0, ang, cl((t - t0) / 0.1))
 
 def P_verdade(t, tl):  # 41.28-43.56 "Primeiro, o que aconteceu de verdade."
-    f = fcheia(F05, tl, 2.3, 0.48, 0.22)
-    return legenda(f, t, 41.4, 'PRIMEIRO:', 'O QUE ACONTECEU DE VERDADE')
+    return fcheia(F05, tl, 2.3, 0.48, 0.22)
 
 def Q_muda(t, tl):  # 43.56-47.02 "E depois, o que muda quando o Messi veste a amarelinha."
-    f = ia(fcheia(P05, tl, 3.5, 0.55, 0.3))
-    return legenda(f, t, 43.7, 'DEPOIS:', 'O QUE MUDA COM O MESSI DE AMARELINHA')
+    return fcheia(P05, tl, 3.5, 0.55, 0.3)
 
 def R_aviso(t, tl):  # 47.02-49.76 "E já te aviso, nem tudo dá certo."
     f = escuro(fcheia(P08, tl, 2.7, 0.5, 0.45, pbk=0.6), 0.6)
     f = texto_tela(f, t, 48.14, 'NEM TUDO', H * 0.30, 170, BRANCO)
     f = texto_tela(f, t, 48.72, 'DÁ CERTO', H * 0.50, 230, VERM)
-    return ia(f)
+    return f
 
 def S_inscreve(t, tl):  # 49.76-56.04 like + inscrição
-    tela(); ox, oy, z = caminho(tl, [(0, 0, -20, 1.0), (6.3, 0, 10, 1.03)])
-    f = mesa('kraft', ox, oy, z)
-    f = maquina(f, t, 49.78, 'MAS ANTES')
-    f = subir(f, t, 49.76, grande('F01_messi_amarelo', 900), W * 0.26, 900)
+    # vídeo sempre rodando atrás do pedido de inscrição (pedido do usuário)
+    # só o vídeo + botão de inscrição, sem foto nem PNG (pedido do usuário)
+    f = escuro(vid('V18', 131.0, tl, 6.4), 0.8)
     fr, fps = clip('inscreva', 0, 9.2, 1920)
     q = fr[min(int((tl + 0.6) * fps), len(fr) - 1)]
-    return colar(f, chroma(q), W * 0.72, H / 2 + 240, 0.85)
+    return colar(f, chroma(q), W / 2, H / 2 + 240, 0.85)
 
 # ================= bloco 2: quem já estava no Brasil =================
 def T_epoca(t, tl):  # 56.04-59.96 "Agora, pensa em quem já estava jogando no Brasil nessa época."
-    f = card('V22', 0.5, tl, 4.0)
-    return legenda(f, t, 57.2, 'QUEM JÁ ESTAVA AQUI', 'SELEÇÃO, ANOS 2000')
+    f = cena(tl, 'cortica', [(0, -60, 0, 1.0), (4.0, 60, 0, 1.04)])
+    f = maquina(f, t, 56.06, 'SELEÇÃO BRASILEIRA, ANOS 2000', 46, 26, (30, 20, 14))
+    for i, (p, x, y, a) in enumerate(POLS):
+        f = cair(f, t, 56.04 + i * 0.32, p, x, y, a, 1.0)
+    return f
 
 def U_ronaldo(t, tl):  # 59.96-61.54
     return legenda(fcheia(F11, tl, 1.6, 0.47, 0.18), t, 60.1, 'RONALDO FENÔMENO')

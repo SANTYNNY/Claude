@@ -128,4 +128,11 @@ Depois rode `gerar_acervo.py` e registre neste documento o que o usuário aprovo
   - **Vídeos em tela cheia com vinheta de desfoque mais forte** em volta (bordas desfocadas e um pouco escuras) e **filtro próprio, natural**: sombras levemente frias, luzes quentes, pouco mais de contraste e saturação (`filtro_video`).
   - **Logo do canal com ~20% de opacidade** (`acabar_logo`).
   - **Fotos com efeito 3D (2.5D)**: pessoa recortada (u2net) na frente, fundo sem a pessoa (inpaint) atrás; o fundo anda devagar para um lado e a pessoa cresce e anda para o outro (`foto3d`, arquivos em `recortes/3d/<nome>_frente.png` e `_fundo.jpg`).
-  - "E se": vídeo real em P&B até a revelação, que vem em cor ("é amarela"); imagens de IA sempre com o selo "IMAGEM GERADA POR IA".
+  - "E se": vídeo real em P&B até a revelação, que vem em cor ("é amarela").
+  - **Sem selo "IMAGEM GERADA POR IA" na tela** (o usuário não quer). Em troca, marcar "conteúdo alterado ou sintético" no YouTube Studio ao publicar.
+  - **Legenda amarela/preta só em momentos-chave**: nome de jogador, cidade ou algo muito importante. Não colocar em toda cena.
+  - **Parte do "se inscreva"/like: só um vídeo rodando** (qualquer cena do vídeo) com o botão de inscrição por cima. Sem foto, sem PNG.
+  - Número importante com foto do momento: "8 Bolas de Ouro" mostra o Messi segurando a Bola de Ouro.
+  - **Música agitada** (~140 bpm, bumbo em todo tempo) do começo até o pedido de inscrição (`'agitada'` no audio_completo.py).
+  - Mudar só o que o usuário pedir; o que ele aprovou (ex.: movimento 3D das fotos) fica como está.
+  - Marca d'água de outros canais: não remover; trocar o trecho por outra fonte ou por colagem (V22 virou polaroids).

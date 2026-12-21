@@ -17,8 +17,8 @@ def lp(x, fc, o=2): return sosfilt(butter(o, fc, 'low', fs=SR, output='sos'), x)
 def hp(x, fc, o=2): return sosfilt(butter(o, fc, 'high', fs=SR, output='sos'), x)
 def bp(x, a, b, o=2): return sosfilt(butter(o, [a, b], 'band', fs=SR, output='sos'), x)
 
-BLOCOS = [(0, 12.48, 'tensa'), (12.48, 49.76, 'suspense'), (49.76, 56.04, 'epica'), (56.04, 77.5, 'epica')]
-CORTES = [9.18, 47.02]   # silêncio curto antes da virada
+BLOCOS = [(0, 56.04, 'agitada'), (56.04, 77.5, 'epica')]
+CORTES = [9.18]   # silêncio curto antes da virada
 IMPACTOS = [(6.74, 0.55), (11.22, 0.5), (14.32, 0.3), (34.38, 0.45), (48.72, 0.35)]
 LUZ = [6.74, 11.22]
 _EM = 'dados/emendas.json'
@@ -82,6 +82,29 @@ def secao(kind, a, b):
         for k in np.arange(np.ceil(a / (4 / 3)) * 4 / 3, b, 4 / 3):
             i = int((k - a) * SR); L = min(int(0.5 * SR), n - i)
             if L > 0: x[i:i + L] += kick(L) * 0.6
+    elif kind == 'agitada':  # ~140 bpm: bumbo em todo tempo, palma no 2 e 4, chimbal no contratempo, baixo em colcheias e arpejo
+        bt = 60 / 140; prog = [(110.0, 130.81, 164.81), (87.31, 110.0, 130.81), (130.81, 164.81, 196.0), (98.0, 123.47, 146.83)]
+        for j, k in enumerate(np.arange(np.ceil(a / bt) * bt, b, bt)):
+            i = int((k - a) * SR); L = min(int(0.35 * SR), n - i)
+            if L <= 0: continue
+            nb = int(round(k / bt))
+            x[i:i + L] += kick(L) * 1.0
+            if nb % 2 == 1:
+                x[i:i + L] += bp(rng.normal(0, 1, L), 900, 4000) * np.exp(-np.arange(L) / SR * 22) * 0.6
+            ih = i + int(bt / 2 * SR); Lh = min(int(0.06 * SR), n - ih)
+            if Lh > 0: x[ih:ih + Lh] += hp(rng.normal(0, 1, Lh), 7000, 4) * np.exp(-np.arange(Lh) / SR * 70) * 0.35
+            ch = prog[(nb // 8) % 4]
+            for h in range(2):
+                ib = i + int(h * bt / 2 * SR); Lb = min(int(bt / 2 * SR), n - ib)
+                if Lb <= 0: continue
+                tb = np.arange(Lb) / SR
+                x[ib:ib + Lb] += lp(2 * ((tb * ch[0] / 2) % 1) - 1, 380, 2) * 0.35 * np.exp(-tb * 5)
+            for h in range(4):
+                ia_ = i + int(h * bt / 4 * SR); La = min(int(bt / 4 * SR), n - ia_)
+                if La <= 0: continue
+                ta = np.arange(La) / SR
+                x[ia_:ia_ + La] += np.sin(2 * np.pi * ch[h % 3] * 4 * ta) * np.exp(-ta * 18) * 0.06
+        x += lp(sum(2 * ((t * f) % 1) - 1 for f in (220.0, 261.63, 329.63)), 900, 2) * 0.06
     elif kind == 'emocional':
         acordes = [(220.0, 261.63, 329.63, 440.0), (174.61, 220.0, 261.63, 349.23), (130.81, 196.0, 261.63, 329.63), (196.0, 246.94, 293.66, 392.0)]
         passo = 0.43
