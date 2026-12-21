@@ -78,58 +78,70 @@ O Content ID reconhece a imagem do lance, não o canal que postou. Por isso eu u
 
 Para a final de 2026 (Espanha x Argentina) não achei um bom vídeo de terceiro. Se tiver, mande. Se não, eu uso fotos.
 
-## 4. Prompts de imagem realista (Gemini ou outro gerador)
-Regra: nenhum desses prompts mostra o rosto de uma pessoa real. Rosto de jogador real só entra com foto real (F01 + montagem). Na tela, essas imagens levam a etiqueta "IMAGEM ILUSTRATIVA".
+## 4. Prompts de imagem realista com o Messi (Gemini, Nano Banana ou outro gerador)
+**Para o rosto sair parecido:** anexe junto com o prompt 1 ou 2 fotos reais do Messi da mesma idade.
+- Criança: foto dele no Newell's.
+- Jovem: foto de 2005–2006.
+- Adulto: foto atual.
 
-Formato: 16:9, horizontal.
+O gerador usa a foto como referência. Sem ela, muitos recusam o nome ou erram o rosto.
 
-**P01: camisa 10 amarela no vestiário (gancho e fecho)**
-> Photorealistic photo of a yellow Brazil-style football jersey with green collar and the number 10 on the back, hanging alone in a dark stadium locker room, dramatic spotlight from above, dust in the air, shallow depth of field, cinematic, 16:9, no logos, no text other than the number 10.
+**Regra do canal:** essas imagens entram com a etiqueta **"IMAGEM GERADA POR IA"** no canto, igual a um "e se". Assim ninguém acha que é foto real, e o vídeo fica protegido.
 
-**P02: o garoto baixinho de costas (bloco 4)**
-> Photorealistic photo of a small, skinny 11-year-old boy seen from behind, wearing a faded yellow shirt with number 10, standing on a dusty street football pitch in a Brazilian neighborhood at sunset, ball at his feet, warm golden light, cinematic, 16:9, face not visible.
+Formato: 16:9 horizontal. A camisa do Brasil vai sem o escudo da CBF e sem marca de fornecedor: os geradores costumam recusar logos, e eu coloco o escudo na edição se precisar.
 
-**P03: a clínica e o tratamento (bloco 4)**
-> Photorealistic close-up of a pediatric growth hormone injection pen and medicine boxes on a simple clinic table, a child's small hand with a football wristband resting next to it, soft window light, documentary style, 16:9, no readable brand names.
+**P01: Messi adulto com a camisa do Brasil, estádio (gancho e capa)**
+> Photorealistic photo of Lionel Messi (use the reference photo for his face), age 35, wearing a yellow Brazil-style football jersey with a green collar and number 10, no logos, standing on the pitch of a packed stadium at night, fans in yellow behind him, confident look at the camera, floodlights, shallow depth of field, sports photography, 16:9.
 
-**P04: peneira na Vila (bloco 4)**
-> Photorealistic wide shot of a youth football trial on a grass pitch in a small old Brazilian stadium with white and black stands, dozens of kids in bibs, coaches with clipboards, one very short kid dribbling past two taller kids, seen from a distance so no faces are recognizable, afternoon light, 16:9.
+**P02: Messi comemorando gol de amarelo (gancho)**
+> Photorealistic sports photo of Lionel Messi (reference photo for the face) celebrating a goal with arms wide open, wearing a yellow jersey with green collar and number 10, no logos, screaming with joy, stadium crowd in yellow blurred behind, confetti in the air, night game, 16:9.
 
-**P05: Maracanã lotado de amarelo (bloco 7)**
-> Photorealistic aerial view of a huge football stadium in Rio de Janeiro at night, completely full of fans in yellow shirts, flares and flags, the pitch lit by floodlights, epic atmosphere, 16:9, no logos.
+**P03: Messi criança no Brasil, campinho de terra (bloco 4)**
+> Photorealistic photo of young Lionel Messi at 11 years old (use the childhood reference photo), small and skinny, wearing a faded yellow shirt with number 10, dribbling a ball on a dusty street football pitch in a Brazilian neighborhood at sunset, houses and power lines in the background, warm golden light, documentary style, 16:9.
 
-**P06: sofá e TV (bloco 10)**
-> Photorealistic photo from behind of a man sitting alone on a sofa in a dark living room watching a football match on a big TV, wearing a yellow number 10 shirt, his hands on his head in frustration, the TV glow lighting the room, cinematic, 16:9, face not visible.
+**P04: Messi criança no consultório (bloco 4)**
+> Photorealistic photo of young Lionel Messi at 11 years old (childhood reference photo), sitting on a clinic bed holding a football, a doctor measuring his height on a wall chart, simple Brazilian clinic in the early 2000s, soft window light, gentle and hopeful mood, 16:9.
 
-**P07: mapa da América do Sul (bloco 8)**
-> Photorealistic old paper map of South America on a wooden table, Brazil and Argentina highlighted, a red string connecting Rosario and Santos, a vintage football resting on the map, warm light, top-down view, 16:9.
+**P05: Menino da Vila (bloco 4)**
+> Photorealistic photo of Lionel Messi at 13 years old (childhood reference photo), wearing a white football kit with black details, no logos, smiling on the pitch of a small old stadium with black and white stands, holding a ball under his arm, early 2000s look, 16:9.
 
-**P08: bar lotado discutindo (fecho, "a maior briga de bar")**
-> Photorealistic photo of a crowded Brazilian corner bar at night, friends in football shirts arguing and pointing at a TV, beer bottles on plastic tables, warm lights, motion and energy, faces blurred by motion, 16:9.
+**P06: Messi jovem na Copa de 2006, no banco de amarelo (bloco 5)**
+> Photorealistic photo of 18-year-old Lionel Messi (reference photo from 2005-2006), long hair, wearing a yellow jersey with green collar and a blue training bib, no logos, sitting on the substitutes' bench of a World Cup stadium, looking at the pitch with hunger, 2006 photo style, 16:9.
 
-**Montagem do Messi de amarelo:** eu faço na edição com a foto real (F01), pintando a camisa, e coloco a etiqueta "MONTAGEM". Se quiser tentar no Gemini com a foto que você mandar, o prompt é:
-> Edit this photo: change only the shirt to a plain yellow football jersey with a green collar and the number 10. Keep the face, hair, pose and background exactly the same. Photorealistic.
+**P07: Messi e Neymar juntos de amarelo (blocos 7 e 9)**
+> Photorealistic photo of Lionel Messi and Neymar (use reference photos for both faces) side by side in yellow jerseys with green collars, Messi with number 10 and Neymar with number 11, no logos, walking out of the stadium tunnel before a World Cup match, intense focus, dramatic stadium light, 16:9.
 
-## 5. Prompts de vídeo de 8 segundos (Flow)
-Os mesmos cuidados: sem rosto de pessoa real.
+**P08: Messi com 39 anos, no sofá vendo Brasil x Noruega (bloco 10)**
+> Photorealistic photo of Lionel Messi at 39 years old (recent reference photo), with a beard, wearing a casual yellow Brazil-style jersey with no logos, sitting on a sofa in a cozy living room at night, watching a football match on a big TV, hands on his head in frustration, the TV glow lighting his face, 16:9.
 
-**VF01: camisa 10 girando (abertura)**
-> Slow cinematic dolly-in toward a yellow football jersey with green collar and number 10 hanging in a dark locker room, dust floating in a single spotlight, the jersey gently moving as if by a breeze, dramatic, 8 seconds, photorealistic.
+**P09: Messi segurando a Bola de Ouro de amarelo (bloco 2)**
+> Photorealistic photo of Lionel Messi (reference photo) in a black suit at a gala ceremony, holding a golden ball trophy, with a small yellow and green pin on his lapel, elegant stage lights, 16:9.
 
-**VF02: garoto driblando na rua (bloco 4)**
-> Tracking shot at ground level following a very small boy, seen from behind and from the side, dribbling a ball past two taller kids on a dusty Brazilian street pitch at golden hour, fast close dribbles with the left foot, dust kicked up, photorealistic, 8 seconds, face never shown clearly.
+**P10: camisa 10 amarela no vestiário (sem pessoa, transição)**
+> Photorealistic photo of a yellow football jersey with green collar and number 10 hanging alone in a dark stadium locker room, single spotlight, dust in the air, cinematic, 16:9, no logos.
 
-**VF03: torcida explodindo (gancho)**
-> Slow motion shot of a massive stadium crowd in yellow shirts exploding in celebration after a goal, confetti and flares, camera shaking slightly, night floodlights, photorealistic, 8 seconds, no recognizable faces.
+**Montagem com foto real:** continua valendo a F01. Com uma foto real dele de frente, eu pinto a camisa de amarelo na edição. É a opção mais garantida para a capa.
 
-**VF04: chuteira e bola (transição)**
-> Extreme close-up in slow motion of a left football boot striking a ball on wet grass, water droplets flying, stadium lights blurred in the background, photorealistic, 8 seconds.
+## 5. Prompts de vídeo de 8 segundos com o Messi (Flow)
+No Flow, use **"Ingredients to Video"** e anexe 1 foto real do Messi da idade certa como ingrediente, para o rosto bater. As mesmas regras valem: etiqueta "GERADO POR IA" e camisa sem logos.
 
-**VF05: TV no sofá (bloco 10)**
-> Static shot from behind a man in a yellow number 10 shirt sitting on a sofa in a dark room, watching a football match on TV; he stands up angrily and puts his hands on his head as the TV light flickers, photorealistic, 8 seconds, face not visible.
+**VF01: Messi de amarelo saindo do túnel (abertura)**
+> Cinematic slow motion: Lionel Messi wearing a yellow jersey with green collar and number 10, no logos, walks out of a stadium tunnel into bright floodlights, the crowd in yellow roaring, camera tracking backwards in front of him, confident expression, photorealistic, 8 seconds.
 
-**VF06: taça e medalha de prata (bloco 6)**
-> Slow push-in on a silver medal lying on a locker room bench next to a yellow number 10 shirt, a golden trophy reflected and blurred in the background, moody low light, photorealistic, 8 seconds, no logos.
+**VF02: Messi criança driblando no campinho (bloco 4)**
+> Tracking shot at ground level: 11-year-old Lionel Messi, small and skinny, in a faded yellow shirt with number 10, dribbles past two taller kids on a dusty Brazilian street pitch at golden hour, quick touches with his left foot, dust flying, kids laughing, photorealistic, 8 seconds.
+
+**VF03: Messi faz o gol e comemora de amarelo (gancho)**
+> Photorealistic: Lionel Messi in a yellow jersey with number 10, no logos, cuts inside from the right and curls a left-footed shot into the top corner, then runs to the corner flag with arms open as the yellow crowd explodes, night World Cup stadium, handheld camera, 8 seconds.
+
+**VF04: Messi jovem entra em campo na Copa de 2006 (bloco 5)**
+> Photorealistic, 2006 broadcast look: 18-year-old Lionel Messi with long hair takes off his training bib on the sideline, wearing a yellow jersey with green collar and number 19, no logos, the fourth official raises the substitution board, he runs onto the pitch, 8 seconds.
+
+**VF05: Messi com 39 anos no sofá (bloco 10)**
+> Photorealistic: Lionel Messi at 39 with a beard, in a yellow jersey with no logos, sits on a sofa at night watching a football match on TV; he stands up, puts his hands on his head and talks to the TV in frustration, the TV light flickering on his face, 8 seconds.
+
+**VF06: Messi beija a taça de amarelo (fecho, "e se")**
+> Photorealistic slow motion: Lionel Messi in a yellow jersey with green collar and number 10, no logos, kneels on the pitch at night holding a golden World Cup-style trophy, kisses it as confetti falls, the crowd in yellow behind him, 8 seconds.
 
 ## 6. Áudio
 - Narração: `narracao/narracao.mp3`, gravada a partir de `texto_para_narrar.txt`.
