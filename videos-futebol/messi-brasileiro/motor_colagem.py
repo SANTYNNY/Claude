@@ -362,11 +362,14 @@ def postit(f, t, t0, linhas, x, y, ang=4, tam=300, cps=13):
     total = sum(len(l) for l in linhas); n = int(max(0, t - t0 - 0.25) * cps)
     if n > 0:
         im = Image.fromarray(base); d = ImageDraw.Draw(im)
-        fn = fonte(F_MAO, int(tam * 0.17)); lh = int(tam * 0.24); rest = n
+        sz = int(tam * 0.17); fn = fonte(F_MAO, sz)
+        while sz > 12 and max(fn.getlength(l) for l in linhas) > tam * 0.8:
+            sz -= 2; fn = fonte(F_MAO, sz)
+        lh = int(sz * 1.4); rest = n
         y0 = (tam - lh * len(linhas)) / 2 + 8
         for i, l in enumerate(linhas):
             if rest <= 0: break
-            d.text((tam * 0.1, y0 + i * lh), l[:rest], font=fn, fill=TINTA + (255,)); rest -= len(l)
+            d.text(((tam - fn.getlength(l)) / 2, y0 + i * lh), l[:rest], font=fn, fill=TINTA + (255,)); rest -= len(l)
         base = np.array(im)
     base = com_sombra(base, 9, 6, 12, 0.45)
     return por(f, base, x, y - (1 - oexpo(k)) * 40, 1.2 - 0.2 * oexpo(k), ang, cl(k * 3), (1 - cl(k)) * 5)

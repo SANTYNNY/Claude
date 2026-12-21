@@ -13,7 +13,7 @@ Nomes: minúsculas, sem acento, palavras com hífen (ex.: vinicius-junior, real-
 import os, sys, shutil, subprocess, unicodedata, re
 A = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..', '6-acervo'))
 def slug(s): s = unicodedata.normalize('NFKD', s).encode('ascii', 'ignore').decode().lower(); return re.sub(r'[^a-z0-9_.-]+', '-', s).strip('-')
-tipo, arq = sys.argv[1], sys.argv[2]; extra = sys.argv[3:]
+tipo, arq = sys.argv[1], sys.argv[2]; extra = [a for a in sys.argv[3:] if not a.startswith('--')]
 ext = os.path.splitext(arq)[1].lower(); base = slug(os.path.splitext(os.path.basename(arq))[0])
 dest = {
  'foto': lambda: f'pessoas/{slug(extra[0])}/fotos/{slug(extra[1]) if len(extra) > 1 else base}{ext}',

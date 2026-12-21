@@ -1,5 +1,5 @@
 {
- "total": 186,
+ "total": 203,
  "itens": [
   {
    "arquivo": "LEIA.md",
@@ -177,6 +177,19 @@
    "transparente": false
   },
   {
+   "arquivo": "pessoas/jogos/fotos/f20_placar_7x1.jpg",
+   "categoria": "pessoas",
+   "nome": "f20_placar_7x1",
+   "kb": 28,
+   "pessoa": "jogos",
+   "tipo": "fotos",
+   "dim": [
+    500,
+    281
+   ],
+   "transparente": false
+  },
+  {
    "arquivo": "pessoas/philippe-coutinho/png/santos.png",
    "categoria": "pessoas",
    "nome": "santos",
@@ -225,6 +238,19 @@
    "dim": [
     600,
     400
+   ],
+   "transparente": false
+  },
+  {
+   "arquivo": "pessoas/henry/fotos/f17_henry.jpg",
+   "categoria": "pessoas",
+   "nome": "f17_henry",
+   "kb": 71,
+   "pessoa": "henry",
+   "tipo": "fotos",
+   "dim": [
+    739,
+    415
    ],
    "transparente": false
   },
@@ -281,6 +307,19 @@
    "transparente": true
   },
   {
+   "arquivo": "pessoas/messi/png/f08_messi_taca_2022_limpo.png",
+   "categoria": "pessoas",
+   "nome": "f08_messi_taca_2022_limpo",
+   "kb": 268,
+   "pessoa": "messi",
+   "tipo": "png",
+   "dim": [
+    1200,
+    720
+   ],
+   "transparente": true
+  },
+  {
    "arquivo": "pessoas/messi/png/f25_messi_bola_de_ouro.png",
    "categoria": "pessoas",
    "nome": "f25_messi_bola_de_ouro",
@@ -290,19 +329,6 @@
    "dim": [
     888,
     592
-   ],
-   "transparente": true
-  },
-  {
-   "arquivo": "pessoas/messi/png/sem-indice.png",
-   "categoria": "pessoas",
-   "nome": "sem-indice",
-   "kb": 342,
-   "pessoa": "messi",
-   "tipo": "png",
-   "dim": [
-    1087,
-    706
    ],
    "transparente": true
   },
@@ -333,6 +359,123 @@
    "transparente": false
   },
   {
+   "arquivo": "pessoas/messi/fotos/f02_messi_comemora_barca.jpg",
+   "categoria": "pessoas",
+   "nome": "f02_messi_comemora_barca",
+   "kb": 152,
+   "pessoa": "messi",
+   "tipo": "fotos",
+   "dim": [
+    1087,
+    706
+   ],
+   "transparente": false
+  },
+  {
+   "arquivo": "pessoas/messi/fotos/f03_messi_crianca_newells.jpg",
+   "categoria": "pessoas",
+   "nome": "f03_messi_crianca_newells",
+   "kb": 175,
+   "pessoa": "messi",
+   "tipo": "fotos",
+   "dim": [
+    984,
+    554
+   ],
+   "transparente": false
+  },
+  {
+   "arquivo": "pessoas/messi/fotos/f04_messi_sub20_2005.jpg",
+   "categoria": "pessoas",
+   "nome": "f04_messi_sub20_2005",
+   "kb": 116,
+   "pessoa": "messi",
+   "tipo": "fotos",
+   "dim": [
+    739,
+    415
+   ],
+   "transparente": false
+  },
+  {
+   "arquivo": "pessoas/messi/fotos/f05_messi_banco_2006.jpg",
+   "categoria": "pessoas",
+   "nome": "f05_messi_banco_2006",
+   "kb": 62,
+   "pessoa": "messi",
+   "tipo": "fotos",
+   "dim": [
+    739,
+    415
+   ],
+   "transparente": false
+  },
+  {
+   "arquivo": "pessoas/messi/fotos/f07_messi_chora_2016.jpg",
+   "categoria": "pessoas",
+   "nome": "f07_messi_chora_2016",
+   "kb": 150,
+   "pessoa": "messi",
+   "tipo": "fotos",
+   "dim": [
+    1280,
+    720
+   ],
+   "transparente": false
+  },
+  {
+   "arquivo": "pessoas/messi/fotos/f08_messi_taca_2022.jpg",
+   "categoria": "pessoas",
+   "nome": "f08_messi_taca_2022",
+   "kb": 264,
+   "pessoa": "messi",
+   "tipo": "fotos",
+   "dim": [
+    1200,
+    720
+   ],
+   "transparente": false
+  },
+  {
+   "arquivo": "pessoas/messi/fotos/f09_messi_chora_2026.jpg",
+   "categoria": "pessoas",
+   "nome": "f09_messi_chora_2026",
+   "kb": 84,
+   "pessoa": "messi",
+   "tipo": "fotos",
+   "dim": [
+    740,
+    407
+   ],
+   "transparente": false
+  },
+  {
+   "arquivo": "pessoas/messi/fotos/f10_guardanapo.jpg",
+   "categoria": "pessoas",
+   "nome": "f10_guardanapo",
+   "kb": 62,
+   "pessoa": "messi",
+   "tipo": "fotos",
+   "dim": [
+    750,
+    421
+   ],
+   "transparente": false
+  },
+  {
+   "arquivo": "pessoas/messi/fotos/f24_messi_neymar_barca.jpg",
+   "categoria": "pessoas",
+   "nome": "f24_messi_neymar_barca",
+   "kb": 204,
+   "pessoa": "messi",
+   "tipo": "fotos",
+   "dim": [
+    1296,
+    729
+   ],
+   "transparente": false
+  },
+  {
    "arquivo": "pessoas/messi/fotos/f25_messi_bola_de_ouro.jpg",
    "categoria": "pessoas",
    "nome": "f25_messi_bola_de_ouro",
@@ -346,15 +489,15 @@
    "transparente": false
   },
   {
-   "arquivo": "pessoas/messi/fotos/sem-indice.jpg",
+   "arquivo": "pessoas/robinho/fotos/f15_robinho_santos.jpg",
    "categoria": "pessoas",
-   "nome": "sem-indice",
-   "kb": 204,
-   "pessoa": "messi",
+   "nome": "f15_robinho_santos",
+   "kb": 75,
+   "pessoa": "robinho",
    "tipo": "fotos",
    "dim": [
-    1296,
-    729
+    620,
+    390
    ],
    "transparente": false
   },
@@ -368,6 +511,19 @@
    "dim": [
     620,
     390
+   ],
+   "transparente": false
+  },
+  {
+   "arquivo": "pessoas/felipe-melo/fotos/f18_felipe_melo.jpg",
+   "categoria": "pessoas",
+   "nome": "f18_felipe_melo",
+   "kb": 196,
+   "pessoa": "felipe-melo",
+   "tipo": "fotos",
+   "dim": [
+    1265,
+    760
    ],
    "transparente": false
   },
@@ -459,6 +615,19 @@
    "dim": [
     950,
     633
+   ],
+   "transparente": false
+  },
+  {
+   "arquivo": "pessoas/gotze/fotos/f21_gotze.jpg",
+   "categoria": "pessoas",
+   "nome": "f21_gotze",
+   "kb": 91,
+   "pessoa": "gotze",
+   "tipo": "fotos",
+   "dim": [
+    620,
+    400
    ],
    "transparente": false
   },
@@ -1048,6 +1217,32 @@
    "transparente": true
   },
   {
+   "arquivo": "pessoas/neymar/fotos/f16_neymar_santos.jpg",
+   "categoria": "pessoas",
+   "nome": "f16_neymar_santos",
+   "kb": 205,
+   "pessoa": "neymar",
+   "tipo": "fotos",
+   "dim": [
+    984,
+    622
+   ],
+   "transparente": false
+  },
+  {
+   "arquivo": "pessoas/neymar/fotos/f19_neymar_caido.jpg",
+   "categoria": "pessoas",
+   "nome": "f19_neymar_caido",
+   "kb": 536,
+   "pessoa": "neymar",
+   "tipo": "fotos",
+   "dim": [
+    1920,
+    1080
+   ],
+   "transparente": false
+  },
+  {
    "arquivo": "pessoas/neymar/fotos/santos-comemora.jpg",
    "categoria": "pessoas",
    "nome": "santos-comemora",
@@ -1152,6 +1347,19 @@
    "transparente": false
   },
   {
+   "arquivo": "pessoas/erling-haaland/fotos/f23_haaland.jpg",
+   "categoria": "pessoas",
+   "nome": "f23_haaland",
+   "kb": 134,
+   "pessoa": "erling-haaland",
+   "tipo": "fotos",
+   "dim": [
+    888,
+    629
+   ],
+   "transparente": false
+  },
+  {
    "arquivo": "pessoas/maresca/png/F13_maresca.png",
    "categoria": "pessoas",
    "nome": "F13_maresca",
@@ -1187,6 +1395,19 @@
    "dim": [
     845,
     475
+   ],
+   "transparente": false
+  },
+  {
+   "arquivo": "pessoas/di-maria/fotos/f22_di_maria.jpg",
+   "categoria": "pessoas",
+   "nome": "f22_di_maria",
+   "kb": 214,
+   "pessoa": "di-maria",
+   "tipo": "fotos",
+   "dim": [
+    1296,
+    729
    ],
    "transparente": false
   },

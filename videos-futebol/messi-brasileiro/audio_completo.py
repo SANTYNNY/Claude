@@ -17,9 +17,11 @@ def lp(x, fc, o=2): return sosfilt(butter(o, fc, 'low', fs=SR, output='sos'), x)
 def hp(x, fc, o=2): return sosfilt(butter(o, fc, 'high', fs=SR, output='sos'), x)
 def bp(x, a, b, o=2): return sosfilt(butter(o, [a, b], 'band', fs=SR, output='sos'), x)
 
-BLOCOS = [(0, 56.04, 'agitada'), (56.04, 77.5, 'epica')]
-CORTES = [9.18]   # silêncio curto antes da virada
-IMPACTOS = [(6.74, 0.55), (11.22, 0.5), (14.32, 0.3), (34.38, 0.45), (48.72, 0.35)]
+BLOCOS = [(0, 56.04, 'agitada'), (56.04, 84.46, 'epica'), (84.46, 118.7, 'tensa'), (118.7, 172.16, 'suspense'),
+          (172.16, 246.9, 'epica'), (246.9, 296.1, 'suspense'), (296.1, 339.18, 'tensa'), (339.18, 381.18, 'emocional'),
+          (381.18, 427.06, 'epica'), (427.06, 470.74, 'tensa'), (470.74, 518.16, 'suspense'), (518.16, 573.0, 'emocional')]
+CORTES = [9.18, 84.3, 198.2, 296.0, 327.0, 412.0, 465.6]   # silêncio curto antes da virada
+IMPACTOS = [(6.74, 0.55), (11.22, 0.5), (14.32, 0.3), (34.38, 0.45), (48.72, 0.35), (84.46, 0.45), (198.44, 0.5), (296.1, 0.5), (327.22, 0.6), (345.66, 0.4), (412.08, 0.45), (465.76, 0.5), (492.24, 0.4), (552.1, 0.4)]
 LUZ = [6.74, 11.22]
 _EM = 'dados/emendas.json'
 EMENDAS = json.load(open(_EM)) if os.path.exists(_EM) else []
