@@ -115,3 +115,13 @@ Peças novas do motor: cabelos `coque` e `topete`; peitos `guardanapo` (listras 
 | `comp1`–`comp3`, `morador` | companheiros e moradores (coro M11) | farda cáqui / camisa bege | — |
 
 Peças novas do motor: cabelos `quepe`, `chapeu`, `grisalho`, `palha`; peitos `farda` (com `remendos`), `mochila`, `terno`, `xadrez`; `barba` (por fazer); objetos `rifle`, `panfleto`, `camera`, `livro`. Regra: quando um personagem envelhece na história, crie uma variante do cartão (`onoda` → `onodaB` → `onodaV`) em vez de mudar o original.
+
+### Projeto "AgendeGo: a prateleira do Rafael" (videos/agendego-rafael)
+| id | Personagem | Desenho | Fichas |
+|---|---|---|---|
+| `rafael` | Rafael, o barbeiro | avental grafite `#2E3340` sobre camisa branca, alças de couro com fivelas de latão, bolso com pente amarelo e tesoura; topete alto penteado para trás com degradê nas laterais; barba por fazer e bigode grosso; objetos: tesoura (abre e fecha), celular com o app, caixa de produtos | `fichas/agendego-rafael-rafael.png` |
+| `cliente` | Caio, o cliente que comentou | camiseta verde `#3E7A6E` listrada, topete curto; objetos: pote de pomada, celular | `fichas/agendego-rafael-cliente.png` |
+| `clienteA`, `clienteB` | clientes na cadeira | capa de corte escura com gola de papel branca e fios de cabelo caídos (`peito:'capa'`), sentados (`sent`) | `fichas/agendego-rafael-clienteA.png` |
+| `espera1`–`espera3` | clientes no banco de espera (coro M11) | vermelho com chapéu, amarelo com coque, azul grisalho; sentados | — |
+
+Peças novas do motor: cabelo `barbeiro` (topete + degradê); peitos `avental` e `capa`; objetos `tesoura`, `celular`, `pomada`; pose sentada `sent:true` (pernas dobradas, pés a 0,29 acima da base do cartão: no assento, use `y = altura do assento − 0,79`).

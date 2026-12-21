@@ -1,7 +1,84 @@
 {
  "gerado_por": "7-motor/ferramentas/gerar_biblioteca_visual.py",
- "total": 217,
+ "total": 226,
  "itens": [
+  {
+   "codigo": "PER-agendego-rafael",
+   "tipo": "personagem",
+   "nome": "Rafael",
+   "projeto": "agendego",
+   "descricao": "papel: o barbeiro · cor: #2E3340 · esc: #1E222C · exp: feliz · pose: parado · hair: barbeiro · peito: avental · bigode: #2a1e1a",
+   "docs": [
+    "2-personagens/elenco.md"
+   ],
+   "imagens": []
+  },
+  {
+   "codigo": "PER-agendego-cliente",
+   "tipo": "personagem",
+   "nome": "Caio",
+   "projeto": "agendego",
+   "descricao": "papel: o cliente que comentou · cor: #3E7A6E · esc: #2B5A50 · exp: neutro · pose: parado · hair: topete · peito: listras",
+   "docs": [
+    "2-personagens/elenco.md"
+   ],
+   "imagens": []
+  },
+  {
+   "codigo": "PER-agendego-clienteA",
+   "tipo": "personagem",
+   "nome": "Cliente na cadeira",
+   "projeto": "agendego",
+   "descricao": "papel: de capa, cortando · cor: #23262E · esc: #15171C · exp: neutro · pose: parado · hair: topete · peito: capa",
+   "docs": [
+    "2-personagens/elenco.md"
+   ],
+   "imagens": []
+  },
+  {
+   "codigo": "PER-agendego-clienteB",
+   "tipo": "personagem",
+   "nome": "Outro cliente na cadeira",
+   "projeto": "agendego",
+   "descricao": "papel: de capa, cortando · cor: #23262E · esc: #15171C · exp: tedio · pose: parado · hair: grisalho · peito: capa",
+   "docs": [
+    "2-personagens/elenco.md"
+   ],
+   "imagens": []
+  },
+  {
+   "codigo": "PER-agendego-espera1",
+   "tipo": "personagem",
+   "nome": "Cliente esperando",
+   "projeto": "agendego",
+   "descricao": "papel: banco de espera · cor: #C8302C · esc: #962420 · exp: tedio · pose: parado · hair: chapeu",
+   "docs": [
+    "2-personagens/elenco.md"
+   ],
+   "imagens": []
+  },
+  {
+   "codigo": "PER-agendego-espera2",
+   "tipo": "personagem",
+   "nome": "Cliente esperando",
+   "projeto": "agendego",
+   "descricao": "papel: banco de espera · cor: #E5B714 · esc: #B88F0E · exp: neutro · pose: parado · hair: coque",
+   "docs": [
+    "2-personagens/elenco.md"
+   ],
+   "imagens": []
+  },
+  {
+   "codigo": "PER-agendego-espera3",
+   "tipo": "personagem",
+   "nome": "Cliente esperando",
+   "projeto": "agendego",
+   "descricao": "papel: banco de espera · cor: #2F5E9E · esc: #22467A · exp: sono · pose: parado · hair: grisalho",
+   "docs": [
+    "2-personagens/elenco.md"
+   ],
+   "imagens": []
+  },
   {
    "codigo": "PER-astro-pipo",
    "tipo": "personagem",
@@ -2068,6 +2145,30 @@
    ],
    "imagens": [
     "4-cenarios/miniaturas/CEN-61_fazenda-no-brasil.jpg"
+   ]
+  },
+  {
+   "codigo": "CEN-62",
+   "tipo": "cenário",
+   "nome": "Barbearia por dentro",
+   "descricao": "Piso xadrez preto e branco, meia parede de azulejo branco e pintura verde-petróleo, tijolo atrás da prateleira de produtos (potes de pomada, frascos de óleo, perfumes, etiquetas de preço), espelho com moldura dourada sobre a bancada (máquina, borrifador, pote de pentes azul, toalhas, suporte de celular), cadeira de barbeiro de couro vermelho e base cromada, banco de espera de madeira, relógio de p",
+   "docs": [
+    "4-cenarios/05-cenarios.md#Acrescentados para novos projetos (não vistos nas referências; seguem as mesmas regras)"
+   ],
+   "imagens": [
+    "4-cenarios/miniaturas/CEN-62_barbearia-por-dentro.jpg"
+   ]
+  },
+  {
+   "codigo": "CEN-63",
+   "tipo": "cenário",
+   "nome": "Sala do cliente à noite",
+   "descricao": "Sofá azul de três lugares com almofada amarela, tapete roxo com borda dourada, abajur de pé aceso (luz quente), mesinha com caneca, quadro, planta, janela grande com prédios de janelas acesas lá fora · Noite (interior): azul frio da janela + âmbar do abajur",
+   "docs": [
+    "4-cenarios/05-cenarios.md#Acrescentados para novos projetos (não vistos nas referências; seguem as mesmas regras)"
+   ],
+   "imagens": [
+    "4-cenarios/miniaturas/CEN-63_sala-do-cliente-a-noite.jpg"
    ]
   },
   {

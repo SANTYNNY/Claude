@@ -1,0 +1,77 @@
+[
+ {
+  "id": "rafael",
+  "nome": "Rafael",
+  "papel": "o barbeiro",
+  "cor": "#2E3340",
+  "esc": "#1E222C",
+  "exp": "feliz",
+  "pose": "parado",
+  "hair": "barbeiro",
+  "peito": "avental",
+  "bigode": "#2a1e1a"
+ },
+ {
+  "id": "cliente",
+  "nome": "Caio",
+  "papel": "o cliente que comentou",
+  "cor": "#3E7A6E",
+  "esc": "#2B5A50",
+  "exp": "neutro",
+  "pose": "parado",
+  "hair": "topete",
+  "peito": "listras"
+ },
+ {
+  "id": "clienteA",
+  "nome": "Cliente na cadeira",
+  "papel": "de capa, cortando",
+  "cor": "#23262E",
+  "esc": "#15171C",
+  "exp": "neutro",
+  "pose": "parado",
+  "hair": "topete",
+  "peito": "capa"
+ },
+ {
+  "id": "clienteB",
+  "nome": "Outro cliente na cadeira",
+  "papel": "de capa, cortando",
+  "cor": "#23262E",
+  "esc": "#15171C",
+  "exp": "tedio",
+  "pose": "parado",
+  "hair": "grisalho",
+  "peito": "capa"
+ },
+ {
+  "id": "espera1",
+  "nome": "Cliente esperando",
+  "papel": "banco de espera",
+  "cor": "#C8302C",
+  "esc": "#962420",
+  "exp": "tedio",
+  "pose": "parado",
+  "hair": "chapeu"
+ },
+ {
+  "id": "espera2",
+  "nome": "Cliente esperando",
+  "papel": "banco de espera",
+  "cor": "#E5B714",
+  "esc": "#B88F0E",
+  "exp": "neutro",
+  "pose": "parado",
+  "hair": "coque"
+ },
+ {
+  "id": "espera3",
+  "nome": "Cliente esperando",
+  "papel": "banco de espera",
+  "cor": "#2F5E9E",
+  "esc": "#22467A",
+  "exp": "sono",
+  "pose": "parado",
+  "hair": "grisalho"
+ }
+]

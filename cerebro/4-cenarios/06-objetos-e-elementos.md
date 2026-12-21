@@ -27,6 +27,9 @@ Todos os objetos são **3D** (não desenhados), com materiais simples e brilhant
 
 ## Objetos de cenário reutilizáveis
 - **Interfaces/telas:** telão de missão (mapa, contagem 3-2-1, "GO" verde em círculo, "NO GO" vermelho), celular com mapa ("No GPS Signal", "Searching..."), tela de bloqueio "5:47", sobreposição de dashcam (● REC, data, MPH)
+- **Celular 3D com tela de app (agendego-rafael):** corpo 3D com borda colorida e tela em `CanvasTexture` 540×1170 redesenhada a cada quadro (`MeshBasicMaterial`, sem tom); estados: abertura com logo, lista "Aproveite e adicione" com toque (círculo que se expande), item marcado e total que sobe com pulso, tela de bloqueio com notificação que desce (V04), chamada final com selo e botão que surgem (V11). Fica num suporte da bancada ou na mão do personagem; a câmera faz C01 até a tela e o corte em clarão é o mergulho. Telas de marca real: recriar fiel aos prints do usuário, nunca com dados de teste.
+- **Prateleira de loja com estados:** cheia com etiquetas de preço (V11), realce quente por item citado (V04), "três meses depois" com pó, teia e grãos de poeira no feixe, etiqueta que entorta (V08 → V09), produtos vendidos que somem (V08) com etiqueta "VENDIDO" (V11).
+- **Ficha que cai ("caiu a ficha"):** ficha dourada cai na cabeça (V08), quica (V09) e rola para o chão, com tremor de câmera.
 - **Placas:** PARE (vermelha octogonal), "PLEASE", "ALL-WAY", "SPEED LIMIT 25", "SEAT BELT CHECKPOINT", "HEAD", "WASTE VENT", "POD C", "C-4"
 - **Placar mecânico** de números de virar com moldura de lâmpadas (letreiro de cassino)
 - **Mobília:** mesas de refeitório, bancos de metal, mesa de escritório, cadeira vermelha, consoles

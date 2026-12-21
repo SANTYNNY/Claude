@@ -1,0 +1,1339 @@
+[
+{
+"env": "barbearia",
+"luz": "interiorDia",
+"fx": [
+"precos"
+],
+"cena": "CEN-62 · C04 · E01 · M09 (cortando) · FX15 etiquetas (V11) · V05",
+"acoes": [
+{
+"p": "rafael",
+"vis": true,
+"x": 2.75,
+"z": -2.25,
+"pose": "segurando",
+"prop": "tesoura",
+"look": -1,
+"exp": "feliz"
+},
+{
+"p": "clienteA",
+"vis": true,
+"x": 1.7,
+"z": -2.15,
+"y": 0.05,
+"sent": true,
+"exp": "neutro"
+}
+],
+"cam": {
+"p": [
+1.4,
+4.0,
+4.6,
+-0.7,
+2.2,
+1.4
+],
+"l": [
+-1.0,
+1.2,
+-3.6,
+-1.9,
+1.8,
+-3.6
+],
+"c": "V05"
+},
+"dur": 3.16,
+"t0": 0.0,
+"cap": [],
+"fala": "Todo dia, um barbeiro deixa dinheiro em cima da bancada"
+},
+{
+"env": "barbearia",
+"luz": "interiorDia",
+"fx": [
+"limpa"
+],
+"cena": "CEN-62 · C07 · E03 · M09 · olhar V07 · V07",
+"acoes": [
+{
+"p": "rafael",
+"vis": true,
+"x": 2.75,
+"z": -2.25,
+"pose": "segurando",
+"prop": "tesoura",
+"look": -1,
+"exp": "feliz"
+},
+{
+"p": "clienteA",
+"vis": true,
+"x": 1.7,
+"z": -2.15,
+"y": 0.05,
+"sent": true,
+"exp": "neutro"
+}
+],
+"cam": {
+"p": [
+3.3,
+1.78,
+0.5,
+3.15,
+1.76,
+0.1
+],
+"l": [
+2.6,
+1.55,
+-2.25
+],
+"c": "V07"
+},
+"dur": 1.62,
+"t0": 3.16,
+"cap": [],
+"fala": "e nem percebe."
+},
+{
+"env": "barbearia",
+"luz": "interiorDia",
+"fx": [
+"limpa"
+],
+"cena": "CEN-62 · C05 · E03 · M03 (apresenta, V10) · V17",
+"acoes": [
+{
+"p": "rafael",
+"vis": true,
+"x": -1.15,
+"z": -2.5,
+"exp": "feliz",
+"pose": "cintura",
+"look": -1
+},
+{
+"p": "rafael",
+"pose": "apontando",
+"t": 1.06
+}
+],
+"cam": {
+"p": [
+0.4,
+1.9,
+1.5,
+-0.8,
+1.9,
+1.5
+],
+"l": [
+-0.8,
+1.7,
+-3,
+-2.0,
+1.7,
+-3
+],
+"c": "V17"
+},
+"dur": 2.48,
+"t0": 4.78,
+"cap": [],
+"fala": "O Rafael tinha uma prateleira cheia,"
+},
+{
+"env": "barbearia",
+"luz": "interiorDia",
+"fx": [
+"itens"
+],
+"ft": [
+0.04,
+1.0,
+2.0
+],
+"cena": "CEN-62 · C01 · FX realce por produto (V04) · V02",
+"cam": {
+"p": [
+-2.9,
+1.95,
+-0.5,
+-2.9,
+1.9,
+-1.3
+],
+"l": [
+-2.9,
+1.85,
+-3.7
+],
+"c": "V02"
+},
+"dur": 3.0,
+"t0": 7.26,
+"cap": [],
+"fala": "pomada, óleo de barba, perfume,",
+"acoes": []
+},
+{
+"env": "barbearia",
+"luz": "interiorDia",
+"fx": [
+"limpa"
+],
+"cena": "CEN-62 · C04 · E03 → E12 · M02 (traz a caixa, V05) · V05",
+"acoes": [
+{
+"p": "rafael",
+"vis": true,
+"x": -0.1,
+"z": -2.3,
+"exp": "feliz",
+"pose": "segurando",
+"prop": "caixa",
+"walk": true,
+"vx": -0.55,
+"look": -1
+},
+{
+"p": "rafael",
+"exp": "deboche",
+"t": 1.42
+}
+],
+"cam": {
+"p": [
+1.3,
+2.2,
+2.6,
+0.4,
+1.9,
+1.4
+],
+"l": [
+-0.6,
+1.4,
+-2.4,
+-1.2,
+1.5,
+-2.6
+],
+"c": "V05"
+},
+"dur": 2.54,
+"t0": 10.26,
+"cap": [],
+"fala": "comprou tudo achando que ia vender."
+},
+{
+"env": "barbearia",
+"luz": "interiorDia",
+"fx": [
+"p3m"
+],
+"trans": "fusao",
+"cena": "FUS · CEN-62 · C01 · FX15 placa (V11) · pó · V02",
+"cam": {
+"p": [
+-2.9,
+2.2,
+1.0,
+-2.9,
+2.2,
+0.2
+],
+"l": [
+-2.9,
+2.1,
+-3
+],
+"c": "V02"
+},
+"dur": 1.34,
+"t0": 12.8,
+"cap": [],
+"fala": "Três meses depois,",
+"acoes": []
+},
+{
+"env": "barbearia",
+"luz": "interiorDia",
+"fx": [
+"po"
+],
+"cena": "CEN-62 · C01 · FX pó e teia · etiqueta cai (V08 → V09) · V02",
+"cam": {
+"p": [
+-2.2,
+1.75,
+-0.5,
+-2.5,
+1.65,
+-1.3
+],
+"l": [
+-2.9,
+1.6,
+-3.7
+],
+"c": "V02"
+},
+"dur": 2.6,
+"t0": 14.14,
+"cap": [],
+"fala": "estava tudo lá, pegando pó.",
+"acoes": []
+},
+{
+"env": "barbearia",
+"luz": "interiorDia",
+"fx": [
+"poFica"
+],
+"cena": "CEN-62 · C05 · E09/E01/E10 (coro na espera) · M09 · V17",
+"acoes": [
+{
+"p": "espera1",
+"vis": true,
+"x": -4.0,
+"z": 0.15,
+"y": -0.13,
+"sent": true,
+"exp": "tedio"
+},
+{
+"p": "espera2",
+"vis": true,
+"x": -4.0,
+"z": 0.85,
+"y": -0.13,
+"sent": true,
+"exp": "neutro",
+"look": 1
+},
+{
+"p": "espera3",
+"vis": true,
+"x": -4.0,
+"z": 1.55,
+"y": -0.13,
+"sent": true,
+"exp": "sono"
+}
+],
+"cam": {
+"p": [
+1.4,
+1.65,
+0.4,
+1.3,
+1.6,
+1.3
+],
+"l": [
+-4.0,
+1.15,
+0.6,
+-4.0,
+1.15,
+1.1
+],
+"c": "V17"
+},
+"dur": 1.58,
+"t0": 16.74,
+"cap": [],
+"fala": "Não era falta de cliente,"
+},
+{
+"env": "barbearia",
+"luz": "interiorDia",
+"fx": [
+"poFica"
+],
+"cena": "CEN-62 · C01 · E01 · M09 (cadeira ocupada) · V02",
+"acoes": [
+{
+"p": "rafael",
+"vis": true,
+"x": 2.75,
+"z": -2.25,
+"pose": "segurando",
+"prop": "tesoura",
+"look": -1,
+"exp": "feliz"
+},
+{
+"p": "clienteA",
+"vis": true,
+"x": 1.7,
+"z": -2.15,
+"y": 0.05,
+"sent": true,
+"exp": "neutro"
+}
+],
+"cam": {
+"p": [
+2.3,
+1.65,
+1.3,
+2.2,
+1.6,
+0.3
+],
+"l": [
+2.15,
+1.35,
+-2.3
+],
+"c": "V02"
+},
+"dur": 1.88,
+"t0": 18.32,
+"cap": [],
+"fala": "a cadeira vivia cheia."
+},
+{
+"env": "barbearia",
+"luz": "interiorDia",
+"fx": [
+"poFica"
+],
+"cena": "CEN-62 · C05 · E07 (suor) · M02 corre (V05) · V17",
+"acoes": [
+{
+"p": "rafael",
+"vis": true,
+"x": -2.2,
+"z": -2.2,
+"exp": "nervoso",
+"pose": "segurando",
+"prop": "tesoura",
+"walk": true,
+"vx": 1.5,
+"look": 1
+}
+],
+"cam": {
+"p": [
+-1.6,
+1.8,
+1.2,
+1.2,
+1.8,
+1.2
+],
+"l": [
+-1.8,
+1.4,
+-2.4,
+1.0,
+1.4,
+-2.4
+],
+"c": "V17"
+},
+"dur": 1.9,
+"t0": 20.2,
+"cap": [],
+"fala": "O problema é que na correria,"
+},
+{
+"env": "barbearia",
+"luz": "interiorDia",
+"fx": [
+"poFica"
+],
+"cena": "CEN-62 · C07 · E07 · M09 (corte rápido) · V07",
+"acoes": [
+{
+"p": "rafael",
+"vis": true,
+"x": 2.75,
+"z": -2.25,
+"pose": "segurando",
+"prop": "tesoura",
+"look": -1,
+"exp": "nervoso"
+},
+{
+"p": "clienteA",
+"vis": true,
+"x": 1.7,
+"z": -2.15,
+"y": 0.05,
+"sent": true,
+"exp": "neutro"
+}
+],
+"cam": {
+"p": [
+2.5,
+1.7,
+0.7,
+2.4,
+1.68,
+0.3
+],
+"l": [
+2.2,
+1.45,
+-2.3
+],
+"c": "V07"
+},
+"dur": 0.84,
+"t0": 22.1,
+"cap": [],
+"fala": "entre um corte"
+},
+{
+"env": "barbearia",
+"luz": "interiorDia",
+"fx": [
+"poFica"
+],
+"trans": "chicote",
+"cena": "CHI · CEN-62 · C07 · E07 · outro cliente · V07",
+"acoes": [
+{
+"p": "rafael",
+"vis": true,
+"x": 2.75,
+"z": -2.25,
+"pose": "segurando",
+"prop": "tesoura",
+"look": -1,
+"exp": "nervoso"
+},
+{
+"p": "clienteB",
+"vis": true,
+"x": 1.7,
+"z": -2.15,
+"y": 0.05,
+"sent": true,
+"exp": "tedio"
+}
+],
+"cam": {
+"p": [
+0.9,
+1.7,
+0.6,
+1.0,
+1.66,
+0.2
+],
+"l": [
+2.1,
+1.45,
+-2.3
+],
+"c": "V07"
+},
+"dur": 1.36,
+"t0": 22.94,
+"cap": [],
+"fala": "e outro, ele simplesmente"
+},
+{
+"env": "barbearia",
+"luz": "interiorDia",
+"fx": [
+"poFica"
+],
+"cena": "CEN-62 · C04 · E03 · M03 (acena) · cliente sai (V05) · V05",
+"acoes": [
+{
+"p": "rafael",
+"vis": true,
+"x": -1.6,
+"z": -2.5,
+"exp": "feliz",
+"pose": "acenando",
+"look": 1
+},
+{
+"p": "cliente",
+"vis": true,
+"x": -0.5,
+"z": -1.8,
+"exp": "feliz",
+"pose": "parado",
+"walk": true,
+"vx": 1.3,
+"look": 1
+}
+],
+"cam": {
+"p": [
+-0.7,
+1.9,
+2.4,
+-1.1,
+1.85,
+1.6
+],
+"l": [
+-1.4,
+1.5,
+-2.8
+],
+"c": "V05"
+},
+"dur": 1.46,
+"t0": 24.3,
+"cap": [],
+"fala": "esquecia de oferecer."
+},
+{
+"env": "barbearia",
+"luz": "interiorDia",
+"fx": [
+"poFica"
+],
+"cena": "CEN-62 · C04 · E01 → E05 · M03 (aponta a prateleira) · V05",
+"acoes": [
+{
+"p": "cliente",
+"vis": true,
+"x": -1.35,
+"z": -2.0,
+"exp": "neutro",
+"pose": "apontando",
+"look": -1
+},
+{
+"p": "rafael",
+"vis": true,
+"x": 0.15,
+"z": -2.5,
+"exp": "neutro",
+"pose": "segurando",
+"prop": "tesoura",
+"look": -1
+},
+{
+"p": "cliente",
+"exp": "preocupado",
+"look": 1,
+"t": 2.3
+}
+],
+"cam": {
+"p": [
+-0.3,
+1.9,
+3.1,
+-0.55,
+1.8,
+2.3
+],
+"l": [
+-0.6,
+1.45,
+-2.6
+],
+"c": "V05"
+},
+"dur": 3.16,
+"t0": 25.76,
+"cap": [],
+"fala": "Até que um cliente comentou, pô, se eu"
+},
+{
+"env": "barbearia",
+"luz": "interiorDia",
+"fx": [
+"itens"
+],
+"ft": [
+1.4
+],
+"cena": "CEN-62 · C07 · E05 · M03 → M10 (dá de ombros) · realce pomada · V07",
+"acoes": [
+{
+"p": "cliente",
+"vis": true,
+"x": -2.2,
+"z": -2.3,
+"exp": "preocupado",
+"pose": "apontando",
+"look": -1
+},
+{
+"p": "cliente",
+"pose": "cintura",
+"exp": "tedio",
+"look": 1,
+"t": 2.02
+}
+],
+"cam": {
+"p": [
+-1.4,
+1.76,
+-0.3,
+-1.5,
+1.74,
+-0.65
+],
+"l": [
+-2.3,
+1.6,
+-2.4
+],
+"c": "V07"
+},
+"dur": 3.2,
+"t0": 28.92,
+"cap": [],
+"fala": "soubesse que você vendia essa pomada, tinha levado."
+},
+{
+"env": "barbearia",
+"luz": "interiorDia",
+"fx": [
+"ficha"
+],
+"ft": [
+1.22
+],
+"cena": "CEN-62 · C07 · E01 → E04 · FX ficha cai (V08 → V09) · tremor · V07",
+"acoes": [
+{
+"p": "rafael",
+"vis": true,
+"x": 0.2,
+"z": -2.4,
+"exp": "neutro",
+"pose": "parado"
+},
+{
+"p": "rafael",
+"exp": "choque",
+"pose": "encolhido",
+"t": 1.2
+}
+],
+"cam": {
+"p": [
+0.5,
+1.95,
+-0.1,
+0.45,
+1.95,
+-0.45
+],
+"l": [
+0.2,
+1.98,
+-2.4
+],
+"c": "V07"
+},
+"dur": 1.98,
+"t0": 32.12,
+"cap": [],
+"fala": "Foi aí que caiu a ficha."
+},
+{
+"env": "barbearia",
+"luz": "interiorDia",
+"fx": [
+"poFica"
+],
+"cena": "CEN-62 · C01 · E03 · M09 (pomada na mão) · V02",
+"acoes": [
+{
+"p": "cliente",
+"vis": true,
+"x": -1.2,
+"z": -2.2,
+"exp": "feliz",
+"pose": "segurando",
+"prop": "pomada"
+}
+],
+"cam": {
+"p": [
+-0.7,
+1.8,
+0.8,
+-0.75,
+1.75,
+0.1
+],
+"l": [
+-0.9,
+1.55,
+-2.2
+],
+"c": "V02"
+},
+"dur": 1.4,
+"t0": 34.1,
+"cap": [],
+"fala": "O cliente compra,"
+},
+{
+"env": "barbearia",
+"luz": "interiorDia",
+"fx": [
+"relogio"
+],
+"ft": [
+1.94
+],
+"cena": "CEN-62 · C01 · FX relógio corre e trava na hora certa (V08) · V02",
+"cam": {
+"p": [
+-0.5,
+3.3,
+-2.0,
+-0.52,
+3.42,
+-2.85
+],
+"l": [
+-0.55,
+3.5,
+-3.95
+],
+"c": "V02"
+},
+"dur": 2.94,
+"t0": 35.5,
+"cap": [],
+"fala": "só que alguém precisa oferecer na hora certa.",
+"acoes": []
+},
+{
+"env": "barbearia",
+"luz": "interiorDia",
+"fx": [
+"foneLogo"
+],
+"cena": "CEN-62 · C01 · celular acende com o app (V11) · V02",
+"cam": {
+"p": [
+0.7,
+1.95,
+-1.4,
+0.15,
+1.6,
+-2.65
+],
+"l": [
+0.1,
+1.5,
+-3.47
+],
+"c": "V02"
+},
+"dur": 3.44,
+"t0": 38.44,
+"cap": [],
+"fala": "No AgendeGo, quem oferece é a própria agenda.",
+"acoes": []
+},
+{
+"env": "sala",
+"luz": "interior",
+"fx": [
+"foneSala"
+],
+"trans": "fusao",
+"cena": "FUS · CEN-63 · C01 (mergulho na tela) · E01 · M09 · V02",
+"acoes": [
+{
+"p": "cliente",
+"vis": true,
+"x": 0,
+"z": -2.3,
+"y": -0.1,
+"sent": true,
+"exp": "feliz",
+"pose": "segurando",
+"prop": "nada"
+}
+],
+"cam": {
+"p": [
+0,
+1.55,
+1.8,
+0.06,
+1.27,
+-1.25
+],
+"l": [
+0,
+1.25,
+-2.3,
+0.06,
+1.24,
+-1.75
+],
+"c": "V02"
+},
+"dur": 2.0,
+"t0": 41.88,
+"cap": [],
+"fala": "Na hora em que o cliente está agendando,"
+},
+{
+"env": "sala",
+"luz": "interior",
+"fx": [
+"foneSala"
+],
+"trans": "flash",
+"cena": "FLASH · CEN-63 · C01 · tela Aproveite e adicione · V02",
+"acoes": [
+{
+"p": "cliente",
+"vis": true,
+"x": 0,
+"z": -2.3,
+"y": -0.1,
+"sent": true,
+"exp": "feliz",
+"pose": "segurando",
+"prop": "nada"
+}
+],
+"cam": {
+"p": [
+0.12,
+1.36,
+-0.42,
+0.06,
+1.31,
+-0.72
+],
+"l": [
+0.06,
+1.25,
+-1.75
+],
+"c": "V02"
+},
+"dur": 2.44,
+"t0": 43.88,
+"cap": [],
+"fala": "aparece o Aproveite e Adicione,"
+},
+{
+"env": "sala",
+"luz": "interior",
+"fx": [
+"bump"
+],
+"ft": [
+0.18,
+1.92,
+2.78
+],
+"cena": "CEN-63 · C07 · toque em barba, pomada, perfume (V04) · total sobe · V07",
+"acoes": [
+{
+"p": "cliente",
+"vis": true,
+"x": 0,
+"z": -2.3,
+"y": -0.1,
+"sent": true,
+"exp": "feliz",
+"pose": "segurando",
+"prop": "nada"
+}
+],
+"cam": {
+"p": [
+-0.05,
+1.4,
+-0.9,
+0.02,
+1.36,
+-1.0
+],
+"l": [
+0.06,
+1.3,
+-1.75
+],
+"c": "V07"
+},
+"dur": 3.68,
+"t0": 46.32,
+"cap": [],
+"fala": "a barba junto com o corte, a pomada, o perfume."
+},
+{
+"env": "sala",
+"luz": "interior",
+"fx": [
+"bumpTudo"
+],
+"ft": [
+0.26
+],
+"cena": "CEN-63 · C01 · resumo com total · toque em Confirmar · V02",
+"acoes": [
+{
+"p": "cliente",
+"vis": true,
+"x": 0,
+"z": -2.3,
+"y": -0.1,
+"sent": true,
+"exp": "feliz",
+"pose": "segurando",
+"prop": "nada"
+}
+],
+"cam": {
+"p": [
+0.08,
+1.2,
+-0.78,
+0.06,
+1.12,
+-0.98
+],
+"l": [
+0.06,
+1.08,
+-1.75
+],
+"c": "V02"
+},
+"dur": 2.7,
+"t0": 50.0,
+"cap": [],
+"fala": "Ele marca, o valor já entra no resumo,"
+},
+{
+"env": "barbearia",
+"luz": "interiorDia",
+"fx": [
+"notif"
+],
+"trans": "chicote",
+"cena": "CHI · CEN-62 · C01 · notificação chega (V04) · V02",
+"cam": {
+"p": [
+0.55,
+1.78,
+-2.0,
+0.15,
+1.58,
+-2.65
+],
+"l": [
+0.1,
+1.48,
+-3.47
+],
+"c": "V02"
+},
+"dur": 1.38,
+"t0": 52.7,
+"cap": [],
+"fala": "e você recebe o agendamento",
+"acoes": []
+},
+{
+"env": "barbearia",
+"luz": "interiorDia",
+"fx": [
+"limpa"
+],
+"cena": "CEN-62 · C07 · E03 → comemora (V10) · M09 celular · V07",
+"acoes": [
+{
+"p": "rafael",
+"vis": true,
+"x": 0.4,
+"z": -2.4,
+"exp": "espanto",
+"pose": "segurando",
+"prop": "celular"
+},
+{
+"p": "rafael",
+"exp": "feliz",
+"pose": "comemora",
+"t": 0.34
+}
+],
+"cam": {
+"p": [
+0.95,
+1.85,
+0.9,
+0.85,
+1.82,
+0.5
+],
+"l": [
+0.45,
+1.6,
+-2.4
+],
+"c": "V07"
+},
+"dur": 1.6,
+"t0": 54.08,
+"cap": [],
+"fala": "com a venda feita,"
+},
+{
+"env": "barbearia",
+"luz": "interiorDia",
+"fx": [
+"vendido"
+],
+"cena": "CEN-62 · C05 · E03 → piscada · M09 · prateleira com VENDIDO · V17",
+"acoes": [
+{
+"p": "rafael",
+"vis": true,
+"x": 2.75,
+"z": -2.25,
+"pose": "segurando",
+"prop": "tesoura",
+"look": -1,
+"exp": "feliz"
+},
+{
+"p": "clienteA",
+"vis": true,
+"x": 1.7,
+"z": -2.15,
+"y": 0.05,
+"sent": true,
+"exp": "neutro"
+},
+{
+"p": "rafael",
+"exp": "piscada",
+"t": 2.24
+}
+],
+"cam": {
+"p": [
+-1.2,
+1.9,
+1.8,
+1.4,
+1.9,
+1.8
+],
+"l": [
+-1.8,
+1.6,
+-2.9,
+2.25,
+1.45,
+-2.3
+],
+"c": "V17"
+},
+"dur": 3.84,
+"t0": 55.68,
+"cap": [],
+"fala": "sem precisar lembrar, sem ficar sem graça de oferecer."
+},
+{
+"env": "barbearia",
+"luz": "interiorDia",
+"fx": [
+"vendido"
+],
+"cena": "CEN-62 · C04 · E03/E16 coro feliz · M09 · V05",
+"acoes": [
+{
+"p": "espera1",
+"vis": true,
+"x": -4.0,
+"z": 0.15,
+"y": -0.13,
+"sent": true,
+"exp": "feliz"
+},
+{
+"p": "espera2",
+"vis": true,
+"x": -4.0,
+"z": 0.85,
+"y": -0.13,
+"sent": true,
+"exp": "feliz",
+"look": 1
+},
+{
+"p": "espera3",
+"vis": true,
+"x": -4.0,
+"z": 1.55,
+"y": -0.13,
+"sent": true,
+"exp": "feliz",
+"look": -1
+}
+],
+"cam": {
+"p": [
+1.0,
+2.7,
+1.1,
+1.4,
+1.7,
+0.9
+],
+"l": [
+-4.0,
+1.0,
+0.85,
+-4.0,
+1.05,
+0.85
+],
+"c": "V05"
+},
+"dur": 1.88,
+"t0": 59.52,
+"cap": [],
+"fala": "Agenda cheia é bom."
+},
+{
+"env": "barbearia",
+"luz": "interiorDia",
+"fx": [
+"vendendo"
+],
+"cena": "CEN-62 · C01 · FX produtos vendidos (V08) + VENDIDO (V11) · V02",
+"cam": {
+"p": [
+-2.9,
+2.0,
+0.5,
+-2.9,
+1.95,
+-0.6
+],
+"l": [
+-2.9,
+1.9,
+-3.7
+],
+"c": "V02"
+},
+"dur": 2.9,
+"t0": 61.4,
+"cap": [],
+"fala": "Agenda cheia, vendendo mais em cada horário,",
+"acoes": []
+},
+{
+"env": "barbearia",
+"luz": "interiorDia",
+"fx": [
+"vendido"
+],
+"cena": "CEN-62 · C11 · E03 · M03 punho (V10) · V04",
+"acoes": [
+{
+"p": "rafael",
+"vis": true,
+"x": 0.2,
+"z": -2.4,
+"exp": "feliz",
+"pose": "cintura"
+},
+{
+"p": "rafael",
+"pose": "punho",
+"exp": "determinado",
+"t": 0.32
+}
+],
+"cam": {
+"p": [
+0.6,
+0.75,
+0.3,
+0.7,
+0.85,
+-0.2
+],
+"l": [
+0.2,
+1.9,
+-2.4
+],
+"c": "V04"
+},
+"dur": 1.38,
+"t0": 64.3,
+"cap": [],
+"fala": "é o outro nível."
+},
+{
+"env": "barbearia",
+"luz": "interiorDia",
+"fx": [
+"cta"
+],
+"ft": [
+0.98,
+2.88,
+3.42
+],
+"cena": "CEN-62 · C01 · E03 · M03 aponta · tela: 7 dias grátis (V11) · Saiba mais · V02",
+"acoes": [
+{
+"p": "rafael",
+"vis": true,
+"x": -0.8,
+"z": -2.75,
+"exp": "feliz",
+"pose": "apontando",
+"look": 1
+}
+],
+"cam": {
+"p": [
+-0.15,
+1.8,
+0.5,
+0.1,
+1.52,
+-2.4
+],
+"l": [
+-0.35,
+1.5,
+-3.2,
+0.1,
+1.45,
+-3.47
+],
+"c": "V02"
+},
+"dur": 4.72,
+"t0": 65.68,
+"cap": [],
+"fala": "Teste o AgendeGo grátis por 7 dias. Toque em Saiba Mais."
+}
+]
