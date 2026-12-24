@@ -233,7 +233,7 @@ window.ROTEIRO={
 "sub": "o foco desta parte",
 "t": 48.36,
 "tipo": "palavra",
-"ent": "subir"
+"ent": "feixe"
 },
 {
 "canal": "Seu canal",
@@ -267,6 +267,21 @@ window.ROTEIRO={
 "ent": "feixe"
 },
 {
+"de": 2026,
+"ate": 2027,
+"ini": 0.35,
+"dur": 0.9,
+"texto": "a partir de 2027",
+"destaque": [
+12,
+16
+],
+"emTexto": 0.3,
+"t": 61.44,
+"tipo": "voltaanos",
+"ent": "subir"
+},
+{
 "mes": "Fevereiro",
 "ano": 2027,
 "inicio": 1,
@@ -274,14 +289,14 @@ window.ROTEIRO={
 "marcas": [
 {
 "dia": 1,
-"t": 1.6600000000000001,
+"t": 0.3,
 "rotulo": "requisitos mudam",
 "circulo": true
 }
 ],
-"t": 61.44,
+"t": 62.8,
 "tipo": "calendario",
-"ent": "subir"
+"ent": "feixe"
 },
 {
 "canal": "Seu canal",
@@ -322,7 +337,7 @@ window.ROTEIRO={
 ],
 "t": 68.2,
 "tipo": "ytstudio",
-"ent": "feixe"
+"ent": "subir"
 },
 {
 "icone": "relogio",
@@ -338,6 +353,32 @@ window.ROTEIRO={
 "abaixo": "o dobro",
 "t": 73.08,
 "tipo": "numero",
+"ent": "subir"
+},
+{
+"vertical": true,
+"titulo": "Shorts",
+"itens": [
+{
+"video": "videos-usuario/estilos/2d-a-v.mp4",
+"rotulo": "Short"
+},
+{
+"video": "videos-usuario/estilos/3d-a-v.mp4",
+"rotulo": "Short"
+},
+{
+"video": "videos-usuario/estilos/dinamico-a-v.mp4",
+"rotulo": "Short"
+}
+],
+"em": [
+0.2,
+0.5,
+0.8
+],
+"t": 78.48,
+"tipo": "estilos",
 "ent": "feixe"
 },
 {
@@ -348,10 +389,10 @@ window.ROTEIRO={
 ],
 "marca": "check",
 "em": [
-3.08,
-4.92
+0.84,
+2.68
 ],
-"t": 78.48,
+"t": 80.72,
 "tipo": "caderno",
 "ent": "subir"
 },
@@ -484,7 +525,7 @@ window.ROTEIRO={
 "abaixo": "bem rápido",
 "t": 122.3,
 "tipo": "numero",
-"ent": "subir"
+"ent": "feixe"
 },
 {
 "titulo": "E da duração do vídeo",
@@ -512,12 +553,23 @@ window.ROTEIRO={
 "ent": "subir"
 },
 {
+"video": "videos-usuario/disruptivo/navio-container.mp4",
+"titulo": "Documentário completo: o navio que parou o mundo (1 hora)",
+"canal": "Seu canal",
+"views": 1.1,
+"quando": "há 2 semanas",
+"duracaoVideo": 3600,
+"t": 131.52,
+"tipo": "ytvideo",
+"ent": "feixe"
+},
+{
 "texto": "BEM MAIS RÁPIDO",
 "tam": 150,
 "sub": "as horas assistidas",
 "t": 134.4,
 "tipo": "palavra",
-"ent": "feixe"
+"ent": "subir"
 },
 {
 "rotulo": "Parte 02",
@@ -544,7 +596,7 @@ window.ROTEIRO={
 ],
 "t": 142.86,
 "tipo": "fluxo",
-"ent": "feixe"
+"ent": "subir"
 },
 {
 "titulo": "Conta no AdSense",
@@ -561,7 +613,7 @@ window.ROTEIRO={
 "marca": "check",
 "t": 144.88,
 "tipo": "caderno",
-"ent": "subir"
+"ent": "feixe"
 },
 {
 "pagina": "busca",
@@ -614,7 +666,7 @@ window.ROTEIRO={
 "emClique": 7.0,
 "t": 152.62,
 "tipo": "youtube",
-"ent": "feixe"
+"ent": "subir"
 },
 {
 "pagina": "assistir",
@@ -677,7 +729,7 @@ window.ROTEIRO={
 ],
 "t": 158.52,
 "tipo": "youtube",
-"ent": "feixe"
+"ent": "subir"
 },
 {
 "itens": [
@@ -707,7 +759,7 @@ window.ROTEIRO={
 ],
 "t": 163.76,
 "tipo": "fluxo",
-"ent": "subir"
+"ent": "feixe"
 },
 {
 "itens": [
@@ -727,7 +779,7 @@ window.ROTEIRO={
 ],
 "t": 175.66,
 "tipo": "fluxo",
-"ent": "feixe"
+"ent": "subir"
 },
 {
 "titulo": "Duas plataformas",
@@ -748,7 +800,7 @@ window.ROTEIRO={
 ],
 "t": 181.26,
 "tipo": "icones",
-"ent": "subir"
+"ent": "feixe"
 },
 {
 "icone": "logo:logos/remessa-online.png",
@@ -758,7 +810,7 @@ window.ROTEIRO={
 "abaixo": "a taxa é um pouco mais alta",
 "t": 190.62,
 "tipo": "numero",
-"ent": "feixe"
+"ent": "subir"
 },
 {
 "a": {
@@ -775,7 +827,7 @@ window.ROTEIRO={
 "meio": "vs",
 "t": 196.72,
 "tipo": "compara",
-"ent": "subir"
+"ent": "feixe"
 },
 {
 "icone": "img:logos/husky.png",
@@ -785,7 +837,7 @@ window.ROTEIRO={
 "abaixo": "só isso",
 "t": 202.28,
 "tipo": "numero",
-"ent": "subir"
+"ent": "feixe"
 },
 {
 "icone": "img:logos/husky.png",
@@ -804,7 +856,7 @@ window.ROTEIRO={
 ],
 "t": 208.44,
 "tipo": "numero",
-"ent": "feixe"
+"ent": "subir"
 },
 {
 "icone": "logo:logos/remessa-online.png",
@@ -820,7 +872,7 @@ window.ROTEIRO={
 "abaixo": "conforme o valor",
 "t": 214.04,
 "tipo": "numero",
-"ent": "subir"
+"ent": "feixe"
 },
 {
 "titulo": "Conforme o faturamento",
@@ -840,7 +892,7 @@ window.ROTEIRO={
 ],
 "t": 222.48,
 "tipo": "icones",
-"ent": "feixe"
+"ent": "subir"
 },
 {
 "itens": [
@@ -856,7 +908,7 @@ window.ROTEIRO={
 "regua": false,
 "t": 226.36,
 "tipo": "numeros",
-"ent": "feixe"
+"ent": "subir"
 },
 {
 "icone": "banco",
@@ -865,7 +917,7 @@ window.ROTEIRO={
 "acima": "e ainda entra",
 "t": 233.54,
 "tipo": "numero",
-"ent": "subir"
+"ent": "feixe"
 },
 {
 "a": {
@@ -884,7 +936,7 @@ window.ROTEIRO={
 "meioSub": "canal começando",
 "t": 236.9,
 "tipo": "compara",
-"ent": "feixe"
+"ent": "subir"
 },
 {
 "icone": "logo:logos/remessa-online.png",
@@ -894,7 +946,7 @@ window.ROTEIRO={
 "abaixo": "pesa nos valores pequenos",
 "t": 246.36,
 "tipo": "numero",
-"ent": "subir"
+"ent": "feixe"
 },
 {
 "a": {
@@ -912,7 +964,7 @@ window.ROTEIRO={
 "meioSub": "quem já ganha muito",
 "t": 253.42,
 "tipo": "compara",
-"ent": "subir"
+"ent": "feixe"
 },
 {
 "icone": "logo:logos/remessa-online.png",
@@ -922,7 +974,7 @@ window.ROTEIRO={
 "abaixo": "começa a compensar",
 "t": 258.28,
 "tipo": "numero",
-"ent": "feixe"
+"ent": "subir"
 },
 {
 "texto": "O MELHOR PRA VOCÊ",
@@ -930,14 +982,14 @@ window.ROTEIRO={
 "sub": "veja o que compensa",
 "t": 265.18,
 "tipo": "palavra",
-"ent": "feixe"
+"ent": "subir"
 },
 {
 "rotulo": "Pagamento",
 "titulo": "Como o YouTube paga",
 "t": 273.1,
 "tipo": "titulo",
-"ent": "subir"
+"ent": "feixe"
 },
 {
 "itens": [
@@ -962,7 +1014,7 @@ window.ROTEIRO={
 ],
 "t": 276.86,
 "tipo": "fluxo",
-"ent": "feixe"
+"ent": "subir"
 },
 {
 "texto": "FECHAMENTO",
@@ -970,14 +1022,14 @@ window.ROTEIRO={
 "sub": "o Google fecha as contas do mês anterior",
 "t": 281.86,
 "tipo": "palavra",
-"ent": "subir"
+"ent": "feixe"
 },
 {
 "texto": "O VALOR QUE CONTA",
 "tam": 140,
 "t": 291.98,
 "tipo": "palavra",
-"ent": "subir"
+"ent": "feixe"
 },
 {
 "mes": "Janeiro",
@@ -1009,7 +1061,7 @@ window.ROTEIRO={
 ],
 "t": 295.68,
 "tipo": "calendario",
-"ent": "feixe"
+"ent": "subir"
 },
 {
 "icone": "dolar",
@@ -1022,7 +1074,7 @@ window.ROTEIRO={
 "abaixo": "por mês",
 "t": 305.66,
 "tipo": "numero",
-"ent": "subir"
+"ent": "feixe"
 },
 {
 "itens": [
@@ -1042,7 +1094,7 @@ window.ROTEIRO={
 ],
 "t": 311.34,
 "tipo": "icones",
-"ent": "feixe"
+"ent": "subir"
 },
 {
 "icone": "dolar",
@@ -1067,7 +1119,7 @@ window.ROTEIRO={
 ],
 "t": 316.88,
 "tipo": "numero",
-"ent": "subir"
+"ent": "feixe"
 },
 {
 "titulo": "Outras formas de ganhar",
@@ -1110,7 +1162,7 @@ window.ROTEIRO={
 ],
 "t": 323.2,
 "tipo": "caderno",
-"ent": "feixe"
+"ent": "subir"
 },
 {
 "titulo": "Forma 02",
@@ -1126,7 +1178,7 @@ window.ROTEIRO={
 ],
 "t": 328.1,
 "tipo": "icones",
-"ent": "subir"
+"ent": "feixe"
 },
 {
 "texto": "CTA",
@@ -1134,7 +1186,7 @@ window.ROTEIRO={
 "sub": "no meio do vídeo, ele oferece um produto",
 "t": 334.84,
 "tipo": "palavra",
-"ent": "subir"
+"ent": "feixe"
 },
 {
 "video": "videos-usuario/disruptivo/loja-roupas.mp4",
@@ -1144,7 +1196,7 @@ window.ROTEIRO={
 "rotulo": "do nada ele oferece um produto",
 "t": 338.26,
 "tipo": "mesa3d",
-"ent": "feixe"
+"ent": "subir"
 },
 {
 "video": "videos-usuario/disruptivo/camisetas-comprar.mp4",
@@ -1187,7 +1239,7 @@ window.ROTEIRO={
 ],
 "t": 342.8,
 "tipo": "ytvideo",
-"ent": "feixe"
+"ent": "subir"
 },
 {
 "video": "videos-usuario/disruptivo/loja-roupas.mp4",
@@ -1207,7 +1259,7 @@ window.ROTEIRO={
 ],
 "t": 352.34,
 "tipo": "viewsgrana",
-"ent": "subir"
+"ent": "feixe"
 },
 {
 "titulo": "O que vender",
@@ -1237,7 +1289,7 @@ window.ROTEIRO={
 ],
 "t": 362.66,
 "tipo": "icones",
-"ent": "feixe"
+"ent": "subir"
 },
 {
 "texto": "MESMO NICHO",
@@ -1245,7 +1297,7 @@ window.ROTEIRO={
 "sub": "a regra de ouro",
 "t": 369.9,
 "tipo": "palavra",
-"ent": "subir"
+"ent": "feixe"
 },
 {
 "titulo": "Combina",
@@ -1267,7 +1319,7 @@ window.ROTEIRO={
 ],
 "t": 376.12,
 "tipo": "icones",
-"ent": "feixe"
+"ent": "subir"
 },
 {
 "titulo": "Não combina",
@@ -1289,14 +1341,14 @@ window.ROTEIRO={
 ],
 "t": 384.34,
 "tipo": "icones",
-"ent": "subir"
+"ent": "feixe"
 },
 {
 "texto": "CUIDADO",
 "sub": "com o nicho",
 "t": 393.28,
 "tipo": "palavra",
-"ent": "feixe"
+"ent": "subir"
 },
 {
 "canal": "Resenha Total",
@@ -1358,7 +1410,7 @@ window.ROTEIRO={
 ],
 "t": 394.86,
 "tipo": "ytcanal",
-"ent": "subir"
+"ent": "feixe"
 },
 {
 "titulo": "Dinheiro fixo",
@@ -1387,7 +1439,7 @@ window.ROTEIRO={
 ],
 "t": 407.84,
 "tipo": "icones",
-"ent": "feixe"
+"ent": "subir"
 },
 {
 "itens": [
@@ -1407,7 +1459,7 @@ window.ROTEIRO={
 "regua": false,
 "t": 411.86,
 "tipo": "numeros",
-"ent": "subir"
+"ent": "feixe"
 },
 {
 "icone": "coroa",
@@ -1428,7 +1480,7 @@ window.ROTEIRO={
 ],
 "t": 416.24,
 "tipo": "numero",
-"ent": "feixe"
+"ent": "subir"
 },
 {
 "titulo": "Para os membros",
@@ -1444,7 +1496,7 @@ window.ROTEIRO={
 ],
 "t": 421.8,
 "tipo": "icones",
-"ent": "subir"
+"ent": "feixe"
 },
 {
 "itens": [
@@ -1473,7 +1525,7 @@ window.ROTEIRO={
 ],
 "t": 426.82,
 "tipo": "icones",
-"ent": "subir"
+"ent": "feixe"
 },
 {
 "titulo": "Mais uma forma",
@@ -1509,14 +1561,14 @@ window.ROTEIRO={
 "emDestaque": 4.880000000000001,
 "t": 438.04,
 "tipo": "caderno",
-"ent": "subir"
+"ent": "feixe"
 },
 {
 "texto": "CONTATO",
 "sub": "na descrição do vídeo",
 "t": 443.34,
 "tipo": "palavra",
-"ent": "feixe"
+"ent": "subir"
 },
 {
 "video": "videos-usuario/canetando/reporter-estadio.mp4",
@@ -1560,7 +1612,7 @@ window.ROTEIRO={
 ],
 "t": 449.02,
 "tipo": "ytvideo",
-"ent": "subir"
+"ent": "feixe"
 },
 {
 "itens": [
@@ -1585,7 +1637,7 @@ window.ROTEIRO={
 ],
 "t": 459.24,
 "tipo": "fluxo",
-"ent": "feixe"
+"ent": "subir"
 },
 {
 "imgs": [
@@ -1614,7 +1666,7 @@ window.ROTEIRO={
 ],
 "t": 464.02,
 "tipo": "cartoes",
-"ent": "subir"
+"ent": "feixe"
 },
 {
 "itens": [
@@ -1629,22 +1681,23 @@ window.ROTEIRO={
 ],
 "t": 476.38,
 "tipo": "icones",
-"ent": "feixe"
+"ent": "subir"
 },
 {
-"pedido": "Olá! Somos uma marca de chuteiras e queremos fechar uma parceria com o seu canal.",
-"cps": 40,
-"passos": [],
-"saida": {
-"tipo": "texto",
-"linhas": [
-"<b>Proposta</b>: 1 vídeo por mês divulgando a marca",
-"<b>Duração</b>: 12 meses",
-"<b>Valor</b>: a combinar"
-]
-},
+"titulo": "Proposta da empresa",
+"itens": [
+"Marca de chuteiras",
+"1 vídeo por mês divulgando",
+"Valor: a combinar"
+],
+"em": [
+0.3,
+3.72,
+5.12
+],
+"marca": "check",
 "t": 478.5,
-"tipo": "claudeapp",
+"tipo": "caderno",
 "ent": "subir"
 },
 {
@@ -1662,7 +1715,7 @@ window.ROTEIRO={
 ],
 "t": 485.72,
 "tipo": "calendario",
-"ent": "subir"
+"ent": "feixe"
 },
 {
 "titulo": "As formas de ganhar",
@@ -1693,7 +1746,7 @@ window.ROTEIRO={
 ],
 "t": 492.6,
 "tipo": "icones",
-"ent": "feixe"
+"ent": "subir"
 },
 {
 "icone": "dinheiro",
@@ -1714,7 +1767,7 @@ window.ROTEIRO={
 ],
 "t": 497.58,
 "tipo": "numero",
-"ent": "subir"
+"ent": "feixe"
 },
 {
 "itens": [
@@ -1736,14 +1789,14 @@ window.ROTEIRO={
 ],
 "t": 502.74,
 "tipo": "icones",
-"ent": "feixe"
+"ent": "subir"
 },
 {
 "texto": "LONGO PRAZO",
 "tam": 180,
 "t": 508.44,
 "tipo": "palavra",
-"ent": "subir"
+"ent": "feixe"
 },
 {
 "itens": [
@@ -1768,7 +1821,7 @@ window.ROTEIRO={
 ],
 "t": 510.86,
 "tipo": "fluxo",
-"ent": "feixe"
+"ent": "subir"
 },
 {
 "texto": "MAIS DE UMA FORMA",
@@ -1776,7 +1829,7 @@ window.ROTEIRO={
 "sub": "de ganhar dinheiro com o YouTube",
 "t": 520.76,
 "tipo": "palavra",
-"ent": "subir"
+"ent": "feixe"
 },
 {
 "titulo": "Próximas aulas",
@@ -1791,14 +1844,14 @@ window.ROTEIRO={
 ],
 "t": 524.2,
 "tipo": "caderno",
-"ent": "feixe"
+"ent": "subir"
 },
 {
 "texto": "VALE MUITO A PENA",
 "tam": 140,
 "t": 536.96,
 "tipo": "palavra",
-"ent": "subir"
+"ent": "feixe"
 },
 {
 "video": "videos-usuario/canetando/gol-rede.mp4",
@@ -1808,7 +1861,7 @@ window.ROTEIRO={
 "rotulo": "isso muda vidas",
 "t": 545.84,
 "tipo": "mesa3d",
-"ent": "feixe"
+"ent": "subir"
 },
 {
 "titulo": "Muita gente já mudou de vida",
@@ -1833,7 +1886,7 @@ window.ROTEIRO={
 ],
 "t": 552.72,
 "tipo": "icones",
-"ent": "subir"
+"ent": "feixe"
 },
 {
 "titulo": "O digital dá essa possibilidade",
@@ -1858,7 +1911,7 @@ window.ROTEIRO={
 ],
 "t": 557.58,
 "tipo": "icones",
-"ent": "subir"
+"ent": "feixe"
 },
 {
 "rotulo": "Até a",

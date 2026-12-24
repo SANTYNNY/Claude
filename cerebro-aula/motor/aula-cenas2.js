@@ -431,7 +431,7 @@ T.estilos=c=>{const el=mk('div','cena');const it=c.itens||[],n=it.length,vt=!!c.
  return {el,upd(lt){if(tit)anim(tit,lt,0,'sobe');let cur=-1;cs.forEach(({d,l,s},i)=>{anim(d,lt,em[i],'pop',.5);anim(l,lt,em[i]+.12,'sobe');if(lt>=em[i])cur=i;if(s)anim(s,lt,es[i],'pop',.45)});
   cs.forEach(({d},i)=>{const on=i===cur;d.style.borderColor=on?'#ffb21e':'rgba(255,255,255,.18)';d.style.boxShadow=on?'0 0 0 4px rgba(255,178,30,.35),0 30px 70px rgba(0,0,0,.6)':'0 30px 70px rgba(0,0,0,.6)'})}}};
 /* ---------- L36 voltaanos: calendário de mesa com as folhas voltando ano a ano (ex.: 2026 → 2021) e a escrita aparecendo ----------
- c.de (ano inicial), c.ate (ano final), c.ini (começo das folhas), c.dur (tempo de todas as folhas), c.texto, c.emTexto, c.sub */
+ c.de (ano inicial), c.ate (ano final; maior que de = folhas indo para a frente), c.ini, c.dur, c.texto, c.emTexto, c.destaque=[i,f] (letras em amarelo), c.sub */
 T.voltaanos=c=>{const el=mk('div','cena',{perspective:'2200px'});const de=c.de??2026,ate=c.ate??2021,n=Math.abs(de-ate),dir=ate<de?-1:1;
  const cw=560,ch=600,x=(W-cw)/2,y=110;
  const folha=(ano,mes)=>`<div style="position:absolute;inset:0;border-radius:0 0 26px 26px;background:linear-gradient(180deg,#fffdf6,#f1ece0);box-shadow:inset 0 -10px 30px rgba(120,90,40,.12)"><div style="position:absolute;left:0;right:0;top:70px;text-align:center;font-size:40px;font-weight:700;letter-spacing:6px;color:#8a7a62">${mes}</div><div style="position:absolute;left:0;right:0;top:130px;text-align:center;font-size:230px;font-weight:900;letter-spacing:-10px;color:#1b1209;font-variant-numeric:tabular-nums">${ano}</div></div>`;
@@ -449,7 +449,7 @@ T.voltaanos=c=>{const el=mk('div','cena',{perspective:'2200px'});const de=c.de??
   const ang=-f*180;vira.style.transform=`rotateX(${ang}deg)`;vira.style.display=f<.5?'block':'none';som.style.opacity=f<1?(1-Math.abs(f-.5)*2)*.8:0;
   const fim=lt>ini+dur;const g=fim?EZ.sai(P(lt,ini+dur,.5)):0;base.style.boxShadow=`0 50px 110px rgba(0,0,0,.6),0 0 0 ${8*g}px rgba(255,178,30,${.55*g}),0 0 ${90*g}px rgba(255,178,30,${.45*g})`;
   if(fim)base.style.transform+=` scale(${1+.04*Math.sin(Math.min(1,P(lt,ini+dur,.4))*Math.PI)})`;
-  animLetras(sp,lt,tT,.035,.45);sp.forEach((s,j)=>{s.style.color=j>=3&&j<10?'#ffb21e':'#fff'});if(sb)anim(sb,lt,tT+.6,'sobe')}}};
+  animLetras(sp,lt,tT,.035,.45);const dq=c.destaque||[3,10];sp.forEach((s,j)=>{s.style.color=j>=dq[0]&&j<dq[1]?'#ffb21e':'#fff'});if(sb)anim(sb,lt,tT+.6,'sobe')}}};
 
 ['yttransc'].forEach(t=>TELAS.add(t));
 

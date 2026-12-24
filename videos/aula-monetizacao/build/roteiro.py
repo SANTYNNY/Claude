@@ -65,10 +65,12 @@ t0 = W('monetizar do youtube', 50); cena(t0, 'ytstudio', canal='Seu canal',
      itens=[{'rotulo':'Inscritos','atual':1000,'meta':1000,'unid':'inscritos'},{'rotulo':'Horas de exibição públicas (12 meses)','atual':4000,'meta':4000,'unid':'horas assistidas'}],
      em=rel(t0, W('mil inscritos',51), W('4 mil horas',54)))
 t0 = W('detalhe', 57); cena(t0, 'palavra', texto='ATENÇÃO', sub='um detalhe muito importante')
-t0 = W('a partir do dia', 60); cena(t0, 'calendario', mes='Fevereiro', ano=2027, inicio=1, dias=28, marcas=[{'dia':1,'t':r(W('fevereiro',61), t0)+.3,'rotulo':'requisitos mudam','circulo':True}])
+t0 = W('a partir do dia', 60); cena(t0, 'voltaanos', de=2026, ate=2027, ini=.35, dur=.9, texto='a partir de 2027', destaque=[12,16], emTexto=.3)
+t0 = W('fevereiro', 62.5); cena(t0, 'calendario', mes='Fevereiro', ano=2027, inicio=1, dias=28, marcas=[{'dia':1,'t':r(W('fevereiro',61), t0)+.3,'rotulo':'requisitos mudam','circulo':True}])
 t0 = W('bater mil', 67); cena(t0, 'ytstudio', canal='Seu canal', itens=[{'rotulo':'Inscritos','atual':1000,'meta':1000,'unid':'inscritos'},{'rotulo':'Horas de exibição públicas (12 meses)','de':4000,'atual':4000,'meta':4000,'unid':'horas assistidas','muda':{'t':r(W('8 mil',69), t0),'meta':8000}}],
      em=[.1,.2], aviso={'t':r(W('dobraram',73), t0),'txt':'A partir de 1º de fevereiro de 2027: 8.000 horas (o dobro)'}, foco=[{'t':.2,'x':1120,'y':560,'s':1.25}])
-t0 = W('shorts', 77); cena(t0, 'caderno', titulo='Shorts', itens=['1.000 inscritos','20 milhões de visualizações'], marca='check', em=rel(t0, W('mil seguidores',81), W('20 milhoes',83)))
+t0 = W('shorts', 77); cena(t0, 'estilos', vertical=True, titulo='Shorts', itens=[{'video':'videos-usuario/estilos/2d-a-v.mp4','rotulo':'Short'},{'video':'videos-usuario/estilos/3d-a-v.mp4','rotulo':'Short'},{'video':'videos-usuario/estilos/dinamico-a-v.mp4','rotulo':'Short'}], em=[.2,.5,.8])
+t0 = W('precisar', 80.5); cena(t0, 'caderno', titulo='Shorts', itens=['1.000 inscritos','20 milhões de visualizações'], marca='check', em=rel(t0, W('mil seguidores',81), W('20 milhoes',83)))
 t0 = W('antes era', 86); cena(t0, 'numero', icone='shorts', rotulo='Views em shorts', valor='10 milhões', troca=[{'em':r(W('20 milhoes',88), t0),'valor':'20 milhões'}], acima='antes eram', abaixo='agora o dobro')
 t0 = W('assustado', 91); cena(t0, 'palavra', texto='PARECE MUITO?', tam=140, sub='não é tão difícil')
 t0 = W('dois videos', 98); cena(t0, 'cartoes', imgs=[VF[0]['img'],VF[1]['img']], cw=700, ch=394, legendas=['100 mil views','100 mil views'], fx=[{'tipo':'views','t':.6,'de':0,'ate':200000,'x':960,'y':160}])
@@ -78,6 +80,7 @@ t0 = W('contabilizar', 106); cena(t0, 'mesa3d', video='videos-usuario/canetando/
 t0 = W('isso e o que', 112); cena(t0, 'numero', icone='relogio', rotulo='Horas assistidas', de=0, ate=4000, dur=2.2, suf=' h', acima='horas assistidas', abaixo='bate rapidinho')
 t0 = W('tudo depende', 117); cena(t0, 'icones', titulo='Depende do seu conteúdo', itens=[{'icone':'ok','rotulo':'Bom','selo':'ok'},{'icone':'x','rotulo':'Ruim','selo':'x'}], em=rel(t0, W('se ele e bom',119), W('ruim',120)))
 t0 = W('duracao', 125); cena(t0, 'icones', titulo='E da duração do vídeo', itens=[{'icone':'relogio','rotulo':'1 hora'},{'icone':'tempo','rotulo':'40 minutos'},{'icone':'filme','rotulo':'Documentário'}], em=rel(t0, W('uma hora',129), W('40 minutos',130), W('documentario',131)))
+t0 = W('documentario', 131); cena(t0, 'ytvideo', video='videos-usuario/disruptivo/navio-container.mp4', titulo='Documentário completo: o navio que parou o mundo (1 hora)', canal='Seu canal', views=1.1, quando='há 2 semanas', duracaoVideo=3600)
 t0 = W('bem mais rapido', 134); cena(t0, 'palavra', texto='BEM MAIS RÁPIDO', tam=150, sub='as horas assistidas')
 
 # ---------------- RECEBER O DINHEIRO (136–320 s) ----------------
@@ -135,7 +138,7 @@ t0 = W('seja o', 449); cena(t0, 'ytvideo', video='videos-usuario/canetando/repor
      sugeridos=[VF[1],VF[2],VF[3]])
 t0 = W('a empresa', 459); cena(t0, 'fluxo', itens=[{'icone':'banco','rotulo':'Empresa'},{'icone':'email','rotulo':'Contato'},{'icone':'youtube','rotulo':'Seu canal'}], iw=380, em=rel(t0, t0+.2, W('entrar em contato',461), W('pelo seu canal',463)))
 t0 = W('provavelmente', 464); cena(t0, 'cartoes', imgs=[VK[0]['img'],VF[0]['img'],VK[3]['img']], cw=540, ch=304, legendas=['1,4 mi de views','1,2 mi de views','1,1 mi de views'], fx=[{'tipo':'views','t':1.0,'de':800000,'ate':1400000,'x':960,'y':150,'fmt':'mi','dur':3.0}])
-t0 = W('vai te mandar', 478); cena(t0, 'claudeapp', ent='subir', pedido='Olá! Somos uma marca de chuteiras e queremos fechar uma parceria com o seu canal.', cps=40, passos=[], saida={'tipo':'texto','linhas':['<b>Proposta</b>: 1 vídeo por mês divulgando a marca','<b>Duração</b>: 12 meses','<b>Valor</b>: a combinar']})
+t0 = W('vai te mandar', 478); cena(t0, 'caderno', titulo='Proposta da empresa', itens=['Marca de chuteiras','1 vídeo por mês divulgando','Valor: a combinar'], em=rel(t0, t0+.3, W('proposta', 482), W('proposta', 482)+1.4), marca='check')
 t0 = W('plano de um ano', 486); cena(t0, 'calendario', mes='Contrato', ano='1 ano', inicio=1, dias=12, marcas=[{'de':1,'ate':12,'t':.5,'rotulo':'parceria de 1 ano com a empresa'}])
 t0 = W('essas sao', 492); cena(t0, 'icones', titulo='As formas de ganhar', tam=200, itens=FORMAS, em=rel(t0, t0+.2, t0+.5, t0+.8, t0+1.1))
 
