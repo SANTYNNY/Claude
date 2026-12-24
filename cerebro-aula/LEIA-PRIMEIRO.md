@@ -3,8 +3,8 @@
 Segundo estilo do projeto, separado do cartoon 2D em cenário 3D (`cerebro/`). Serve para **aulas narradas**: o usuário manda só o áudio e o vídeo é todo feito em motion graphics, ilustrando literalmente o que é dito.
 
 **Edições:** há mais de uma edição deste estilo, cada uma com nome, referência e faixas próprias. Veja [edicoes.md](edicoes.md).
-- **grid1** (esta página e os documentos 1–5): fundo azul de marca, cartões, chat, telas animadas. Referência em `referencia/`.
-- **grid2** ([grid2/LEIA-PRIMEIRO.md](grid2/LEIA-PRIMEIRO.md)): fundo quase preto, acento lima, ícones em quadrados escuros, chicote com borrão. Referência em `grid2/referencia/`.
+- **grid1** (esta página e os documentos 1–5): fundo âmbar-laranja escuro (paleta do curso, `paleta-curso.md`), cartões, chat, telas animadas. Referência em `referencia/`.
+- **grid2** ([grid2/LEIA-PRIMEIRO.md](grid2/LEIA-PRIMEIRO.md)): fundo quase preto, acento amarelo-laranja (paleta do curso), ícones em quadrados escuros, chicote com borrão. Referência em `grid2/referencia/`.
 
 **Referência principal:** sempre o vídeo original analisado da edição escolhida, nunca uma aula nossa. As aulas prontas servem só como código.
 

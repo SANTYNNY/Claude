@@ -12,7 +12,7 @@
    FX  c.fx=[{tipo:'dinheiro',t,x,y},{tipo:'views',t,de,ate,x,y}] em qualquer cena (som automático no mixador) */
 (window.AULA_EXT=window.AULA_EXT||[]).push(function(A){
 const {R,W,H,T,EZ,P,cl,lerp,mk,place,anim,fmt,typed,src,capa,TELAS,tela,focoCam,moveCursor,ytTopo,viewsTxt,YTLOGO,WW,WH,X,Y,vq}=A;
-const g2=R.edicao==='grid2',ACC=g2?'#d3fb3b':'#4ade80',ACC2=g2?'#d3fb3b':'#3ea6ff';
+const g2=R.edicao==='grid2',ACC='#ffb21e',ACC2='#ffb21e';
 const css=`
 @font-face{font-family:"Caveat";src:url(fontes/Caveat.ttf)}
 .c2-mao{font-family:"Caveat",cursive;font-weight:600}
@@ -190,20 +190,20 @@ T.mesa3d=c=>{c.deriva=0;c.respira=0;c.batidas=false;c._bat=[];const el=mk('div',
  const parede=add(new TH.PlaneGeometry(14,6),M(g2?0x1d2626:0x1c2b4a,{roughness:.95}),0,3,-1.75,false);
  const lado=add(new TH.PlaneGeometry(8,6),M(g2?0x182020:0x182644,{roughness:.95}),-2.6,3,1,false);lado.rotation.y=Math.PI/2;
  // prateleira, livros, quadro
- box(1.1,.03,.22,M(0x6b4a33),-.95,1.85,-1.63);const cores=[0xd3fb3b,0x2563eb,0xe11d48,0xf59e0b,0xf2f2f2,0x16a34a,0x7c3aed];
+ box(1.1,.03,.22,M(0x6b4a33),-.95,1.85,-1.63);const cores=[0xffb21e,0x2563eb,0xe11d48,0xf59e0b,0xf2f2f2,0x16a34a,0x7c3aed];
  for(let i=0;i<9;i++){const h=.18+((i*37)%7)/70;box(.05,h,.17,M(g2&&i%3?0x3a3f42:cores[i%cores.length]),-1.42+i*.075,1.865+h/2,-1.63)}
- const qd=box(.62,.42,.02,M(0x111111),.95,1.75,-1.73);const qi=add(new TH.PlaneGeometry(.56,.36),new TH.MeshStandardMaterial({color:g2?0xd3fb3b:0x3ea6ff,roughness:.6,emissive:g2?0x1a2005:0x061a33}),.95,1.75,-1.715,false);
+ const qd=box(.62,.42,.02,M(0x111111),.95,1.75,-1.73);const qi=add(new TH.PlaneGeometry(.56,.36),new TH.MeshStandardMaterial({color:g2?0xffb21e:0x3ea6ff,roughness:.6,emissive:g2?0x1a2005:0x061a33}),.95,1.75,-1.715,false);
  // mesa
  const madeira=M(g2?0x5a4130:0x6b4a33,{roughness:.6});box(1.9,.05,.85,madeira,0,.75,-1.05);[[-.88,-1.4],[.88,-1.4],[-.88,-.7],[.88,-.7]].forEach(([x,z])=>box(.05,.73,.05,M(0x222222,{metalness:.6,roughness:.4}),x,.365,z));
  // fita de LED atrás da mesa (acento)
- const led=box(1.8,.012,.012,new TH.MeshBasicMaterial({color:g2?0xd3fb3b:0x3ea6ff}),0,.78,-1.47);led.castShadow=false;
+ const led=box(1.8,.012,.012,new TH.MeshBasicMaterial({color:g2?0xffb21e:0x3ea6ff}),0,.78,-1.47);led.castShadow=false;
  // monitor
  const sx=1.04,sy=sx*9/16,mcY=1.16,mcZ=-1.18;box(sx+.05,sy+.05,.035,M(0x0b0b0c,{roughness:.35,metalness:.3}),0,mcY,mcZ-.02);cyl(.025,.03,.3,M(0x1b1b1d,{metalness:.5,roughness:.35}),0,.92,mcZ-.05);box(.32,.015,.2,M(0x1b1b1d,{metalness:.5,roughness:.35}),0,.783,mcZ-.02);
  const tcv=document.createElement('canvas');tcv.width=1600;tcv.height=900;const tx=tcv.getContext('2d');const tex=new TH.CanvasTexture(tcv);tex.encoding=TH.sRGBEncoding;tex.anisotropy=8;
  const telaM=add(new TH.PlaneGeometry(sx,sy),new TH.MeshBasicMaterial({map:tex,toneMapped:false}),0,mcY,mcZ+.0,false);
  // teclado, mouse, caneca, luminária, planta
  box(.46,.02,.15,M(0x1d1d20,{roughness:.5}),-.02,.785,-.72);box(.07,.025,.11,M(0x1d1d20,{roughness:.4}),.34,.787,-.72);
- cyl(.045,.04,.1,M(g2?0xd3fb3b:0xf2f2f2,{roughness:.4}),.62,.825,-.82);
+ cyl(.045,.04,.1,M(g2?0xffb21e:0xf2f2f2,{roughness:.4}),.62,.825,-.82);
  cyl(.08,.09,.02,M(0x222222,{metalness:.5}),-.72,.785,-1.25);cyl(.012,.012,.45,M(0x222222,{metalness:.5}),-.72,1.0,-1.25);const cup=cyl(.07,.11,.1,M(0x222222,{metalness:.5}),-.62,1.2,-1.2);cup.rotation.z=-.6;
  cyl(.08,.065,.16,M(0xc2b8a3),.78,.86,-1.3);for(let i=0;i<7;i++){const a=i*.9;sph(.07+((i*13)%5)/100,M(0x2f7d3b,{roughness:.9}),.78+Math.cos(a)*.06,1.0+(i%3)*.05,-1.3+Math.sin(a)*.06)}
  // cadeira
@@ -221,7 +221,7 @@ T.mesa3d=c=>{c.deriva=0;c.respira=0;c.batidas=false;c._bat=[];const el=mk('div',
  const key=new TH.DirectionalLight(0xffe2c4,.9);key.position.set(-2.5,3.2,2.2);key.castShadow=true;key.shadow.mapSize.set(2048,2048);Object.assign(key.shadow.camera,{left:-3,right:3,top:3,bottom:-3});key.shadow.bias=-.0005;sc.add(key);
  const luzTela=new TH.PointLight(g2?0xcfe8ff:0x9cc4ff,1.4,3.2,2);luzTela.position.set(0,1.16,-.95);sc.add(luzTela);
  const lamp=new TH.PointLight(0xffb36b,1.3,3,2);lamp.position.set(-.55,1.12,-1.1);lamp.castShadow=true;lamp.shadow.mapSize.set(1024,1024);sc.add(lamp);
- const acento=new TH.PointLight(g2?0xd3fb3b:0x3ea6ff,.7,2.2,2);acento.position.set(0,.85,-1.5);sc.add(acento);
+ const acento=new TH.PointLight(g2?0xffb21e:0x3ea6ff,.7,2.2,2);acento.position.set(0,.85,-1.5);sc.add(acento);
  // imagens da tela (quadros do trecho pré-carregados: o render espera todas)
  const imgs=[];const pre=mk('div',null,{display:'none'});el.appendChild(pre);
  const ldImg=s=>{const im=new Image();im.src=src(s);pre.appendChild(im);return im};
@@ -272,7 +272,7 @@ T.viewsgrana=c=>{c.escala??=1;c.amp??=.45;const el=mk('div','cena');const d=Math
 /* ---------- L30 Gravação de tela do usuário (sincronizada com a narração) ----------
  c.grav = pasta dos quadros (NNNNN.jpg, a partir de 00001), c.fps (30), c.n (total), c.ofs (s somados ao tempo da aula)
  c.rw/c.rh = tamanho da gravação (1920×1080), c.url = barra de endereço
- c.foco=[{t,x,y,s,d}] em coordenadas da GRAVAÇÃO (câmera entra no ponto), c.marcas=[{t,ate,x,y,w,h,rotulo,lado:'cima'|'baixo'|'dir'}] caixas lima desenhadas
+ c.foco=[{t,x,y,s,d}] em coordenadas da GRAVAÇÃO (câmera entra no ponto), c.marcas=[{t,ate,x,y,w,h,rotulo,lado:'cima'|'baixo'|'dir'}] caixas amarelo-laranja desenhadas
  c.etiqueta = selo no topo */
 T.gravacao=c=>{c.deriva=0;c.respira=c.respira??.35;const el=mk('div','cena');const rw=c.rw||1920,rh=c.rh||1080,fps=c.fps||30,N=c.n||1e9,k0=WW/rw;
  const cam=mk('div','abs',{left:0,top:0,width:W+'px',height:H+'px',transformOrigin:'0 0'});el.appendChild(cam);

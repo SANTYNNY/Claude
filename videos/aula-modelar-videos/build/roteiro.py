@@ -189,7 +189,7 @@ for c in C:
     if isinstance(c.get('em'), list): c['em'] = [max(0, x) for x in c['em']]
 dur = round(fim + 3.5, 2)
 R = {'base': '../', 'cfg': {'trK':1.4}, 'audio': '../videos/aula-modelar-videos/audio/narracao.mp3', 'duracao': dur, 'cenas': C,
-     'som': {'trilhas': [{'t':0,'nome':'animada','db':-15},{'t':W('ao final dessa aula', 36),'nome':'aula','db':-30,'xf':3.0},{'t':round(fim+.2,2),'nome':'animada','db':-12,'xf':1.2}],
+     'som': {'trilhas': [{'t':0,'nome':'abertura','db':-15},{'t':W('ao final dessa aula', 36),'nome':'aula','db':-30,'xf':3.0},{'t':round(fim+.2,2),'nome':'abertura','db':-12,'xf':1.2}],
              'cortes': [{'t':W('nada e copiado', 252),'dur':.7},{'t':W('uma coisa que e muito', 330),'dur':.8}],
              'sfx': [{'t':round(W('seu canal', 4)+.35,2),'nome':'ding','db':-20}]}}
 open(os.path.join(AQUI, '..', 'roteiro.js'), 'w').write('// Gerado por build/roteiro.py — edite lá, não aqui.\nwindow.ROTEIRO=' + json.dumps(R, ensure_ascii=False, indent=0) + ';\n')

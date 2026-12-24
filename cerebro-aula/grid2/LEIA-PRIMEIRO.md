@@ -1,4 +1,6 @@
-# Edição **grid2**: aula escura com acento lima
+# Edição **grid2**: aula escura com acento amarelo-laranja
+
+> **Paleta do curso (24/12/2026):** onde este documento diz "lima" (`#d3fb3b`, medido na referência), use o amarelo-laranja `#ffb21e` (`../paleta-curso.md`). Só a cor mudou.
 
 Segunda edição do estilo "aula motion". A primeira (fundo azul de marca, cartões, chat) passa a se chamar **grid1** (ver `../edicoes.md`).
 
@@ -60,7 +62,7 @@ Leitura: **menos coisas mudam do que no grid1, mas cada mudança é mais rápida
 | `--g2-fundo` | `#121617` | fundo geral |
 | `--g2-luz` | `#1c2627` | luz radial suave verde-acinzentada no centro, um pouco abaixo do meio |
 | `--g2-cartao` | `#1e1f21` → `#151617` | quadrados e cartões (gradiente de cima para baixo, borda 1 px `#ffffff14`, brilho de quina no topo) |
-| `--g2-lima` | `#d3fb3b` | acento único: etiquetas, pílulas acesas, anéis, barras, contornos, números das caixas |
+| `--g2-lima` | ~~`#d3fb3b`~~ → `#ffb21e` (paleta do curso) | acento único: etiquetas, pílulas acesas, anéis, barras, contornos, números das caixas |
 | `--g2-lima-brilho` | `#c8f03c` com sombra `0 0 18px #c8f03c88` | contorno com brilho (cartão escolhido, anel do avatar) |
 | `--g2-texto` | `#f2f2f2` | títulos e números |
 | `--g2-texto-2` | `#8a8f91` | rótulos apagados, pílulas apagadas |

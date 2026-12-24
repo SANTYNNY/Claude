@@ -232,6 +232,49 @@ def trilha_grid2(compassos=16, nome='grid2'):
     save('trilha-' + nome, None, x)
 
 
+def trilha_abertura(compassos=14, nome='abertura'):
+    """TRI-07 abertura de aula (as duas edições): vinheta animada e iluminada para o gancho, no lugar da 'animada'.
+    108 BPM em Mi maior (E C#m A B). Compasso 1 = subida (ruído filtrado + pad crescendo), batida de impacto no 2,
+    depois groove: bumbo reto, palmas no 2 e 4, chocalho em semicolcheias, baixo em oitavas, acordes curtos de piano
+    nos contratempos e arpejo brilhante. Use no gancho (~-14 dB) e no fecho; o resto da aula fica na 'aula' bem baixa."""
+    bpm = 108; bt = 60 / bpm; d = compassos * 4 * bt
+    L = np.zeros(int(d * SR) + SR); Rr = np.zeros_like(L)
+    prog = [(52, [64, 68, 71, 76]), (49, [61, 64, 68, 73]), (45, [61, 64, 69, 73]), (47, [63, 66, 71, 75])]  # E C#m A B
+    # compasso 1: subida
+    n1 = int(4 * bt * SR); sub = bandpass(ruido(4 * bt), 1200, 9000) * np.linspace(0, 1, n1) ** 2.6 * .2
+    poe(L, sub, 0); poe(Rr, sub * .9, 0)
+    for a in prog[0][1][:3]:
+        pd = pad(NOTA(a), 4 * bt); pd = pd * np.linspace(.02, .16, len(pd)); poe(L, pd, 0); poe(Rr, pd, 0)
+    imp = bandpass(ruido(1.6), 3000, 14000) * np.exp(-t_(1.6) * 3.2) * .3  # prato do impacto
+    for c in range(1, compassos):
+        raiz, ac = prog[(c - 1) % 4]; t0 = c * 4 * bt
+        if c == 1 or (c - 1) % 8 == 0: poe(L, imp, t0); poe(Rr, imp * .9, t0); poe(L, kick() * .7, t0); poe(Rr, kick() * .7, t0)
+        for a in ac[:3]:
+            p_ = pad(NOTA(a), 4 * bt) * .07; poe(L, p_, t0); poe(Rr, p_, t0)
+        for b in range(4):
+            poe(L, kick() * .55, t0 + b * bt); poe(Rr, kick() * .55, t0 + b * bt)
+            if b in (1, 3):
+                cl_ = sum(bandpass(ruido(.12), 900, 6000) * np.exp(-t_(.12) * 30) for _ in range(1)) * .3
+                for dd in (0, .012, .021): poe(L, cl_ * .8, t0 + b * bt + dd); poe(Rr, cl_, t0 + b * bt + dd + .004)
+            for q in range(4):
+                h = hat() * (.2 if q % 2 else .11); poe(L, h * .8, t0 + (b + q / 4) * bt); poe(Rr, h, t0 + (b + q / 4) * bt + .003)
+            ob = baixo(NOTA(raiz - 12 + (12 if b % 2 else 0)), .45 * bt) * .42
+            poe(L, ob, t0 + b * bt + .5 * bt); poe(Rr, ob, t0 + b * bt + .5 * bt)
+            for j, n in enumerate(ac[1:]):  # acorde curto de piano no contratempo
+                r = rhodes(NOTA(n), .8) * .07 * np.exp(-t_(.8) * 6); poe(L, r * (1.1 - j * .15), t0 + (b + .5) * bt); poe(Rr, r * (.8 + j * .15), t0 + (b + .5) * bt)
+        arp = [0, 1, 2, 3, 2, 1, 2, 3]
+        if c >= 3:
+            for k in range(16):
+                n = ac[arp[k % 8]] + 12; pl = pluck(NOTA(n), .3, .3) * .13; pp = .5 * np.sin(k * .8)
+                poe(L, pl * (1 - pp), t0 + k * bt / 4); poe(Rr, pl * (1 + pp), t0 + k * bt / 4)
+    x = np.stack([L, Rr], 1)[:int(d * SR)]
+    from numpy.fft import rfft, irfft
+    for ch in range(2):
+        X_ = rfft(x[:, ch]); fr = np.fft.rfftfreq(len(x), 1 / SR); X_ *= 1 / np.sqrt(1 + (fr / 9000) ** 4); x[:, ch] = irfft(X_, len(x))
+    f = int(.02 * SR); x[:f] *= np.linspace(0, 1, f)[:, None]; x[-int(1.5 * SR):] *= np.linspace(1, 0, int(1.5 * SR))[:, None] ** .7
+    save('trilha-' + nome, None, x)
+
+
 def whoosh_chicote():
     """SFX-12 (grid2): whoosh do chicote horizontal. Pico em 0,15 s (coloque 0,05 s antes do corte), cai em 0,35 s."""
     w = whoosh(.5, 180, 5200, .3); save('whoosh-chicote', None, pan(w, .7, -.7))
@@ -263,9 +306,9 @@ def sfx_extras():
 if __name__ == '__main__':
     os.makedirs(OUT, exist_ok=True)
     gerar_sfx(); whoosh_chicote(); sfx_extras()
-    trilha_aula(); trilha_aula(nome='aula-calma', bateria=False); trilha_grid2()
-    for t in ('animada', 'neutra', 'tensao', 'aula', 'aula-calma', 'grid2'):
-        if t not in ('aula', 'aula-calma', 'grid2'): trilha(t)
+    trilha_aula(); trilha_aula(nome='aula-calma', bateria=False); trilha_grid2(); trilha_abertura()
+    for t in ('animada', 'neutra', 'tensao', 'aula', 'aula-calma', 'grid2', 'abertura'):
+        if t not in ('aula', 'aula-calma', 'grid2', 'abertura'): trilha(t)
         w = os.path.join(OUT, f'trilha-{t}.wav')  # trilhas ficam em mp3 (menores no repositório)
         os.system(f'ffmpeg -v error -y -i "{w}" -b:a 192k "{w[:-4]}.mp3" && rm "{w}"')
     print('sons gerados em', os.path.abspath(OUT), sorted(os.listdir(OUT)))

@@ -161,7 +161,7 @@ for c in C:
 dur = round(PAL[-1]['e'] + 7, 2)   # 7 s de tela final só com música, como a referência
 t_tec, t_volta = W('sacando', 137), W('outras formas', 320)
 R = {'base': '../', 'edicao': 'grid2', 'audio': '../videos/aula-monetizacao/audio/narracao.mp3', 'duracao': dur, 'cenas': C,
-     'som': {'trilhas': [{'t':0,'nome':'animada','db':-15},{'t':W('bom para comecar',21),'nome':'aula','db':-30,'xf':3.0},{'t':round(PAL[-1]['e']+.3,2),'nome':'animada','db':-9,'xf':1.5}],
+     'som': {'trilhas': [{'t':0,'nome':'abertura','db':-15},{'t':W('bom para comecar',21),'nome':'aula','db':-30,'xf':3.0},{'t':round(PAL[-1]['e']+.3,2),'nome':'abertura','db':-9,'xf':1.5}],
              'cortes': [{'t':W('detalhe',57),'dur':.9},{'t':W('cta',332),'dur':.8}],
              'sfx': [{'t':round(W('dobrar',20)+.35,2),'nome':'contador','db':-20},{'t':round(W('100 dolares',309)+.3,2),'nome':'ding','db':-20}]}}
 open(os.path.join(AQUI, '..', 'roteiro.js'), 'w').write('// Gerado por build/roteiro.py — edite lá, não aqui.\nwindow.ROTEIRO=' + json.dumps(R, ensure_ascii=False, indent=0) + ';\n')

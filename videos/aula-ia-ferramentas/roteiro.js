@@ -1172,7 +1172,7 @@ window.ROTEIRO={
 "trilhas": [
 {
 "t": 0,
-"nome": "animada",
+"nome": "abertura",
 "db": -15
 },
 {
@@ -1183,7 +1183,7 @@ window.ROTEIRO={
 },
 {
 "t": 330.36,
-"nome": "animada",
+"nome": "abertura",
 "db": -13,
 "xf": 1.0
 }

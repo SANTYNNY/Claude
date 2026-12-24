@@ -18,7 +18,7 @@ MET = os.path.join(REF, 'dados', 'metricas.json')
 
 def usar_edicao(nome):
     global REF, MET, FAIXAS, TOL
-    REF = PASTAS[nome]; MET = os.path.join(REF, 'dados', 'metricas.json')
+    REF = PASTAS[nome]; MET = os.path.join(REF, 'dados', 'metricas.json'); EDICAO[0] = nome
     FAIXAS, TOL = EDICOES[nome]
 
 
@@ -79,6 +79,12 @@ FAIXAS2 = {
 }
 TOL2 = {'matiz_graus': 45, 'saturacao': 55, 'brilho': 22}
 EDICOES = {'grid1': (FAIXAS, TOL), 'grid2': (FAIXAS2, TOL2)}
+# COR = paleta do curso do usuário (amarelo-laranja, preto, branco; ../paleta-curso.md), pedida em 24/12/2026.
+# A gramática (ritmo, transições, movimento) continua medida contra a referência; a cor do grid1 deixou de ser o
+# azul da referência, então a matiz/saturação de centro vêm daqui (medidas nas prévias com a paleta nova).
+# O grid2 só trocou o acento lima pelo amarelo-laranja: o fundo escuro mantém as medidas da referência.
+PALETA = {'grid1': {'matiz_graus': 30.0, 'saturacao': 185.0}, 'grid2': {}}
+EDICAO = ['grid1']
 
 
 def folha(video, saida):
@@ -99,9 +105,9 @@ if __name__ == '__main__':
         m = medir(sys.argv[2]); json.dump(m, open(MET, 'w'), indent=1); print(m); sys.exit()
     video, saida = sys.argv[1], sys.argv[2]
     ref = json.load(open(MET)); m = medir(video); fora = 0
-    print(f'{"medida":24s} {"referência":>11s} {"nosso":>9s}  situação')
+    print(f'{"medida":24s} {"ref/paleta":>11s} {"nosso":>9s}  situação')
     for k, v in m.items():
-        r = ref.get(k)
+        r = PALETA[EDICAO[0]].get(k, ref.get(k))
         if v is None: print(f'{k:24s} {str(r):>11s} {"—":>9s}  sem áudio'); continue
         if FAIXAS.get(k): lo, hi = FAIXAS[k]
         else: lo, hi = r - TOL[k], r + TOL[k]

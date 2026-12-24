@@ -1,9 +1,9 @@
-/* Edição grid2 (cerebro-aula/grid2/LEIA-PRIMEIRO.md): aula escura, acento lima único, ícones em quadrados escuros,
+/* Edição grid2 (cerebro-aula/grid2/LEIA-PRIMEIRO.md): aula escura, acento amarelo-laranja único (paleta do curso; era lima na referência), ícones em quadrados escuros,
    serifada itálica + rótulos mono, chicote horizontal com borrão (TR2-01), entrada pela direita com giro 3D (EL2-01).
    Só age quando o roteiro tem edicao:'grid2'. Peças G01–G20 viram tipos de cena "g_*". */
 (window.AULA_EXT=window.AULA_EXT||[]).push(function(A){
 const {R,W,H,T,ANX,TRX,TRD,CFG,EZ,P,cl,lerp,mk,place,anim,fmt,typed,ic,ICON,src,palco,bez}=A;
-const LIMA='#d3fb3b',TX='#f2f2f2',TX2='#8a8f91';
+const LIMA='#ffb21e',TX='#f2f2f2',TX2='#8a8f91';
 /* ---------- ícones extras (valem nas duas edições) ---------- */
 const S=(d)=>`<svg viewBox="0 0 64 64" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">${d}</svg>`;
 Object.assign(ICON,{
@@ -11,7 +11,7 @@ Object.assign(ICON,{
  real:'<svg viewBox="0 0 64 64"><text x="32" y="44" text-anchor="middle" font-family="Inter Display,Inter" font-weight="800" font-size="30" fill="#fff">R$</text></svg>',
  loja:S('<path d="M8 24l5-14h38l5 14M8 24h48v6a8 8 0 0 1-16 0 8 8 0 0 1-16 0 8 8 0 0 1-16 0zM12 34v22h40V34M26 56V42h12v14"/>'),
  camisa:S('<path d="M22 8l-14 8 6 12 6-3v31h24V25l6 3 6-12-14-8c-2 5-6 7-10 7s-8-2-10-7z"/>'),
- coroa:S('<path d="M8 22l12 10 12-18 12 18 12-10-5 28H13z" fill="rgba(211,251,59,.18)"/><path d="M13 56h38"/>'),
+ coroa:S('<path d="M8 22l12 10 12-18 12 18 12-10-5 28H13z" fill="rgba(255,178,30,.18)"/><path d="M13 56h38"/>'),
  maos:S('<path d="M4 30l10-10 10 4 8-4 8 4 10-4 10 10M14 20l-6 22 14 12 6-4M50 20l6 22-14 12M24 34l8 8M30 30l8 8M36 28l6 6"/>'),
  email:S('<rect x="6" y="14" width="52" height="36" rx="5"/><path d="M8 17l24 18 24-18"/>'),
  conversa:S('<path d="M32 8a24 24 0 0 0-21 36L8 56l12-3a24 24 0 1 0 12-45z"/><path d="M24 26c0 8 6 14 14 14l3-4-5-3-3 2c-3-1-5-3-6-6l2-3-3-5z"/>'),
@@ -144,7 +144,7 @@ T.g_trilha=c=>{const el=mk('div','cena');const it=c.itens||[];const y=c.y??H/2-3
  const row=flat(place(mk('div','abs g2-ui',{display:'flex',alignItems:'center',justifyContent:'center',gap:'18px'}),0,y,W));el.appendChild(row);
  const ps=it.map((t,i)=>{if(i){row.appendChild(mk('span',null,{width:'34px',borderTop:'3px solid rgba(255,255,255,.25)'}))}const p=mk('span',null,{fontSize:(c.fs||34)+'px',fontWeight:600,padding:'14px 30px',borderRadius:'40px',background:'rgba(255,255,255,.08)',color:TX2,whiteSpace:'nowrap'},t);row.appendChild(p);return p});
  return {el,upd(lt){if(R_)anim(R_,lt,0,'desce',.4);anim(row,lt,.05,'pouso',.45);let at=-1;ps.forEach((p,i)=>{const t0=emDe(c,i,.5+i*.8);if(lt>=t0)at=i});
-  ps.forEach((p,i)=>{const t0=emDe(c,i,.5+i*.8),k=P(lt,t0,.3);const on=i<=at;p.style.background=on?`rgba(211,251,59,${.25+.75*k})`:'rgba(255,255,255,.08)';p.style.color=on&&k>.5?'#141414':TX2;p.style.boxShadow=i===at?`0 0 28px ${LIMA}77`:'none';p.style.transform=i===at?`scale(${1+.08*Math.sin(cl(k)*Math.PI)})`:''})}}};
+  ps.forEach((p,i)=>{const t0=emDe(c,i,.5+i*.8),k=P(lt,t0,.3);const on=i<=at;p.style.background=on?`rgba(255,178,30,${.25+.75*k})`:'rgba(255,255,255,.08)';p.style.color=on&&k>.5?'#141414':TX2;p.style.boxShadow=i===at?`0 0 28px ${LIMA}77`:'none';p.style.transform=i===at?`scale(${1+.08*Math.sin(cl(k)*Math.PI)})`:''})}}};
 
 /* G10 — cartão de valor/plano (rótulo mono + ícone + valor grande) */
 T.g_cartao=c=>{const el=mk('div','cena');const it=c.itens||[c];const n=it.length,w=c.w||(n>1?560:640),h=c.h||300,gap=70,tot=n*w+(n-1)*gap,x0=(W-tot)/2,y=c.y??(H-h)/2;
@@ -161,7 +161,7 @@ T.g_compara=c=>{const el=mk('div','cena');const L=c.linhas||[],w=c.w||1500,x=(W-
  const rows=L.map((l,i)=>{const yy=y+hh+i*rh;const r=flat(place(mk('div','abs g2-ui'),x,yy,w,rh-14));r.style.borderTop='1.5px solid rgba(255,255,255,.08)';
   r.innerHTML=`<div style="position:absolute;left:20px;top:28px;font-size:30px;color:${TX2};font-weight:500">${l.rot}</div>`+[l.a,l.b].map((v,j)=>`<div class="v${j}" style="position:absolute;left:${col[j]-x}px;top:20px;font-size:40px;font-weight:700;color:${TX};padding:2px 18px;border-radius:12px">${v}</div>`).join('');el.appendChild(r);return r});
  return {el,upd(lt){if(R_)anim(R_,lt,0,'desce',.4);cab.forEach((d,j)=>anim(d,lt,.1+j*.25,'g2',.5));rows.forEach((r,i)=>{const t0=emDe(c,i,.7+i*.55);anim(r,lt,t0,'pouso',.4);if(lt<t0)r.style.opacity=0;
-   const m=L[i].melhor;[0,1].forEach(j=>{const v=r.querySelector('.v'+j),on=(m==='a'&&j===0)||(m==='b'&&j===1),k=P(lt,t0+.45,.3);v.style.background=on?`rgba(211,251,59,${.95*k})`:'transparent';v.style.color=on&&k>.5?'#141414':TX})})}}};
+   const m=L[i].melhor;[0,1].forEach(j=>{const v=r.querySelector('.v'+j),on=(m==='a'&&j===0)||(m==='b'&&j===1),k=P(lt,t0+.45,.3);v.style.background=on?`rgba(255,178,30,${.95*k})`:'transparent';v.style.color=on&&k>.5?'#141414':TX})})}}};
 
 /* linha do tempo (G06 em linha): pontos que acendem com data e texto */
 T.g_linha=c=>{const el=mk('div','cena');const pts=c.pontos||[],n=pts.length,w=c.w||1500,x=(W-w)/2,y=c.y??H/2;const R_=rot(el,c.rotulo,y-230);
@@ -178,7 +178,7 @@ T.g_lista=c=>{const el=mk('div','cena');const it=c.itens||[],ih=c.ih||104,w=c.w|
  const rows=it.map((t,i)=>{const r=flat(place(mk('div','abs g2-ui',{display:'flex',alignItems:'center',gap:'28px',fontSize:'42px',fontWeight:600,color:TX}),x,y0+i*ih,w,ih-16));
   const o=typeof t==='string'?{txt:t}:t;r.innerHTML=`<div class="ck" style="width:62px;height:62px;flex:none;border-radius:50%;border:3px solid rgba(255,255,255,.3);display:flex;align-items:center;justify-content:center"></div><span>${o.txt}</span>${o.extra?`<span style="margin-left:auto;font-size:34px;color:${o.cor||LIMA}">${o.extra}</span>`:''}`;el.appendChild(r);return r});
  return {el,upd(lt){if(R_)anim(R_,lt,0,'desce',.4);if(tt)anim(tt,lt,0,'pouso',.45);rows.forEach((r,i)=>{const t0=emDe(c,i,.4+i*.5);anim(r,lt,t0,'g2',.5);if(lt<t0)r.style.opacity=0;const k=P(lt,t0+.35,.3),ck=r.querySelector('.ck');
-   ck.style.borderColor=k>0?LIMA:'rgba(255,255,255,.3)';ck.style.background=k>0?`rgba(211,251,59,${.15*k})`:'transparent';ck.innerHTML=k>0?`<span style="width:40px;height:40px;transform:scale(${EZ.mola(k)})">${ic(c.marca==='x'?'x-vermelho':'cheque')}</span>`:''})}}};
+   ck.style.borderColor=k>0?LIMA:'rgba(255,255,255,.3)';ck.style.background=k>0?`rgba(255,178,30,${.15*k})`:'transparent';ck.innerHTML=k>0?`<span style="width:40px;height:40px;transform:scale(${EZ.mola(k)})">${ic(c.marca==='x'?'x-vermelho':'cheque')}</span>`:''})}}};
 
 /* G03 — tag riscada: "SÓ (01) VISUALIZAÇÕES" com risco que corre e texto novo que entra */
 T.g_tag=c=>{const el=mk('div','cena');const y=c.y??H/2-60;const R_=rot(el,c.rotulo,y-90);
