@@ -55,8 +55,8 @@ def rel(t0, *ts): return [round(t - t0, 2) for t in ts]
 def r(t, t0): return round(t - t0, 2)
 
 # ---------------- ABERTURA (0–16 s) ----------------
-cena(0, 'titulo', ent='corte', rotulo='Aula 01', titulo='Criar conteúdo hoje', sub='a facilidade que a inteligência artificial trouxe')
-t0 = W('facilidade'); cena(t0, 'mesa3d', video=CN('gol-rede'), titulo='O gol que ninguém esperava', canal='Seu canal', inscritos='12 mil inscritos', rotulo='criar conteúdo hoje')
+cena(0, 'titulo', ent='corte', rotulo='Aula 01', titulo='Criar conteúdo com IA', sub='por que ficou tão fácil')
+t0 = W('facilidade'); cena(t0, 'icones', ent='zoom', titulo='Criar conteúdo hoje', itens=[{'icone':'filme','rotulo':'Vídeo'},{'icone':'imagem','rotulo':'Capa'},{'icone':'onda','rotulo':'Narração'}])
 t0 = W('inteligencia', 9); cena(t0, 'icones', titulo='A IA nas suas mãos', tam=220, itens=[{'icone':CL,'rotulo':'Claude'},{'icone':EL,'rotulo':'ElevenLabs'},{'icone':'logo:logos/gemini.png','rotulo':'Gemini'}], em=[.2,.45,.7])
 t0 = W('mais rapido', 12); cena(t0, 'icones', itens=[{'icone':'raio','rotulo':'Mais rápido','selo':'ok'},{'icone':'dinheiro','rotulo':'Mais barato','selo':'ok'}], em=rel(t0, t0+.1, W('economizar', 13)))
 # ---------------- HÁ 5 ANOS (16–52 s) ----------------
@@ -193,7 +193,6 @@ for c in C:
     if isinstance(c.get('em'), list): c['em'] = [max(0, x) for x in c['em']]
 dur = round(fim + 2.5, 2)
 R = {'base': '../', 'cfg': {'trK':1.4}, 'audio': PJ + 'audio/narracao.mp3', 'duracao': dur, 'cenas': C,
-     'aula': {'nome':'A facilidade de criar conteúdo hoje', 'numero':1, 'ini':4.4, 'ate':10.5},
      'som': {'trilhas': [{'t':0,'nome':'abertura','db':-15},{'t':W('porque se a gente', 15),'nome':'aula','db':-30,'xf':3.0},{'t':W('era isso', 496),'nome':'abertura','db':-13,'xf':1.0}],
              'cortes': [{'t':W('estrutura',40),'dur':.6},{'t':W('complicado',240),'dur':.6}],
              'sfx': [{'t':W('o que mudou',244)-1.6,'nome':'riser','db':-22},

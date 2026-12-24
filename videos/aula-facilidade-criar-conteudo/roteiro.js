@@ -9,21 +9,31 @@ window.ROTEIRO={
 "cenas": [
 {
 "rotulo": "Aula 01",
-"titulo": "Criar conteúdo hoje",
-"sub": "a facilidade que a inteligência artificial trouxe",
+"titulo": "Criar conteúdo com IA",
+"sub": "por que ficou tão fácil",
 "t": 0,
 "tipo": "titulo",
 "ent": "corte"
 },
 {
-"video": "videos-usuario/canetando/gol-rede.mp4",
-"titulo": "O gol que ninguém esperava",
-"canal": "Seu canal",
-"inscritos": "12 mil inscritos",
-"rotulo": "criar conteúdo hoje",
+"titulo": "Criar conteúdo hoje",
+"itens": [
+{
+"icone": "filme",
+"rotulo": "Vídeo"
+},
+{
+"icone": "imagem",
+"rotulo": "Capa"
+},
+{
+"icone": "onda",
+"rotulo": "Narração"
+}
+],
 "t": 4.18,
-"tipo": "mesa3d",
-"ent": "feixe"
+"tipo": "icones",
+"ent": "zoom"
 },
 {
 "titulo": "A IA nas suas mãos",
@@ -2127,12 +2137,6 @@ window.ROTEIRO={
 "ent": "feixe"
 }
 ],
-"aula": {
-"nome": "A facilidade de criar conteúdo hoje",
-"numero": 1,
-"ini": 4.4,
-"ate": 10.5
-},
 "som": {
 "trilhas": [
 {
