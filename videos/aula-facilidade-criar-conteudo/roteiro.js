@@ -9,8 +9,8 @@ window.ROTEIRO={
 "cenas": [
 {
 "rotulo": "Aula 01",
-"titulo": "A facilidade de criar conteúdo",
-"sub": "hoje, com inteligência artificial",
+"titulo": "Criar conteúdo hoje",
+"sub": "a facilidade que a inteligência artificial trouxe",
 "t": 0,
 "tipo": "titulo",
 "ent": "corte"
