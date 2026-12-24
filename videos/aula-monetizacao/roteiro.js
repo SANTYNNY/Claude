@@ -14,10 +14,6 @@ window.ROTEIRO={
 "ate": 1240000,
 "rpm": 1.1,
 "fxEm": [],
-"carimbo": {
-"t": 3.46,
-"txt": "o maior erro"
-},
 "fx": [
 {
 "tipo": "dinheiro",
@@ -99,28 +95,33 @@ window.ROTEIRO={
 "ent": "feixe"
 },
 {
-"icone": "grafico",
-"rotulo": "Seu faturamento",
-"valor": "1×",
-"troca": [
-{
-"em": 2.88,
-"valor": "2×"
-}
+"a": {
+"icone": "olho",
+"rotulo": "Só visualizações",
+"valor": "1×"
+},
+"b": {
+"icone": "dinheiro",
+"rotulo": "Várias rendas",
+"valor": "2×",
+"cor": "verde",
+"sub": "o faturamento dobra"
+},
+"em": [
+0.15,
+2.68
 ],
-"acima": "o faturamento",
-"abaixo": "vai dobrar",
 "fx": [
 {
 "tipo": "dinheiro",
 "t": 3.08,
-"x": 1300,
+"x": 1400,
 "y": 520,
 "n": 8
 }
 ],
 "t": 18.06,
-"tipo": "numero",
+"tipo": "ladoalado",
 "ent": "subir"
 },
 {
@@ -233,10 +234,11 @@ window.ROTEIRO={
 "sub": "o foco desta parte",
 "t": 48.36,
 "tipo": "palavra",
-"ent": "feixe"
+"ent": "subir"
 },
 {
 "canal": "Seu canal",
+"verde": true,
 "itens": [
 {
 "rotulo": "Inscritos",
@@ -267,21 +269,6 @@ window.ROTEIRO={
 "ent": "feixe"
 },
 {
-"de": 2026,
-"ate": 2027,
-"ini": 0.35,
-"dur": 0.9,
-"texto": "a partir de 2027",
-"destaque": [
-12,
-16
-],
-"emTexto": 0.3,
-"t": 61.44,
-"tipo": "voltaanos",
-"ent": "subir"
-},
-{
 "mes": "Fevereiro",
 "ano": 2027,
 "inicio": 1,
@@ -289,17 +276,18 @@ window.ROTEIRO={
 "marcas": [
 {
 "dia": 1,
-"t": 0.3,
+"t": 1.6600000000000001,
 "rotulo": "requisitos mudam",
 "circulo": true
 }
 ],
-"t": 62.8,
+"t": 61.44,
 "tipo": "calendario",
-"ent": "feixe"
+"ent": "subir"
 },
 {
 "canal": "Seu canal",
+"verde": true,
 "itens": [
 {
 "rotulo": "Inscritos",
@@ -337,23 +325,30 @@ window.ROTEIRO={
 ],
 "t": 68.2,
 "tipo": "ytstudio",
-"ent": "subir"
+"ent": "feixe"
 },
 {
+"titulo": "Horas assistidas",
+"a": {
 "icone": "relogio",
-"rotulo": "Horas assistidas",
-"valor": "4.000 h",
-"troca": [
-{
-"em": 0.6,
-"valor": "8.000 h"
-}
+"rotulo": "Antes",
+"valor": "4.000 h"
+},
+"b": {
+"icone": "relogio",
+"rotulo": "A partir de 2027",
+"valor": "8.000 h",
+"cor": "verde",
+"sub": "o dobro"
+},
+"risca": true,
+"em": [
+0.1,
+0.6
 ],
-"acima": "horas assistidas",
-"abaixo": "o dobro",
 "t": 73.08,
-"tipo": "numero",
-"ent": "subir"
+"tipo": "ladoalado",
+"ent": "feixe"
 },
 {
 "vertical": true,
@@ -379,7 +374,7 @@ window.ROTEIRO={
 ],
 "t": 78.48,
 "tipo": "estilos",
-"ent": "feixe"
+"ent": "subir"
 },
 {
 "titulo": "Shorts",
@@ -394,23 +389,30 @@ window.ROTEIRO={
 ],
 "t": 80.72,
 "tipo": "caderno",
-"ent": "subir"
+"ent": "feixe"
 },
 {
+"titulo": "Views em Shorts",
+"a": {
 "icone": "shorts",
-"rotulo": "Views em shorts",
-"valor": "10 milhões",
-"troca": [
-{
-"em": 3.4,
-"valor": "20 milhões"
-}
+"rotulo": "Antes",
+"valor": "10 mi"
+},
+"b": {
+"icone": "shorts",
+"rotulo": "Agora",
+"valor": "20 mi",
+"cor": "verde",
+"sub": "o dobro"
+},
+"risca": true,
+"em": [
+0.1,
+3.2
 ],
-"acima": "antes eram",
-"abaixo": "agora o dobro",
 "t": 86.64,
-"tipo": "numero",
-"ent": "feixe"
+"tipo": "ladoalado",
+"ent": "subir"
 },
 {
 "texto": "PARECE MUITO?",
@@ -418,32 +420,54 @@ window.ROTEIRO={
 "sub": "não é tão difícil",
 "t": 92.66,
 "tipo": "palavra",
-"ent": "subir"
+"ent": "feixe"
 },
 {
-"imgs": [
-"capas/futebol/quem-e-yamal.jpg",
-"capas/futebol/o-fim-do-city.jpg"
-],
-"cw": 700,
-"ch": 394,
-"legendas": [
-"100 mil views",
-"100 mil views"
-],
-"fx": [
+"canal": "Seu canal",
+"handle": "seucanal",
+"inscritos": "3 mil inscritos",
+"nvideos": "24 vídeos",
+"paleta": 3,
+"itens": [
 {
-"tipo": "views",
-"t": 0.6,
-"de": 0,
-"ate": 200000,
-"x": 960,
-"y": 160
+"titulo": "Quem é Yamal?",
+"canal": "Seu canal",
+"views": 1.2,
+"quando": "há 2 semanas",
+"img": "capas/futebol/quem-e-yamal.jpg"
+},
+{
+"titulo": "O fim do City?",
+"canal": "Seu canal",
+"views": 0.84,
+"quando": "há 3 semanas",
+"img": "capas/futebol/o-fim-do-city.jpg"
+},
+{
+"titulo": "A briga feia no vestiário",
+"canal": "Seu canal",
+"views": 0.51,
+"quando": "há 1 mês",
+"img": "capas/futebol/briga-feia.jpg"
+},
+{
+"titulo": "Grêmio e Inter na Série B",
+"canal": "Seu canal",
+"views": 0.43,
+"quando": "há 1 mês",
+"img": "capas/futebol/serie-b-gremio-inter.jpg"
 }
 ],
-"t": 98.88,
-"tipo": "cartoes",
-"ent": "feixe"
+"viral": {
+"i": 1,
+"t": 0.6599999999999999,
+"de": 0.002,
+"ate": 0.1,
+"dur": 1.6
+},
+"t": 97.92,
+"tipo": "ytcanal",
+"ent": "subir"
 },
 {
 "imgs": [
@@ -460,7 +484,7 @@ window.ROTEIRO={
 ],
 "t": 101.26,
 "tipo": "cartoes",
-"ent": "subir"
+"ent": "feixe"
 },
 {
 "video": "videos-usuario/canetando/pai-e-jogador.mp4",
@@ -477,7 +501,7 @@ window.ROTEIRO={
 "emZoom": 2.6,
 "t": 106.88,
 "tipo": "mesa3d",
-"ent": "feixe"
+"ent": "subir"
 },
 {
 "icone": "relogio",
@@ -488,9 +512,10 @@ window.ROTEIRO={
 "suf": " h",
 "acima": "horas assistidas",
 "abaixo": "bate rapidinho",
+"cor": "#22c55e",
 "t": 112.4,
 "tipo": "numero",
-"ent": "subir"
+"ent": "feixe"
 },
 {
 "titulo": "Depende do seu conteúdo",
@@ -512,7 +537,7 @@ window.ROTEIRO={
 ],
 "t": 117.68,
 "tipo": "icones",
-"ent": "feixe"
+"ent": "subir"
 },
 {
 "icone": "relogio",
@@ -525,42 +550,35 @@ window.ROTEIRO={
 "abaixo": "bem rápido",
 "t": 122.3,
 "tipo": "numero",
-"ent": "feixe"
-},
-{
-"titulo": "E da duração do vídeo",
-"itens": [
-{
-"icone": "relogio",
-"rotulo": "1 hora"
-},
-{
-"icone": "tempo",
-"rotulo": "40 minutos"
-},
-{
-"icone": "filme",
-"rotulo": "Documentário"
-}
-],
-"em": [
-2.68,
-3.86,
-4.78
-],
-"t": 126.74,
-"tipo": "icones",
 "ent": "subir"
 },
 {
 "video": "videos-usuario/disruptivo/navio-container.mp4",
-"titulo": "Documentário completo: o navio que parou o mundo (1 hora)",
-"canal": "Seu canal",
-"views": 1.1,
-"quando": "há 2 semanas",
-"duracaoVideo": 3600,
-"t": 131.52,
-"tipo": "ytvideo",
+"titulo": "Documentário completo: o navio que parou o mundo",
+"tempos": [
+{
+"em": 0,
+"seg": 480,
+"rotulo": ""
+},
+{
+"em": 2.68,
+"seg": 3600,
+"rotulo": "1 hora"
+},
+{
+"em": 3.86,
+"seg": 2400,
+"rotulo": "40 minutos"
+},
+{
+"em": 4.78,
+"seg": 5400,
+"rotulo": "documentário"
+}
+],
+"t": 126.74,
+"tipo": "duracao",
 "ent": "feixe"
 },
 {
@@ -729,7 +747,7 @@ window.ROTEIRO={
 ],
 "t": 158.52,
 "tipo": "youtube",
-"ent": "subir"
+"ent": "feixe"
 },
 {
 "itens": [
@@ -795,8 +813,8 @@ window.ROTEIRO={
 }
 ],
 "em": [
-2.92,
-7.72
+0.2,
+0.6
 ],
 "t": 181.26,
 "tipo": "icones",
@@ -827,7 +845,7 @@ window.ROTEIRO={
 "meio": "vs",
 "t": 196.72,
 "tipo": "compara",
-"ent": "feixe"
+"ent": "subir"
 },
 {
 "icone": "img:logos/husky.png",
@@ -859,19 +877,24 @@ window.ROTEIRO={
 "ent": "subir"
 },
 {
+"titulo": "Câmbio da Remessa Online",
+"a": {
 "icone": "logo:logos/remessa-online.png",
-"rotulo": "Remessa Online",
-"valor": "1,64%",
-"troca": [
-{
-"em": 4.86,
-"valor": "0,7%"
-}
+"rotulo": "Valores menores",
+"valor": "1,64%"
+},
+"b": {
+"icone": "logo:logos/remessa-online.png",
+"rotulo": "Valores maiores",
+"valor": "0,7%",
+"cor": "verde"
+},
+"em": [
+0.2,
+4.66
 ],
-"acima": "câmbio",
-"abaixo": "conforme o valor",
 "t": 214.04,
-"tipo": "numero",
+"tipo": "ladoalado",
 "ent": "feixe"
 },
 {
@@ -892,22 +915,28 @@ window.ROTEIRO={
 ],
 "t": 222.48,
 "tipo": "icones",
-"ent": "subir"
+"ent": "feixe"
 },
 {
-"itens": [
-{
+"titulo": "Tarifa da Remessa Online",
+"a": {
 "rotulo": "Abaixo de R$ 1.200",
-"valor": "R$ 39,90"
+"valor": "R$ 39,90",
+"cor": "acc"
 },
-{
+"b": {
 "rotulo": "Acima disso",
-"valor": "R$ 0"
-}
+"valor": "R$ 0",
+"cor": "verde",
+"sub": "sem tarifa"
+},
+"meio": "vs",
+"em": [
+0.15,
+3.98
 ],
-"regua": false,
 "t": 226.36,
-"tipo": "numeros",
+"tipo": "ladoalado",
 "ent": "subir"
 },
 {
@@ -946,7 +975,7 @@ window.ROTEIRO={
 "abaixo": "pesa nos valores pequenos",
 "t": 246.36,
 "tipo": "numero",
-"ent": "feixe"
+"ent": "subir"
 },
 {
 "a": {
@@ -974,7 +1003,7 @@ window.ROTEIRO={
 "abaixo": "começa a compensar",
 "t": 258.28,
 "tipo": "numero",
-"ent": "subir"
+"ent": "feixe"
 },
 {
 "texto": "O MELHOR PRA VOCÊ",
@@ -1022,7 +1051,7 @@ window.ROTEIRO={
 "sub": "o Google fecha as contas do mês anterior",
 "t": 281.86,
 "tipo": "palavra",
-"ent": "feixe"
+"ent": "subir"
 },
 {
 "texto": "O VALOR QUE CONTA",
@@ -1097,28 +1126,35 @@ window.ROTEIRO={
 "ent": "subir"
 },
 {
+"a": {
 "icone": "dolar",
-"rotulo": "Meta",
+"rotulo": "Abaixo da meta",
 "valor": "US$ 73",
-"troca": [
-{
-"em": 0.8,
-"valor": "US$ 100"
-}
+"sub": "não saca"
+},
+"b": {
+"icone": "dolar",
+"rotulo": "Passou da meta",
+"valor": "US$ 100",
+"cor": "verde",
+"sub": "pode sacar"
+},
+"risca": true,
+"em": [
+0.1,
+0.6
 ],
-"acima": "passou da meta",
-"abaixo": "pode sacar",
 "fx": [
 {
 "tipo": "dinheiro",
-"t": 1.25,
-"x": 1300,
+"t": 1.1,
+"x": 1400,
 "y": 700,
 "n": 10
 }
 ],
 "t": 316.88,
-"tipo": "numero",
+"tipo": "ladoalado",
 "ent": "feixe"
 },
 {
@@ -1153,32 +1189,28 @@ window.ROTEIRO={
 "ent": "orbe"
 },
 {
-"titulo": "Outras aulas",
+"titulo": "Vamos ver nas próximas aulas",
 "itens": [
-"Mais detalhes em aulas próprias"
+"Vender produtos",
+"Seja membro",
+"Parcerias"
 ],
+"marca": "check",
 "em": [
-0.3
+0.3,
+1.2,
+2.1
 ],
 "t": 323.2,
 "tipo": "caderno",
-"ent": "subir"
+"ent": "feixe"
 },
 {
-"titulo": "Forma 02",
-"tam": 240,
-"itens": [
-{
-"icone": "loja",
-"rotulo": "Vender produtos"
-}
-],
-"em": [
-0.1
-],
+"rotulo": "Forma 02",
+"titulo": "Vender produtos",
 "t": 328.1,
-"tipo": "icones",
-"ent": "feixe"
+"tipo": "titulo",
+"ent": "orbe"
 },
 {
 "texto": "CTA",
@@ -1196,7 +1228,7 @@ window.ROTEIRO={
 "rotulo": "do nada ele oferece um produto",
 "t": 338.26,
 "tipo": "mesa3d",
-"ent": "subir"
+"ent": "feixe"
 },
 {
 "video": "videos-usuario/disruptivo/camisetas-comprar.mp4",
@@ -1242,6 +1274,53 @@ window.ROTEIRO={
 "ent": "subir"
 },
 {
+"canal": "Seu canal",
+"handle": "seucanal",
+"inscritos": "98 mil inscritos",
+"nvideos": "87 vídeos",
+"paleta": 6,
+"itens": [
+{
+"titulo": "Orkut: o renascimento?",
+"canal": "Seu canal",
+"views": 1.4,
+"quando": "há 1 semana",
+"img": "capas/curiosidade/orkut-renascimento.jpg"
+},
+{
+"titulo": "A crise bilionária do banco",
+"canal": "Seu canal",
+"views": 0.9,
+"quando": "há 2 semanas",
+"img": "capas/curiosidade/crise-bilionaria-banco.jpg"
+},
+{
+"titulo": "Acabou! O fim do jornal",
+"canal": "Seu canal",
+"views": 0.62,
+"quando": "há 1 mês",
+"img": "capas/curiosidade/acabou-jornal-extra.jpg"
+},
+{
+"titulo": "Desabou: a queda da marca",
+"canal": "Seu canal",
+"views": 1.1,
+"quando": "há 3 semanas",
+"img": "capas/curiosidade/desabou-puma.jpg"
+}
+],
+"viral": {
+"i": 0,
+"t": 1.6600000000000001,
+"de": 0.03,
+"ate": 1.0,
+"dur": 1.4
+},
+"t": 350.66,
+"tipo": "ytcanal",
+"ent": "feixe"
+},
+{
 "video": "videos-usuario/disruptivo/loja-roupas.mp4",
 "titulo": "O que aconteceu com a marca de surfe?",
 "de": 40000,
@@ -1251,15 +1330,15 @@ window.ROTEIRO={
 "fx": [
 {
 "tipo": "dinheiro",
-"t": 5.98,
+"t": 3.46,
 "x": 1480,
 "y": 430,
 "n": 10
 }
 ],
-"t": 352.34,
+"t": 354.86,
 "tipo": "viewsgrana",
-"ent": "feixe"
+"ent": "subir"
 },
 {
 "titulo": "O que vender",
@@ -1289,7 +1368,7 @@ window.ROTEIRO={
 ],
 "t": 362.66,
 "tipo": "icones",
-"ent": "subir"
+"ent": "feixe"
 },
 {
 "texto": "MESMO NICHO",
@@ -1297,7 +1376,7 @@ window.ROTEIRO={
 "sub": "a regra de ouro",
 "t": 369.9,
 "tipo": "palavra",
-"ent": "feixe"
+"ent": "subir"
 },
 {
 "titulo": "Combina",
@@ -1319,7 +1398,7 @@ window.ROTEIRO={
 ],
 "t": 376.12,
 "tipo": "icones",
-"ent": "subir"
+"ent": "feixe"
 },
 {
 "titulo": "Não combina",
@@ -1341,14 +1420,14 @@ window.ROTEIRO={
 ],
 "t": 384.34,
 "tipo": "icones",
-"ent": "feixe"
+"ent": "subir"
 },
 {
 "texto": "CUIDADO",
 "sub": "com o nicho",
 "t": 393.28,
 "tipo": "palavra",
-"ent": "subir"
+"ent": "feixe"
 },
 {
 "canal": "Resenha Total",
@@ -1410,7 +1489,7 @@ window.ROTEIRO={
 ],
 "t": 394.86,
 "tipo": "ytcanal",
-"ent": "feixe"
+"ent": "subir"
 },
 {
 "titulo": "Dinheiro fixo",
@@ -1439,7 +1518,7 @@ window.ROTEIRO={
 ],
 "t": 407.84,
 "tipo": "icones",
-"ent": "subir"
+"ent": "feixe"
 },
 {
 "itens": [
@@ -1459,7 +1538,7 @@ window.ROTEIRO={
 "regua": false,
 "t": 411.86,
 "tipo": "numeros",
-"ent": "feixe"
+"ent": "subir"
 },
 {
 "icone": "coroa",
@@ -1480,23 +1559,24 @@ window.ROTEIRO={
 ],
 "t": 416.24,
 "tipo": "numero",
-"ent": "subir"
+"ent": "feixe"
 },
 {
-"titulo": "Para os membros",
-"tam": 230,
-"itens": [
-{
-"icone": "cadeado",
-"rotulo": "Conteúdo exclusivo"
-}
+"imgs": [
+"capas/curiosidade/orkut-renascimento.jpg",
+"capas/curiosidade/crise-bilionaria-banco.jpg",
+"capas/curiosidade/desabou-puma.jpg"
 ],
-"em": [
-0.2
+"cw": 540,
+"ch": 304,
+"legendas": [
+"🔒 Só para membros",
+"🔒 Só para membros",
+"🔒 Só para membros"
 ],
 "t": 421.8,
-"tipo": "icones",
-"ent": "feixe"
+"tipo": "cartoes",
+"ent": "subir"
 },
 {
 "itens": [
@@ -1525,7 +1605,7 @@ window.ROTEIRO={
 ],
 "t": 426.82,
 "tipo": "icones",
-"ent": "feixe"
+"ent": "subir"
 },
 {
 "titulo": "Mais uma forma",
@@ -1561,14 +1641,14 @@ window.ROTEIRO={
 "emDestaque": 4.880000000000001,
 "t": 438.04,
 "tipo": "caderno",
-"ent": "feixe"
+"ent": "subir"
 },
 {
 "texto": "CONTATO",
 "sub": "na descrição do vídeo",
 "t": 443.34,
 "tipo": "palavra",
-"ent": "subir"
+"ent": "feixe"
 },
 {
 "video": "videos-usuario/canetando/reporter-estadio.mp4",
@@ -1612,7 +1692,7 @@ window.ROTEIRO={
 ],
 "t": 449.02,
 "tipo": "ytvideo",
-"ent": "feixe"
+"ent": "subir"
 },
 {
 "itens": [
@@ -1637,7 +1717,7 @@ window.ROTEIRO={
 ],
 "t": 459.24,
 "tipo": "fluxo",
-"ent": "subir"
+"ent": "feixe"
 },
 {
 "imgs": [
@@ -1666,22 +1746,20 @@ window.ROTEIRO={
 ],
 "t": 464.02,
 "tipo": "cartoes",
-"ent": "feixe"
+"ent": "subir"
 },
 {
-"itens": [
-{
-"icone": "equipe",
-"rotulo": "Você já tem audiência"
-}
-],
-"tam": 240,
-"em": [
-0.1
-],
+"icone": "inscritos",
+"rotulo": "Sua audiência",
+"de": 0,
+"ate": 215000,
+"dur": 1.0,
+"acima": "você já tem",
+"abaixo": "inscritos",
+"cor": "#22c55e",
 "t": 476.38,
-"tipo": "icones",
-"ent": "subir"
+"tipo": "numero",
+"ent": "feixe"
 },
 {
 "titulo": "Proposta da empresa",
@@ -1698,7 +1776,7 @@ window.ROTEIRO={
 "marca": "check",
 "t": 478.5,
 "tipo": "caderno",
-"ent": "subir"
+"ent": "feixe"
 },
 {
 "mes": "Contrato",
@@ -1715,7 +1793,7 @@ window.ROTEIRO={
 ],
 "t": 485.72,
 "tipo": "calendario",
-"ent": "feixe"
+"ent": "subir"
 },
 {
 "titulo": "As formas de ganhar",
@@ -1746,7 +1824,7 @@ window.ROTEIRO={
 ],
 "t": 492.6,
 "tipo": "icones",
-"ent": "subir"
+"ent": "feixe"
 },
 {
 "icone": "dinheiro",
@@ -1767,7 +1845,7 @@ window.ROTEIRO={
 ],
 "t": 497.58,
 "tipo": "numero",
-"ent": "feixe"
+"ent": "subir"
 },
 {
 "itens": [
@@ -1789,14 +1867,14 @@ window.ROTEIRO={
 ],
 "t": 502.74,
 "tipo": "icones",
-"ent": "subir"
+"ent": "feixe"
 },
 {
 "texto": "LONGO PRAZO",
 "tam": 180,
 "t": 508.44,
 "tipo": "palavra",
-"ent": "feixe"
+"ent": "subir"
 },
 {
 "itens": [
@@ -1821,7 +1899,7 @@ window.ROTEIRO={
 ],
 "t": 510.86,
 "tipo": "fluxo",
-"ent": "subir"
+"ent": "feixe"
 },
 {
 "texto": "MAIS DE UMA FORMA",
@@ -1829,7 +1907,7 @@ window.ROTEIRO={
 "sub": "de ganhar dinheiro com o YouTube",
 "t": 520.76,
 "tipo": "palavra",
-"ent": "feixe"
+"ent": "subir"
 },
 {
 "titulo": "Próximas aulas",
@@ -1844,14 +1922,14 @@ window.ROTEIRO={
 ],
 "t": 524.2,
 "tipo": "caderno",
-"ent": "subir"
+"ent": "feixe"
 },
 {
 "texto": "VALE MUITO A PENA",
 "tam": 140,
 "t": 536.96,
 "tipo": "palavra",
-"ent": "feixe"
+"ent": "subir"
 },
 {
 "video": "videos-usuario/canetando/gol-rede.mp4",
@@ -1861,32 +1939,20 @@ window.ROTEIRO={
 "rotulo": "isso muda vidas",
 "t": 545.84,
 "tipo": "mesa3d",
-"ent": "subir"
-},
-{
-"titulo": "Muita gente já mudou de vida",
-"itens": [
-{
-"icone": "usuario",
-"rotulo": ""
-},
-{
-"icone": "usuario",
-"rotulo": ""
-},
-{
-"icone": "usuario",
-"rotulo": ""
-}
-],
-"em": [
-0.1,
-0.3,
-0.5
-],
-"t": 552.72,
-"tipo": "icones",
 "ent": "feixe"
+},
+{
+"icone": "equipe",
+"rotulo": "Criadores",
+"de": 0,
+"ate": 1000000,
+"dur": 1.5,
+"acima": "muita gente",
+"abaixo": "já mudou de vida com o digital",
+"cor": "#22c55e",
+"t": 552.72,
+"tipo": "numero",
+"ent": "subir"
 },
 {
 "titulo": "O digital dá essa possibilidade",
@@ -1911,7 +1977,7 @@ window.ROTEIRO={
 ],
 "t": 557.58,
 "tipo": "icones",
-"ent": "feixe"
+"ent": "subir"
 },
 {
 "rotulo": "Até a",

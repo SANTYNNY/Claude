@@ -99,7 +99,7 @@ function anim(e,lt,ini,tipo='sobe',dur=.55,saida=null){
 function letras(e,txt){e.innerHTML='';const sp=[];for(const ch of txt){const s=mk('span',null,{display:'inline-block',whiteSpace:'pre'},ch===' '?'&nbsp;':ch);e.appendChild(s);sp.push(s)}return sp}
 function animLetras(sp,lt,ini,stag=.028,dur=.45){sp.forEach((s,i)=>{const k=P(lt,ini+i*stag,dur),q=EZ.sai(k);s.style.opacity=cl(k*2);s.style.transform=`translateY(${(1-q)*40}px)`;s.style.filter=q<.98?`blur(${(1-q)*16}px)`:'none'})}
 // número que conta (CV-02) — formato pt-BR
-function fmt(v,dec){return v.toFixed(dec).replace('.',',')}
+function fmt(v,dec){const [i,d]=v.toFixed(dec).split('.');return i.replace(/\B(?=(\d{3})+(?!\d))/g,'.')+(d?','+d:'')}
 function typed(txt,lt,ini,cps){const n=Math.floor(cl((lt-ini)*cps,0,txt.length));return [txt.slice(0,n),n>=txt.length]}
 
 /* ---------- tipos de cena (L-xx) ---------- */
@@ -118,7 +118,7 @@ T.titulo=c=>{const el=mk('div','cena');const img=c.img?place(mk('div','cartao',n
  return {el,upd(lt){if(img)anim(img,lt,0,'baixo',.75);anim(rot,lt,.08,'sobe');animLetras(sp,lt,.16);if(sub)anim(sub,lt,.5,'sobe')}}};
 
 // L02 Palavra gigante (impacto)
-T.palavra=c=>{const el=mk('div','cena');const p=place(mk('div','abs',{fontWeight:800,fontSize:(c.tam||230)+'px',letterSpacing:'-9px',textAlign:'center',lineHeight:1,color:c.cor||'#fff',textShadow:'0 14px 50px rgba(0,10,60,.45)'}),0,c.y??400,W);
+T.palavra=c=>{const el=mk('div','cena');const p=place(mk('div','abs',{fontWeight:800,fontSize:(c.tam||230)+'px',letterSpacing:'-4px',textAlign:'center',lineHeight:1,color:c.cor||'#fff',textShadow:'0 14px 50px rgba(0,10,60,.45)'}),0,c.y??400,W);
  const sp=letras(p,c.texto||'');el.appendChild(p);const sub=c.sub?place(mk('div','rotulo abs',{textAlign:'center'}),0,(c.y??400)+(c.tam||230)+30,W):null;if(sub){sub.textContent=c.sub;el.appendChild(sub)}
  return {el,upd(lt){animLetras(sp,lt,.05,.035,.5);if(sub)anim(sub,lt,.45,'sobe')}}};
 
@@ -149,7 +149,7 @@ T.numeros=c=>{const el=mk('div','cena');const it=c.itens||[];const n=it.length,c
 T.numero=c=>{const el=mk('div','cena');const hasL=c.icone||c.img;const L=hasL?(c.img?place(mk('div','cartao',null,`<img src="${src(c.img)}">`),260,200,520,680):place(mk('div','bloco',null,ic(c.icone)),240,280,440,440)):null;if(L)el.appendChild(L);
  const cx=hasL?860:0,cw=hasL?900:W;
  const mask=place(mk('div','abs',{overflow:'hidden',height:'260px'}),cx,380,cw);const v1=place(mk('div','numero abs',{textAlign:'center',width:'100%'}),0,20);mask.appendChild(v1);
- const v2=place(mk('div','numero abs',{textAlign:'center',width:'100%'}),0,20);mask.appendChild(v2);
+ const v2=place(mk('div','numero abs',{textAlign:'center',width:'100%'}),0,20);mask.appendChild(v2);if(c.cor){v1.style.color=c.cor;v2.style.color=c.cor;v1.style.webkitTextFillColor=c.cor;v2.style.webkitTextFillColor=c.cor}
  const ac=place(mk('div','rotulo abs',{textAlign:'center',color:'var(--rotulo)',fontSize:'40px'}),cx,330,cw);ac.textContent=c.acima||'';
  const ab=place(mk('div','legenda abs',{fontSize:'52px'}),cx,650,cw);ab.textContent=c.abaixo||'';
  const lb=hasL?place(mk('div','legenda-s abs',{textAlign:'center',fontSize:'40px'}),hasL?230:0,900,560):null;if(lb){lb.textContent=c.rotulo||'';el.appendChild(lb)}

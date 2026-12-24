@@ -80,3 +80,7 @@ Tudo isso está em `motor/aula.css` (variáveis no `:root`).
 - Conteúdo centralizado, respirando; nada encosta na borda (margem ≥ 90 px).
 - O fundo nunca é trocado por cor chapada ou foto.
 - Logos de marcas reais só para **ilustrar** a ferramenta citada; nada de imitar a página oficial de alguém.
+| L37 | `ladoalado` | comparação lado a lado (antes → agora, A vs B); o B em destaque verde/amarelo, `risca` risca o A | qualquer comparação de valores |
+| L38 | `duracao` | vídeo tocando com a duração embaixo animando entre tempos (`tempos=[{em,seg,rotulo}]`) | quando fala da duração do vídeo |
+
+Regras de 24/12/2026: comparação sempre lado a lado; nada de carimbo/quadro vermelho; requisitos do YouTube em verde (`ytstudio verde=True`, `numero cor`); vídeo viral do canal → `ytcanal viral={i,t,de,ate}`.
