@@ -1,0 +1,44 @@
+[
+ {
+  "id": "teo",
+  "nome": "Téo",
+  "papel": "menino que morde a tampa (roteiro 41)",
+  "cor": "#2F8FD0",
+  "esc": "#1F6AA0",
+  "exp": "neutro",
+  "pose": "parado",
+  "hair": "espetado",
+  "prop": "caneta"
+ },
+ {
+  "id": "prof",
+  "nome": "Professora",
+  "papel": "professora (desenho original)",
+  "cor": "#3EAA6E",
+  "esc": "#2A7A4A",
+  "exp": "feliz",
+  "pose": "parado",
+  "hair": "coque",
+  "peito": "cachecol"
+ },
+ {
+  "id": "kid1",
+  "nome": "Bia",
+  "papel": "colega (coro)",
+  "cor": "#E86A9A",
+  "esc": "#B04A70",
+  "exp": "neutro",
+  "pose": "parado",
+  "hair": "laco"
+ },
+ {
+  "id": "kid2",
+  "nome": "Gui",
+  "papel": "colega (coro)",
+  "cor": "#E0A830",
+  "esc": "#B0801A",
+  "exp": "neutro",
+  "pose": "parado",
+  "hair": "cacheado"
+ }
+]

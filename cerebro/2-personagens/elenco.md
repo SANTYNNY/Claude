@@ -175,3 +175,14 @@ Ficha geral: `fichas/av-elenco.png`.
 | `pas1`, `pas2` | passageiros (coro) | camisa verde e grisalho com bigode / blusa mostarda e coque | `fichas/av-pas1.png`, `fichas/av-pas2.png` |
 
 Peças novas do motor: objetos 3D `jato()` (avião de passageiros genérico), `nuvens()` e `oval()` (janela oval); usa o brilho 2D FX27.
+
+
+## Elenco de "O furinho na tampa da caneta" (roteiro 41)
+- **Téo**: menino de camiseta azul (#2F8FD0) e cabelo espetado castanho (cabelo novo `espetado`), segura uma caneta (objeto novo `caneta`). Ficha: `fichas/can-teo.png`.
+- **Professora**: verde (#3EAA6E), coque e cachecol. **Bia** (rosa, laço) e **Gui** (amarelo, cacheado): colegas de turma.
+
+## Elenco de "A tampa do bueiro redonda" (roteiro 37)
+- **Beto**: trabalhador de manutenção, uniforme azul, colete refletivo laranja (`vest`), capacete branco e bigode. **Colega**: macacão laranja e capacete amarelo, trabalha lá embaixo no bueiro.
+
+## Elenco de "As bolinhas pretas no vidro do carro" (roteiro 35)
+- **Duda**: motorista de camiseta amarela (#F2C230) e boné azul virado para trás (cabelo novo `bone`).
