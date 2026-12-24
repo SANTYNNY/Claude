@@ -168,7 +168,7 @@ t0 = W('e sobre vender', 328.3); cena(t0, 'titulo', ent='orbe', rotulo='Forma 02
 t0 = W('falando no video', 337); cena(t0, 'mesa3d', video='videos-usuario/disruptivo/loja-roupas.mp4', titulo='A loja que virou febre', canal='Seu canal', inscritos='98 mil inscritos', rotulo='do nada ele oferece um produto')
 t0 = W('entao tambem e uma forma bem', 427); cena(t0, 'icones', itens=[{'icone':'coroa','rotulo':'Membros'},{'icone':'dinheiro','rotulo':'Todo mês','selo':'ok'}], em=[.1,.5], fx=[{'tipo':'dinheiro','t':.9,'x':1250,'y':560,'n':8}])
 t0 = W('porque voce ja tem', 476.5); cena(t0, 'numero', icone='inscritos', rotulo='Sua audiência', de=0, ate=215000, dur=1.0, acima='você já tem', abaixo='inscritos', cor='#22c55e')
-t0 = W('muitas pessoas', 553); cena(t0, 'numero', icone='equipe', rotulo='Criadores', de=0, ate=1000000, dur=1.5, acima='muita gente', abaixo='já mudou de vida com o digital', cor='#22c55e')
+t0 = W('muitas pessoas', 553); cena(t0, 'numero', icone='equipe', rotulo='Criadores', valor='+1 mi', acima='muita gente', abaixo='já mudou de vida com o digital', cor='#22c55e')
 
 C.sort(key=lambda c: c['t'])
 for a, b in zip(C, C[1:]):

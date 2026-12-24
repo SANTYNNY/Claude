@@ -1944,9 +1944,7 @@ window.ROTEIRO={
 {
 "icone": "equipe",
 "rotulo": "Criadores",
-"de": 0,
-"ate": 1000000,
-"dur": 1.5,
+"valor": "+1 mi",
 "acima": "muita gente",
 "abaixo": "já mudou de vida com o digital",
 "cor": "#22c55e",
