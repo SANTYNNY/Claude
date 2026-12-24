@@ -35,7 +35,7 @@
 ## Elenco (original, molde da biblioteca)
 | Personagem | Papel | Desenho |
 |---|---|---|
-| **O Goleiro 01** | o goleiro artilheiro | camisa de goleiro `#E5B714` (amarelo) com o número 01, luvas grandes brancas, cabelo curto escuro, braçadeira de capitão |
+| **O Goleiro 01** | o goleiro artilheiro | camisa de goleiro `#E5B714` (amarelo) sem número, luvas grandes brancas, cabelo curto escuro, braçadeira de capitão |
 | **Goleiro rival** | quem sofre os gols (coro, M11) | camisa verde-limão `#7BC043`, luvas, expressões E04/E16 |
 | **Barreira** | jogadores do time rival | camisa preta e branca genérica (listras), sem escudo |
 | **Torcida** | coro na arquibancada | cartões pequenos com camisas vermelha, branca e preta, sem escudo |
@@ -45,16 +45,18 @@
 |---|---|---|
 | CEN-51 | Estádio cheio de dia (gramado listrado, gol com rede, arquibancada com torcida, placar eletrônico) | gancho, gols, gol 100 |
 | CEN-52 | Campo de treino ao entardecer (vazio, cones, bolas espalhadas, bandeirinhas, luz dourada) | o treino de faltas |
-| CEN-53 | Vestiário (armários, camisa 01 pendurada, luvas no banco, placa com os números) | os números da carreira |
+| CEN-53 | Vestiário (armários, camisa de goleiro pendurada, luvas no banco, pilhas de bolas que crescem) | os números da carreira |
 
 ## Decupagem resumida
+**Sem escritas na tela:** a única letra é a legenda (sem placar, contador, número na camisa ou placas).
+
 | Bloco | Fala | Plano (códigos) |
 |---|---|---|
 | Gancho | "Um goleiro que fez mais de cem gols." | CEN-51 · C04 descendo até o gol (V05) · o Goleiro 01 comemora (pose comemora) E03 |
 | Regra | "O trabalho dele era simples: impedir gols." | CEN-51 · C07 (V07) · defesa com o pulo (M04, V04) · E15 |
 | Quebra | "ficava sozinho no campo, batendo falta" | CEN-52 · C05 travelling (V17) · bolas espalhadas · chutes repetidos (ciclo V06) · E08 |
 | Prova | "Em 1997, veio o primeiro gol." | CEN-51 · C11 (V04) · bola na rede (FX03, V08 → V09) · goleiro rival E04 |
-| Escalada | "Depois outro. E outro." | 3 cortes rápidos com contador que sobe (FX15, V11) |
-| Gol 100 | "mandou no ângulo. Era o gol número cem." | CEN-51 · câmera lenta: C01 na bola (V02), barreira pula, a bola entra no ângulo, placar "100" (V11), torcida explode (M11) |
-| Números | "131 gols: 61 de falta, 69 de pênalti..." | CEN-53 · C01 · placas que pulam uma a uma (V11) |
+| Escalada | "Depois outro. E outro." | 3 cortes rápidos de gols, cada um com uma bola a mais que cai numa pilha (V11) |
+| Gol 100 | "mandou no ângulo. Era o gol número cem." | CEN-51 · câmera lenta: C01 na bola (V02), barreira pula, a bola entra no ângulo, a rede estufa e a torcida explode (M11) |
+| Números | "131 gols: 61 de falta, 69 de pênalti..." | CEN-53 · C01 · três pilhas de bolas que sobem uma a uma (V11): falta, pênalti e uma bola sozinha |
 | Fecho | "o maior pesadelo dos goleiros... era outro goleiro" | CEN-51 · C07 · goleiro rival E05 suando · corte para o Goleiro 01 E02, piscada |
