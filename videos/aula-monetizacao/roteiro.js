@@ -1,9 +1,11 @@
 // Gerado por build/roteiro.py — edite lá, não aqui.
 window.ROTEIRO={
 "base": "../",
-"edicao": "grid2",
+"cfg": {
+"trK": 1.4
+},
 "audio": "../videos/aula-monetizacao/audio/narracao.mp3",
-"duracao": 573.66,
+"duracao": 571.66,
 "cenas": [
 {
 "video": "videos-usuario/canetando/gol-rede.mp4",
@@ -37,38 +39,55 @@ window.ROTEIRO={
 "ent": "corte"
 },
 {
-"rotulo": "o maior erro de quem começa",
-"pre": "Ganhar só com",
-"itens": [
-"visualizações"
-],
-"risca": 4.06,
-"novo": "mais de uma renda",
-"emNovo": 4.66,
+"rotulo": "Aula de monetização",
+"titulo": "Como ganhar no YouTube",
+"sub": "mais de uma renda com o seu canal",
 "t": 5.5,
-"tipo": "g_tag",
-"ent": "chicote"
+"tipo": "titulo",
+"ent": "feixe"
 },
 {
-"rotulo": "nesta aula",
 "itens": [
 {
 "icone": "olho",
-"txt": "visualizações"
+"rotulo": "Só visualizações",
+"selo": "x"
+},
+{
+"icone": "dinheiro",
+"rotulo": "Mais de uma renda",
+"selo": "ok"
+}
+],
+"em": [
+0,
+0.5
+],
+"t": 9.56,
+"tipo": "icones",
+"ent": "subir"
+},
+{
+"titulo": "Nesta aula",
+"itens": [
+{
+"icone": "olho",
+"rotulo": "Visualizações"
 },
 {
 "icone": "loja",
-"txt": "vender produtos"
+"rotulo": "Vender produtos"
 },
 {
 "icone": "coroa",
-"txt": "seja membro"
+"rotulo": "Seja membro"
 },
 {
 "icone": "maos",
-"txt": "parcerias"
+"rotulo": "Parcerias"
 }
 ],
+"tam": 200,
 "em": [
 0.4,
 0.9,
@@ -76,21 +95,33 @@ window.ROTEIRO={
 1.9
 ],
 "t": 12.06,
-"tipo": "g_caixas",
-"ent": "corte"
+"tipo": "icones",
+"ent": "feixe"
 },
 {
-"rotulo": "seu faturamento",
-"de": 1,
-"ate": 2,
-"sufixo": "×",
+"icone": "grafico",
+"rotulo": "Seu faturamento",
+"valor": "1×",
+"troca": [
+{
 "em": 2.88,
-"dur": 0.8,
-"sub": "vai dobrar",
-"tam": 280,
+"valor": "2×"
+}
+],
+"acima": "o faturamento",
+"abaixo": "vai dobrar",
+"fx": [
+{
+"tipo": "dinheiro",
+"t": 3.08,
+"x": 1300,
+"y": 520,
+"n": 8
+}
+],
 "t": 18.06,
-"tipo": "g_numero",
-"ent": "chicote"
+"tipo": "numero",
+"ent": "subir"
 },
 {
 "pagina": "inicio",
@@ -139,42 +170,52 @@ window.ROTEIRO={
 }
 ],
 "escolha": 0,
-"emEscolha": 5.36,
-"etiqueta": "YOUTUBE",
+"emEscolha": 5.359999999999999,
 "t": 21.66,
 "tipo": "youtube",
-"ent": "chicote"
+"ent": "feixe"
 },
 {
-"rotulo": "canal novo",
 "itens": [
-"canal novo",
-"requisitos",
-"monetização"
+{
+"icone": "youtube",
+"rotulo": "Canal novo"
+},
+{
+"icone": "ok",
+"rotulo": "Requisitos"
+},
+{
+"icone": "dinheiro",
+"rotulo": "Monetização"
+}
 ],
+"iw": 380,
 "em": [
 0.3,
 5.86,
 6.92
 ],
 "t": 28.92,
-"tipo": "g_trilha",
-"ent": "corte"
+"tipo": "fluxo",
+"ent": "subir"
 },
 {
-"rotulo": "formas de ganhar no youtube",
+"titulo": "Formas de ganhar no YouTube",
 "itens": [
 {
 "icone": "olho",
-"nome": "visualizações"
+"rotulo": "Visualizações",
+"selo": "ok",
+"emSelo": 9.72
 },
 {
 "icone": "usuario",
-"nome": "fãs"
+"rotulo": "Fãs"
 },
 {
 "icone": "loja",
-"nome": "produtos"
+"rotulo": "Produtos"
 }
 ],
 "em": [
@@ -182,17 +223,20 @@ window.ROTEIRO={
 4.06,
 7.8
 ],
-"destaque": 0,
-"emDestaque": 9.72,
-"apaga": 10.02,
-"pilulaDestaque": "foco desta parte",
 "t": 38.64,
-"tipo": "g_icones",
-"ent": "chicote"
+"tipo": "icones",
+"ent": "feixe"
+},
+{
+"texto": "VISUALIZAÇÕES",
+"tam": 170,
+"sub": "o foco desta parte",
+"t": 48.36,
+"tipo": "palavra",
+"ent": "subir"
 },
 {
 "canal": "Seu canal",
-"etiqueta": "PAINEL DO YOUTUBE STUDIO",
 "itens": [
 {
 "rotulo": "Inscritos",
@@ -213,14 +257,14 @@ window.ROTEIRO={
 ],
 "t": 51.44,
 "tipo": "ytstudio",
-"ent": "chicote"
+"ent": "subir"
 },
 {
-"txt": "um detalhe <span class=\"g2-lima\">muito importante</span>",
-"tam": 120,
+"texto": "ATENÇÃO",
+"sub": "um detalhe muito importante",
 "t": 58.5,
-"tipo": "g_frase",
-"ent": "corte"
+"tipo": "palavra",
+"ent": "feixe"
 },
 {
 "mes": "Fevereiro",
@@ -230,14 +274,14 @@ window.ROTEIRO={
 "marcas": [
 {
 "dia": 1,
-"t": 1.66,
+"t": 1.6600000000000001,
 "rotulo": "requisitos mudam",
 "circulo": true
 }
 ],
 "t": 61.44,
 "tipo": "calendario",
-"ent": "chicote"
+"ent": "subir"
 },
 {
 "canal": "Seu canal",
@@ -278,99 +322,104 @@ window.ROTEIRO={
 ],
 "t": 68.2,
 "tipo": "ytstudio",
-"ent": "chicote"
+"ent": "feixe"
+},
+{
+"icone": "relogio",
+"rotulo": "Horas assistidas",
+"valor": "4.000 h",
+"troca": [
+{
+"em": 0.6,
+"valor": "8.000 h"
+}
+],
+"acima": "horas assistidas",
+"abaixo": "o dobro",
+"t": 73.08,
+"tipo": "numero",
+"ent": "feixe"
 },
 {
 "titulo": "Shorts",
 "itens": [
-{
-"txt": "1.000 inscritos"
-},
-{
-"txt": "20 milhões de visualizações"
-}
+"1.000 inscritos",
+"20 milhões de visualizações"
 ],
+"marca": "check",
 "em": [
 3.08,
 4.92
 ],
 "t": 78.48,
-"tipo": "g_lista",
-"ent": "corte"
+"tipo": "caderno",
+"ent": "subir"
 },
 {
-"rotulo": "views em shorts",
-"de": 10,
-"ate": 20,
-"sufixo": " milhões",
+"icone": "shorts",
+"rotulo": "Views em shorts",
+"valor": "10 milhões",
+"troca": [
+{
 "em": 3.4,
-"dur": 0.9,
-"sub": "antes eram 10 milhões",
-"tam": 200,
-"emSub": 0.3,
+"valor": "20 milhões"
+}
+],
+"acima": "antes eram",
+"abaixo": "agora o dobro",
 "t": 86.64,
-"tipo": "g_numero",
-"ent": "chicote"
+"tipo": "numero",
+"ent": "feixe"
 },
 {
-"txt": "parece <span class=\"g2-lima\">muito</span>?",
-"tam": 150,
+"texto": "PARECE MUITO?",
+"tam": 140,
 "sub": "não é tão difícil",
-"emSub": 3.64,
 "t": 92.66,
-"tipo": "g_frase",
-"ent": "chicote"
+"tipo": "palavra",
+"ent": "subir"
 },
 {
-"rotulo": "dois vídeos",
-"capas": [
+"imgs": [
+"capas/futebol/quem-e-yamal.jpg",
+"capas/futebol/o-fim-do-city.jpg"
+],
+"cw": 700,
+"ch": 394,
+"legendas": [
+"100 mil views",
+"100 mil views"
+],
+"fx": [
 {
-"img": "capas/futebol/quem-e-yamal.jpg",
-"titulo": "Quem é Yamal?",
-"views": "100 mil views"
-},
-{
-"img": "capas/futebol/o-fim-do-city.jpg",
-"titulo": "O fim do City?",
-"views": "100 mil views"
+"tipo": "views",
+"t": 0.6,
+"de": 0,
+"ate": 200000,
+"x": 960,
+"y": 160
 }
 ],
-"em": [
-0.1,
-0.4
-],
-"cw": 620,
 "t": 98.88,
-"tipo": "g_capas",
-"ent": "corte"
+"tipo": "cartoes",
+"ent": "feixe"
 },
 {
-"rotulo": "ou vários vídeos somando",
-"capas": [
-{
-"img": "capas/curiosidade/orkut-renascimento.jpg",
-"titulo": "Orkut: o renascimento?",
-"views": "30 mil views"
-},
-{
-"img": "capas/curiosidade/desabou-puma.jpg",
-"titulo": "Desabou: a queda da marca",
-"views": "50 mil views"
-},
-{
-"img": "capas/curiosidade/crise-bilionaria-banco.jpg",
-"titulo": "A crise bilionária do banco",
-"views": "30 mil views"
-}
+"imgs": [
+"capas/curiosidade/orkut-renascimento.jpg",
+"capas/curiosidade/desabou-puma.jpg",
+"capas/curiosidade/crise-bilionaria-banco.jpg"
 ],
-"em": [
-0.92,
-1.62,
-2.64
+"cw": 540,
+"ch": 304,
+"legendas": [
+"30 mil views",
+"50 mil views",
+"30 mil views"
 ],
 "t": 101.26,
-"tipo": "g_capas",
-"ent": "chicote"
+"tipo": "cartoes",
+"ent": "subir"
 },
 {
 "video": "videos-usuario/canetando/pai-e-jogador.mp4",
@@ -387,58 +436,70 @@ window.ROTEIRO={
 "emZoom": 2.6,
 "t": 106.88,
 "tipo": "mesa3d",
-"ent": "chicote"
+"ent": "feixe"
 },
 {
-"rotulo": "horas assistidas",
+"icone": "relogio",
+"rotulo": "Horas assistidas",
 "de": 0,
 "ate": 4000,
-"sufixo": " h",
-"em": 0.3,
 "dur": 2.2,
-"sub": "bate rapidinho",
-"emSub": 3.84,
+"suf": " h",
+"acima": "horas assistidas",
+"abaixo": "bate rapidinho",
 "t": 112.4,
-"tipo": "g_numero",
-"ent": "corte"
+"tipo": "numero",
+"ent": "subir"
 },
 {
-"rotulo": "depende do seu conteúdo",
+"titulo": "Depende do seu conteúdo",
 "itens": [
 {
 "icone": "ok",
-"nome": "bom"
+"rotulo": "Bom",
+"selo": "ok"
 },
 {
 "icone": "x",
-"nome": "ruim"
+"rotulo": "Ruim",
+"selo": "x"
 }
 ],
 "em": [
 2.06,
 2.82
 ],
-"destaque": 0,
-"emDestaque": 4.62,
-"pilulaDestaque": "bate as horas rápido",
 "t": 117.68,
-"tipo": "g_icones",
-"ent": "chicote"
+"tipo": "icones",
+"ent": "feixe"
 },
 {
-"rotulo": "e da duração do vídeo",
+"icone": "relogio",
+"rotulo": "Conteúdo bom",
+"de": 0,
+"ate": 4000,
+"dur": 1.0,
+"suf": " h",
+"acima": "você bate",
+"abaixo": "bem rápido",
+"t": 122.3,
+"tipo": "numero",
+"ent": "subir"
+},
+{
+"titulo": "E da duração do vídeo",
 "itens": [
 {
 "icone": "relogio",
-"nome": "1 hora"
+"rotulo": "1 hora"
 },
 {
 "icone": "tempo",
-"nome": "40 minutos"
+"rotulo": "40 minutos"
 },
 {
 "icone": "filme",
-"nome": "documentário"
+"rotulo": "Documentário"
 }
 ],
 "em": [
@@ -447,43 +508,43 @@ window.ROTEIRO={
 4.78
 ],
 "t": 126.74,
-"tipo": "g_icones",
-"ent": "chicote"
+"tipo": "icones",
+"ent": "subir"
 },
 {
-"rotulo": "horas assistidas",
-"txt": "bem mais <span class=\"g2-lima\">rápido</span>",
-"tam": 140,
-"barra": {
-"de": 0,
-"ate": 1,
-"em": 0.2,
-"dur": 1.0
-},
+"texto": "BEM MAIS RÁPIDO",
+"tam": 150,
+"sub": "as horas assistidas",
 "t": 134.4,
-"tipo": "g_frase",
-"ent": "corte"
+"tipo": "palavra",
+"ent": "feixe"
 },
 {
-"rotulo": "para sacar o dinheiro",
-"liga": true,
+"rotulo": "Parte 02",
+"titulo": "Como sacar o dinheiro",
+"t": 137.18,
+"tipo": "titulo",
+"ent": "orbe"
+},
+{
 "itens": [
 {
 "icone": "youtube",
-"nome": "YouTube"
+"rotulo": "YouTube"
 },
 {
 "icone": "dinheiro",
-"nome": "AdSense"
+"rotulo": "AdSense"
 }
 ],
+"iw": 420,
 "em": [
-0.2,
-5.68
+0,
+0.4
 ],
-"t": 137.18,
-"tipo": "g_icones",
-"ent": "chicote"
+"t": 142.86,
+"tipo": "fluxo",
+"ent": "feixe"
 },
 {
 "titulo": "Conta no AdSense",
@@ -500,7 +561,7 @@ window.ROTEIRO={
 "marca": "check",
 "t": 144.88,
 "tipo": "caderno",
-"ent": "chicote"
+"ent": "subir"
 },
 {
 "pagina": "busca",
@@ -549,32 +610,95 @@ window.ROTEIRO={
 }
 }
 ],
-"etiqueta": "PESQUISE NO YOUTUBE",
+"clica": 0,
+"emClique": 7.0,
 "t": 152.62,
 "tipo": "youtube",
-"ent": "corte"
+"ent": "feixe"
 },
 {
-"rotulo": "o caminho do dinheiro",
-"liga": true,
+"pagina": "assistir",
+"video": {
+"titulo": "Como configurar o pagamento do AdSense",
+"canal": "Tutorial Fácil",
+"views": 0.38,
+"quando": "há 4 meses",
+"capa": {
+"estilo": "verde",
+"txt": "AdSense<br>passo a passo"
+}
+},
+"capa": {
+"estilo": "verde",
+"txt": "AdSense<br>passo a passo"
+},
+"itens": [
+{
+"titulo": "Como configurar o pagamento do AdSense",
+"canal": "Tutorial Fácil",
+"views": 0.38,
+"quando": "há 4 meses",
+"capa": {
+"estilo": "verde",
+"txt": "AdSense<br>passo a passo"
+}
+},
+{
+"titulo": "Código PIN do AdSense: como receber",
+"canal": "Canal Dicas",
+"views": 0.21,
+"quando": "há 6 meses",
+"capa": {
+"estilo": "azul",
+"txt": "Código<br>PIN"
+}
+},
+{
+"titulo": "Primeiro pagamento do YouTube",
+"canal": "Criador Iniciante",
+"views": 0.56,
+"quando": "há 3 meses",
+"capa": {
+"estilo": "laranja",
+"num": "US$ 100",
+"txt": "Primeiro<br>saque"
+}
+},
+{
+"titulo": "Monetização: tudo o que mudou",
+"canal": "Tutorial Fácil",
+"views": 0.44,
+"quando": "há 2 semanas",
+"capa": {
+"estilo": "vermelho",
+"txt": "Regras<br>novas"
+}
+}
+],
+"t": 158.52,
+"tipo": "youtube",
+"ent": "feixe"
+},
+{
 "itens": [
 {
 "icone": "youtube",
-"nome": "YouTube"
+"rotulo": "YouTube"
 },
 {
 "icone": "dinheiro",
-"nome": "AdSense"
+"rotulo": "AdSense"
 },
 {
 "icone": "troca",
-"nome": "Husky / Remessa"
+"rotulo": "Husky / Remessa"
 },
 {
 "icone": "real",
-"nome": "Brasil"
+"rotulo": "Brasil"
 }
 ],
+"iw": 320,
 "em": [
 0.2,
 5.12,
@@ -582,42 +706,40 @@ window.ROTEIRO={
 9.38
 ],
 "t": 163.76,
-"tipo": "g_icones",
-"ent": "chicote"
+"tipo": "fluxo",
+"ent": "subir"
 },
 {
-"rotulo": "você ganha em dólar",
-"liga": true,
 "itens": [
 {
 "icone": "dolar",
-"nome": "dólar"
+"rotulo": "Você ganha em dólar"
 },
 {
 "icone": "real",
-"nome": "real"
+"rotulo": "Recebe em real"
 }
 ],
+"iw": 440,
 "em": [
 0.2,
 4.02
 ],
 "t": 175.66,
-"tipo": "g_icones",
-"ent": "chicote"
+"tipo": "fluxo",
+"ent": "feixe"
 },
 {
-"rotulo": "duas plataformas",
+"titulo": "Duas plataformas",
+"tam": 220,
 "itens": [
 {
 "icone": "img:logos/husky.png",
-"pilula": "01",
-"nome": "Husky"
+"rotulo": "Husky"
 },
 {
 "icone": "logo:logos/remessa-online.png",
-"pilula": "02",
-"nome": "Remessa Online"
+"rotulo": "Remessa Online"
 }
 ],
 "em": [
@@ -625,232 +747,237 @@ window.ROTEIRO={
 7.72
 ],
 "t": 181.26,
-"tipo": "g_icones",
-"ent": "corte"
+"tipo": "icones",
+"ent": "subir"
 },
 {
-"rotulo": "usei a remessa online por",
-"de": 0,
-"ate": 7,
-"sufixo": " meses",
-"em": 3.32,
-"dur": 0.8,
-"sub": "a taxa é um pouco mais alta",
-"emSub": 6.1,
-"tam": 220,
+"icone": "logo:logos/remessa-online.png",
+"rotulo": "Remessa Online",
+"valor": "7 meses",
+"acima": "eu usei por",
+"abaixo": "a taxa é um pouco mais alta",
 "t": 190.62,
-"tipo": "g_numero",
-"ent": "chicote"
+"tipo": "numero",
+"ent": "feixe"
 },
 {
-"rotulo": "husky · taxa de conversão",
-"pct": 1,
-"dec": 0,
-"em": 2.88,
-"dur": 1.0,
-"sub": "husky",
-"t": 202.28,
-"tipo": "g_anel",
-"ent": "chicote"
+"a": {
+"icone": "logo:logos/remessa-online.png",
+"rotulo": "Remessa Online",
+"texto": "taxa um pouco mais alta"
 },
-{
-"rotulo": "husky",
-"titulo": "primeiro saque",
+"b": {
 "icone": "img:logos/husky.png",
-"valor": "grátis",
-"sub": "sai de graça",
-"lima": true,
+"rotulo": "Husky",
+"texto": "taxa menor",
+"tag": "mais barato"
+},
+"meio": "vs",
+"t": 196.72,
+"tipo": "compara",
+"ent": "subir"
+},
+{
+"icone": "img:logos/husky.png",
+"rotulo": "Husky",
+"valor": "1%",
+"acima": "taxa de conversão",
+"abaixo": "só isso",
+"t": 202.28,
+"tipo": "numero",
+"ent": "subir"
+},
+{
+"icone": "img:logos/husky.png",
+"rotulo": "Husky",
+"valor": "GRÁTIS",
+"acima": "o primeiro saque",
+"abaixo": "sai de graça",
 "fx": [
 {
 "tipo": "dinheiro",
 "t": 1.0,
-"x": 960,
+"x": 1300,
 "y": 640,
 "n": 10
 }
 ],
 "t": 208.44,
-"tipo": "g_cartao",
-"ent": "corte"
+"tipo": "numero",
+"ent": "feixe"
 },
 {
-"rotulo": "remessa online · câmbio",
-"de": 1.64,
-"ate": 0.7,
-"dec": 2,
-"sufixo": "%",
-"prefixo": "",
+"icone": "logo:logos/remessa-online.png",
+"rotulo": "Remessa Online",
+"valor": "1,64%",
+"troca": [
+{
 "em": 4.86,
-"dur": 1.2,
-"sub": "conforme o valor",
-"emSub": 6.86,
+"valor": "0,7%"
+}
+],
+"acima": "câmbio",
+"abaixo": "conforme o valor",
 "t": 214.04,
-"tipo": "g_numero",
-"ent": "chicote"
+"tipo": "numero",
+"ent": "subir"
 },
 {
-"rotulo": "remessa online · tarifa por saque",
+"titulo": "Conforme o faturamento",
 "itens": [
 {
-"titulo": "abaixo de R$ 1.200",
-"icone": "real",
-"valor": "R$ 39,90",
-"sub": "tarifa fixa"
+"icone": "grafico",
+"rotulo": "Mais faturamento"
 },
 {
-"titulo": "acima disso",
-"icone": "real",
-"valor": "R$ 0",
-"sub": "sem tarifa",
-"lima": true
+"icone": "logo:logos/remessa-online.png",
+"rotulo": "Taxa menor"
 }
 ],
 "em": [
 0.1,
-4.18
+0.6
 ],
-"tam": 96,
-"t": 226.36,
-"tipo": "g_cartao",
-"ent": "chicote"
+"t": 222.48,
+"tipo": "icones",
+"ent": "feixe"
 },
 {
-"rotulo": "e ainda entra",
-"titulo": "imposto",
-"icone": "banco",
-"valor": "IOF 0,38%",
-"t": 233.54,
-"tipo": "g_cartao",
-"ent": "corte"
-},
-{
-"rotulo": "canal começando · saque abaixo de R$ 1.200",
-"a": {
-"nome": "Husky",
-"icone": "img:logos/husky.png"
-},
-"b": {
-"nome": "Remessa Online",
-"icone": "logo:logos/remessa-online.png"
-},
-"linhas": [
-{
-"rot": "taxa",
-"a": "1%",
-"b": "0,7% a 1,64%",
-"melhor": "a"
-},
-{
-"rot": "1º saque",
-"a": "grátis",
-"b": "pago",
-"melhor": "a"
-},
-{
-"rot": "tarifa fixa",
-"a": "sem tarifa",
-"b": "R$ 39,90",
-"melhor": "a"
-}
-],
-"em": [
-2.1,
-8.56,
-10.72
-],
-"t": 236.9,
-"tipo": "g_compara",
-"ent": "chicote"
-},
-{
-"rotulo": "quem já ganha muito",
-"a": {
-"nome": "Husky",
-"icone": "img:logos/husky.png"
-},
-"b": {
-"nome": "Remessa Online",
-"icone": "logo:logos/remessa-online.png"
-},
-"linhas": [
-{
-"rot": "taxa",
-"a": "1%",
-"b": "até 0,7%",
-"melhor": "b"
-},
-{
-"rot": "volumes altos",
-"a": "—",
-"b": "compensa mais",
-"melhor": "b"
-}
-],
-"em": [
-3.86,
-10.18
-],
-"t": 253.42,
-"tipo": "g_compara",
-"ent": "chicote"
-},
-{
-"txt": "veja o que é <span class=\"g2-lima\">melhor pra você</span>",
-"tam": 110,
-"t": 265.18,
-"tipo": "g_frase",
-"ent": "corte"
-},
-{
-"rotulo": "como o youtube paga",
 "itens": [
 {
-"icone": "calendario",
-"nome": "o calendário do pagamento"
+"rotulo": "Abaixo de R$ 1.200",
+"valor": "R$ 39,90"
+},
+{
+"rotulo": "Acima disso",
+"valor": "R$ 0"
 }
 ],
-"tam": 240,
-"em": [
-0.2
-],
+"regua": false,
+"t": 226.36,
+"tipo": "numeros",
+"ent": "feixe"
+},
+{
+"icone": "banco",
+"rotulo": "Imposto",
+"valor": "IOF 0,38%",
+"acima": "e ainda entra",
+"t": 233.54,
+"tipo": "numero",
+"ent": "subir"
+},
+{
+"a": {
+"icone": "img:logos/husky.png",
+"rotulo": "Husky",
+"texto": "1% e o 1º saque grátis",
+"tag": "melhor começando"
+},
+"b": {
+"icone": "logo:logos/remessa-online.png",
+"rotulo": "Remessa Online",
+"texto": "até 1,64% + R$ 39,90",
+"tag": "mais caro"
+},
+"meio": "vs",
+"meioSub": "canal começando",
+"t": 236.9,
+"tipo": "compara",
+"ent": "feixe"
+},
+{
+"icone": "logo:logos/remessa-online.png",
+"rotulo": "Remessa Online",
+"valor": "R$ 39,90",
+"acima": "tarifa fixa",
+"abaixo": "pesa nos valores pequenos",
+"t": 246.36,
+"tipo": "numero",
+"ent": "subir"
+},
+{
+"a": {
+"icone": "img:logos/husky.png",
+"rotulo": "Husky",
+"texto": "1% de taxa"
+},
+"b": {
+"icone": "logo:logos/remessa-online.png",
+"rotulo": "Remessa Online",
+"texto": "até 0,7%",
+"tag": "compensa mais"
+},
+"meio": "vs",
+"meioSub": "quem já ganha muito",
+"t": 253.42,
+"tipo": "compara",
+"ent": "subir"
+},
+{
+"icone": "logo:logos/remessa-online.png",
+"rotulo": "Remessa Online",
+"valor": "0,7%",
+"acima": "em volumes altos",
+"abaixo": "começa a compensar",
+"t": 258.28,
+"tipo": "numero",
+"ent": "feixe"
+},
+{
+"texto": "O MELHOR PRA VOCÊ",
+"tam": 140,
+"sub": "veja o que compensa",
+"t": 265.18,
+"tipo": "palavra",
+"ent": "feixe"
+},
+{
+"rotulo": "Pagamento",
+"titulo": "Como o YouTube paga",
 "t": 273.1,
-"tipo": "g_icones",
-"ent": "chicote"
+"tipo": "titulo",
+"ent": "subir"
 },
 {
-"rotulo": "todo mês",
-"pontos": [
+"itens": [
 {
-"data": "mês 1",
-"txt": "você ganha",
-"icone": "dolar"
+"icone": "dolar",
+"rotulo": "Mês 1: você ganha"
 },
 {
-"data": "dia 7 a 12",
-"txt": "fechamento das contas",
-"icone": "calendario"
+"icone": "calendario",
+"rotulo": "Dia 7 a 12: fechamento"
 },
 {
-"data": "saldo",
-"txt": "entra no AdSense",
-"icone": "dinheiro"
+"icone": "dinheiro",
+"rotulo": "Saldo no AdSense"
 }
 ],
+"iw": 400,
 "em": [
 0.2,
 1.32,
 10.96
 ],
 "t": 276.86,
-"tipo": "g_linha",
-"ent": "corte"
+"tipo": "fluxo",
+"ent": "feixe"
 },
 {
-"txt": "esse é o valor <span class=\"g2-lima\">que conta</span>",
-"tam": 130,
+"texto": "FECHAMENTO",
+"tam": 180,
+"sub": "o Google fecha as contas do mês anterior",
+"t": 281.86,
+"tipo": "palavra",
+"ent": "subir"
+},
+{
+"texto": "O VALOR QUE CONTA",
+"tam": 140,
 "t": 291.98,
-"tipo": "g_frase",
-"ent": "chicote"
+"tipo": "palavra",
+"ent": "subir"
 },
 {
 "mes": "Janeiro",
@@ -874,7 +1001,7 @@ window.ROTEIRO={
 "fx": [
 {
 "tipo": "dinheiro",
-"t": 6.06,
+"t": 6.0600000000000005,
 "x": 1250,
 "y": 760,
 "n": 10
@@ -882,94 +1009,142 @@ window.ROTEIRO={
 ],
 "t": 295.68,
 "tipo": "calendario",
-"ent": "chicote"
+"ent": "feixe"
 },
 {
-"rotulo": "mínimo para sacar",
-"pct": 100,
-"prefixo": "US$ ",
-"sufixo": "",
-"em": 4.4,
+"icone": "dolar",
+"rotulo": "Mínimo para sacar",
+"pre": "US$ ",
+"de": 0,
+"ate": 100,
 "dur": 1.2,
-"sub": "por mês",
+"acima": "mínimo",
+"abaixo": "por mês",
 "t": 305.66,
-"tipo": "g_anel",
-"ent": "chicote"
+"tipo": "numero",
+"ent": "subir"
 },
 {
-"rotulo": "abaixo de us$ 100",
-"pct": 73,
-"prefixo": "US$ ",
-"sufixo": "",
-"em": 0.3,
-"dur": 1.1,
-"sub": "não saca no mês",
-"tamNum": 110,
+"itens": [
+{
+"icone": "dolar",
+"rotulo": "US$ 73",
+"selo": "x"
+},
+{
+"icone": "calendario",
+"rotulo": "Fica para o mês seguinte"
+}
+],
+"em": [
+0.2,
+0.8
+],
 "t": 311.34,
-"tipo": "g_anel",
-"ent": "corte"
+"tipo": "icones",
+"ent": "feixe"
 },
 {
-"txt": "passe da meta de <span class=\"g2-lima\">US$ 100</span>",
-"tam": 110,
-"barra": {
-"de": 0.73,
-"ate": 1,
-"em": 0.3,
-"dur": 0.9
-},
+"icone": "dolar",
+"rotulo": "Meta",
+"valor": "US$ 73",
+"troca": [
+{
+"em": 0.8,
+"valor": "US$ 100"
+}
+],
+"acima": "passou da meta",
+"abaixo": "pode sacar",
 "fx": [
 {
 "tipo": "dinheiro",
 "t": 1.25,
-"x": 960,
+"x": 1300,
 "y": 700,
 "n": 10
 }
 ],
 "t": 316.88,
-"tipo": "g_frase",
-"ent": "chicote"
+"tipo": "numero",
+"ent": "subir"
 },
 {
-"rotulo": "outras formas de ganhar",
+"titulo": "Outras formas de ganhar",
+"tam": 200,
 "itens": [
 {
 "icone": "olho",
-"txt": "visualizações"
+"rotulo": "Visualizações"
 },
 {
 "icone": "loja",
-"txt": "vender produtos"
+"rotulo": "Vender produtos"
 },
 {
 "icone": "coroa",
-"txt": "seja membro"
+"rotulo": "Seja membro"
 },
 {
 "icone": "maos",
-"txt": "parcerias"
+"rotulo": "Parcerias"
 }
 ],
 "em": [
 0.3,
 8.82,
-99.0,
-99.0
+0.9,
+1.2
 ],
 "t": 320.14,
-"tipo": "g_caixas",
-"ent": "chicote"
+"tipo": "icones",
+"ent": "orbe"
 },
 {
-"rotulo": "chamada para ação",
-"txt": "CTA",
+"titulo": "Outras aulas",
+"itens": [
+"Mais detalhes em aulas próprias"
+],
+"em": [
+0.3
+],
+"t": 323.2,
+"tipo": "caderno",
+"ent": "feixe"
+},
+{
+"titulo": "Forma 02",
+"tam": 240,
+"itens": [
+{
+"icone": "loja",
+"rotulo": "Vender produtos"
+}
+],
+"em": [
+0.1
+],
+"t": 328.1,
+"tipo": "icones",
+"ent": "subir"
+},
+{
+"texto": "CTA",
 "tam": 230,
 "sub": "no meio do vídeo, ele oferece um produto",
-"emSub": 5.58,
 "t": 334.84,
-"tipo": "g_frase",
-"ent": "corte"
+"tipo": "palavra",
+"ent": "subir"
+},
+{
+"video": "videos-usuario/disruptivo/loja-roupas.mp4",
+"titulo": "A loja que virou febre",
+"canal": "Seu canal",
+"inscritos": "98 mil inscritos",
+"rotulo": "do nada ele oferece um produto",
+"t": 338.26,
+"tipo": "mesa3d",
+"ent": "feixe"
 },
 {
 "video": "videos-usuario/disruptivo/camisetas-comprar.mp4",
@@ -1010,51 +1185,48 @@ window.ROTEIRO={
 "img": "capas/curiosidade/desabou-puma.jpg"
 }
 ],
-"etiqueta": "LINK NA DESCRIÇÃO",
 "t": 342.8,
 "tipo": "ytvideo",
-"ent": "chicote"
+"ent": "feixe"
 },
 {
-"rotulo": "views do vídeo",
-"de": 0,
+"video": "videos-usuario/disruptivo/loja-roupas.mp4",
+"titulo": "O que aconteceu com a marca de surfe?",
+"de": 40000,
 "ate": 1000000,
-"em": 0.68,
-"dur": 1.0,
-"sub": "+ um produto bom = faturamento dobra",
-"emSub": 5.78,
-"tam": 200,
+"rpm": 1.6,
+"fxEm": [],
 "fx": [
 {
 "tipo": "dinheiro",
 "t": 5.98,
-"x": 960,
-"y": 760,
+"x": 1480,
+"y": 430,
 "n": 10
 }
 ],
 "t": 352.34,
-"tipo": "g_numero",
-"ent": "chicote"
+"tipo": "viewsgrana",
+"ent": "subir"
 },
 {
-"rotulo": "o que vender",
+"titulo": "O que vender",
 "itens": [
 {
 "icone": "computador",
-"nome": "digital"
+"rotulo": "Digital"
 },
 {
 "icone": "presente",
-"nome": "físico"
+"rotulo": "Físico"
 },
 {
 "icone": "camisa",
-"nome": "roupa"
+"rotulo": "Roupa"
 },
 {
 "icone": "loja",
-"nome": "sapato"
+"rotulo": "Sapato"
 }
 ],
 "em": [
@@ -1064,74 +1236,67 @@ window.ROTEIRO={
 5.72
 ],
 "t": 362.66,
-"tipo": "g_icones",
-"ent": "corte"
+"tipo": "icones",
+"ent": "feixe"
 },
 {
-"rotulo": "regra de ouro",
-"txt": "do <span class=\"g2-lima\">mesmo nicho</span>",
-"tam": 150,
+"texto": "MESMO NICHO",
+"tam": 180,
+"sub": "a regra de ouro",
 "t": 369.9,
-"tipo": "g_frase",
-"ent": "chicote"
+"tipo": "palavra",
+"ent": "subir"
 },
 {
-"rotulo": "combina",
-"liga": true,
+"titulo": "Combina",
 "itens": [
 {
 "icone": "bola",
-"nome": "canal de futebol"
+"rotulo": "Canal de futebol"
 },
 {
 "icone": "camisa",
-"nome": "camisas de time"
+"rotulo": "Camisas de time",
+"selo": "ok",
+"emSelo": 7.12
 }
 ],
 "em": [
 2.22,
 5.06
 ],
-"frase": {
-"txt": "vende bem",
-"em": 7.12
-},
 "t": 376.12,
-"tipo": "g_icones",
-"ent": "chicote"
+"tipo": "icones",
+"ent": "feixe"
 },
 {
-"rotulo": "não combina",
-"liga": true,
+"titulo": "Não combina",
 "itens": [
 {
 "icone": "bola",
-"nome": "canal de futebol"
+"rotulo": "Canal de futebol"
 },
 {
 "icone": "loja",
-"nome": "loja feminina"
+"rotulo": "Loja feminina",
+"selo": "x",
+"emSelo": 6.44
 }
 ],
 "em": [
 0.2,
 3.22
 ],
-"frase": {
-"txt": "não faz sentido",
-"em": 6.44,
-"cor": "#e5484d"
-},
 "t": 384.34,
-"tipo": "g_icones",
-"ent": "chicote"
+"tipo": "icones",
+"ent": "subir"
 },
 {
-"txt": "cuidado com <span class=\"g2-lima\">o nicho</span>",
-"tam": 140,
+"texto": "CUIDADO",
+"sub": "com o nicho",
 "t": 393.28,
-"tipo": "g_frase",
-"ent": "corte"
+"tipo": "palavra",
+"ent": "feixe"
 },
 {
 "canal": "Resenha Total",
@@ -1169,9 +1334,9 @@ window.ROTEIRO={
 "img": "capas/futebol/serie-b-gremio-inter.jpg"
 }
 ],
-"emClique": 7.62,
+"emClique": 7.620000000000001,
 "escolha": 1,
-"emEscolha": 10.62,
+"emEscolha": 10.620000000000001,
 "niveis": [
 {
 "nome": "Torcedor",
@@ -1193,18 +1358,18 @@ window.ROTEIRO={
 ],
 "t": 394.86,
 "tipo": "ytcanal",
-"ent": "chicote"
+"ent": "subir"
 },
 {
-"rotulo": "dinheiro fixo",
+"titulo": "Dinheiro fixo",
 "itens": [
 {
 "icone": "calendario",
-"nome": "todo mês"
+"rotulo": "Todo mês"
 },
 {
 "icone": "equipe",
-"nome": "audiência fiel"
+"rotulo": "Audiência fiel"
 }
 ],
 "em": [
@@ -1221,85 +1386,105 @@ window.ROTEIRO={
 }
 ],
 "t": 407.84,
-"tipo": "g_icones",
-"ent": "corte"
+"tipo": "icones",
+"ent": "feixe"
 },
 {
-"rotulo": "por mês",
 "itens": [
 {
-"titulo": "membro",
-"icone": "coroa",
+"rotulo": "Membro",
 "valor": "R$ 2"
 },
 {
-"titulo": "membro",
-"icone": "coroa",
+"rotulo": "Membro",
 "valor": "R$ 3"
 },
 {
-"titulo": "membro",
-"icone": "coroa",
-"valor": "R$ 5",
-"lima": true
+"rotulo": "Membro",
+"valor": "R$ 5"
 }
 ],
-"em": [
-1.44,
-1.88,
-2.4
-],
-"w": 420,
-"h": 260,
-"tam": 96,
+"regua": false,
 "t": 411.86,
-"tipo": "g_cartao",
-"ent": "chicote"
+"tipo": "numeros",
+"ent": "subir"
 },
 {
-"rotulo": "imagina",
+"icone": "coroa",
+"rotulo": "Membros",
 "de": 0,
 "ate": 10000,
-"sufixo": " membros",
-"em": 1.38,
-"dur": 1.0,
-"sub": "pagando de R$ 2 a R$ 5 por mês",
-"emSub": 2.7,
-"tam": 190,
+"dur": 1.4,
+"acima": "imagina",
+"abaixo": "pagando de R$ 2 a R$ 5 por mês",
+"fx": [
+{
+"tipo": "dinheiro",
+"t": 1.6,
+"x": 1300,
+"y": 640,
+"n": 9
+}
+],
 "t": 416.24,
-"tipo": "g_numero",
-"ent": "chicote"
+"tipo": "numero",
+"ent": "feixe"
 },
 {
-"rotulo": "para os membros",
+"titulo": "Para os membros",
+"tam": 230,
 "itens": [
 {
 "icone": "cadeado",
-"nome": "conteúdo exclusivo"
+"rotulo": "Conteúdo exclusivo"
 }
 ],
-"tam": 240,
-"destaque": 0,
-"emDestaque": 4.06,
-"pilulaDestaque": "só para eles",
 "em": [
 0.2
 ],
 "t": 421.8,
-"tipo": "g_icones",
-"ent": "corte"
+"tipo": "icones",
+"ent": "subir"
 },
 {
-"rotulo": "mais uma forma",
-"liga": true,
+"itens": [
+{
+"icone": "coroa",
+"rotulo": "Membros"
+},
+{
+"icone": "dinheiro",
+"rotulo": "Todo mês",
+"selo": "ok"
+}
+],
+"em": [
+0.1,
+0.5
+],
+"fx": [
+{
+"tipo": "dinheiro",
+"t": 0.9,
+"x": 1250,
+"y": 560,
+"n": 8
+}
+],
+"t": 426.82,
+"tipo": "icones",
+"ent": "subir"
+},
+{
+"titulo": "Mais uma forma",
 "itens": [
 {
 "icone": "maos",
-"nome": "parcerias"
+"rotulo": "Parcerias"
 },
 {
 "icone": "tendencia",
-"nome": "divulgações"
+"rotulo": "Divulgações"
 }
 ],
 "em": [
@@ -1307,8 +1492,8 @@ window.ROTEIRO={
 0.88
 ],
 "t": 434.3,
-"tipo": "g_icones",
-"ent": "chicote"
+"tipo": "icones",
+"ent": "orbe"
 },
 {
 "titulo": "Elas chegam até você",
@@ -1321,19 +1506,17 @@ window.ROTEIRO={
 3.28
 ],
 "destaque": 0,
-"emDestaque": 4.88,
+"emDestaque": 4.880000000000001,
 "t": 438.04,
 "tipo": "caderno",
-"ent": "chicote"
+"ent": "subir"
 },
 {
-"txt": "deixe um <span class=\"g2-lima\">contato</span>",
-"tam": 150,
+"texto": "CONTATO",
 "sub": "na descrição do vídeo",
-"emSub": 0.5,
 "t": 443.34,
-"tipo": "g_frase",
-"ent": "corte"
+"tipo": "palavra",
+"ent": "feixe"
 },
 {
 "video": "videos-usuario/canetando/reporter-estadio.mp4",
@@ -1375,62 +1558,48 @@ window.ROTEIRO={
 "img": "capas/futebol/serie-b-gremio-inter.jpg"
 }
 ],
-"etiqueta": "CONTATO NA DESCRIÇÃO",
 "t": 449.02,
 "tipo": "ytvideo",
-"ent": "chicote"
+"ent": "subir"
 },
 {
-"rotulo": "a empresa procura você",
-"liga": true,
 "itens": [
 {
 "icone": "banco",
-"nome": "empresa"
+"rotulo": "Empresa"
 },
 {
 "icone": "email",
-"nome": "contato"
+"rotulo": "Contato"
 },
 {
 "icone": "youtube",
-"nome": "seu canal"
+"rotulo": "Seu canal"
 }
 ],
+"iw": 380,
 "em": [
 0.2,
 8.38,
 2.84
 ],
 "t": 459.24,
-"tipo": "g_icones",
-"ent": "chicote"
+"tipo": "fluxo",
+"ent": "feixe"
 },
 {
-"rotulo": "canal grande, boas visualizações",
-"capas": [
-{
-"img": "capas/curiosidade/orkut-renascimento.jpg",
-"titulo": "Orkut: o renascimento?",
-"views": "1,4 mi de views"
-},
-{
-"img": "capas/futebol/quem-e-yamal.jpg",
-"titulo": "Quem é Yamal?",
-"views": "1,2 mi de views"
-},
-{
-"img": "capas/curiosidade/desabou-puma.jpg",
-"titulo": "Desabou: a queda da marca",
-"views": "1,1 mi de views"
-}
+"imgs": [
+"capas/curiosidade/orkut-renascimento.jpg",
+"capas/futebol/quem-e-yamal.jpg",
+"capas/curiosidade/desabou-puma.jpg"
 ],
-"em": [
-0.1,
-0.3,
-0.5
+"cw": 540,
+"ch": 304,
+"legendas": [
+"1,4 mi de views",
+"1,2 mi de views",
+"1,1 mi de views"
 ],
-"destaque": null,
 "fx": [
 {
 "tipo": "views",
@@ -1443,55 +1612,77 @@ window.ROTEIRO={
 "dur": 3.0
 }
 ],
-"t": 468.86,
-"tipo": "g_capas",
-"ent": "corte"
+"t": 464.02,
+"tipo": "cartoes",
+"ent": "subir"
 },
 {
-"rotulo": "a parceria",
 "itens": [
-"mensagem",
-"proposta",
-"fechou"
+{
+"icone": "equipe",
+"rotulo": "Você já tem audiência"
+}
 ],
+"tam": 240,
 "em": [
-0.2,
-3.72,
-6.74
+0.1
 ],
+"t": 476.38,
+"tipo": "icones",
+"ent": "feixe"
+},
+{
+"pedido": "Olá! Somos uma marca de chuteiras e queremos fechar uma parceria com o seu canal.",
+"cps": 40,
+"passos": [],
+"saida": {
+"tipo": "texto",
+"linhas": [
+"<b>Proposta</b>: 1 vídeo por mês divulgando a marca",
+"<b>Duração</b>: 12 meses",
+"<b>Valor</b>: a combinar"
+]
+},
 "t": 478.5,
-"tipo": "g_trilha",
-"ent": "chicote"
+"tipo": "claudeapp",
+"ent": "subir"
 },
 {
-"rotulo": "parceria",
-"titulo": "contrato",
-"icone": "calendario",
-"valor": "1 ano",
-"sub": "com uma empresa",
-"lima": true,
+"mes": "Contrato",
+"ano": "1 ano",
+"inicio": 1,
+"dias": 12,
+"marcas": [
+{
+"de": 1,
+"ate": 12,
+"t": 0.5,
+"rotulo": "parceria de 1 ano com a empresa"
+}
+],
 "t": 485.72,
-"tipo": "g_cartao",
-"ent": "chicote"
+"tipo": "calendario",
+"ent": "subir"
 },
 {
-"rotulo": "as formas de ganhar",
+"titulo": "As formas de ganhar",
+"tam": 200,
 "itens": [
 {
 "icone": "olho",
-"txt": "visualizações"
+"rotulo": "Visualizações"
 },
 {
 "icone": "loja",
-"txt": "vender produtos"
+"rotulo": "Vender produtos"
 },
 {
 "icone": "coroa",
-"txt": "seja membro"
+"rotulo": "Seja membro"
 },
 {
 "icone": "maos",
-"txt": "parcerias"
+"rotulo": "Parcerias"
 }
 ],
 "em": [
@@ -1501,119 +1692,163 @@ window.ROTEIRO={
 1.1
 ],
 "t": 492.6,
-"tipo": "g_caixas",
-"ent": "chicote"
+"tipo": "icones",
+"ent": "feixe"
 },
 {
-"rotulo": "ganhar com todos",
+"icone": "dinheiro",
+"rotulo": "Ganhar com todas",
 "de": 1,
 "ate": 4,
-"sufixo": " rendas",
-"em": 0.6,
 "dur": 1.0,
-"tam": 220,
+"suf": " rendas",
+"acima": "imagina",
+"fx": [
+{
+"tipo": "dinheiro",
+"t": 1.2,
+"x": 1300,
+"y": 640,
+"n": 9
+}
+],
 "t": 497.58,
-"tipo": "g_numero",
-"ent": "chicote"
+"tipo": "numero",
+"ent": "subir"
 },
 {
-"pre": "Só com",
 "itens": [
-"visualizações"
+{
+"icone": "olho",
+"rotulo": "Só visualizações",
+"selo": "x"
+},
+{
+"icone": "dinheiro",
+"rotulo": "Faturamento muito bom",
+"selo": "ok",
+"emSelo": 3.74
+}
 ],
-"risca": 1.54,
-"novo": "faturamento muito bom",
-"emNovo": 3.74,
+"em": [
+0.1,
+3.24
+],
 "t": 502.74,
-"tipo": "g_tag",
-"ent": "chicote"
+"tipo": "icones",
+"ent": "feixe"
 },
 {
-"txt": "é <span class=\"g2-lima\">longo prazo</span>",
-"tam": 160,
-"barra": {
-"de": 0,
-"ate": 1,
-"em": 0.4,
-"dur": 3.0
-},
+"texto": "LONGO PRAZO",
+"tam": 180,
 "t": 508.44,
-"tipo": "g_frase",
-"ent": "corte"
+"tipo": "palavra",
+"ent": "subir"
 },
 {
-"rotulo": "construção",
 "itens": [
-"audiência",
-"marca",
-"resultado"
+{
+"icone": "equipe",
+"rotulo": "Audiência"
+},
+{
+"icone": "marca",
+"rotulo": "Marca"
+},
+{
+"icone": "grafico",
+"rotulo": "Resultado"
+}
 ],
+"iw": 380,
 "em": [
 2.6,
 4.1,
 6.92
 ],
 "t": 510.86,
-"tipo": "g_trilha",
-"ent": "chicote"
+"tipo": "fluxo",
+"ent": "feixe"
 },
 {
-"txt": "mais de <span class=\"g2-lima\">uma</span> forma",
-"tam": 160,
+"texto": "MAIS DE UMA FORMA",
+"tam": 140,
 "sub": "de ganhar dinheiro com o YouTube",
-"emSub": 1.6,
 "t": 520.76,
-"tipo": "g_frase",
-"ent": "chicote"
+"tipo": "palavra",
+"ent": "subir"
 },
 {
-"rotulo": "próximas aulas",
+"titulo": "Próximas aulas",
 "itens": [
-{
-"icone": "livro",
-"nome": "aula de monetização"
-},
-{
-"icone": "engrenagem",
-"nome": "estrutura completa"
-}
+"Aula de monetização",
+"Estrutura completa"
 ],
+"marca": "check",
 "em": [
 1.76,
 8.6
 ],
 "t": 524.2,
-"tipo": "g_icones",
-"ent": "corte"
+"tipo": "caderno",
+"ent": "feixe"
 },
 {
-"txt": "vale <span class=\"g2-lima\">muito</span> a pena",
-"tam": 150,
+"texto": "VALE MUITO A PENA",
+"tam": 140,
 "t": 536.96,
-"tipo": "g_frase",
-"ent": "chicote"
+"tipo": "palavra",
+"ent": "subir"
 },
 {
-"txt": "isso <span class=\"g2-lima\">muda vidas</span>",
-"tam": 160,
+"video": "videos-usuario/canetando/gol-rede.mp4",
+"titulo": "O gol que ninguém esperava",
+"canal": "Seu canal",
+"inscritos": "215 mil inscritos",
+"rotulo": "isso muda vidas",
 "t": 545.84,
-"tipo": "g_frase",
-"ent": "chicote"
+"tipo": "mesa3d",
+"ent": "feixe"
 },
 {
-"rotulo": "o digital dá essa possibilidade",
+"titulo": "Muita gente já mudou de vida",
+"itens": [
+{
+"icone": "usuario",
+"rotulo": ""
+},
+{
+"icone": "usuario",
+"rotulo": ""
+},
+{
+"icone": "usuario",
+"rotulo": ""
+}
+],
+"em": [
+0.1,
+0.3,
+0.5
+],
+"t": 552.72,
+"tipo": "icones",
+"ent": "subir"
+},
+{
+"titulo": "O digital dá essa possibilidade",
 "itens": [
 {
 "icone": "camera",
-"nome": "Instagram"
+"rotulo": "Instagram"
 },
 {
 "icone": "youtube",
-"nome": "YouTube"
+"rotulo": "YouTube"
 },
 {
 "icone": "computador",
-"nome": "digital"
+"rotulo": "Digital"
 }
 ],
 "em": [
@@ -1622,16 +1857,16 @@ window.ROTEIRO={
 3.2
 ],
 "t": 557.58,
-"tipo": "g_icones",
-"ent": "chicote"
+"tipo": "icones",
+"ent": "subir"
 },
 {
-"rotulo": "assista à próxima aula",
-"faixa1": "ATÉ A PRÓXIMA",
-"faixa2": "AULA",
+"rotulo": "Até a",
+"titulo": "Próxima aula",
+"sub": "como ganhar no YouTube",
 "t": 565.72,
-"tipo": "g_fim",
-"ent": "chicote"
+"tipo": "titulo",
+"ent": "orbe"
 }
 ],
 "som": {
@@ -1648,20 +1883,20 @@ window.ROTEIRO={
 "xf": 3.0
 },
 {
-"t": 566.96,
+"t": 565.72,
 "nome": "abertura",
-"db": -9,
-"xf": 1.5
+"db": -12,
+"xf": 1.0
 }
 ],
 "cortes": [
 {
 "t": 58.5,
-"dur": 0.9
+"dur": 0.6
 },
 {
 "t": 334.84,
-"dur": 0.8
+"dur": 0.6
 }
 ],
 "sfx": [
