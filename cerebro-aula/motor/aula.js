@@ -241,7 +241,7 @@ T.tempo=c=>{const el=mk('div','cena');const imgs=c.imgs||[],w=c.w||1320,h=c.h||1
 T.logo=c=>{const el=mk('div','cena');const sz=c.tam||300;const g=place(mk('div','abs',{borderRadius:'50%',border:'2px solid rgba(255,190,90,.3)'}),(W-sz*2.2)/2,(H-sz*2.2)/2-60,sz*2.2,sz*2.2);
  const g2=place(mk('div','abs',{borderRadius:'50%',border:'2px solid rgba(255,190,90,.16)'}),(W-sz*3.2)/2,(H-sz*3.2)/2-60,sz*3.2,sz*3.2);
  const b=place(mk('div',c.vidro===false?'abs':'bloco',null,ic(c.icone||'claude')),(W-sz)/2,(H-sz)/2-90,sz,sz);
- const n=place(mk('div','titulo-m abs',{textAlign:'center'}),0,(H+sz)/2-40,W);n.textContent=c.nome||'';const s=c.sub?place(mk('div','legenda-s abs',{textAlign:'center',fontSize:'34px'}),0,(H+sz)/2+50,W):null;if(s){s.textContent=c.sub;el.appendChild(s)}
+ const n=place(mk('div','titulo-m abs',{textAlign:'center'}),0,(H+sz)/2-40,W);n.textContent=c.nome||'';const s=c.sub?place(mk('div','legenda-s abs',{textAlign:'center',fontSize:'34px'}),0,(H+sz)/2+80,W):null;if(s){s.textContent=c.sub;el.appendChild(s)}
  el.append(g2,g,b,n);
  return {el,upd(lt){anim(b,lt,0,'pop',.6);anim(n,lt,.18,'sobe');if(s)anim(s,lt,.3,'sobe');[g,g2].forEach((e,i)=>{const k=P(lt,.1+i*.12,1.2);e.style.opacity=(1-k)*.9;e.style.transform=`scale(${.6+EZ.sai(k)*.6})`})}}};
 
