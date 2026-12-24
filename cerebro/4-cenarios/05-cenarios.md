@@ -98,6 +98,9 @@ Todos são **3D estilizados**: geometria limpa, texturas simples mas com detalhe
 | CEN-103 | **Cabine do avião** | Casco curvo creme, janelinhas ovais com céu e nuvens lá fora, poltronas azuis com encosto branco, bagageiros, faixas de luz quente, luz de leitura, carpete azul com faixa dourada; a janela da passageira tem furinho, névoa e gelo (FX28) | Roteiro 28 (videos/aviao-janela) |
 | CEN-104 | **Janela do avião em corte (explicação visual)** | Parede da fuselagem cortada (alumínio por fora, isolamento amarelo, forro creme), três camadas de acrílico com aros coloridos que se abrem em leque, furinho brilhando na do meio, setas vermelhas de pressão, bolinhas de ar, rachadura na camada de fora; céu com nuvens atrás | Roteiro 28 |
 | CEN-120 | **Avião no céu (dia / pôr do sol)** | Jato de passageiros genérico branco com faixa azul e cauda azul (sem logo), nuvens 3D fofas passando, mar lá embaixo, névoa de distância; versão de pôr do sol com céu rosa e luz laranja | Roteiro 28 |
+| CEN-103N | **Cabine do avião à noite (luzes apagadas)** | A CEN-103 com janelas de céu noturno e cidade iluminada lá embaixo, persianas, luzes do teto reduzidas (`luzK`), trilha de luz amarela no chão do corredor e porta com luz verde de saída (sem letras) | Pouso noturno, voo de madrugada | `videos/aviao-luzes` |
+| CEN-120N | **Avião no céu à noite** | O jato da CEN-120 em céu noturno, cidade em textura brilhante lá embaixo, luzes de pista, luzes de navegação piscando, nuvens escuras | Pouso noturno | `videos/aviao-luzes` |
+| CEN-126 | **Olho em corte (explicação visual)** | Globo ocular grande branco com veias, íris laranja com raios, pupila que dilata e encolhe (V04), brilho da córnea, céu azul de estrelas ao fundo, lâmpada que acende e apaga | Visão, adaptação ao escuro, corpo humano | `videos/aviao-luzes` |
 
 ## Regras comuns dos cenários
 - **Sempre há profundidade:** primeiro plano (objeto desfocado ou parcialmente visível), personagem no meio, fundo detalhado.

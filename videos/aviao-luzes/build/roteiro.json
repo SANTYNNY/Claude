@@ -1,0 +1,952 @@
+[
+{
+"env": "ceuNoite",
+"luz": "noite",
+"fx": [
+"limpa"
+],
+"cena": "CEN-120 noite · C20 drone (V03) · o avião desce sobre a cidade acesa · V05",
+"cam": {
+"p": [
+22,
+8,
+26,
+16,
+4,
+20
+],
+"l": [
+0,
+0,
+0,
+1,
+-1,
+0
+],
+"fov": 46,
+"c": "V05"
+},
+"dur": 1.82,
+"t0": 0.0,
+"cap": [
+[
+0,
+"Sabe quando o"
+],
+[
+0.68,
+"avião vai"
+],
+[
+1.08,
+"pousar à"
+],
+[
+1.62,
+"noite"
+]
+],
+"acoes": []
+},
+{
+"env": "cabine",
+"luz": "interiorDia",
+"fx": [
+"apaga"
+],
+"apT": 0.36,
+"cena": "CEN-103 · C07 · as luzes se apagam (V04) · E16 · V07",
+"acoes": [
+{
+"p": "lia",
+"vis": true,
+"x": -1.25,
+"y": -0.42,
+"z": -0.88,
+"exp": "neutro",
+"look": -1
+},
+{
+"p": "pas1",
+"vis": true,
+"x": 1.2,
+"y": -0.42,
+"z": -1.8,
+"exp": "tedio"
+},
+{
+"p": "lia",
+"exp": "espanto",
+"look": 0,
+"t": 0.38
+}
+],
+"cam": {
+"p": [
+-0.55,
+1.4,
+-2.6,
+-0.7,
+1.4,
+-2.4
+],
+"l": [
+-1.4,
+1.15,
+-0.6
+],
+"fov": 52,
+"c": "V07"
+},
+"dur": 1.88,
+"t0": 1.82,
+"cap": [
+[
+0.04,
+"e apagam as"
+],
+[
+1.0,
+"luzes?"
+]
+]
+},
+{
+"env": "cabineN",
+"luz": "noite",
+"fx": [
+"meiaN"
+],
+"cena": "CEN-103 noite · C24 · Lia aponta pro teto, desconfiada · E18 · M apontar (V10) · V07",
+"acoes": [
+{
+"p": "lia",
+"vis": true,
+"x": -1.25,
+"y": -0.42,
+"z": -0.88,
+"exp": "desconfiado",
+"pose": "apontando"
+}
+],
+"cam": {
+"p": [
+0.1,
+1.5,
+-2.2,
+-0.1,
+1.45,
+-2.0
+],
+"l": [
+-1.3,
+1.4,
+-0.8
+],
+"fov": 52,
+"c": "V07"
+},
+"dur": 1.94,
+"t0": 3.7,
+"cap": [
+[
+0.04,
+"Não é pra"
+],
+[
+0.52,
+"economizar"
+],
+[
+1.04,
+"energia,"
+]
+]
+},
+{
+"env": "cabineN",
+"luz": "noite",
+"fx": [
+"meiaN"
+],
+"cena": "CEN-103 noite · C08 mergulho no olho (V02) · V02",
+"acoes": [
+{
+"p": "lia",
+"vis": true,
+"x": -1.25,
+"y": -0.42,
+"z": -0.88,
+"exp": "desconfiado",
+"look": 0
+}
+],
+"cam": {
+"p": [
+-0.9,
+1.3,
+-1.9,
+-1.2,
+1.32,
+-1.15
+],
+"l": [
+-1.25,
+1.3,
+-0.88
+],
+"fov": 50,
+"c": "V02"
+},
+"trans": "flash",
+"dur": 2.14,
+"t0": 5.64,
+"cap": [
+[
+0.04,
+"é por causa"
+],
+[
+0.58,
+"dos seus"
+],
+[
+1.06,
+"olhos."
+]
+]
+},
+{
+"env": "olho",
+"luz": "noite",
+"fx": [
+"claroEscuro"
+],
+"apT": 1.88,
+"cena": "CEN-126 olho · C02 push-in · a lâmpada apaga · claro → escuro · V04",
+"cam": {
+"p": [
+0.9,
+1.6,
+2.6,
+0.5,
+1.4,
+1.8
+],
+"l": [
+0,
+1.2,
+-1.5
+],
+"fov": 46,
+"c": "V04"
+},
+"dur": 2.5,
+"t0": 7.78,
+"cap": [
+[
+0.04,
+"Quando você"
+],
+[
+0.46,
+"sai de um"
+],
+[
+0.92,
+"lugar claro"
+],
+[
+1.68,
+"pro o escuro,"
+]
+],
+"acoes": []
+},
+{
+"env": "olho",
+"luz": "noite",
+"fx": [
+"cego"
+],
+"cena": "CEN-126 · C21 holandesa · o olho procura no escuro · V04",
+"cam": {
+"p": [
+-0.8,
+1.0,
+1.9,
+-0.6,
+1.1,
+1.6
+],
+"l": [
+0,
+1.2,
+-1.5
+],
+"fov": 46,
+"roll": [
+-6,
+4
+],
+"c": "V04"
+},
+"dur": 1.76,
+"t0": 10.28,
+"cap": [
+[
+0.04,
+"fica cego por"
+],
+[
+1.0,
+"um tempo."
+]
+],
+"acoes": []
+},
+{
+"env": "olho",
+"luz": "noite",
+"fx": [
+"pupila"
+],
+"cena": "CEN-126 · C02 push-in lento · a pupila abre devagar (V05) · V04",
+"cam": {
+"p": [
+0,
+1.25,
+1.8,
+0,
+1.22,
+1.0
+],
+"l": [
+0,
+1.2,
+-1.5
+],
+"fov": 44,
+"c": "V04"
+},
+"dur": 2.66,
+"t0": 12.04,
+"cap": [
+[
+0.04,
+"Os olhos"
+],
+[
+0.42,
+"demoram"
+],
+[
+0.8,
+"minutos pra"
+],
+[
+1.66,
+"se acostumar."
+]
+],
+"acoes": []
+},
+{
+"env": "cabine",
+"luz": "interiorDia",
+"fx": [
+"limpa"
+],
+"tremor": [
+0.9,
+1.6
+],
+"cena": "CEN-103 · C05 travelling (V17) · o avião treme no pouso · E04 coro (M11) · V17",
+"acoes": [
+{
+"p": "lia",
+"vis": true,
+"x": -1.25,
+"y": -0.42,
+"z": -0.88,
+"exp": "preocupado"
+},
+{
+"p": "pas1",
+"vis": true,
+"x": 1.2,
+"y": -0.42,
+"z": -1.8,
+"exp": "preocupado"
+},
+{
+"p": "pas2",
+"vis": true,
+"x": -1.2,
+"y": -0.42,
+"z": -2.9,
+"exp": "nervoso"
+},
+{
+"p": "lia",
+"exp": "choque",
+"t": 1.48
+},
+{
+"p": "pas1",
+"exp": "choque",
+"t": 1.48
+},
+{
+"p": "pas2",
+"exp": "choque",
+"t": 1.48
+}
+],
+"cam": {
+"p": [
+0.4,
+1.55,
+-4.4,
+-0.1,
+1.55,
+-4.2
+],
+"l": [
+0,
+1.1,
+-0.5,
+-0.3,
+1.1,
+-0.5
+],
+"fov": 54,
+"c": "V17"
+},
+"dur": 2.74,
+"t0": 14.7,
+"cap": [
+[
+0.04,
+"Agora"
+],
+[
+0.22,
+"imagina,"
+],
+[
+1.06,
+"algo dá"
+],
+[
+1.5,
+"errado no"
+],
+[
+2.0,
+"pouso,"
+]
+]
+},
+{
+"env": "cabine",
+"luz": "interiorDia",
+"fx": [
+"escuro"
+],
+"apT": 0.58,
+"cena": "CEN-103 · C07 · as luzes caem de vez (piscam) · E04 · V07",
+"acoes": [
+{
+"p": "lia",
+"vis": true,
+"x": -1.25,
+"y": -0.42,
+"z": -0.88,
+"exp": "choque"
+},
+{
+"p": "pas1",
+"vis": true,
+"x": 1.2,
+"y": -0.42,
+"z": -1.8,
+"exp": "choque"
+}
+],
+"cam": {
+"p": [
+-0.2,
+1.45,
+-2.5,
+-0.35,
+1.45,
+-2.3
+],
+"l": [
+-0.5,
+1.15,
+-0.8
+],
+"fov": 54,
+"c": "V07"
+},
+"dur": 1.08,
+"t0": 17.44,
+"cap": [
+[
+0.04,
+"as luzes se"
+],
+[
+0.62,
+"apagam"
+]
+]
+},
+{
+"env": "cabineN",
+"luz": "noite",
+"fx": [
+"breuN"
+],
+"cena": "CEN-103 no escuro · C21 holandesa · só os olhos procurando a saída · E14 · V04",
+"acoes": [
+{
+"p": "lia",
+"vis": true,
+"x": -1.25,
+"y": -0.42,
+"z": -0.88,
+"exp": "nervoso",
+"look": -1
+},
+{
+"p": "pas1",
+"vis": true,
+"x": 1.2,
+"y": -0.42,
+"z": -1.8,
+"exp": "nervoso",
+"look": 1
+},
+{
+"p": "pas2",
+"vis": true,
+"x": -1.2,
+"y": -0.42,
+"z": -2.9,
+"exp": "nervoso",
+"look": -1
+}
+],
+"cam": {
+"p": [
+-0.2,
+1.5,
+-3.0,
+-0.35,
+1.5,
+-2.7
+],
+"l": [
+-0.9,
+1.1,
+-0.9
+],
+"fov": 56,
+"roll": [
+5,
+-3
+],
+"c": "V04"
+},
+"dur": 2.44,
+"t0": 18.52,
+"cap": [
+[
+0.04,
+"e ninguém"
+],
+[
+0.92,
+"enxerga a"
+],
+[
+1.74,
+"saída."
+]
+]
+},
+{
+"env": "cabineN",
+"luz": "noite",
+"fx": [
+"dimN"
+],
+"cena": "CEN-103 noite · C05 travelling · o comissário escurece a cabine, a faixa do chão acende (V11) · V17",
+"acoes": [
+{
+"p": "comis",
+"vis": true,
+"x": 0,
+"z": -2.2,
+"exp": "feliz",
+"pose": "botao"
+},
+{
+"p": "lia",
+"vis": true,
+"x": -1.25,
+"y": -0.42,
+"z": -0.88,
+"exp": "neutro"
+},
+{
+"p": "pas1",
+"vis": true,
+"x": 1.2,
+"y": -0.42,
+"z": -1.8,
+"exp": "neutro"
+},
+{
+"p": "pas2",
+"vis": true,
+"x": -1.2,
+"y": -0.42,
+"z": -2.9,
+"exp": "neutro"
+}
+],
+"cam": {
+"p": [
+0.5,
+1.5,
+-5.0,
+0,
+1.5,
+-4.6
+],
+"l": [
+0,
+1.0,
+-1.2,
+-0.2,
+1.0,
+-1.2
+],
+"fov": 52,
+"c": "V17"
+},
+"dur": 2.48,
+"t0": 20.96,
+"cap": [
+[
+0.04,
+"Por isso,"
+],
+[
+0.5,
+"eles"
+],
+[
+0.62,
+"escurecem a"
+],
+[
+1.44,
+"cabine antes."
+]
+]
+},
+{
+"env": "cabineN",
+"luz": "noite",
+"fx": [
+"chaoN"
+],
+"cena": "CEN-103 noite · C04 descendo + C05 · a trilha de luz no chão leva às saídas · V05",
+"cam": {
+"p": [
+0,
+0.7,
+1.2,
+0,
+0.45,
+-0.8
+],
+"l": [
+0,
+0.05,
+-6
+],
+"fov": 50,
+"c": "V05"
+},
+"dur": 1.74,
+"t0": 23.44,
+"cap": [
+[
+0.04,
+"Se precisar"
+],
+[
+0.66,
+"sair"
+],
+[
+0.9,
+"correndo,"
+]
+],
+"acoes": []
+},
+{
+"env": "olho",
+"luz": "noite",
+"fx": [
+"pronto"
+],
+"cena": "CEN-126 · C19 grua em arco · a pupila já aberta, pronta pro escuro · V03",
+"cam": {
+"p": [
+0,
+1.3,
+2.4,
+0,
+1.3,
+2.4
+],
+"l": [
+0,
+1.2,
+-1.5
+],
+"arc": [
+-18,
+14
+],
+"fov": 44,
+"c": "V03"
+},
+"dur": 2.06,
+"t0": 25.18,
+"cap": [
+[
+0.04,
+"seus olhos já"
+],
+[
+0.76,
+"estão prontos"
+],
+[
+1.52,
+"pro o escuro."
+]
+],
+"acoes": []
+},
+{
+"env": "cabineN",
+"luz": "noite",
+"fx": [
+"persiana"
+],
+"abT": 1.84,
+"cena": "CEN-103 noite · C24 por cima do ombro · Lia abre a persiana (V04) · V07",
+"acoes": [
+{
+"p": "lia",
+"vis": true,
+"x": -1.25,
+"y": -0.42,
+"z": -0.88,
+"exp": "neutro",
+"look": -1,
+"pose": "segurando"
+}
+],
+"cam": {
+"p": [
+-0.3,
+1.45,
+-2.0,
+-0.5,
+1.42,
+-1.8
+],
+"l": [
+-1.7,
+1.3,
+-0.8
+],
+"fov": 50,
+"c": "V07"
+},
+"dur": 3.0,
+"t0": 27.24,
+"cap": [
+[
+0.04,
+"E é por"
+],
+[
+0.66,
+"isso também"
+],
+[
+1.18,
+"que pedem pra"
+],
+[
+1.88,
+"abrir a"
+],
+[
+2.3,
+"janela,"
+]
+]
+},
+{
+"env": "cabineN",
+"luz": "noite",
+"fx": [
+"janN"
+],
+"cena": "CEN-103 noite · C25 close · lá fora, as luzes da pista e da cidade · V04",
+"cam": {
+"p": [
+-0.85,
+1.32,
+-0.7,
+-1.25,
+1.3,
+-0.78
+],
+"l": [
+-1.85,
+1.28,
+-0.8
+],
+"fov": 50,
+"c": "V04"
+},
+"dur": 2.78,
+"t0": 30.24,
+"cap": [
+[
+0.04,
+"pra você ver"
+],
+[
+0.64,
+"lá fora e"
+],
+[
+1.4,
+"saber pra que"
+],
+[
+1.98,
+"lado ir."
+]
+],
+"acoes": []
+},
+{
+"env": "cabineN",
+"luz": "noite",
+"fx": [
+"janN"
+],
+"cena": "CEN-103 noite · C03 recuo · Lia e o vizinho, nada romântico · E02 · V03",
+"acoes": [
+{
+"p": "lia",
+"vis": true,
+"x": -1.25,
+"y": -0.42,
+"z": -0.88,
+"exp": "deboche"
+},
+{
+"p": "pas1",
+"vis": true,
+"x": 1.2,
+"y": -0.42,
+"z": -1.8,
+"exp": "desconfiado",
+"look": -1
+}
+],
+"cam": {
+"p": [
+-0.5,
+1.45,
+-2.4,
+-0.1,
+1.55,
+-3.0
+],
+"l": [
+-0.3,
+1.1,
+-1.2
+],
+"fov": 52,
+"c": "V03"
+},
+"dur": 1.52,
+"t0": 33.02,
+"cap": [
+[
+0.04,
+"Não é clima"
+],
+[
+0.6,
+"romântico,"
+]
+]
+},
+{
+"env": "ceuNoite",
+"luz": "noite",
+"fx": [
+"limpa"
+],
+"cena": "CEN-120 noite · C20 drone (V03) · o avião desce em direção à pista iluminada · V05",
+"cam": {
+"p": [
+-16,
+4,
+22,
+-22,
+9,
+30
+],
+"l": [
+0,
+-2,
+0,
+6,
+-10,
+-20
+],
+"fov": 46,
+"c": "V05"
+},
+"dur": 1.25,
+"t0": 34.54,
+"cap": [
+[
+0.04,
+"é segurança."
+]
+],
+"acoes": []
+}
+]
