@@ -44,19 +44,13 @@ window.ROTEIRO={
 "img": "capas/curiosidade/pior-filme-marvel.jpg"
 }
 ],
-"fx": [
-{
-"tipo": "views",
-"t": 1.0,
-"de": 0,
-"ate": 2400000,
-"fmt": "mi",
-"suf": " inscritos",
-"x": 960,
-"y": 150,
-"dur": 2.6
-}
-],
+"viral": {
+"i": 2,
+"t": 1.6,
+"de": 0.4,
+"ate": 3.1,
+"dur": 1.8
+},
 "t": 0,
 "tipo": "ytcanal",
 "ent": "corte"
@@ -168,6 +162,14 @@ window.ROTEIRO={
 "ent": "feixe"
 },
 {
+"rotulo": "Aula de ferramentas",
+"titulo": "As 3 ferramentas de IA",
+"sub": "ElevenLabs, Claude e Gemini",
+"t": 25.32,
+"tipo": "titulo",
+"ent": "feixe"
+},
+{
 "titulo": "Nesta aula",
 "itens": [
 "Cada uma das 3 ferramentas",
@@ -176,19 +178,19 @@ window.ROTEIRO={
 ],
 "em": [
 0.3,
-2.62,
-6.38
+0,
+3.76
 ],
-"t": 25.32,
+"t": 27.94,
 "tipo": "checklist",
-"ent": "subir"
+"ent": "feixe"
 },
 {
 "texto": "OPCIONAL",
 "sub": "talvez você nem precise dessa ferramenta",
 "t": 35.8,
 "tipo": "palavra",
-"ent": "feixe"
+"ent": "subir"
 },
 {
 "a": {
@@ -205,7 +207,7 @@ window.ROTEIRO={
 "meioSub": "narração do vídeo",
 "t": 42.84,
 "tipo": "compara",
-"ent": "subir"
+"ent": "feixe"
 },
 {
 "rotulo": "Ferramenta 01",
@@ -213,7 +215,7 @@ window.ROTEIRO={
 "sub": "narração com inteligência artificial",
 "t": 52.14,
 "tipo": "titulo",
-"ent": "feixe"
+"ent": "subir"
 },
 {
 "modo": "vozes",
@@ -256,7 +258,7 @@ window.ROTEIRO={
 "play": 1,
 "t": 54.62,
 "tipo": "vozia",
-"ent": "subir"
+"ent": "feixe"
 },
 {
 "grav": "../videos/aula-ia-ferramentas/imgs/eleven",
@@ -296,7 +298,7 @@ window.ROTEIRO={
 ],
 "t": 58.9,
 "tipo": "gravacao",
-"ent": "feixe"
+"ent": "subir"
 },
 {
 "modo": "tts",
@@ -313,7 +315,7 @@ window.ROTEIRO={
 },
 "t": 64.38,
 "tipo": "vozia",
-"ent": "subir"
+"ent": "feixe"
 },
 {
 "titulo": "Acabaram os créditos?",
@@ -334,7 +336,7 @@ window.ROTEIRO={
 ],
 "t": 66.6,
 "tipo": "icones",
-"ent": "feixe"
+"ent": "subir"
 },
 {
 "mes": "Fevereiro",
@@ -351,7 +353,7 @@ window.ROTEIRO={
 ],
 "t": 70.72,
 "tipo": "calendario",
-"ent": "subir"
+"ent": "feixe"
 },
 {
 "titulo": "No plano gratuito",
@@ -374,22 +376,39 @@ window.ROTEIRO={
 ],
 "t": 76.86,
 "tipo": "icones",
-"ent": "feixe"
+"ent": "subir"
 },
 {
 "texto": "CLONAR",
 "sub": "a voz de um personagem...",
 "t": 80.54,
 "tipo": "palavra",
-"ent": "subir"
+"ent": "feixe"
 },
 {
-"icone": "usuario",
-"nome": "...ou a sua própria voz",
-"sub": "gerar tudo com ela",
+"itens": [
+{
+"icone": "mic",
+"rotulo": "A sua voz"
+},
+{
+"icone": "logo:logos/elevenlabs.png",
+"rotulo": "ElevenLabs"
+},
+{
+"icone": "onda",
+"rotulo": "Voz clonada"
+}
+],
+"iw": 380,
+"em": [
+0.2,
+1.8,
+3.28
+],
 "t": 86.42,
-"tipo": "logo",
-"ent": "feixe"
+"tipo": "fluxo",
+"ent": "subir"
 },
 {
 "titulo": "Sem precisar gravar",
@@ -411,7 +430,7 @@ window.ROTEIRO={
 ],
 "t": 91.14,
 "tipo": "icones",
-"ent": "subir"
+"ent": "feixe"
 },
 {
 "modo": "clonar",
@@ -422,7 +441,7 @@ window.ROTEIRO={
 "nomeVoz": "Minha voz",
 "t": 95.3,
 "tipo": "vozia",
-"ent": "feixe"
+"ent": "subir"
 },
 {
 "modo": "tts",
@@ -445,7 +464,7 @@ window.ROTEIRO={
 },
 "t": 101.24,
 "tipo": "vozia",
-"ent": "subir"
+"ent": "feixe"
 },
 {
 "video": "videos-usuario/canetando/reporter-estadio.mp4",
@@ -455,7 +474,7 @@ window.ROTEIRO={
 "rotulo": "o seu canal, com a sua voz",
 "t": 104.16,
 "tipo": "mesa3d",
-"ent": "feixe"
+"ent": "subir"
 },
 {
 "titulo": "Vai narrar com a sua voz?",
@@ -479,7 +498,7 @@ window.ROTEIRO={
 ],
 "t": 109.28,
 "tipo": "icones",
-"ent": "subir"
+"ent": "feixe"
 },
 {
 "titulo": "Narração com IA?",
@@ -503,14 +522,14 @@ window.ROTEIRO={
 ],
 "t": 116.1,
 "tipo": "icones",
-"ent": "feixe"
+"ent": "subir"
 },
 {
 "texto": "PONTO 1",
 "sub": "ElevenLabs só se a narração for com IA",
 "t": 123.66,
 "tipo": "palavra",
-"ent": "subir"
+"ent": "feixe"
 },
 {
 "rotulo": "Ferramenta 02",
@@ -518,7 +537,7 @@ window.ROTEIRO={
 "sub": "o cérebro da nossa estrutura",
 "t": 125.36,
 "tipo": "titulo",
-"ent": "feixe"
+"ent": "subir"
 },
 {
 "icone": "claude",
@@ -526,7 +545,7 @@ window.ROTEIRO={
 "sub": "uma inteligência artificial",
 "t": 130.46,
 "tipo": "logo",
-"ent": "subir"
+"ent": "feixe"
 },
 {
 "icone": "logo:logos/anthropic.png",
@@ -534,7 +553,7 @@ window.ROTEIRO={
 "sub": "a empresa que criou o Claude",
 "t": 134.18,
 "tipo": "logo",
-"ent": "feixe"
+"ent": "subir"
 },
 {
 "pedido": "Me ajuda a escrever o roteiro de um vídeo sobre a volta do Orkut",
@@ -554,7 +573,7 @@ window.ROTEIRO={
 },
 "t": 137.68,
 "tipo": "claudeapp",
-"ent": "subir"
+"ent": "feixe"
 },
 {
 "titulo": "Funciona em tudo",
@@ -579,13 +598,13 @@ window.ROTEIRO={
 ],
 "t": 143.8,
 "tipo": "icones",
-"ent": "feixe"
+"ent": "subir"
 },
 {
 "texto": "Encontra 5 vídeos virais de curiosidade dessa semana e me explica por que deram certo",
 "t": 149.14,
 "tipo": "chat",
-"ent": "subir"
+"ent": "feixe"
 },
 {
 "titulo": "Pra ele fazer certo",
@@ -602,23 +621,30 @@ window.ROTEIRO={
 "marca": "check",
 "t": 154.72,
 "tipo": "caderno",
-"ent": "feixe"
+"ent": "subir"
 },
 {
-"titulo": "Plano gratuito do Claude",
-"itens": [
-{
+"titulo": "Planos do Claude",
+"a": {
 "icone": "claude",
 "rotulo": "Plano gratuito",
-"sub": "quase nada dá pra fazer",
-"selo": "x",
-"emSelo": 3.88
-}
+"valor": "R$ 0",
+"sub": "quase nada dá pra fazer"
+},
+"b": {
+"icone": "claude",
+"rotulo": "Plano menor",
+"valor": "R$ 110",
+"cor": "verde",
+"sub": "já dá pra fazer tudo"
+},
+"em": [
+0.2,
+4.18
 ],
-"tam": 280,
 "t": 161.0,
-"tipo": "icones",
-"ent": "subir"
+"tipo": "ladoalado",
+"ent": "feixe"
 },
 {
 "titulo": "Planos do Claude",
@@ -646,7 +672,7 @@ window.ROTEIRO={
 ],
 "t": 167.28,
 "tipo": "icones",
-"ent": "feixe"
+"ent": "subir"
 },
 {
 "titulo": "Planos maiores",
@@ -666,7 +692,7 @@ window.ROTEIRO={
 ],
 "t": 175.9,
 "tipo": "icones",
-"ent": "subir"
+"ent": "feixe"
 },
 {
 "icone": "claude",
@@ -677,9 +703,10 @@ window.ROTEIRO={
 "dur": 1.0,
 "acima": "o plano que eu uso",
 "abaixo": "por mês: já dá pra tudo",
+"cor": "#22c55e",
 "t": 181.56,
 "tipo": "numero",
-"ent": "feixe"
+"ent": "subir"
 },
 {
 "itens": [
@@ -703,18 +730,10 @@ window.ROTEIRO={
 ],
 "t": 189.3,
 "tipo": "fluxo",
-"ent": "subir"
-},
-{
-"icone": "claude",
-"nome": "Faz de tudo",
-"sub": "como eu já expliquei",
-"t": 195.74,
-"tipo": "logo",
 "ent": "feixe"
 },
 {
-"titulo": "O Claude faz",
+"titulo": "O Claude faz de tudo",
 "tam": 200,
 "itens": [
 {
@@ -736,11 +755,11 @@ window.ROTEIRO={
 ],
 "em": [
 0.3,
-2.06,
-4.58,
-5.76
+6.26,
+8.78,
+9.96
 ],
-"t": 199.94,
+"t": 195.74,
 "tipo": "icones",
 "ent": "subir"
 },
@@ -1041,37 +1060,41 @@ window.ROTEIRO={
 "dur": 1.6,
 "acima": "a estrutura toda",
 "abaixo": "por mês",
-"troca": [],
+"cor": "#22c55e",
 "t": 288.32,
 "tipo": "numero",
 "ent": "subir"
 },
 {
+"titulo": "Já se paga",
 "a": {
-"icone": "youtube",
-"rotulo": "YouTube",
-"texto": "R$ 500 por mês",
-"tag": "você ganha"
+"icone": "claude",
+"rotulo": "Você gasta nos apps",
+"valor": "R$ 110",
+"cor": "acc"
 },
 "b": {
-"icone": "claude",
-"rotulo": "Aplicativos",
-"texto": "R$ 110 por mês",
-"tag": "você gasta"
+"icone": "youtube",
+"rotulo": "Você ganha no YouTube",
+"valor": "R$ 500",
+"cor": "verde"
 },
-"meio": ">",
-"meioSub": "já se paga",
+"meio": "vs",
+"em": [
+0.15,
+2.86
+],
 "fx": [
 {
 "tipo": "dinheiro",
 "t": 4.84,
-"x": 560,
+"x": 1400,
 "y": 520,
 "n": 8
 }
 ],
 "t": 296.2,
-"tipo": "compara",
+"tipo": "ladoalado",
 "ent": "feixe"
 },
 {
@@ -1102,19 +1125,29 @@ window.ROTEIRO={
 "ent": "feixe"
 },
 {
-"itens": [
-{
+"a": {
+"icone": "dinheiro",
 "rotulo": "Você ganha",
-"valor": "R$ 3 mil"
+"pre": "R$ ",
+"de": 0,
+"ate": 3000,
+"cor": "verde",
+"sub": "por mês"
 },
-{
+"b": {
+"icone": "claude",
 "rotulo": "Paga nos apps",
-"valor": "R$ 100"
-}
+"valor": "R$ 100",
+"cor": "acc",
+"sub": "por mês"
+},
+"meio": "vs",
+"em": [
+0.3,
+2.98
 ],
-"regua": false,
 "t": 314.26,
-"tipo": "numeros",
+"tipo": "ladoalado",
 "ent": "subir"
 },
 {
@@ -1153,10 +1186,26 @@ window.ROTEIRO={
 "ent": "feixe"
 },
 {
-"texto": "LUCRO BAIXO",
-"sub": "com uma equipe inteira pra pagar",
+"a": {
+"icone": "equipe",
+"rotulo": "Antes: equipe",
+"valor": "R$ 5 mil",
+"sub": "lucro muito baixo"
+},
+"b": {
+"icone": "claude",
+"rotulo": "Hoje: IA",
+"valor": "R$ 110",
+"cor": "verde",
+"sub": "por mês"
+},
+"risca": true,
+"em": [
+0.1,
+0.6
+],
 "t": 328.06,
-"tipo": "palavra",
+"tipo": "ladoalado",
 "ent": "subir"
 },
 {

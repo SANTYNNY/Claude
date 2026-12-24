@@ -42,8 +42,7 @@ def rel(t0, *ts): return [round(t - t0, 2) for t in ts]
 def r(t, t0): return round(t - t0, 2)
 
 # ---------------- GANCHO (0–36 s) ----------------
-cena(0, 'ytcanal', ent='corte', canal='Canal Grande', handle='canalgrande', inscritos='2,4 mi de inscritos', nvideos='620 vídeos', paleta=1, logo=2, itens=VG,
-     fx=[{'tipo':'views','t':1.0,'de':0,'ate':2400000,'fmt':'mi','suf':' inscritos','x':960,'y':150,'dur':2.6}])
+cena(0, 'ytcanal', ent='corte', canal='Canal Grande', handle='canalgrande', inscritos='2,4 mi de inscritos', nvideos='620 vídeos', paleta=1, logo=2, itens=VG, viral={'i':2,'t':1.6,'de':.4,'ate':3.1,'dur':1.8})
 t0 = W('precisa de pesquisador', 5); cena(t0, 'icones', titulo='Quem trabalha num canal grande', tam=210, itens=[{'icone':'lupa','rotulo':'Pesquisador'},{'icone':'roteiro','rotulo':'Roteirista'},{'icone':'mic','rotulo':'Narrador'},{'icone':'filme','rotulo':'Editor'}],
                                           em=rel(t0, W('pesquisador', 6), W('roteirista', 7), W('narrador', 8), W('editor', 9)))
 t0 = W('design de capa', 10); cena(t0, 'icones', titulo='E ainda', itens=[{'icone':'imagem','rotulo':'Designer de capa'},{'icone':'tendencia','rotulo':'Cuidar do SEO'}], em=rel(t0, t0+.3, W('seo', 12)))
@@ -52,7 +51,8 @@ t0 = W('as vezes sao', 13); cena(t0, 'numero', icone='equipe', rotulo='Equipe', 
 t0 = W('e agora atualmente', 17); cena(t0, 'icones', titulo='A sua equipe agora', tam=230, itens=[{'icone':EL,'rotulo':'ElevenLabs'},{'icone':CL,'rotulo':'Claude'},{'icone':GM,'rotulo':'Gemini'}],
                                       em=rel(t0, W('olha so', 19), W('tres ferramentas', 21), W('ferramentas', 21)+.5))
 t0 = W('e uma delas', 22.5); cena(t0, 'logo', icone=CL, nome='Faz quase tudo sozinha', sub='uma das três ferramentas')
-t0 = W('e nessa aula', 25); cena(t0, 'checklist', titulo='Nesta aula', itens=['Cada uma das 3 ferramentas','O que ela faz no nosso método','Tudo pronto pra começar a produzir'],
+t0 = W('e nessa aula', 25); cena(t0, 'titulo', ent='feixe', rotulo='Aula de ferramentas', titulo='As 3 ferramentas de IA', sub='ElevenLabs, Claude e Gemini')
+t0 = W('te mostrar', 28.3); cena(t0, 'checklist', titulo='Nesta aula', itens=['Cada uma das 3 ferramentas','O que ela faz no nosso método','Tudo pronto pra começar a produzir'],
                                 em=rel(t0, t0+.3, W('te mostrar', 28), W('no final', 31)))
 
 # ---------------- FERRAMENTA 01: ELEVENLABS (36–125 s) ----------------
@@ -69,7 +69,7 @@ t0 = W('as vezes da pra', 66.5); cena(t0, 'icones', titulo='Acabaram os crédito
 t0 = W('porque todo mes', 71); cena(t0, 'calendario', mes='Fevereiro', ano=2027, inicio=1, dias=28, marcas=[{'dia':1,'t':r(W('volta aos', 73), t0),'rotulo':'10 mil créditos de novo','circulo':True}])
 t0 = W('o que nao da', 77); cena(t0, 'icones', titulo='No plano gratuito', itens=[{'icone':'onda','rotulo':'Vozes prontas','selo':'ok'},{'icone':'mic','rotulo':'Clonar voz','selo':'x','emSelo':r(W('clonando', 79.5), t0)}], em=rel(t0, t0+.3, W('clonando', 79.5)-.3))
 t0 = W('entao vamos supor', 80.5); cena(t0, 'palavra', texto='CLONAR', sub='a voz de um personagem...')
-t0 = W('ou usar a sua', 86.5); cena(t0, 'logo', icone='usuario', nome='...ou a sua própria voz', sub='gerar tudo com ela')
+t0 = W('ou usar a sua', 86.5); cena(t0, 'fluxo', itens=[{'icone':'mic','rotulo':'A sua voz'},{'icone':EL,'rotulo':'ElevenLabs'},{'icone':'onda','rotulo':'Voz clonada'}], iw=380, em=rel(t0, t0+.2, W('clonar a sua', 88.5), W('gerar ali', 90)))
 t0 = W('as vezes voce nao tem', 91); cena(t0, 'icones', titulo='Sem precisar gravar', itens=[{'icone':'mic','rotulo':'Sem microfone','selo':'x'},{'icone':'relogio','rotulo':'Sem gravar cada vídeo','selo':'x'}],
                                           em=rel(t0, t0+.3, W('nao quer gravar', 93)))
 t0 = W('voce so faz', 95.5); cena(t0, 'vozia', modo='clonar', url='elevenlabs.io/app/voice-lab', emGravar=r(W('grava a sua', 97), t0), durGravar=2.3, emPronto=r(W('clona', 100.5), t0), nomeVoz='Minha voz')
@@ -94,15 +94,14 @@ t0 = W('entao ele tambem funciona', 144); cena(t0, 'icones', titulo='Funciona em
 t0 = W('entao voce so mandar', 149.3); cena(t0, 'chat', texto='Encontra 5 vídeos virais de curiosidade dessa semana e me explica por que deram certo')
 t0 = W('claro tambem', 155); cena(t0, 'caderno', titulo='Pra ele fazer certo', itens=['Saber conversar com ele','Mandar a estrutura certa','Os prompts certos'],
                                 em=rel(t0, t0+.3, W('mandar as estruturas', 158), W('os prontes', 159.5)), marca='check')
-t0 = W('e o cloud ele tem um plano', 161.3); cena(t0, 'icones', titulo='Plano gratuito do Claude', itens=[{'icone':CL,'rotulo':'Plano gratuito','sub':'quase nada dá pra fazer','selo':'x','emSelo':r(W('nao vai conseguir', 165), t0)}], tam=280)
+t0 = W('e o cloud ele tem um plano', 161.3); cena(t0, 'ladoalado', titulo='Planos do Claude', a={'icone':CL,'rotulo':'Plano gratuito','valor':'R$ 0','sub':'quase nada dá pra fazer'}, b={'icone':CL,'rotulo':'Plano menor','valor':'R$ 110','cor':'verde','sub':'já dá pra fazer tudo'}, em=rel(t0, t0+.2, W('nao vai conseguir', 165)+.3))
 t0 = W('o cloud ele tem varios', 167.5); cena(t0, 'icones', titulo='Planos do Claude', tam=220, itens=[{'icone':'presente','rotulo':'Gratuito'},{'icone':CL,'rotulo':'Plano menor','sub':'R$ 110 por mês'},{'icone':'foguete','rotulo':'Planos maiores','sub':'mais crédito'}],
                                                em=rel(t0, t0+.3, W('de 110', 171.8), W('planos um pouco', 172.9)))
 t0 = W('maiores que sao', 176); cena(t0, 'icones', titulo='Planos maiores', itens=[{'icone':'foguete','rotulo':'Quem usa mais o app'},{'icone':'raio','rotulo':'Precisa de mais crédito'}], em=rel(t0, t0+.3, W('precisa de mais', 180)))
-t0 = W('so que eu uso', 181.8); cena(t0, 'numero', icone=CL, rotulo='Plano menor', pre='R$ ', de=0, ate=110, dur=1.0, acima='o plano que eu uso', abaixo='por mês: já dá pra tudo')
+t0 = W('so que eu uso', 181.8); cena(t0, 'numero', icone=CL, rotulo='Plano menor', pre='R$ ', de=0, ate=110, dur=1.0, acima='o plano que eu uso', abaixo='por mês: já dá pra tudo', cor='#22c55e')
 t0 = W('entao se voce comecar', 189.5); cena(t0, 'fluxo', itens=[{'icone':CL,'rotulo':'Comece no menor'},{'icone':'grafico','rotulo':'Muito conteúdo'},{'icone':'foguete','rotulo':'Sobe de plano'}],
                                             em=rel(t0, t0+.3, W('demanda muito', 191.5), W('subindo', 194)))
-t0 = W('entao galera como', 196); cena(t0, 'logo', icone=CL, nome='Faz de tudo', sub='como eu já expliquei')
-t0 = W('ele faz o roteiro', 200); cena(t0, 'icones', titulo='O Claude faz', tam=200, itens=[{'icone':'roteiro','rotulo':'Roteiro'},{'icone':'tendencia','rotulo':'Pesquisa de virais'},{'icone':'filme','rotulo':'Edição'},{'icone':'imagem','rotulo':'Capas'}],
+t0 = W('entao galera como', 196); cena(t0, 'icones', titulo='O Claude faz de tudo', tam=200, itens=[{'icone':'roteiro','rotulo':'Roteiro'},{'icone':'tendencia','rotulo':'Pesquisa de virais'},{'icone':'filme','rotulo':'Edição'},{'icone':'imagem','rotulo':'Capas'}],
                                        em=rel(t0, t0+.3, W('pesquisa', 202), W('edicao', 204.5), W('capas', 205.5)))
 
 # ---------------- FERRAMENTA 03: GEMINI (208–257 s) ----------------
@@ -131,16 +130,16 @@ t0 = W('mas em tese', 273.6); cena(t0, 'numero', icone='engrenagem', rotulo='A e
 t0 = W('entao voces viram', 279); cena(t0, 'icones', titulo='Antes', itens=[{'icone':'equipe','rotulo':'Vários funcionários'},{'icone':'roteiro','rotulo':'Roteiro'},{'icone':'mic','rotulo':'Voz'},{'icone':'filme','rotulo':'Edição'}], tam=200,
      em=rel(t0, W('antes voce', 280.5), W('funcionarios', 282.5), W('roteiro e tal', 284), W('roteiro e tal', 284)+.4))
 t0 = W('hoje em dia', 285.8); cena(t0, 'compara', a={'icone':'equipe','rotulo':'Antes','texto':'vários funcionários: roteiro, voz, edição','tag':'caro'}, b={'icone':CL,'rotulo':'Hoje','texto':'a IA faz tudo bonitinho','tag':'barato'}, meio='→', meioSub='a diferença')
-t0 = W('voce nao vai gastar', 288.5); cena(t0, 'numero', icone='dinheiro', rotulo='Custo', pre='R$ ', de=0, ate=110, dur=1.6, acima='a estrutura toda', abaixo='por mês', troca=[])
-t0 = W('nem que voce faca', 296.4); cena(t0, 'compara', a={'icone':'youtube','rotulo':'YouTube','texto':'R$ 500 por mês','tag':'você ganha'}, b={'icone':CL,'rotulo':'Aplicativos','texto':'R$ 110 por mês','tag':'você gasta'}, meio='>', meioSub='já se paga',
-                                           fx=[{'tipo':'dinheiro','t':r(W('pagando o seu', 301), t0),'x':560,'y':520,'n':8}])
+t0 = W('voce nao vai gastar', 288.5); cena(t0, 'numero', icone='dinheiro', rotulo='Custo', pre='R$ ', de=0, ate=110, dur=1.6, acima='a estrutura toda', abaixo='por mês', cor='#22c55e')
+t0 = W('nem que voce faca', 296.4); cena(t0, 'ladoalado', titulo='Já se paga', a={'icone':CL,'rotulo':'Você gasta nos apps','valor':'R$ 110','cor':'acc'}, b={'icone':'youtube','rotulo':'Você ganha no YouTube','valor':'R$ 500','cor':'verde'}, meio='vs', em=rel(t0, t0+.15, W('no youtube', 299.4)),
+                                           fx=[{'tipo':'dinheiro','t':r(W('pagando o seu', 301), t0),'x':1400,'y':520,'n':8}])
 t0 = W('e tem pessoas', 303.6); cena(t0, 'viewsgrana', video='videos-usuario/disruptivo/surfe-onda.mp4', titulo='O que aconteceu com a marca de surfe?', de=40000, ate=2600000, rpm=1.6, fxEm=[],
                                      fx=[{'tipo':'dinheiro','t':1.6,'x':1480,'y':430,'n':7}])
 t0 = W('mas e possivel', 312.2); cena(t0, 'palavra', texto='É POSSÍVEL', sub='com trabalho e constância')
-t0 = W('mas enfim galera', 314.5); cena(t0, 'numeros', itens=[{'rotulo':'Você ganha','valor':'R$ 3 mil'},{'rotulo':'Paga nos apps','valor':'R$ 100'}], regua=False)
+t0 = W('mas enfim galera', 314.5); cena(t0, 'ladoalado', a={'icone':'dinheiro','rotulo':'Você ganha','pre':'R$ ','de':0,'ate':3000,'cor':'verde','sub':'por mês'}, b={'icone':CL,'rotulo':'Paga nos apps','valor':'R$ 100','cor':'acc','sub':'por mês'}, meio='vs', em=rel(t0, t0+.3, W('pagando 100',318)-.3))
 t0 = W('entao se fosse', 321.6); cena(t0, 'icones', titulo='Antigamente, por funcionário', tam=220, itens=[{'icone':'usuario','rotulo':'R$ 500'},{'icone':'usuario','rotulo':'R$ 800'},{'icone':'usuario','rotulo':'R$ 1.000'}],
                                      em=rel(t0, W('500', 324), W('800', 325.5), W('1000', 326)), fx=[{'tipo':'dinheiro','t':r(W('cada funcionario', 327), t0),'x':960,'y':520,'n':9}])
-t0 = W('ai voce ficaria', 328.3); cena(t0, 'palavra', texto='LUCRO BAIXO', sub='com uma equipe inteira pra pagar')
+t0 = W('ai voce ficaria', 328.3); cena(t0, 'ladoalado', a={'icone':'equipe','rotulo':'Antes: equipe','valor':'R$ 5 mil','sub':'lucro muito baixo'}, b={'icone':CL,'rotulo':'Hoje: IA','valor':'R$ 110','cor':'verde','sub':'por mês'}, risca=True, em=[.1,.6])
 t0 = W('beleza galera', 330.5); cena(t0, 'titulo', rotulo='Até a', titulo='Próxima aula', sub='as 3 ferramentas: ElevenLabs, Claude e Gemini')
 fim = PAL[-1]['e']
 
