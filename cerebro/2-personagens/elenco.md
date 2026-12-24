@@ -164,3 +164,14 @@ Peças novas do motor: peito `gola`; no cachorro, `fareja`, `gravata` e `inclina
 | `fam`, `fam2`, `fam3` | famílias no acampamento | coque / cacheado / topete; cachecol | `fichas/min-fam.png`, `fichas/min-fam2.png`, `fichas/min-fam3.png` |
 
 Peças novas do motor: cabelo `capacete` (com `capC` e `lamp`), peitos `macacao` e `refletivo`, funções `brilho()` e `brilhoCab()` (FX27, brilho 2D no corpo), objetos 3D `torre()` e `capsula()`.
+
+### Projeto "O furinho na janela do avião" (videos/aviao-janela, CEN-103, 104, 120)
+Ficha geral: `fichas/av-elenco.png`.
+
+| id | Personagem | Desenho | Fichas |
+|---|---|---|---|
+| `lia` | Lia, passageira curiosa | blusa coral `#F06A5A`, laço vermelho no cabelo; sentada na janela (a poltrona esconde as pernas) | `fichas/av-lia.png` |
+| `comis` | comissário de bordo | colete azul-marinho `#1F2A44` com camisa branca e gravata-borboleta vermelha, topete (sem logo de companhia real) | `fichas/av-comis.png` |
+| `pas1`, `pas2` | passageiros (coro) | camisa verde e grisalho com bigode / blusa mostarda e coque | `fichas/av-pas1.png`, `fichas/av-pas2.png` |
+
+Peças novas do motor: objetos 3D `jato()` (avião de passageiros genérico), `nuvens()` e `oval()` (janela oval); usa o brilho 2D FX27.

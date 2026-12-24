@@ -1,0 +1,1011 @@
+[
+{
+"env": "cabine",
+"luz": "interiorDia",
+"fx": [
+"furoBrilha"
+],
+"cena": "CEN-103 · C24 por cima do ombro · Lia olha a janela · E18 · V07",
+"acoes": [
+{
+"p": "lia",
+"vis": true,
+"x": -1.25,
+"y": -0.42,
+"z": -0.88,
+"exp": "desconfiado",
+"look": -1
+},
+{
+"p": "pas1",
+"vis": true,
+"x": 1.2,
+"y": -0.42,
+"z": -1.8,
+"exp": "tedio"
+}
+],
+"cam": {
+"p": [
+-0.55,
+1.4,
+-2.6,
+-0.75,
+1.4,
+-2.35
+],
+"l": [
+-1.5,
+1.15,
+-0.6
+],
+"fov": 52,
+"c": "V07"
+},
+"dur": 1.34,
+"t0": 0.0,
+"cap": [
+[
+0,
+"Já reparou"
+],
+[
+0.62,
+"nesse furinho"
+]
+]
+},
+{
+"env": "cabine",
+"luz": "interiorDia",
+"fx": [
+"furoBrilha"
+],
+"cena": "CEN-103 · C25 close de lente aberta · o furinho brilha (V11) · C02 push-in (V02) · V04",
+"cam": {
+"p": [
+-0.8,
+1.3,
+-0.7,
+-1.25,
+1.18,
+-0.78
+],
+"l": [
+-1.85,
+1.1,
+-0.8
+],
+"fov": 48,
+"c": "V04"
+},
+"dur": 1.44,
+"t0": 1.34,
+"cap": [
+[
+0.04,
+"na janela do"
+],
+[
+0.7,
+"avião?"
+]
+],
+"acoes": []
+},
+{
+"env": "cabine",
+"luz": "interiorDia",
+"fx": [
+"furoBrilha"
+],
+"cena": "CEN-103 · C07 close · E18 → E04 · pulo pra trás (V04) · V07",
+"acoes": [
+{
+"p": "lia",
+"vis": true,
+"x": -1.25,
+"y": -0.42,
+"z": -0.88,
+"exp": "desconfiado",
+"look": -1
+}
+],
+"cam": {
+"p": [
+-0.8,
+1.35,
+-2.2,
+-0.85,
+1.35,
+-1.95
+],
+"l": [
+-1.3,
+1.2,
+-0.8
+],
+"fov": 50,
+"c": "V07"
+},
+"dur": 1.32,
+"t0": 2.78,
+"cap": [
+[
+0.04,
+"Ele não é"
+],
+[
+0.56,
+"defeito,"
+]
+]
+},
+{
+"env": "cabine",
+"luz": "interiorDia",
+"fx": [
+"furoBrilha"
+],
+"cena": "CEN-103 · C21 holandesa · E04 · pulo pra trás (V04) · V04",
+"acoes": [
+{
+"p": "lia",
+"vis": true,
+"x": -1.25,
+"y": -0.42,
+"z": -0.88,
+"exp": "neutro",
+"look": -1
+},
+{
+"p": "lia",
+"exp": "choque",
+"look": 0,
+"t": 1.46
+},
+{
+"p": "lia",
+"x": -0.8,
+"y": -0.3,
+"t": 1.46
+}
+],
+"cam": {
+"p": [
+-0.3,
+1.5,
+-2.3,
+-0.25,
+1.5,
+-2.1
+],
+"l": [
+-1.2,
+1.15,
+-0.8
+],
+"fov": 54,
+"roll": [
+0,
+5
+],
+"c": "V04"
+},
+"dur": 2.68,
+"t0": 4.1,
+"cap": [
+[
+0.04,
+"ele é o"
+],
+[
+0.34,
+"motivo de a"
+],
+[
+1.12,
+"janela não"
+],
+[
+1.74,
+"explodir."
+]
+]
+},
+{
+"env": "ceuAv",
+"luz": "dia",
+"fx": [
+"limpa"
+],
+"cena": "CEN-120 · C20 drone (V03) · o avião entre as nuvens · V05",
+"cam": {
+"p": [
+24,
+7,
+26,
+18,
+4,
+21
+],
+"l": [
+0,
+0,
+0,
+1,
+0.2,
+0
+],
+"fov": 46,
+"c": "V05"
+},
+"dur": 2.56,
+"t0": 6.78,
+"cap": [
+[
+0.04,
+"Lá em cima,"
+],
+[
+0.98,
+"o ar de"
+],
+[
+1.26,
+"fora é"
+],
+[
+1.66,
+"fraquinho,"
+]
+],
+"acoes": []
+},
+{
+"env": "cabine",
+"luz": "interiorDia",
+"fx": [
+"limpa"
+],
+"cena": "CEN-103 · C05 travelling pelo corredor (V17) · comissário passa · E03 · V17",
+"acoes": [
+{
+"p": "lia",
+"vis": true,
+"x": -1.25,
+"y": -0.42,
+"z": -0.88,
+"exp": "feliz"
+},
+{
+"p": "pas1",
+"vis": true,
+"x": 1.2,
+"y": -0.42,
+"z": -1.8,
+"exp": "feliz"
+},
+{
+"p": "pas2",
+"vis": true,
+"x": -1.2,
+"y": -0.42,
+"z": -2.9,
+"exp": "neutro"
+},
+{
+"p": "comis",
+"vis": true,
+"x": 0,
+"z": -1.4,
+"exp": "feliz",
+"pose": "acenando"
+}
+],
+"cam": {
+"p": [
+0.35,
+1.55,
+-4.6,
+-0.25,
+1.55,
+-4.3
+],
+"l": [
+0,
+1.1,
+-0.5,
+-0.3,
+1.1,
+-0.5
+],
+"fov": 52,
+"c": "V17"
+},
+"dur": 2.54,
+"t0": 9.34,
+"cap": [
+[
+0.04,
+"o de dentro"
+],
+[
+0.6,
+"é apertado"
+],
+[
+1.34,
+"pra você"
+],
+[
+1.72,
+"respirar."
+]
+]
+},
+{
+"env": "corteJan",
+"luz": "interiorDia",
+"fx": [
+"empurra"
+],
+"cena": "CEN-104 · C11 chegada (V04) · setas vermelhas empurrando a janela · V04",
+"cam": {
+"p": [
+5.44,
+1.7,
+5.78,
+4.08,
+1.19,
+4.42
+],
+"l": [
+0,
+0,
+0
+],
+"fov": 42,
+"c": "V04"
+},
+"dur": 2.4,
+"t0": 11.88,
+"cap": [
+[
+0.04,
+"E esse ar"
+],
+[
+0.5,
+"de dentro"
+],
+[
+0.94,
+"empurra a"
+],
+[
+1.66,
+"janela pra"
+],
+[
+2.1,
+"fora"
+]
+],
+"acoes": []
+},
+{
+"env": "corteJan",
+"luz": "interiorDia",
+"fx": [
+"empurra"
+],
+"tremor": [
+0.2,
+1.2
+],
+"cena": "CEN-104 · C02 push-in (V02) · a janela treme com a força · V04",
+"cam": {
+"p": [
+-3.46,
+0.68,
+3.74,
+-2.95,
+0.51,
+2.89
+],
+"l": [
+-0.2,
+0,
+0
+],
+"fov": 42,
+"c": "V04"
+},
+"dur": 1.72,
+"t0": 14.28,
+"cap": [
+[
+0.04,
+"com uma força"
+],
+[
+0.76,
+"enorme."
+]
+],
+"acoes": []
+},
+{
+"env": "corteJan",
+"luz": "interiorDia",
+"fx": [
+"leque"
+],
+"cena": "CEN-104 · C19 grua em arco · as três camadas se separam (V11) · V03",
+"cam": {
+"p": [
+4.42,
+1.53,
+4.42,
+4.42,
+1.53,
+4.42
+],
+"l": [
+0,
+0,
+0
+],
+"arc": [
+-20,
+15
+],
+"fov": 42,
+"c": "V03"
+},
+"dur": 2.22,
+"t0": 16.0,
+"cap": [
+[
+0.04,
+"Por isso,"
+],
+[
+0.54,
+"a janela tem"
+],
+[
+1.08,
+"três camadas,"
+]
+],
+"acoes": []
+},
+{
+"env": "corteJan",
+"luz": "interiorDia",
+"fx": [
+"furo"
+],
+"cena": "CEN-104 · C25 close · o furinho na camada do meio brilha · V04",
+"cam": {
+"p": [
+1.63,
+-0.21,
+1.87,
+1.29,
+-0.38,
+1.36
+],
+"l": [
+-0.14,
+-0.55,
+0
+],
+"fov": 42,
+"c": "V04"
+},
+"dur": 1.84,
+"t0": 18.22,
+"cap": [
+[
+0.04,
+"e o furinho"
+],
+[
+0.68,
+"fica na do"
+],
+[
+1.26,
+"meio."
+]
+],
+"acoes": []
+},
+{
+"env": "corteJan",
+"luz": "interiorDia",
+"fx": [
+"fluxo"
+],
+"cena": "CEN-104 · C17 · o ar passa pelo furinho de um lado pro outro (V05) · V07",
+"cam": {
+"p": [
+-3.05,
+0.52,
+3.74,
+-2.37,
+0.34,
+3.4
+],
+"l": [
+-0.1,
+-0.25,
+0
+],
+"fov": 42,
+"c": "V07"
+},
+"dur": 2.38,
+"t0": 20.06,
+"cap": [
+[
+0.04,
+"Ele deixa o"
+],
+[
+0.56,
+"ar passar de"
+],
+[
+1.24,
+"um lado pro"
+],
+[
+1.92,
+"outro,"
+]
+],
+"acoes": []
+},
+{
+"env": "corteJan",
+"luz": "interiorDia",
+"fx": [
+"esforco"
+],
+"cena": "CEN-104 · C07 · a camada de fora fica vermelha de esforço · V07",
+"cam": {
+"p": [
+-2.51,
+1.02,
+4.08,
+-2.17,
+0.85,
+3.4
+],
+"l": [
+-0.3,
+0,
+0
+],
+"fov": 42,
+"c": "V07"
+},
+"dur": 2.26,
+"t0": 22.44,
+"cap": [
+[
+0.04,
+"e assim,"
+],
+[
+0.64,
+"quem segura"
+],
+[
+1.16,
+"todo o"
+],
+[
+1.5,
+"empurrão,"
+]
+],
+"acoes": []
+},
+{
+"env": "corteJan",
+"luz": "interiorDia",
+"fx": [
+"esforco"
+],
+"cena": "CEN-104 · C19 grua em arco · só a camada de fora segura (E08 nas setas) · V03",
+"cam": {
+"p": [
+-2.2,
+2.2,
+4.4,
+-1.6,
+1.7,
+3.7
+],
+"l": [
+-0.3,
+0,
+0
+],
+"fov": 42,
+"c": "V03"
+},
+"dur": 1.66,
+"t0": 24.7,
+"cap": [
+[
+0.04,
+"é só a"
+],
+[
+0.6,
+"camada de"
+],
+[
+1.08,
+"fora."
+]
+],
+"acoes": []
+},
+{
+"env": "corteJan",
+"luz": "interiorDia",
+"fx": [
+"descansa"
+],
+"cena": "CEN-104 · C02 push-in lento · a do meio fica calma, azul (reserva) · V04",
+"cam": {
+"p": [
+1.47,
+1.53,
+4.08,
+1.12,
+1.19,
+3.23
+],
+"l": [
+-0.15,
+0,
+0
+],
+"fov": 42,
+"c": "V04"
+},
+"dur": 2.46,
+"t0": 26.36,
+"cap": [
+[
+0.04,
+"A do meio"
+],
+[
+0.48,
+"fica"
+],
+[
+0.76,
+"descansando,"
+],
+[
+1.72,
+"de reserva."
+]
+],
+"acoes": []
+},
+{
+"env": "corteJan",
+"luz": "interiorDia",
+"fx": [
+"racha"
+],
+"rachaT": 0.82,
+"tremor": [
+0.82,
+0.7
+],
+"cena": "CEN-104 · C11 · a camada de fora racha (V08) · V04",
+"cam": {
+"p": [
+-2.66,
+0.51,
+3.06,
+-2.32,
+0.42,
+2.55
+],
+"l": [
+-0.45,
+0,
+0
+],
+"fov": 42,
+"c": "V04"
+},
+"dur": 1.6,
+"t0": 28.82,
+"cap": [
+[
+0.04,
+"Se a de"
+],
+[
+0.6,
+"fora rachar,"
+]
+],
+"acoes": []
+},
+{
+"env": "corteJan",
+"luz": "interiorDia",
+"fx": [
+"assume"
+],
+"cena": "CEN-104 · C02 push-in · a do meio assume (V09) · V04",
+"cam": {
+"p": [
+2.86,
+0.85,
+3.06,
+2.18,
+0.68,
+2.38
+],
+"l": [
+-0.2,
+0,
+0
+],
+"fov": 42,
+"c": "V04"
+},
+"dur": 0.92,
+"t0": 30.42,
+"cap": [
+[
+0.04,
+"ela assume."
+]
+],
+"acoes": []
+},
+{
+"env": "corteJan",
+"luz": "interiorDia",
+"fx": [
+"vaporCorte"
+],
+"cena": "CEN-104 · C17 · o vapor sai pelo furinho · V07",
+"cam": {
+"p": [
+-2.71,
+0.01,
+2.72,
+-2.37,
+-0.16,
+2.21
+],
+"l": [
+-0.1,
+-0.5,
+0
+],
+"fov": 42,
+"c": "V07"
+},
+"dur": 3.12,
+"t0": 31.34,
+"cap": [
+[
+0.04,
+"E de brinde,"
+],
+[
+0.9,
+"o furinho"
+],
+[
+1.4,
+"deixa a"
+],
+[
+1.84,
+"umidade"
+],
+[
+2.22,
+"escapar."
+]
+],
+"acoes": []
+},
+{
+"env": "cabine",
+"luz": "interiorDia",
+"fx": [
+"vapor"
+],
+"cena": "CEN-103 · C25 close · a névoa some e a janela fica limpa · FX gotas (V05) · V04",
+"cam": {
+"p": [
+-0.75,
+1.3,
+-0.72,
+-1.05,
+1.3,
+-0.78
+],
+"l": [
+-1.85,
+1.25,
+-0.8
+],
+"fov": 50,
+"c": "V04"
+},
+"dur": 0.96,
+"t0": 34.46,
+"cap": [
+[
+0.04,
+"Por isso,"
+],
+[
+0.46,
+"a janela não"
+]
+],
+"acoes": []
+},
+{
+"env": "cabine",
+"luz": "interiorDia",
+"fx": [
+"gelo"
+],
+"cena": "CEN-103 · C07 · gelo só na borda de fora, o meio limpinho · Lia E03 · V07",
+"acoes": [
+{
+"p": "lia",
+"vis": true,
+"x": -1.25,
+"y": -0.42,
+"z": -0.88,
+"exp": "feliz",
+"look": -1
+}
+],
+"cam": {
+"p": [
+-0.6,
+1.35,
+-2.4,
+-0.75,
+1.35,
+-2.15
+],
+"l": [
+-1.45,
+1.15,
+-0.7
+],
+"fov": 50,
+"c": "V07"
+},
+"dur": 1.7,
+"t0": 35.42,
+"cap": [
+[
+0.04,
+"embaça nem"
+],
+[
+0.88,
+"congela."
+]
+]
+},
+{
+"env": "cabine",
+"luz": "interiorDia",
+"fx": [
+"limpa"
+],
+"cena": "CEN-103 · C03 recuo (V03) · Lia relaxa olhando as nuvens · E13 · V03",
+"acoes": [
+{
+"p": "lia",
+"vis": true,
+"x": -1.25,
+"y": -0.42,
+"z": -0.88,
+"exp": "alivio",
+"look": -1
+},
+{
+"p": "pas1",
+"vis": true,
+"x": 1.2,
+"y": -0.42,
+"z": -1.8,
+"exp": "sono"
+}
+],
+"cam": {
+"p": [
+-0.7,
+1.4,
+-2.0,
+-0.3,
+1.6,
+-2.9
+],
+"l": [
+-1.25,
+1.1,
+-0.8
+],
+"fov": 50,
+"c": "V03"
+},
+"dur": 1.12,
+"t0": 37.12,
+"cap": [
+[
+0.04,
+"Um buraco que"
+]
+]
+},
+{
+"env": "ceuTarde",
+"luz": "alvorada",
+"fx": [
+"limpa"
+],
+"trans": "fusao",
+"cena": "CEN-120 pôr do sol · C20 drone (V03) · o avião segue viagem · V05",
+"cam": {
+"p": [
+-14,
+3,
+26,
+-20,
+6,
+34
+],
+"l": [
+-3,
+-1,
+0
+],
+"fov": 46,
+"c": "V05"
+},
+"dur": 1.88,
+"t0": 38.24,
+"cap": [
+[
+0.04,
+"deixa tudo"
+],
+[
+0.78,
+"mais seguro."
+]
+],
+"acoes": []
+}
+]

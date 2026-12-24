@@ -1,0 +1,44 @@
+[
+ {
+  "id": "lia",
+  "nome": "Lia",
+  "papel": "passageira curiosa (roteiro 28)",
+  "cor": "#F06A5A",
+  "esc": "#C04A3A",
+  "exp": "neutro",
+  "pose": "parado",
+  "hair": "laco"
+ },
+ {
+  "id": "comis",
+  "nome": "Comissário",
+  "papel": "comissário de bordo (sem logo de companhia real)",
+  "cor": "#1F2A44",
+  "esc": "#141B30",
+  "exp": "feliz",
+  "pose": "parado",
+  "hair": "topete",
+  "peito": "colete"
+ },
+ {
+  "id": "pas1",
+  "nome": "Passageiro",
+  "papel": "passageiro (coro)",
+  "cor": "#3EAA6E",
+  "esc": "#2A7A4A",
+  "exp": "tedio",
+  "pose": "parado",
+  "hair": "grisalho",
+  "bigode": "#8a8a8a"
+ },
+ {
+  "id": "pas2",
+  "nome": "Passageira",
+  "papel": "passageira (coro)",
+  "cor": "#E0A830",
+  "esc": "#B0801A",
+  "exp": "neutro",
+  "pose": "parado",
+  "hair": "coque"
+ }
+]
