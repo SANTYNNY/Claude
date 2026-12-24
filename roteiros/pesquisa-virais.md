@@ -64,3 +64,52 @@ O Instagram não deixa ferramentas automáticas lerem Reels sem login, e não h�
 - história real com contador ("11 dias sem dormir").
 
 Regra: modelar só o assunto e a estrutura. O texto é sempre escrito do zero, em português, com fatos checados.
+
+## Análise dos canais Ricks Clips e Zelva (dezembro de 2026)
+Dados tirados da aba Shorts de cada canal (títulos e visualizações vistos em 24/12/2026).
+
+### Ricks Clips (@RicksClips3000): "o truque escondido por trás de algo"
+Mais vistos:
+- The Ancient Jar That Warned an Empire (37 mi);
+- Why Perfect Railroads Don't Work (36 mi);
+- The Job Nobody Wants in Japan (19 mi);
+- Why Sailors Carried Storm Oil (18 mi);
+- The Window That Breaks Japan's Gambling Law (17 mi);
+- Your Brain's Secret Idea Zone (17 mi);
+- This Shape Saved Roller Coasters (16 mi);
+- The Instinct That Makes You Crash e Why Cashiers Keep Winning The Lottery (15 mi);
+- What the Grave Bell Really Meant (14 mi).
+
+Padrões:
+- **Título:** "Why…", "How…" ou "The [coisa] That…", com 4 a 7 palavras e sem emoji.
+- **Assunto:** um mecanismo, uma brecha na regra ou um truque escondido em algo comum (trilho, montanha-russa, cela, loteria, sino de túmulo).
+- **Estrutura:** problema concreto → solução esperta e inesperada → explicação visual.
+- Os clipes de humor (sem história) ficam em 60 mil–400 mil. **O que viraliza é o "como funciona".**
+
+### Zelva (@ZelvaStudio): "pessoa real + atitude extrema"
+Mais vistos:
+- Why Millions Cheer A Real Killer (3,7 mi);
+- He Paid To Feed His Killers (2,5 mi);
+- How He Became California's First Millionaire (2 mi);
+- How a Chinese Spy Destroyed An Empire (1,6 mi);
+- How He Won the Impossible Medal Twice (1,2 mi);
+- How 22 Orphans Saved Millions of Lives (1 mi);
+- They Sent Divers Into A Desert Mine (806 mil);
+- He Planted Flowers For His Blind Wife (776 mil).
+
+Padrões:
+- **Título:** "He/She + verbo forte + objeto inesperado" ou "How…", sempre com um emoji no fim.
+- **Assunto:** uma pessoa real que fez algo extremo (sacrifício, golpe, sobrevivência, amor).
+- **Estrutura:** a frase absurda primeiro → o contexto → a virada → a emoção no final.
+
+### Roteiros feitos a partir desta análise (28–33)
+- **Estilo Ricks** ("o truque escondido"):
+  - 28, o furinho na janela do avião;
+  - 29, a música lenta do supermercado;
+  - 30, por que piloto e copiloto comem comidas diferentes.
+- **Estilo Zelva** ("pessoa real + atitude extrema"):
+  - 31, o homem que plantou uma floresta sozinho;
+  - 32, os 33 mineiros soterrados por 69 dias;
+  - 33, o menino que fez um moinho de vento com sucata.
+
+Os temas são outros, não os dos canais: copiamos só o formato.
