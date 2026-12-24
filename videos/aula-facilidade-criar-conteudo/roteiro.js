@@ -110,18 +110,19 @@ window.ROTEIRO={
 "ent": "feixe"
 },
 {
+"vertical": true,
 "titulo": "Vídeo bem elaborado",
 "itens": [
 {
-"video": "videos-usuario/estilos/3d-a.mp4",
+"video": "videos-usuario/estilos/3d-a-v.mp4",
 "rotulo": "3D"
 },
 {
-"video": "videos-usuario/estilos/2d-a.mp4",
+"video": "videos-usuario/estilos/2d-a-v.mp4",
 "rotulo": "2D"
 },
 {
-"video": "videos-usuario/estilos/dinamico-a.mp4",
+"video": "videos-usuario/estilos/dinamico-a-v.mp4",
 "rotulo": "Efeitos dinâmicos"
 }
 ],

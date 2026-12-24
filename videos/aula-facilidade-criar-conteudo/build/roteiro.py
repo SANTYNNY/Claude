@@ -62,7 +62,7 @@ t0 = W('mais rapido', 12); cena(t0, 'icones', itens=[{'icone':'raio','rotulo':'M
 # ---------------- HÁ 5 ANOS (16–52 s) ----------------
 t0 = W('5', 16); cena(t0, 'calendario', mes='2020', ano='', inicio=3, dias=31, marcas=[{'dia':12,'t':.5,'rotulo':'há 5 anos atrás','circulo':True}])
 t0 = W('youtube', 20); cena(t0, 'ytvideo', video=DV('fabrica'), titulo='A fábrica que mudou tudo — documentário', canal='Mundo Curioso', views=2.4, quando='há 5 anos')
-t0 = W('3d', 23); cena(t0, 'estilos', titulo='Vídeo bem elaborado', itens=[{'video':EST('3d-a'),'rotulo':'3D'},{'video':EST('2d-a'),'rotulo':'2D'},{'video':EST('dinamico-a'),'rotulo':'Efeitos dinâmicos'}],
+t0 = W('3d', 23); cena(t0, 'estilos', vertical=True, titulo='Vídeo bem elaborado', itens=[{'video':EST('3d-a-v'),'rotulo':'3D'},{'video':EST('2d-a-v'),'rotulo':'2D'},{'video':EST('dinamico-a-v'),'rotulo':'Efeitos dinâmicos'}],
                       em=rel(t0, t0+.2, W('2d', 24), W('efeitos dinamicos', 25)))
 t0 = W('dinheiro', 30); cena(t0, 'numero', icone='dinheiro', rotulo='Custo', pre='R$ ', de=0, ate=15000, dur=1.4, acima='gastavam', abaixo='muito dinheiro', fx=[{'tipo':'dinheiro','t':.6,'x':960,'y':520,'n':8}])
 t0 = W('equipamento', 33); cena(t0, 'icones', titulo='Equipamento', itens=[{'icone':'camera','rotulo':'Câmera'},{'icone':'mic','rotulo':'Microfone'},{'icone':'computador','rotulo':'Computador'}], em=rel(t0, W('camera',33)+.1, W('microfone',33), W('computador',34)))

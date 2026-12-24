@@ -1,5 +1,5 @@
 """Extrai os quadros dos trechos de vídeo do usuário (cerebro-aula/videos-usuario/<canal>/*.mp4)
-para videos-usuario/_quadros/<canal>/<nome>/001.jpg… (15 q/s, 960x540), usados pelo motor quando a
+para videos-usuario/_quadros/<canal>/<nome>/001.jpg… (15 q/s, 960x540; nome terminado em -v = vertical 540x960), usados pelo motor quando a
 cena tem {video:'videos-usuario/<canal>/<nome>.mp4'}. Só extrai o que falta. A pasta _quadros fica fora do git.
 uso: python3 clipe_quadros.py
 """
@@ -11,5 +11,5 @@ for v in sorted(glob.glob(os.path.join(RAIZ, '*', '*.mp4'))):
     if os.path.exists(os.path.join(out, '090.jpg')):
         continue
     os.makedirs(out, exist_ok=True)
-    subprocess.check_call(['ffmpeg', '-v', 'error', '-y', '-i', v, '-vf', 'fps=15,scale=960:540', '-frames:v', '90', '-q:v', '4', os.path.join(out, '%03d.jpg')])
+    subprocess.check_call(['ffmpeg', '-v', 'error', '-y', '-i', v, '-vf', 'fps=15,scale=' + ('540:960' if nome.endswith('-v') else '960:540'), '-frames:v', '90', '-q:v', '4', os.path.join(out, '%03d.jpg')])
     print('quadros:', canal, nome)
