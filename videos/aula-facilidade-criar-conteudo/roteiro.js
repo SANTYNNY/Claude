@@ -8,7 +8,6 @@ window.ROTEIRO={
 "duracao": 503.26,
 "cenas": [
 {
-"rotulo": "Aula 01",
 "titulo": "Criar conteúdo com IA",
 "sub": "por que ficou tão fácil",
 "t": 0,

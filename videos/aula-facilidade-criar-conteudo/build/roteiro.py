@@ -55,7 +55,7 @@ def rel(t0, *ts): return [round(t - t0, 2) for t in ts]
 def r(t, t0): return round(t - t0, 2)
 
 # ---------------- ABERTURA (0–16 s) ----------------
-cena(0, 'titulo', ent='corte', rotulo='Aula 01', titulo='Criar conteúdo com IA', sub='por que ficou tão fácil')
+cena(0, 'titulo', ent='corte', titulo='Criar conteúdo com IA', sub='por que ficou tão fácil')
 t0 = W('facilidade'); cena(t0, 'icones', ent='zoom', titulo='Criar conteúdo hoje', itens=[{'icone':'filme','rotulo':'Vídeo'},{'icone':'imagem','rotulo':'Capa'},{'icone':'onda','rotulo':'Narração'}])
 t0 = W('inteligencia', 9); cena(t0, 'icones', titulo='A IA nas suas mãos', tam=220, itens=[{'icone':CL,'rotulo':'Claude'},{'icone':EL,'rotulo':'ElevenLabs'},{'icone':'logo:logos/gemini.png','rotulo':'Gemini'}], em=[.2,.45,.7])
 t0 = W('mais rapido', 12); cena(t0, 'icones', itens=[{'icone':'raio','rotulo':'Mais rápido','selo':'ok'},{'icone':'dinheiro','rotulo':'Mais barato','selo':'ok'}], em=rel(t0, t0+.1, W('economizar', 13)))
