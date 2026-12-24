@@ -1,0 +1,769 @@
+[
+ {
+  "t0": 0,
+  "dur": 2.6,
+  "env": "cinema",
+  "luz": "interior",
+  "fx": [],
+  "cap": [
+   [
+    0,
+    ""
+   ]
+  ],
+  "trans": "corte",
+  "cena": "CEN-100 · C20 drone que desce até os dois (V05) · E09 Levi · E03 Kayke · coro M11",
+  "acoes": [
+   {
+    "p": "p1",
+    "exp": "feliz",
+    "t": 0
+   },
+   {
+    "p": "p3",
+    "exp": "feliz",
+    "t": 0
+   },
+   {
+    "p": "p6",
+    "exp": "feliz",
+    "t": 0
+   },
+   {
+    "p": "p7",
+    "exp": "feliz",
+    "t": 0
+   },
+   {
+    "p": "p2",
+    "exp": "neutro",
+    "t": 0
+   },
+   {
+    "p": "p5",
+    "exp": "neutro",
+    "t": 0
+   },
+   {
+    "p": "p8",
+    "exp": "neutro",
+    "t": 0
+   },
+   {
+    "p": "p4",
+    "exp": "espanto",
+    "t": 0
+   },
+   {
+    "p": "levi",
+    "vis": true,
+    "x": -0.5,
+    "z": 0,
+    "y": -0.28,
+    "pose": "cruzados",
+    "exp": "tedio"
+   },
+   {
+    "p": "kayke",
+    "vis": true,
+    "x": 0.5,
+    "z": 0,
+    "y": -0.28,
+    "pose": "colo",
+    "exp": "feliz"
+   }
+  ],
+  "cam": {
+   "p": [
+    0.9,
+    3.5,
+    7.6,
+    0.1,
+    1.75,
+    4.7
+   ],
+   "l": [
+    0,
+    1.5,
+    -2,
+    0,
+    0.95,
+    0
+   ],
+   "c": "V05",
+   "fov": 54
+  }
+ },
+ {
+  "t0": 2.6,
+  "dur": 1.8,
+  "env": "cinema",
+  "luz": "interior",
+  "fx": [],
+  "cap": [
+   [
+    0,
+    ""
+   ]
+  ],
+  "trans": "corte",
+  "cena": "CEN-100 · C02 push-in frontal (V02) · Levi revira os olhos e olha para o Kayke (V07)",
+  "acoes": [
+   {
+    "p": "p1",
+    "exp": "feliz",
+    "t": 0
+   },
+   {
+    "p": "p3",
+    "exp": "feliz",
+    "t": 0
+   },
+   {
+    "p": "p6",
+    "exp": "feliz",
+    "t": 0
+   },
+   {
+    "p": "p7",
+    "exp": "feliz",
+    "t": 0
+   },
+   {
+    "p": "p2",
+    "exp": "neutro",
+    "t": 0
+   },
+   {
+    "p": "p5",
+    "exp": "neutro",
+    "t": 0
+   },
+   {
+    "p": "p8",
+    "exp": "neutro",
+    "t": 0
+   },
+   {
+    "p": "p4",
+    "exp": "espanto",
+    "t": 0
+   },
+   {
+    "p": "levi",
+    "vis": true,
+    "x": -0.5,
+    "z": 0,
+    "y": -0.28,
+    "pose": "cruzados",
+    "exp": "revira"
+   },
+   {
+    "p": "kayke",
+    "vis": true,
+    "x": 0.5,
+    "z": 0,
+    "y": -0.28,
+    "pose": "colo",
+    "exp": "feliz"
+   },
+   {
+    "p": "levi",
+    "t": 0.95,
+    "exp": "desconfiado",
+    "look": 1
+   }
+  ],
+  "cam": {
+   "p": [
+    0,
+    1.6,
+    3.5,
+    0,
+    1.5,
+    3.15
+   ],
+   "l": [
+    0,
+    1.12,
+    0,
+    0,
+    1.12,
+    0
+   ],
+   "c": "V02",
+   "fov": 60
+  }
+ },
+ {
+  "t0": 4.4,
+  "dur": 2.1,
+  "env": "cinema",
+  "luz": "interior",
+  "fx": [],
+  "cap": [
+   [
+    0.25,
+    "Kayke,"
+   ],
+   [
+    0.65,
+    "não gostei"
+   ],
+   [
+    1.05,
+    "do filme."
+   ],
+   [
+    1.75,
+    ""
+   ]
+  ],
+  "trans": "corte",
+  "cena": "CEN-100 · C07 frontal nos dois (V07) · fala do Levi",
+  "acoes": [
+   {
+    "p": "p1",
+    "exp": "feliz",
+    "t": 0
+   },
+   {
+    "p": "p3",
+    "exp": "feliz",
+    "t": 0
+   },
+   {
+    "p": "p6",
+    "exp": "feliz",
+    "t": 0
+   },
+   {
+    "p": "p7",
+    "exp": "feliz",
+    "t": 0
+   },
+   {
+    "p": "p2",
+    "exp": "neutro",
+    "t": 0
+   },
+   {
+    "p": "p5",
+    "exp": "neutro",
+    "t": 0
+   },
+   {
+    "p": "p8",
+    "exp": "neutro",
+    "t": 0
+   },
+   {
+    "p": "p4",
+    "exp": "espanto",
+    "t": 0
+   },
+   {
+    "p": "levi",
+    "vis": true,
+    "x": -0.5,
+    "z": 0,
+    "y": -0.28,
+    "pose": "cruzados",
+    "exp": "reclama",
+    "look": 0.8
+   },
+   {
+    "p": "kayke",
+    "vis": true,
+    "x": 0.5,
+    "z": 0,
+    "y": -0.28,
+    "pose": "colo",
+    "exp": "feliz"
+   },
+   {
+    "p": "levi",
+    "t": 1.7,
+    "exp": "tedio"
+   },
+   {
+    "p": "kayke",
+    "t": 0.75,
+    "look": -1,
+    "exp": "neutro"
+   }
+  ],
+  "cam": {
+   "p": [
+    -0.1,
+    1.5,
+    3.1,
+    -0.08,
+    1.45,
+    2.8
+   ],
+   "l": [
+    -0.05,
+    1.1,
+    0,
+    -0.04,
+    1.1,
+    0
+   ],
+   "c": "V07",
+   "fov": 60
+  }
+ },
+ {
+  "t0": 6.5,
+  "dur": 0.9,
+  "env": "cinema",
+  "luz": "interior",
+  "fx": [],
+  "cap": [
+   [
+    0,
+    ""
+   ]
+  ],
+  "trans": "corte",
+  "cena": "CEN-100 · C25 close de lente aberta (V04) · E04 Kayke",
+  "acoes": [
+   {
+    "p": "p1",
+    "exp": "feliz",
+    "t": 0
+   },
+   {
+    "p": "p3",
+    "exp": "feliz",
+    "t": 0
+   },
+   {
+    "p": "p6",
+    "exp": "feliz",
+    "t": 0
+   },
+   {
+    "p": "p7",
+    "exp": "feliz",
+    "t": 0
+   },
+   {
+    "p": "p2",
+    "exp": "neutro",
+    "t": 0
+   },
+   {
+    "p": "p5",
+    "exp": "neutro",
+    "t": 0
+   },
+   {
+    "p": "p8",
+    "exp": "neutro",
+    "t": 0
+   },
+   {
+    "p": "p4",
+    "exp": "espanto",
+    "t": 0
+   },
+   {
+    "p": "levi",
+    "vis": true,
+    "x": -0.5,
+    "z": 0,
+    "y": -0.28,
+    "pose": "cruzados",
+    "exp": "tedio",
+    "look": 1
+   },
+   {
+    "p": "kayke",
+    "vis": true,
+    "x": 0.5,
+    "z": 0,
+    "y": -0.28,
+    "pose": "colo",
+    "exp": "choque",
+    "look": -0.6
+   }
+  ],
+  "cam": {
+   "p": [
+    0.42,
+    1.4,
+    1.75,
+    0.46,
+    1.36,
+    1.3
+   ],
+   "l": [
+    0.44,
+    1.12,
+    0,
+    0.48,
+    1.16,
+    0
+   ],
+   "c": "V04",
+   "fov": 54
+  }
+ },
+ {
+  "t0": 7.4,
+  "dur": 2.9,
+  "env": "cinema",
+  "luz": "interior",
+  "fx": [
+   "pipoca"
+  ],
+  "cap": [
+   [
+    0.12,
+    "Ah, Levi,"
+   ],
+   [
+    1.55,
+    "pelo amor"
+   ],
+   [
+    2.0,
+    "de Deus!"
+   ]
+  ],
+  "trans": "corte",
+  "cena": "CEN-100 · C02 frontal nos dois (V04) · Kayke explode, braços para cima (V10) · FX25 pipoca voa",
+  "pipT": 1.55,
+  "acoes": [
+   {
+    "p": "p1",
+    "exp": "feliz",
+    "t": 0
+   },
+   {
+    "p": "p3",
+    "exp": "feliz",
+    "t": 0
+   },
+   {
+    "p": "p6",
+    "exp": "feliz",
+    "t": 0
+   },
+   {
+    "p": "p7",
+    "exp": "feliz",
+    "t": 0
+   },
+   {
+    "p": "p2",
+    "exp": "neutro",
+    "t": 0
+   },
+   {
+    "p": "p5",
+    "exp": "neutro",
+    "t": 0
+   },
+   {
+    "p": "p8",
+    "exp": "neutro",
+    "t": 0
+   },
+   {
+    "p": "p4",
+    "exp": "espanto",
+    "t": 0
+   },
+   {
+    "p": "levi",
+    "vis": true,
+    "x": -0.5,
+    "z": 0,
+    "y": -0.28,
+    "pose": "cruzados",
+    "exp": "tedio",
+    "look": 1
+   },
+   {
+    "p": "kayke",
+    "vis": true,
+    "x": 0.5,
+    "z": 0,
+    "y": -0.28,
+    "pose": "colo",
+    "exp": "exaspera",
+    "look": -1
+   },
+   {
+    "p": "levi",
+    "t": 1.6,
+    "exp": "choque"
+   },
+   {
+    "p": "kayke",
+    "t": 1.5,
+    "pose": "revolta"
+   },
+   {
+    "p": "p1",
+    "exp": "espanto",
+    "t": 1.7
+   },
+   {
+    "p": "p2",
+    "exp": "espanto",
+    "t": 1.7
+   },
+   {
+    "p": "p3",
+    "exp": "espanto",
+    "t": 1.7
+   },
+   {
+    "p": "p5",
+    "exp": "espanto",
+    "t": 1.7
+   },
+   {
+    "p": "p7",
+    "exp": "espanto",
+    "t": 1.7
+   }
+  ],
+  "cam": {
+   "p": [
+    0.06,
+    1.5,
+    3.15,
+    0.04,
+    1.5,
+    2.9
+   ],
+   "l": [
+    0.02,
+    1.12,
+    0,
+    0.02,
+    1.16,
+    0
+   ],
+   "c": "V04",
+   "fov": 61
+  }
+ },
+ {
+  "t0": 10.3,
+  "dur": 2.0,
+  "env": "cinema",
+  "luz": "interior",
+  "fx": [],
+  "cap": [
+   [
+    0.12,
+    "Pode ir"
+   ],
+   [
+    0.5,
+    "embora,"
+   ],
+   [
+    1.0,
+    "então!"
+   ]
+  ],
+  "trans": "corte",
+  "cena": "CEN-100 · C02 frontal nos dois (V02) · Kayke aponta a SAÍDA (V10)",
+  "acoes": [
+   {
+    "p": "p1",
+    "exp": "espanto",
+    "t": 0
+   },
+   {
+    "p": "p2",
+    "exp": "espanto",
+    "t": 0
+   },
+   {
+    "p": "p3",
+    "exp": "espanto",
+    "t": 0
+   },
+   {
+    "p": "p4",
+    "exp": "espanto",
+    "t": 0
+   },
+   {
+    "p": "p5",
+    "exp": "espanto",
+    "t": 0
+   },
+   {
+    "p": "p6",
+    "exp": "espanto",
+    "t": 0
+   },
+   {
+    "p": "p7",
+    "exp": "espanto",
+    "t": 0
+   },
+   {
+    "p": "p8",
+    "exp": "espanto",
+    "t": 0
+   },
+   {
+    "p": "levi",
+    "vis": true,
+    "x": -0.5,
+    "z": 0,
+    "y": -0.28,
+    "pose": "cruzados",
+    "exp": "choque",
+    "look": 1
+   },
+   {
+    "p": "kayke",
+    "vis": true,
+    "x": 0.5,
+    "z": 0,
+    "y": -0.28,
+    "pose": "fora",
+    "exp": "exaspera",
+    "look": -1
+   }
+  ],
+  "cam": {
+   "p": [
+    0.12,
+    1.5,
+    3.3,
+    0.14,
+    1.48,
+    3.1
+   ],
+   "l": [
+    0.1,
+    1.25,
+    0,
+    0.12,
+    1.25,
+    0
+   ],
+   "c": "V02",
+   "fov": 62
+  }
+ },
+ {
+  "t0": 12.3,
+  "dur": 2.1,
+  "env": "cinema",
+  "luz": "interior",
+  "fx": [],
+  "cap": [
+   [
+    0,
+    ""
+   ]
+  ],
+  "trans": "corte",
+  "cena": "CEN-100 · C03 recuo (V03) · a sala inteira encara o Levi (E18, E16) · E05 Levi",
+  "acoes": [
+   {
+    "p": "p1",
+    "exp": "desconfiado",
+    "t": 0
+   },
+   {
+    "p": "p2",
+    "exp": "desconfiado",
+    "t": 0
+   },
+   {
+    "p": "p3",
+    "exp": "desconfiado",
+    "t": 0
+   },
+   {
+    "p": "p4",
+    "exp": "desconfiado",
+    "t": 0
+   },
+   {
+    "p": "p5",
+    "exp": "desconfiado",
+    "t": 0
+   },
+   {
+    "p": "p6",
+    "exp": "desconfiado",
+    "t": 0
+   },
+   {
+    "p": "p7",
+    "exp": "desconfiado",
+    "t": 0
+   },
+   {
+    "p": "p8",
+    "exp": "desconfiado",
+    "t": 0
+   },
+   {
+    "p": "p2",
+    "exp": "bravo",
+    "t": 0
+   },
+   {
+    "p": "p6",
+    "exp": "bravo",
+    "t": 0
+   },
+   {
+    "p": "levi",
+    "vis": true,
+    "x": -0.5,
+    "z": 0,
+    "y": -0.28,
+    "pose": "encolhido",
+    "exp": "preocupado",
+    "look": 0
+   },
+   {
+    "p": "kayke",
+    "vis": true,
+    "x": 0.5,
+    "z": 0,
+    "y": -0.28,
+    "pose": "colo",
+    "exp": "bravo",
+    "look": -1
+   }
+  ],
+  "cam": {
+   "p": [
+    0,
+    1.55,
+    3.1,
+    0.2,
+    2.5,
+    5.4
+   ],
+   "l": [
+    0,
+    1.0,
+    0,
+    0,
+    1.25,
+    -1
+   ],
+   "c": "V03",
+   "fov": 54
+  }
+ }
+]

@@ -91,6 +91,7 @@ Todos são **3D estilizados**: geometria limpa, texturas simples mas com detalhe
 | CEN-97 | **Estúdio de TV dos anos 60** | Ciclorama azul curvo com círculos, piso escuro que reflete, refletores em tripé, câmera de TV antiga com luz vermelha de "no ar", mesa com toalha vermelha e microfone | `interior`, refletores quentes e contra-luz |
 | CEN-98 | **Salão de banquete da festa** | Papel de parede creme, janelas com cortinas vinho, bandeirinhas coloridas, mesa comprida de toalha branca com pratos, taças e candelabros, lustres de anel dourado, a taça no centro; confete (FX) | `interior`, velas e lustres quentes |
 | CEN-99 | **Mapa-mesa 3D** | Mar azul com quadrícula e ondinhas, continentes em relevo (Brasil em verde forte, Inglaterra clara), moldura de madeira, bússola sem letras; a taça voa num arco deixando rastro dourado e 3 estrelas aparecem sobre o Brasil | `dia`, luz de mesa vinda de cima |
+| CEN-100 | **Sala de cinema lotada** | Vista da tela para a plateia: 9 fileiras em degraus, poltronas de veludo vinho com braço de madeira, carpete azul de bolinhas, painéis acústicos com friso dourado, arandelas âmbar, fita de luz nos degraus, janela do projetor com feixe e poeira, placa SAÍDA pendurada; cerca de 90 figurantes sentados (código em `videos/cinema-levi-kayke/src/cinema-levi-kayke.js`) | `interior`, luz fria da tela que oscila + arandelas quentes; exposição 1,75 |
 
 ## Regras comuns dos cenários
 - **Sempre há profundidade:** primeiro plano (objeto desfocado ou parcialmente visível), personagem no meio, fundo detalhado.

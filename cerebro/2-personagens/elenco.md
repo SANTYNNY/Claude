@@ -154,3 +154,12 @@ Ficha geral: `fichas/copa-elenco.png`.
 
 Peças novas do motor: peito `gola`; no cachorro, `fareja`, `gravata` e `inclina`; objeto 3D `taca()` (figura alada dourada segurando um vaso, base azul, sem logo).
 
+## Elenco de "Não gostei do filme" (`videos/cinema-levi-kayke`)
+
+| id | Personagem | Desenho | Fichas |
+|---|---|---|---|
+| `levi` | Levi | cabelo curto escuro (`curto`), bigode fino e cavanhaque (`cav`), camisa vermelha e verde PORTUGAL 2026 sem escudo (`portugal`), bermuda branca (`bermuda`) | `fichas/cinema-levi.png` |
+| `kayke` | Kayke | cabelo raspado (`raspado`), sem barba, camisa preta VINGADORES (`vingadores`), calça jeans clara, balde de pipoca (`balde`) | `fichas/cinema-kayke.png` |
+| `p1`–`p8` | plateia | coro M11 sentado | — |
+
+Peças novas do motor: `sent` (sentado de frente, usar `y:-.28`), poses `colo`, `revolta` e `fora`, expressões com fala `reclama` (E09) e `exaspera` (E06/E07), com boca pelo volume da voz (`build/voz.json`).

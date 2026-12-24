@@ -17,7 +17,7 @@ IMG.mkdir(exist_ok=True)
 rel = lambda p: str(pathlib.Path(p).relative_to(CER))
 
 # ---------- 1. códigos nas tabelas dos .md ----------
-COD = re.compile(r'^\|\s*\*{0,2}((?:CEN-\d{2})|(?:FX\d{2})|(?:[EMCV]\d{2}))\*{0,2}\s*\|(.*)$')
+COD = re.compile(r'^\|\s*\*{0,2}((?:CEN-\d{2,3})|(?:FX\d{2})|(?:[EMCV]\d{2}))\*{0,2}\s*\|(.*)$')
 TIPO = {'E': 'expressão', 'M': 'movimento', 'C': 'câmera', 'V': 'curva', 'FX': 'efeito', 'CEN': 'cenário'}
 itens = {}
 for md in sorted(CER.rglob('*.md')):

@@ -60,3 +60,4 @@ Todos os objetos são **3D** (não desenhados), com materiais simples e brilhant
 | FX22 | **Flashes de câmera** | Clarões brancos rápidos a partir do fotógrafo | Fama, imprensa |
 | FX23 | **Rota no mapa** | Linha dourada que se desenha atrás do objeto voando em arco + estrelas que pulam (V11) | Viagem, conquista |
 | FX24 | **Vitrine arrombada** | Cacos de vidro no chão, luz de alarme vermelha pulsando, lanterna varrendo | Roubo |
+| FX25 | **Pipoca voando** | Grãos 3D creme que saltam do balde para os dois lados e caem com gravidade | Susto, bronca, explosão de raiva no cinema |

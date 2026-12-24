@@ -1,6 +1,6 @@
 {
  "gerado_por": "7-motor/ferramentas/gerar_biblioteca_visual.py",
- "total": 273,
+ "total": 275,
  "itens": [
   {
    "codigo": "PER-astro-pipo",
@@ -1883,10 +1883,21 @@
     "4-cenarios/05-cenarios.md#Guerra / Trincheiras (vídeo 02)"
    ],
    "imagens": [
-    "5-referencias/quadros-chave/02-arvore-1guerra/s10_m_f0964.jpg"
+    "5-referencias/quadros-chave/02-arvore-1guerra/s10_m_f0964.jpg",
+    "4-cenarios/miniaturas/CEN-100_sala-de-cinema.jpg"
    ],
    "referencia": "5-referencias/folhas-de-contato/02-arvore-1guerra/",
    "nota_imagem": "primeira imagem = quadro do vídeo ORIGINAL (referência principal); as outras = nossas peças do motor"
+  },
+  {
+   "codigo": "CEN-100",
+   "tipo": "cenário",
+   "nome": "Sala de cinema lotada",
+   "descricao": "Vista da tela para a plateia: 9 fileiras em degraus, poltronas de veludo vinho com braço de madeira, carpete azul de bolinhas, painéis acústicos com friso dourado, arandelas âmbar, fita de luz nos degraus, janela do projetor com feixe e poeira, placa SAÍDA pendurada; cerca de 90 figurantes sentados (código em videos/cinema-levi-kayke/src/cinema-levi-kayke.js) · interior, luz fria da tela que oscil",
+   "docs": [
+    "4-cenarios/05-cenarios.md#Acrescentados para novos projetos (não vistos nas referências; seguem as mesmas regras)"
+   ],
+   "imagens": []
   },
   {
    "codigo": "CEN-11",
@@ -2870,6 +2881,16 @@
    "tipo": "efeito",
    "nome": "Vitrine arrombada",
    "descricao": "Cacos de vidro no chão, luz de alarme vermelha pulsando, lanterna varrendo · Roubo",
+   "docs": [
+    "4-cenarios/06-objetos-e-elementos.md#Efeitos (VFX)"
+   ],
+   "imagens": []
+  },
+  {
+   "codigo": "FX25",
+   "tipo": "efeito",
+   "nome": "Pipoca voando",
+   "descricao": "Grãos 3D creme que saltam do balde para os dois lados e caem com gravidade · Susto, bronca, explosão de raiva no cinema",
    "docs": [
     "4-cenarios/06-objetos-e-elementos.md#Efeitos (VFX)"
    ],
