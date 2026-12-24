@@ -154,3 +154,13 @@ Ficha geral: `fichas/copa-elenco.png`.
 
 Peças novas do motor: peito `gola`; no cachorro, `fareja`, `gravata` e `inclina`; objeto 3D `taca()` (figura alada dourada segurando um vaso, base azul, sem logo).
 
+### Projeto "Os 33 mineiros" (videos/mineiros, CEN-112, 113, 114, 119)
+
+| id | Personagem | Desenho | Fichas |
+|---|---|---|---|
+| `mario` | Mário, mineiro líder | macacão laranja `#E8742A` com alças e faixa refletiva, capacete amarelo com lanterna, bigode | `fichas/min-mario.png` |
+| `min2`, `min3`, `min4` | mineiros (coro dos 33) | macacão laranja ou azul, capacetes amarelo, branco ou vermelho | `fichas/min-min2.png`, `fichas/min-min3.png`, `fichas/min-min4.png` |
+| `eng` | engenheira do resgate | colete refletivo verde-limão com faixas, capacete branco sem lanterna (desenho original) | `fichas/min-eng.png` |
+| `fam`, `fam2`, `fam3` | famílias no acampamento | coque / cacheado / topete; cachecol | `fichas/min-fam.png`, `fichas/min-fam2.png`, `fichas/min-fam3.png` |
+
+Peças novas do motor: cabelo `capacete` (com `capC` e `lamp`), peitos `macacao` e `refletivo`, funções `brilho()` e `brilhoCab()` (FX27, brilho 2D no corpo), objetos 3D `torre()` e `capsula()`.

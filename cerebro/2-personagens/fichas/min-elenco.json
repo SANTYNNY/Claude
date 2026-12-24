@@ -1,0 +1,91 @@
+[
+ {
+  "id": "mario",
+  "nome": "Mário",
+  "papel": "mineiro líder (roteiro 32)",
+  "cor": "#E8742A",
+  "esc": "#B5541A",
+  "exp": "determinado",
+  "pose": "parado",
+  "hair": "capacete",
+  "peito": "macacao",
+  "bigode": "#3a2a22"
+ },
+ {
+  "id": "min2",
+  "nome": "Mineiro 2",
+  "papel": "coro dos 33",
+  "cor": "#E8742A",
+  "esc": "#B5541A",
+  "exp": "preocupado",
+  "pose": "parado",
+  "hair": "capacete",
+  "peito": "macacao"
+ },
+ {
+  "id": "min3",
+  "nome": "Mineiro 3",
+  "papel": "coro dos 33",
+  "cor": "#2F6FB0",
+  "esc": "#1F4E80",
+  "exp": "preocupado",
+  "pose": "parado",
+  "hair": "capacete",
+  "peito": "macacao",
+  "bigode": "#2a2020"
+ },
+ {
+  "id": "min4",
+  "nome": "Mineiro 4",
+  "papel": "coro dos 33",
+  "cor": "#E8742A",
+  "esc": "#B5541A",
+  "exp": "tedio",
+  "pose": "parado",
+  "hair": "capacete",
+  "peito": "macacao"
+ },
+ {
+  "id": "eng",
+  "nome": "Engenheira",
+  "papel": "chefe do resgate (desenho original)",
+  "cor": "#2F6FB0",
+  "esc": "#1F4E80",
+  "exp": "preocupado",
+  "pose": "parado",
+  "hair": "capacete",
+  "peito": "refletivo"
+ },
+ {
+  "id": "fam2",
+  "nome": "Irmão",
+  "papel": "família no acampamento",
+  "cor": "#3EAA6E",
+  "esc": "#2A7A4A",
+  "exp": "preocupado",
+  "pose": "parado",
+  "hair": "cacheado",
+  "peito": "cachecol"
+ },
+ {
+  "id": "fam3",
+  "nome": "Filha",
+  "papel": "família no acampamento",
+  "cor": "#E0A830",
+  "esc": "#B0801A",
+  "exp": "preocupado",
+  "pose": "parado",
+  "hair": "topete"
+ },
+ {
+  "id": "fam",
+  "nome": "Esposa",
+  "papel": "família no acampamento",
+  "cor": "#B04A8A",
+  "esc": "#80306A",
+  "exp": "preocupado",
+  "pose": "parado",
+  "hair": "coque",
+  "peito": "cachecol"
+ }
+]

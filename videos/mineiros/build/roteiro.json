@@ -1,0 +1,1395 @@
+[
+{
+"env": "corte",
+"luz": "dia",
+"fx": [
+"luzes"
+],
+"cena": "CEN-119 corte da terra · C04 descendo (V05) · 33 luzinhas no fundo (V11) · V05",
+"cam": {
+"p": [
+0,
+2.0,
+15,
+0.2,
+-10.4,
+8.2
+],
+"l": [
+0,
+0,
+-1,
+0.2,
+-12.0,
+0
+],
+"fov": 50,
+"c": "V05"
+},
+"dur": 3.1,
+"t0": 0.0,
+"cap": [
+[
+0,
+"Trinta e três"
+],
+[
+0.72,
+"homens"
+],
+[
+1.22,
+"ficaram"
+],
+[
+1.64,
+"presos"
+],
+[
+2.08,
+"debaixo da"
+],
+[
+2.82,
+"terra"
+]
+],
+"acoes": []
+},
+{
+"env": "abrigo",
+"luz": "interior",
+"fx": [
+"limpa"
+],
+"cena": "CEN-113 abrigo · C03 recuo (V03) · E05 · V03",
+"acoes": [
+{
+"p": "mario",
+"vis": true,
+"x": -0.45,
+"z": -2.1,
+"exp": "preocupado"
+},
+{
+"p": "min2",
+"vis": true,
+"x": 0.6,
+"z": -2.5,
+"exp": "preocupado"
+},
+{
+"p": "min3",
+"vis": true,
+"x": -1.45,
+"z": -2.85,
+"exp": "tedio"
+},
+{
+"p": "min4",
+"vis": true,
+"x": 1.55,
+"z": -2.95,
+"exp": "preocupado"
+}
+],
+"cam": {
+"p": [
+0,
+1.35,
+-0.2,
+0,
+1.5,
+1.4
+],
+"l": [
+0,
+1.2,
+-2.5
+],
+"fov": 52,
+"c": "V03"
+},
+"dur": 2.08,
+"t0": 3.1,
+"cap": [
+[
+0.04,
+"por sessenta"
+],
+[
+0.92,
+"e nove dias,"
+]
+]
+},
+{
+"env": "deserto",
+"luz": "alvorada",
+"fx": [
+"sai"
+],
+"trans": "flash",
+"cena": "CEN-114 · C02 push-in · a cápsula abre · E03 · M comemora (V04) · V04",
+"acoes": [
+{
+"p": "mario",
+"vis": true,
+"x": 0,
+"z": -2.45,
+"exp": "feliz",
+"pose": "comemora"
+},
+{
+"p": "fam",
+"vis": true,
+"x": -1.35,
+"z": -1.6,
+"exp": "alivio"
+},
+{
+"p": "eng",
+"vis": true,
+"x": 1.4,
+"z": -1.7,
+"exp": "feliz",
+"pose": "acenando"
+}
+],
+"cam": {
+"p": [
+0.2,
+1.5,
+2.6,
+0.1,
+1.5,
+1.4
+],
+"l": [
+0,
+1.4,
+-2.6
+],
+"fov": 52,
+"c": "V04"
+},
+"dur": 2.58,
+"t0": 5.18,
+"cap": [
+[
+0.04,
+"e todos"
+],
+[
+0.68,
+"saíram vivos."
+]
+]
+},
+{
+"env": "deserto",
+"luz": "dia",
+"fx": [
+"limpa"
+],
+"cena": "CEN-114 · C20 drone · o deserto do Atacama · V05",
+"cam": {
+"p": [
+-8,
+9,
+10,
+-5,
+7,
+8
+],
+"l": [
+0,
+0,
+-4
+],
+"fov": 50,
+"c": "V05"
+},
+"dur": 2.54,
+"t0": 7.76,
+"cap": [
+[
+0.04,
+"Chile,"
+],
+[
+0.88,
+"2010."
+]
+],
+"acoes": []
+},
+{
+"env": "mina",
+"luz": "interior",
+"fx": [
+"desaba"
+],
+"desT": 1.93,
+"tremor": [
+1.93,
+1.4
+],
+"cena": "CEN-112 túnel · C05 travelling (V17) · FX pedras e poeira (V08) · E01 → E04 · V17",
+"acoes": [
+{
+"p": "mario",
+"vis": true,
+"x": 0.3,
+"z": -1.8,
+"exp": "neutro",
+"look": -1
+},
+{
+"p": "min2",
+"vis": true,
+"x": -0.8,
+"z": -2.7,
+"exp": "neutro"
+},
+{
+"p": "mario",
+"exp": "choque",
+"look": 0,
+"t": 1.9
+},
+{
+"p": "min2",
+"exp": "espanto",
+"t": 1.9
+}
+],
+"cam": {
+"p": [
+-0.9,
+1.5,
+0.9,
+0.1,
+1.5,
+0.9
+],
+"l": [
+-0.4,
+1.3,
+-2.5,
+0.2,
+1.3,
+-2.5
+],
+"fov": 52,
+"roll": [
+0,
+-6
+],
+"c": "V17"
+},
+"dur": 3.0,
+"t0": 10.3,
+"cap": [
+[
+0.04,
+"No meio do"
+],
+[
+0.66,
+"deserto,"
+],
+[
+1.42,
+"uma mina"
+],
+[
+1.92,
+"desabou."
+]
+]
+},
+{
+"env": "mina",
+"luz": "interior",
+"fx": [
+"poeira"
+],
+"cena": "CEN-112 · C24 por cima do ombro · o túnel bloqueado · E04 · V07",
+"acoes": [
+{
+"p": "mario",
+"vis": true,
+"x": -0.5,
+"z": -1.2,
+"exp": "choque"
+},
+{
+"p": "min2",
+"vis": true,
+"x": 0.55,
+"z": -1.6,
+"exp": "espanto"
+}
+],
+"cam": {
+"p": [
+0.75,
+1.6,
+0.9,
+0.6,
+1.55,
+0.5
+],
+"l": [
+0,
+1.1,
+-7
+],
+"fov": 50,
+"c": "V07"
+},
+"dur": 1.46,
+"t0": 13.3,
+"cap": [
+[
+0.04,
+"Os mineiros"
+],
+[
+0.52,
+"ficaram"
+],
+[
+0.9,
+"presos a"
+]
+]
+},
+{
+"env": "corte",
+"luz": "dia",
+"fx": [
+"luzes"
+],
+"cena": "CEN-119 · C21 grua subindo (V04) · 700 metros · V04",
+"cam": {
+"p": [
+0.2,
+-11.2,
+8,
+0,
+-1,
+15
+],
+"l": [
+0.2,
+-12.8,
+0,
+0,
+-3,
+-1
+],
+"fov": 50,
+"c": "V04"
+},
+"dur": 2.66,
+"t0": 14.76,
+"cap": [
+[
+0.04,
+"setecentos"
+],
+[
+0.86,
+"metros de"
+],
+[
+1.44,
+"profundidade."
+]
+],
+"acoes": []
+},
+{
+"env": "abrigo",
+"luz": "interior",
+"fx": [
+"limpa"
+],
+"cena": "CEN-113 · C07 close · a caixinha de comida · E05 · V07",
+"acoes": [
+{
+"p": "mario",
+"vis": true,
+"x": 0.35,
+"z": -2.2,
+"exp": "preocupado",
+"look": -1
+}
+],
+"cam": {
+"p": [
+0,
+1.4,
+0.9,
+-0.05,
+1.35,
+0.55
+],
+"l": [
+0.05,
+1.0,
+-1.8
+],
+"fov": 54,
+"c": "V07"
+},
+"dur": 3.06,
+"t0": 17.42,
+"cap": [
+[
+0.04,
+"No abrigo,"
+],
+[
+0.82,
+"tinha comida"
+],
+[
+1.34,
+"pra dois ou"
+],
+[
+2.14,
+"três dias,"
+]
+]
+},
+{
+"env": "abrigo",
+"luz": "interior",
+"fx": [
+"limpa"
+],
+"cena": "CEN-113 · C19 grua em arco · todos em volta · E05 (coro M11) · V03",
+"acoes": [
+{
+"p": "mario",
+"vis": true,
+"x": -0.45,
+"z": -2.1,
+"exp": "preocupado"
+},
+{
+"p": "min2",
+"vis": true,
+"x": 0.6,
+"z": -2.5,
+"exp": "preocupado"
+},
+{
+"p": "min3",
+"vis": true,
+"x": -1.45,
+"z": -2.85,
+"exp": "tedio"
+},
+{
+"p": "min4",
+"vis": true,
+"x": 1.55,
+"z": -2.95,
+"exp": "preocupado"
+}
+],
+"cam": {
+"p": [
+0,
+1.6,
+2.0,
+0,
+1.6,
+2.0
+],
+"l": [
+0,
+1.05,
+-2.3
+],
+"arc": [
+-14,
+12
+],
+"fov": 52,
+"c": "V03"
+},
+"dur": 2.34,
+"t0": 20.48,
+"cap": [
+[
+0.04,
+"pra trinta e"
+],
+[
+0.96,
+"três pessoas."
+]
+]
+},
+{
+"env": "abrigo",
+"luz": "interior",
+"fx": [
+"limpa"
+],
+"cena": "CEN-113 · C07 de baixo · E15 · M apontar (V10) · V07",
+"acoes": [
+{
+"p": "mario",
+"vis": true,
+"x": -0.45,
+"z": -2.1,
+"exp": "determinado",
+"pose": "apontando"
+},
+{
+"p": "min2",
+"vis": true,
+"x": 0.6,
+"z": -2.5,
+"exp": "preocupado",
+"look": -1
+},
+{
+"p": "min3",
+"vis": true,
+"x": -1.45,
+"z": -2.85,
+"exp": "tedio"
+},
+{
+"p": "min4",
+"vis": true,
+"x": 1.55,
+"z": -2.95,
+"exp": "desconfiado",
+"look": -1
+}
+],
+"cam": {
+"p": [
+0.3,
+1.15,
+0.6,
+0.25,
+1.15,
+0.2
+],
+"l": [
+-0.3,
+1.45,
+-2.2
+],
+"fov": 54,
+"c": "V07"
+},
+"dur": 1.96,
+"t0": 22.82,
+"cap": [
+[
+0.04,
+"Então eles"
+],
+[
+0.48,
+"fizeram um"
+],
+[
+0.96,
+"combinado."
+]
+]
+},
+{
+"env": "abrigo",
+"luz": "interior",
+"fx": [
+"limpa"
+],
+"cena": "CEN-113 · C01 push-in (V02) · a latinha de atum e a colher · V02",
+"cam": {
+"p": [
+0.25,
+1.0,
+-0.3,
+0.1,
+0.9,
+-0.55
+],
+"l": [
+-0.15,
+0.58,
+-1.15
+],
+"fov": 44,
+"c": "V02"
+},
+"dur": 3.1,
+"t0": 24.78,
+"cap": [
+[
+0.04,
+"Duas colheres"
+],
+[
+0.62,
+"de atum,"
+],
+[
+1.58,
+"a cada dois"
+],
+[
+2.18,
+"dias."
+]
+],
+"acoes": []
+},
+{
+"env": "abrigo",
+"luz": "interior",
+"fx": [
+"limpa"
+],
+"cena": "CEN-113 · C25 close · o copinho de leite e o biscoito · V04",
+"acoes": [
+{
+"p": "min4",
+"vis": true,
+"x": -0.9,
+"z": -2.1,
+"exp": "tedio"
+}
+],
+"cam": {
+"p": [
+-0.2,
+1.0,
+-0.1,
+-0.35,
+0.95,
+-0.35
+],
+"l": [
+-0.62,
+0.6,
+-1.15
+],
+"fov": 46,
+"c": "V04"
+},
+"dur": 2.56,
+"t0": 27.88,
+"cap": [
+[
+0.04,
+"Um gole de"
+],
+[
+0.6,
+"leite e um"
+],
+[
+1.58,
+"biscoito."
+]
+]
+},
+{
+"env": "desertoNoite",
+"luz": "noite",
+"fx": [
+"limpa"
+],
+"trans": "fusao",
+"cena": "CEN-114 noite · C03 recuo (V03) · famílias em volta da fogueira · E05 · V03",
+"acoes": [
+{
+"p": "fam",
+"vis": true,
+"x": -1.55,
+"z": -2.0,
+"exp": "preocupado"
+},
+{
+"p": "fam2",
+"vis": true,
+"x": -0.75,
+"z": -2.5,
+"exp": "preocupado"
+},
+{
+"p": "fam3",
+"vis": true,
+"x": -2.35,
+"z": -2.6,
+"exp": "preocupado"
+},
+{
+"p": "eng",
+"vis": true,
+"x": 1.25,
+"z": -1.9,
+"exp": "preocupado"
+}
+],
+"cam": {
+"p": [
+-0.4,
+1.4,
+1.0,
+-0.4,
+1.75,
+2.8
+],
+"l": [
+-0.5,
+1.1,
+-2.6
+],
+"fov": 52,
+"c": "V03"
+},
+"dur": 3.24,
+"t0": 30.44,
+"cap": [
+[
+0.04,
+"Lá em cima,"
+],
+[
+1.04,
+"todo mundo"
+],
+[
+1.52,
+"achava que"
+],
+[
+2.1,
+"eles tinham"
+],
+[
+2.44,
+"morrido."
+]
+]
+},
+{
+"env": "abrigo",
+"luz": "interior",
+"fx": [
+"limpa"
+],
+"cena": "CEN-113 · C02 push-in · E17 cansaço · V04",
+"acoes": [
+{
+"p": "mario",
+"vis": true,
+"x": -0.45,
+"z": -2.1,
+"exp": "sono"
+},
+{
+"p": "min2",
+"vis": true,
+"x": 0.6,
+"z": -2.5,
+"exp": "sono"
+},
+{
+"p": "min3",
+"vis": true,
+"x": -1.45,
+"z": -2.85,
+"exp": "sono"
+},
+{
+"p": "min4",
+"vis": true,
+"x": 1.55,
+"z": -2.95,
+"exp": "tedio"
+}
+],
+"cam": {
+"p": [
+0,
+1.45,
+1.6,
+0,
+1.4,
+0.8
+],
+"l": [
+0,
+1.2,
+-2.4
+],
+"fov": 52,
+"c": "V04"
+},
+"dur": 2.06,
+"t0": 33.68,
+"cap": [
+[
+0.04,
+"Até que,"
+],
+[
+0.7,
+"no dia 17,"
+]
+]
+},
+{
+"env": "abrigo",
+"luz": "interior",
+"fx": [
+"broca"
+],
+"brocaT": 0.54,
+"tremor": [
+0.64,
+0.8
+],
+"cena": "CEN-113 · C11 chegada (V04) · a broca fura o teto (V08) · FX faíscas · E16 · V04",
+"acoes": [
+{
+"p": "mario",
+"vis": true,
+"x": -0.45,
+"z": -2.1,
+"exp": "sono"
+},
+{
+"p": "min2",
+"vis": true,
+"x": 0.6,
+"z": -2.5,
+"exp": "sono"
+},
+{
+"p": "min3",
+"vis": true,
+"x": -1.45,
+"z": -2.85,
+"exp": "sono"
+},
+{
+"p": "min4",
+"vis": true,
+"x": 1.55,
+"z": -2.95,
+"exp": "preocupado"
+},
+{
+"p": "mario",
+"exp": "espanto",
+"t": 0.56
+},
+{
+"p": "min2",
+"exp": "choque",
+"t": 0.56
+},
+{
+"p": "min3",
+"exp": "espanto",
+"t": 0.56
+},
+{
+"p": "min4",
+"exp": "choque",
+"t": 0.56
+}
+],
+"cam": {
+"p": [
+-0.7,
+1.4,
+1.5,
+-0.55,
+1.45,
+1.0
+],
+"l": [
+0.4,
+1.8,
+-2.2
+],
+"fov": 54,
+"c": "V04"
+},
+"dur": 2.4,
+"t0": 35.74,
+"cap": [
+[
+0.04,
+"uma sonda"
+],
+[
+0.58,
+"furou o teto"
+],
+[
+1.42,
+"do abrigo."
+]
+]
+},
+{
+"env": "corte",
+"luz": "dia",
+"fx": [
+"bilheteSobe"
+],
+"cena": "CEN-119 · C21 grua acompanhando (V05) · o bilhete sobe preso na sonda · V04",
+"cam": {
+"p": [
+1.0,
+-11.6,
+4.2,
+1.0,
+-0.2,
+5.0
+],
+"l": [
+1.2,
+-12.4,
+0,
+1.2,
+-0.6,
+0
+],
+"fov": 48,
+"c": "V04"
+},
+"dur": 2.76,
+"t0": 38.14,
+"cap": [
+[
+0.04,
+"Quando ela"
+],
+[
+0.38,
+"subiu,"
+],
+[
+1.0,
+"tinha um"
+],
+[
+1.32,
+"bilhete preso"
+],
+[
+2.08,
+"nela."
+]
+],
+"acoes": []
+},
+{
+"env": "deserto",
+"luz": "dia",
+"fx": [
+"bilhete"
+],
+"cena": "CEN-114 · C07 close · E13 · o papel dobrado (sem letra) · V07",
+"acoes": [
+{
+"p": "eng",
+"vis": true,
+"x": 0.3,
+"z": -1.8,
+"exp": "alivio",
+"pose": "mostrando"
+},
+{
+"p": "fam",
+"vis": true,
+"x": -1.0,
+"z": -2.3,
+"exp": "alivio"
+},
+{
+"p": "fam2",
+"vis": true,
+"x": 1.45,
+"z": -2.5,
+"exp": "feliz"
+}
+],
+"cam": {
+"p": [
+0.35,
+1.6,
+0.9,
+0.3,
+1.55,
+0.45
+],
+"l": [
+0.3,
+1.35,
+-1.8
+],
+"fov": 50,
+"c": "V07"
+},
+"dur": 3.14,
+"t0": 40.9,
+"cap": [
+[
+0.04,
+"\"Estamos bem"
+],
+[
+0.82,
+"no abrigo,"
+],
+[
+1.66,
+"os trinta e"
+],
+[
+2.28,
+"três.\""
+]
+]
+},
+{
+"env": "deserto",
+"luz": "dia",
+"fx": [
+"festa"
+],
+"cena": "CEN-114 · C21 grua (V04) · a festa · E03 (coro M11) · FX confete · V04",
+"acoes": [
+{
+"p": "eng",
+"vis": true,
+"x": 0.2,
+"z": -1.9,
+"exp": "feliz",
+"pose": "comemora"
+},
+{
+"p": "fam",
+"vis": true,
+"x": -1.1,
+"z": -2.2,
+"exp": "feliz",
+"pose": "comemora"
+},
+{
+"p": "fam2",
+"vis": true,
+"x": 1.2,
+"z": -2.4,
+"exp": "feliz",
+"pose": "acenando"
+},
+{
+"p": "fam3",
+"vis": true,
+"x": -2.0,
+"z": -2.7,
+"exp": "feliz",
+"pose": "comemora"
+}
+],
+"cam": {
+"p": [
+0,
+1.2,
+1.8,
+0,
+3.2,
+3.8
+],
+"l": [
+0,
+1.2,
+-2.6
+],
+"fov": 52,
+"c": "V04"
+},
+"dur": 2.36,
+"t0": 44.04,
+"cap": [
+[
+0.04,
+"O país"
+],
+[
+0.48,
+"inteiro"
+],
+[
+1.14,
+"chorou."
+]
+]
+},
+{
+"env": "desertoNoite",
+"luz": "noite",
+"fx": [
+"capsulaDesce"
+],
+"trans": "flash",
+"cena": "CEN-114 noite · C04 descendo (V05) · a cápsula entra no buraco · V05",
+"acoes": [
+{
+"p": "eng",
+"vis": true,
+"x": 1.7,
+"z": -1.6,
+"exp": "determinado",
+"look": -1
+}
+],
+"cam": {
+"p": [
+-1.6,
+3.4,
+2.2,
+-1.3,
+2.0,
+1.7
+],
+"l": [
+0,
+2.2,
+-3.2,
+0,
+0.7,
+-3.2
+],
+"fov": 50,
+"c": "V05"
+},
+"dur": 2.44,
+"t0": 46.4,
+"cap": [
+[
+0.04,
+"Dois meses"
+],
+[
+0.54,
+"depois,"
+],
+[
+1.36,
+"uma cápsula"
+],
+[
+1.94,
+"estreita"
+]
+]
+},
+{
+"env": "corte",
+"luz": "dia",
+"fx": [
+"capsulaCorte"
+],
+"cena": "CEN-119 · C02 push-in lento · a cápsula sobe e desce · as luzinhas vão sumindo do fundo · V04",
+"cam": {
+"p": [
+-0.4,
+-6.2,
+15,
+-0.5,
+-6.4,
+13.5
+],
+"l": [
+-0.4,
+-6.6,
+0
+],
+"fov": 58,
+"c": "V04"
+},
+"dur": 3.04,
+"t0": 48.84,
+"cap": [
+[
+0.04,
+"desceu e"
+],
+[
+0.82,
+"subiu trinta"
+],
+[
+1.62,
+"e três vezes."
+]
+],
+"acoes": []
+},
+{
+"env": "desertoNoite",
+"luz": "noite",
+"fx": [
+"sai"
+],
+"cena": "CEN-114 noite · C22 vertigem · E11 (óculos escuros) · M acenar (V10) · V02",
+"acoes": [
+{
+"p": "mario",
+"vis": true,
+"x": 0,
+"z": -2.45,
+"exp": "descolado",
+"pose": "acenando"
+},
+{
+"p": "fam",
+"vis": true,
+"x": -1.25,
+"z": -1.7,
+"exp": "alivio",
+"pose": "comemora"
+}
+],
+"cam": {
+"p": [
+0.1,
+1.5,
+1.8,
+0,
+1.45,
+-0.4
+],
+"l": [
+0,
+1.5,
+-2.45
+],
+"fov": [
+30,
+58
+],
+"c": "V02"
+},
+"dur": 2.54,
+"t0": 51.88,
+"cap": [
+[
+0.04,
+"Um por um,"
+],
+[
+0.84,
+"eles voltaram"
+],
+[
+1.52,
+"a ver o"
+],
+[
+1.94,
+"céu."
+]
+]
+},
+{
+"env": "desertoNoite",
+"luz": "noite",
+"fx": [
+"festa"
+],
+"cena": "CEN-114 noite · C20 drone subindo (V03) · o acampamento sob as estrelas · V05",
+"acoes": [
+{
+"p": "mario",
+"vis": true,
+"x": 0,
+"z": -2.45,
+"exp": "feliz",
+"pose": "comemora"
+},
+{
+"p": "fam",
+"vis": true,
+"x": -1.25,
+"z": -1.7,
+"exp": "feliz",
+"pose": "comemora"
+},
+{
+"p": "eng",
+"vis": true,
+"x": 1.3,
+"z": -1.8,
+"exp": "feliz",
+"pose": "acenando"
+}
+],
+"cam": {
+"p": [
+0,
+2.0,
+2.6,
+0,
+11,
+9
+],
+"l": [
+0,
+0.8,
+-3,
+0,
+2,
+-14
+],
+"fov": 52,
+"c": "V05"
+},
+"dur": 3.62,
+"t0": 54.42,
+"cap": [
+[
+0.04,
+"E quase um"
+],
+[
+0.9,
+"bilhão de"
+],
+[
+1.6,
+"pessoas"
+],
+[
+2.12,
+"assistiram ao"
+],
+[
+3.08,
+"vivo."
+]
+]
+}
+]

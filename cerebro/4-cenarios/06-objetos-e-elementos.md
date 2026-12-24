@@ -60,3 +60,6 @@ Todos os objetos são **3D** (não desenhados), com materiais simples e brilhant
 | FX22 | **Flashes de câmera** | Clarões brancos rápidos a partir do fotógrafo | Fama, imprensa |
 | FX23 | **Rota no mapa** | Linha dourada que se desenha atrás do objeto voando em arco + estrelas que pulam (V11) | Viagem, conquista |
 | FX24 | **Vitrine arrombada** | Cacos de vidro no chão, luz de alarme vermelha pulsando, lanterna varrendo | Roubo |
+| FX25 | **Desabamento** | Pedras caindo em queda livre, entulho que surge com V08, nuvem de poeira que cresce e assenta, tremor de câmera | Mina, terremoto |
+| FX26 | **Broca rompendo o teto** | Broca girando desce com V08, faíscas em leque, pedrinhas caindo, tremor curto | Resgate, perfuração |
+| FX27 | **Brilho do personagem** | Reflexo especular 2D dentro do contorno do corpo (faixa clara na borda, mancha e pontinho) e no capacete; não muda o volume, o personagem segue chapado | Pedido do usuário (roteiro 32 em diante), opcional |
