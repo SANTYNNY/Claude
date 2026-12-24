@@ -105,6 +105,19 @@ def main(rot, saida):
             for f in c.get('fx', []):
                 nome = {'dinheiro': ('dinheiro', -17), 'views': ('views', -21)}.get(f.get('tipo'))
                 if nome: lista.append({'t': t0 + f['t'], 'nome': nome[0], 'db': nome[1]})
+            # certo/errado: selo verde toca 'ding' e selo vermelho toca 'erro' (baixinho), quando o selo aparece
+            if c.get('tipo') in ('icones', 'estilos', 'cartoes') and S.get('selosSom', True):
+                its = c.get('itens') or []
+                for i, o in enumerate(its):
+                    sel = (o.get('selo') if isinstance(o, dict) else None) or ((c.get('selos') or [None]*99)[i] if i < len(c.get('selos') or []) else None)
+                    if not sel: continue
+                    if c.get('tipo') == 'estilos': ts = (c.get('emSelos') or [])[i] if i < len(c.get('emSelos') or []) else (em[i] + .6 if i < len(em) else .6)
+                    else: ts = (o.get('emSelo') if isinstance(o, dict) and o.get('emSelo') is not None else (em[i] if i < len(em) else .1 + i * .14) + .6)
+                    lista.append({'t': t0 + ts, 'nome': 'ding' if sel == 'ok' else 'erro', 'db': -21 if sel == 'ok' else -20})
+            if c.get('tipo') == 'arrastar':
+                for x in em: lista.append({'t': t0 + x + .75, 'nome': 'pop', 'db': -20})
+            if c.get('tipo') == 'yttransc' and c.get('emAbrir') is not None:
+                lista.append({'t': t0 + c['emAbrir'], 'nome': 'clique', 'db': -18})
             if c.get('tipo') == 'caderno':
                 for x in em: lista.append({'t': t0 + x, 'nome': 'escrever', 'db': -24})
             if c.get('tipo') == 'calendario':

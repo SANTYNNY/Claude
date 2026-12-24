@@ -57,3 +57,7 @@ som:{
 }
 ```
 `db` é relativo à voz (trilha padrão −17 dB). `mixar.py` normaliza o resultado a −14 LUFS.
+
+
+## Certo e errado automáticos (24/12/2026)
+Todo selo verde (✓) das cenas `icones`, `estilos` e `cartoes` toca `ding` (−21 dB) e todo selo vermelho (✗) toca `erro` (−20 dB) no momento em que aparece. `arrastar` toca `pop` quando o arquivo cai e `yttransc` toca `clique` ao abrir a transcrição. Para desligar numa aula: `som:{selosSom:false}`.
