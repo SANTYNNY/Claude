@@ -83,20 +83,14 @@ window.ROTEIRO={
 "ent": "feixe"
 },
 {
-"mes": "2020",
-"ano": "",
-"inicio": 3,
-"dias": 31,
-"marcas": [
-{
-"dia": 12,
-"t": 0.5,
-"rotulo": "há 5 anos atrás",
-"circulo": true
-}
-],
+"de": 2026,
+"ate": 2021,
+"ini": 0.5,
+"dur": 2.0,
+"texto": "há 5 anos atrás",
+"emTexto": 0.25,
 "t": 17.82,
-"tipo": "calendario",
+"tipo": "voltaanos",
 "ent": "subir"
 },
 {

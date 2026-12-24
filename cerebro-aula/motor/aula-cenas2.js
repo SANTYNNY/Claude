@@ -12,9 +12,10 @@
    L33 yttransc  vídeo no YouTube com a aba Transcrição abrindo e o texto aparecendo
    L34 arrastar  arquivo arrastado da pasta para o Claude ou para o editor
    L35 estilos   grade de vídeos 16:9 tocando (2D, 3D, dinâmico), cada um destacado quando é dito
+   L36 voltaanos calendário com as folhas voltando ano a ano (2026 → 2021) e a escrita "há 5 anos atrás"
    FX  c.fx=[{tipo:'dinheiro',t,x,y},{tipo:'views',t,de,ate,x,y}] em qualquer cena (som automático no mixador) */
 (window.AULA_EXT=window.AULA_EXT||[]).push(function(A){
-const {R,W,H,T,EZ,P,cl,lerp,mk,place,anim,fmt,typed,ic,src,capa,TELAS,tela,focoCam,moveCursor,ytTopo,viewsTxt,YTLOGO,WW,WH,X,Y,vq}=A;
+const {R,W,H,T,EZ,P,cl,lerp,mk,place,anim,letras,animLetras,fmt,typed,ic,src,capa,TELAS,tela,focoCam,moveCursor,ytTopo,viewsTxt,YTLOGO,WW,WH,X,Y,vq}=A;
 const g2=R.edicao==='grid2',ACC='#ffb21e',ACC2='#ffb21e';
 const css=`
 @font-face{font-family:"Caveat";src:url(fontes/Caveat.ttf)}
@@ -429,6 +430,27 @@ T.estilos=c=>{const el=mk('div','cena');const it=c.itens||[],n=it.length,vt=!!c.
   const s=sl[i]?place(mk('div',sl[i]==='ok'?'selo-ok':'selo-x',null,ic(sl[i]==='ok'?'ok':'x')),x0+i*(cw+gap)+cw-50,y-18):null;if(s)el.appendChild(s);return {d,l,s}});
  return {el,upd(lt){if(tit)anim(tit,lt,0,'sobe');let cur=-1;cs.forEach(({d,l,s},i)=>{anim(d,lt,em[i],'pop',.5);anim(l,lt,em[i]+.12,'sobe');if(lt>=em[i])cur=i;if(s)anim(s,lt,es[i],'pop',.45)});
   cs.forEach(({d},i)=>{const on=i===cur;d.style.borderColor=on?'#ffb21e':'rgba(255,255,255,.18)';d.style.boxShadow=on?'0 0 0 4px rgba(255,178,30,.35),0 30px 70px rgba(0,0,0,.6)':'0 30px 70px rgba(0,0,0,.6)'})}}};
+/* ---------- L36 voltaanos: calendário de mesa com as folhas voltando ano a ano (ex.: 2026 → 2021) e a escrita aparecendo ----------
+ c.de (ano inicial), c.ate (ano final), c.ini (começo das folhas), c.dur (tempo de todas as folhas), c.texto, c.emTexto, c.sub */
+T.voltaanos=c=>{const el=mk('div','cena',{perspective:'2200px'});const de=c.de??2026,ate=c.ate??2021,n=Math.abs(de-ate),dir=ate<de?-1:1;
+ const cw=560,ch=600,x=(W-cw)/2,y=110;
+ const folha=(ano,mes)=>`<div style="position:absolute;inset:0;border-radius:0 0 26px 26px;background:linear-gradient(180deg,#fffdf6,#f1ece0);box-shadow:inset 0 -10px 30px rgba(120,90,40,.12)"><div style="position:absolute;left:0;right:0;top:70px;text-align:center;font-size:40px;font-weight:700;letter-spacing:6px;color:#8a7a62">${mes}</div><div style="position:absolute;left:0;right:0;top:130px;text-align:center;font-size:230px;font-weight:900;letter-spacing:-10px;color:#1b1209;font-variant-numeric:tabular-nums">${ano}</div></div>`;
+ const base=place(mk('div','abs',{borderRadius:'26px',boxShadow:'0 50px 110px rgba(0,0,0,.6)'}),x,y,cw,ch);el.appendChild(base);base._flut=false;
+ const topo=place(mk('div','abs',{borderRadius:'26px 26px 0 0',background:'linear-gradient(180deg,#ffb21e,#f27a0c)',zIndex:3}),0,0,cw,96);
+ topo.innerHTML=``+[0,1,2,3,4,5].map(i=>`<span style="position:absolute;top:-26px;left:${70+i*84}px;width:22px;height:56px;border-radius:11px;background:linear-gradient(90deg,#555,#e8e8e8 50%,#777);box-shadow:0 3px 5px rgba(0,0,0,.45)"></span>`).join('');base.appendChild(topo);
+ const corpo=place(mk('div','abs',{overflow:'visible',transformStyle:'preserve-3d'}),0,96,cw,ch-96);base.appendChild(corpo);
+ const sob=mk('div','abs',{left:0,top:0,width:'100%',height:'100%'});const vira=mk('div','abs',{left:0,top:0,width:'100%',height:'100%',transformOrigin:'50% 0',backfaceVisibility:'hidden',zIndex:2});corpo.appendChild(sob);corpo.appendChild(vira);
+ const som=mk('div','abs',{left:0,top:0,width:'100%',height:'100%',background:'linear-gradient(180deg,rgba(0,0,0,.35),transparent 60%)',zIndex:1,pointerEvents:'none'});corpo.appendChild(som);
+ const tx=place(mk('div','abs',{left:0,right:0,textAlign:'center',fontSize:'120px',fontWeight:900,letterSpacing:'-3px',color:'#fff'}),0,y+ch+50,W);el.appendChild(tx);const sp=letras(tx,c.texto||'há 5 anos atrás');tx._flut=false;
+ const sb=c.sub?place(mk('div','abs legenda-s',{left:0,right:0,textAlign:'center'}),0,y+ch+200,W):null;if(sb){sb.textContent=c.sub;el.appendChild(sb)}
+ const ini=c.ini??.35,dur=c.dur??1.9,tT=c.emTexto??.5;let ult='';
+ return {el,upd(lt){anim(base,lt,0,'pop',.55);const u=EZ.aula(P(lt,ini,dur))*n;const i=Math.min(n-1,Math.floor(u)),f=u>=n?1:u-i;
+  const aV=de+dir*i,aS=de+dir*(i+1),k=aV+'|'+aS;if(k!==ult){ult=k;vira.innerHTML=folha(aV,'JANEIRO');sob.innerHTML=folha(aS,'JANEIRO')}
+  const ang=-f*180;vira.style.transform=`rotateX(${ang}deg)`;vira.style.display=f<.5?'block':'none';som.style.opacity=f<1?(1-Math.abs(f-.5)*2)*.8:0;
+  const fim=lt>ini+dur;const g=fim?EZ.sai(P(lt,ini+dur,.5)):0;base.style.boxShadow=`0 50px 110px rgba(0,0,0,.6),0 0 0 ${8*g}px rgba(255,178,30,${.55*g}),0 0 ${90*g}px rgba(255,178,30,${.45*g})`;
+  if(fim)base.style.transform+=` scale(${1+.04*Math.sin(Math.min(1,P(lt,ini+dur,.4))*Math.PI)})`;
+  animLetras(sp,lt,tT,.035,.45);sp.forEach((s,j)=>{s.style.color=j>=3&&j<10?'#ffb21e':'#fff'});if(sb)anim(sb,lt,tT+.6,'sobe')}}};
+
 ['yttransc'].forEach(t=>TELAS.add(t));
 
 /* ---------- FX: dinheiro e views por cima de qualquer cena ---------- */

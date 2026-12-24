@@ -61,6 +61,7 @@ Tudo isso está em `motor/aula.css` (variáveis no `:root`).
 | L33 | `yttransc` | vídeo tocando no YouTube; o cursor clica em "Mostrar transcrição" (`emAbrir`), a aba abre ao lado e as `linhas` aparecem com o tempo; `emCopiar` seleciona o texto. Use quando a fala disser "transcrever o vídeo" |
 | L34 | `arrastar` | pasta (Downloads) à esquerda e o Claude (`destino:'claude'`) ou o editor (`'editor'`) à direita; o cursor pega cada arquivo de `arquivos` em `em[i]` e solta no campo, que acende, e o arquivo entra com ✓ (som `pop`). Use para "mandar o arquivo/vídeo pro Claude ou pro editor" |
 | L35 | `estilos` | grade de 2–3 vídeos 16:9 tocando (`itens:[{video,rotulo}]`), cada um destaca quando é dito (`em`); `selos` ✓/✗ com `emSelos`. Use para "vídeo 2D, 3D, dinâmico" com os exemplos em `videos-usuario/estilos/` |
+| L36 | `voltaanos` | calendário de mesa com as folhas virando para trás ano a ano (`de` 2026 → `ate` 2021, `ini`, `dur`) e a escrita (`texto`, ex.: "há 5 anos atrás") entrando letra a letra; no fim o calendário brilha. Use para "há N anos" / "antigamente" (pedido do usuário: sem dia marcado) |
 
 **Efeitos FX em qualquer cena:** `fx:[{tipo:'dinheiro',t,x,y,n},{tipo:'views',t,de,ate,x,y,fmt:'mi',dur}]`. O mixador põe o som sozinho (SFX-13 `dinheiro`, SFX-14 `views`); o caderno ganha SFX-15 `escrever`, o calendário um `pop` por marca, e os cliques das telas L23–L25 um `clique`. Use pouco: só onde a fala fala de dinheiro ou de views.
 

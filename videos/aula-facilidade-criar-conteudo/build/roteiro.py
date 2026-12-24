@@ -60,7 +60,7 @@ t0 = W('facilidade'); cena(t0, 'icones', ent='zoom', titulo='Criar conteúdo hoj
 t0 = W('inteligencia', 9); cena(t0, 'icones', titulo='A IA nas suas mãos', tam=220, itens=[{'icone':CL,'rotulo':'Claude'},{'icone':EL,'rotulo':'ElevenLabs'},{'icone':'logo:logos/gemini.png','rotulo':'Gemini'}], em=[.2,.45,.7])
 t0 = W('mais rapido', 12); cena(t0, 'icones', itens=[{'icone':'raio','rotulo':'Mais rápido','selo':'ok'},{'icone':'dinheiro','rotulo':'Mais barato','selo':'ok'}], em=rel(t0, t0+.1, W('economizar', 13)))
 # ---------------- HÁ 5 ANOS (16–52 s) ----------------
-t0 = W('5', 16); cena(t0, 'calendario', mes='2020', ano='', inicio=3, dias=31, marcas=[{'dia':12,'t':.5,'rotulo':'há 5 anos atrás','circulo':True}])
+t0 = W('5', 16); cena(t0, 'voltaanos', de=2026, ate=2021, ini=.5, dur=2.0, texto='há 5 anos atrás', emTexto=.25)
 t0 = W('youtube', 20); cena(t0, 'ytvideo', video=DV('fabrica'), titulo='A fábrica que mudou tudo — documentário', canal='Mundo Curioso', views=2.4, quando='há 5 anos')
 t0 = W('3d', 23); cena(t0, 'estilos', vertical=True, titulo='Vídeo bem elaborado', itens=[{'video':EST('3d-a-v'),'rotulo':'3D'},{'video':EST('2d-a-v'),'rotulo':'2D'},{'video':EST('dinamico-a-v'),'rotulo':'Efeitos dinâmicos'}],
                       em=rel(t0, t0+.2, W('2d', 24), W('efeitos dinamicos', 25)))
