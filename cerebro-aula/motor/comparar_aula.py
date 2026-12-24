@@ -83,7 +83,7 @@ EDICOES = {'grid1': (FAIXAS, TOL), 'grid2': (FAIXAS2, TOL2)}
 # A gramática (ritmo, transições, movimento) continua medida contra a referência; a cor do grid1 deixou de ser o
 # azul da referência, então a matiz/saturação de centro vêm daqui (medidas nas prévias com a paleta nova).
 # O grid2 só trocou o acento lima pelo amarelo-laranja: o fundo escuro mantém as medidas da referência.
-PALETA = {'grid1': {'matiz_graus': 30.0, 'saturacao': 185.0}, 'grid2': {}}
+PALETA = {'grid1': {'matiz_graus': 30.0, 'saturacao': 185.0, 'brilho': 90.0}, 'grid2': {}}
 EDICAO = ['grid1']
 
 

@@ -6,8 +6,8 @@ Pedido do usuário (24/12/2026): as aulas usam a paleta do curso dele, **amarelo
 |---|---|---|
 | amarelo-laranja (acento) | `#ffb21e` | grid2: no lugar do lima (`LIMA` em `aula-grid2.js`); grid1 e telas: caixas de destaque, etiquetas, contornos, pílula de views, selo do nome da aula (`ACC` em `aula-cenas2.js`) |
 | rótulo claro | `#ffc95c` | grid1: rótulos e legendas pequenas (`--rotulo`) |
-| laranja forte | `#f27a0c` / luz `#f5961a` | grid1: a luz radial do fundo (no lugar do azul) e o início da régua |
-| fundo grid1 | `#c9650b` → `#7a3a06` → `#2c1604` → `#0d0803` | grid1: degradê de cima para baixo, com luz âmbar no alto e cantos quase pretos; piso em grade e partículas em âmbar claro |
+| laranja forte | `#f27a0c` / luz `#b8650e` | grid1: a luz radial do fundo (no lugar do azul) e o início da régua |
+| fundo grid1 | `#6b3507` → `#3d1e05` → `#1a0e04` → `#080503` | grid1: degradê escuro de cima para baixo (pedido de 24/12: amarelo-laranja mais escuro, quase como o fundo escuro do grid2, mas quente e com luz âmbar no alto); piso em grade e partículas em âmbar claro |
 | blocos grid1 | `rgba(62,40,14,.92)` → `rgba(18,12,6,.96)`, borda `rgba(255,190,90,.4)` | grid1: quadrados de ícone e itens (vidro escuro quente) |
 | preto | `#0d0803` / `#141008` | fundos, texto sobre o amarelo |
 | branco | `#ffffff` | títulos, números, ícones |
