@@ -136,3 +136,8 @@ Depois rode `gerar_acervo.py` e registre neste documento o que o usuário aprovo
   - **Música agitada** (~140 bpm, bumbo em todo tempo) do começo até o pedido de inscrição (`'agitada'` no audio_completo.py).
   - Mudar só o que o usuário pedir; o que ele aprovou (ex.: movimento 3D das fotos) fica como está.
   - Marca d'água de outros canais: não remover; trocar o trecho por outra fonte ou por colagem (V22 virou polaroids).
+
+### Moldura amarela/preta (correção de 25/12/2026, Messi brasileiro)
+- **Só aparece em cidade, estádio ou jogo/competição importante** (ex.: BARCELONA, VILA BELMIRO, MARACANÃ, MINEIRÃO, PEQUIM 2008, QUARTAS 2010, RÚSSIA 2018, OITAVAS 2026).
+- **Não** usar em nome de jogador (Ronaldo, Neymar, Henry, Götze, Haaland...) nem em frase descritiva (idade, doença, apelido).
+- No código: lista `LEGENDA_OK` em `videos-futebol/messi-brasileiro/video.py`; a função `legenda()` ignora o que não estiver nela.

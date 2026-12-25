@@ -186,9 +186,15 @@ def ft(n):
     return _com3d(foto(p), n)
 def ai(n): return _com3d(foto(f'ia/{n}.jpg'), n)
 
+# Moldura amarela/preta SÓ em cidade, estádio ou jogo importante (pedido do usuário, 25/12/2026).
+# Nomes de jogador e frases descritivas ficam sem moldura.
+LEGENDA_OK = {'COPA DO MUNDO', 'BARCELONA', 'BARCELONA, ESPANHA', 'VILA BELMIRO', 'MUNDIAL SUB-20 2005',
+              'PEQUIM 2008', 'QUARTAS DE FINAL, 2010', 'MINEIRÃO', 'MARACANÃ', 'MARACANÃ, 2021',
+              'RÚSSIA 2018', 'QUARTAS, 2022', 'OITAVAS, 2026'}
+
 def legenda(f, t, t0, txt, sub=None, x=None, y=880):
     """Rótulo caixa amarela + faixa preta, CENTRALIZADO na tela (pedido do usuário); abre do centro para os lados."""
-    if t < t0: return f
+    if t < t0 or txt not in LEGENDA_OK: return f
     EVENTOS.add(('papel', round(t0, 2), 0))
     k = oexpo((t - t0) / 0.25)
     g = rotulo(txt, 70, F_COND, PRETO); h, w = g.shape[:2]
