@@ -1,0 +1,1209 @@
+[
+{
+"env": "floresta",
+"luz": "dia",
+"fx": [
+"limpa"
+],
+"cena": "CEN-110 · C20 drone (V03) · a floresta enorme no meio do rio · V05",
+"cam": {
+"p": [
+30,
+34,
+30,
+24,
+30,
+22
+],
+"l": [
+0,
+0,
+-20
+],
+"fov": 50,
+"c": "V05"
+},
+"dur": 2.48,
+"t0": 0.0,
+"cap": [
+[
+0,
+"Esse homem"
+],
+[
+0.54,
+"plantou uma"
+],
+[
+1.18,
+"floresta"
+],
+[
+1.68,
+"inteira,"
+]
+],
+"acoes": []
+},
+{
+"env": "floresta",
+"luz": "dia",
+"fx": [
+"limpa"
+],
+"cena": "CEN-110 · C03 recuo (V03) · Jadav adulto pequenininho na clareira, acenando · E03 · V03",
+"acoes": [
+{
+"p": "jad",
+"vis": true,
+"x": 0,
+"z": -2.0,
+"exp": "feliz",
+"pose": "acenando"
+}
+],
+"cam": {
+"p": [
+0.3,
+1.4,
+1.2,
+0.8,
+4.5,
+5.5
+],
+"l": [
+0,
+1.0,
+-2.0
+],
+"fov": 52,
+"c": "V03"
+},
+"dur": 1.14,
+"t0": 2.48,
+"cap": [
+[
+0.04,
+"sozinho,"
+]
+]
+},
+{
+"env": "floresta",
+"luz": "dia",
+"fx": [
+"limpa"
+],
+"cena": "CEN-110 · C19 grua em arco · do alto, maior que um parque de cidade grande · V03",
+"cam": {
+"p": [
+0,
+60,
+30,
+0,
+60,
+30
+],
+"l": [
+0,
+0,
+-20
+],
+"arc": [
+-20,
+15
+],
+"fov": 55,
+"c": "V03"
+},
+"dur": 2.04,
+"t0": 3.62,
+"cap": [
+[
+0.04,
+"maior que o"
+],
+[
+0.78,
+"Central Park,"
+]
+],
+"acoes": []
+},
+{
+"env": "areia",
+"luz": "dia",
+"fx": [
+"limpa"
+],
+"cena": "CEN-109 banco de areia · C05 travelling (V17) · areia, rio, nenhuma árvore · V17",
+"trans": "flash",
+"cam": {
+"p": [
+-5,
+1.8,
+3,
+-1,
+1.8,
+3
+],
+"l": [
+-4,
+0.8,
+-6,
+0,
+0.8,
+-6
+],
+"fov": 54,
+"c": "V17"
+},
+"dur": 2.92,
+"t0": 5.66,
+"cap": [
+[
+0.04,
+"Índia,"
+],
+[
+0.7,
+"1979."
+]
+],
+"acoes": []
+},
+{
+"env": "areia",
+"luz": "dia",
+"fx": [
+"vazante"
+],
+"cena": "CEN-109 · C02 push-in · a água da enchente baixando (V05) · V04",
+"cam": {
+"p": [
+2,
+3.2,
+5,
+1.6,
+2.6,
+3.6
+],
+"l": [
+0,
+0,
+-4
+],
+"fov": 52,
+"c": "V04"
+},
+"dur": 1.36,
+"t0": 8.58,
+"cap": [
+[
+0.04,
+"Depois de uma"
+],
+[
+0.62,
+"enchente,"
+]
+],
+"acoes": []
+},
+{
+"env": "areia",
+"luz": "dia",
+"fx": [
+"limpa"
+],
+"cena": "CEN-109 · C07 · Jadav, 16 anos · E01 · V07",
+"acoes": [
+{
+"p": "jmen",
+"vis": true,
+"x": -0.6,
+"z": -1.3,
+"exp": "neutro",
+"look": 1
+}
+],
+"cam": {
+"p": [
+0.8,
+1.3,
+1.6,
+0.6,
+1.25,
+1.2
+],
+"l": [
+-0.5,
+1.0,
+-1.3
+],
+"fov": 52,
+"c": "V07"
+},
+"dur": 2.82,
+"t0": 9.94,
+"cap": [
+[
+0.04,
+"um menino de"
+],
+[
+0.62,
+"16 anos,"
+],
+[
+1.9,
+"o Jadav,"
+]
+]
+},
+{
+"env": "areia",
+"luz": "dia",
+"fx": [
+"cobras"
+],
+"cena": "CEN-109 · C16 lente aberta baixa · as cobras sem vida na areia, Jadav triste · E05 · FX calor · V02",
+"acoes": [
+{
+"p": "jmen",
+"vis": true,
+"x": -1.2,
+"z": -2.6,
+"exp": "preocupado",
+"look": 1
+}
+],
+"cam": {
+"p": [
+0.9,
+0.5,
+0.6,
+0.7,
+0.55,
+0.3
+],
+"l": [
+-0.3,
+0.35,
+-1.6
+],
+"fov": 58,
+"c": "V02"
+},
+"dur": 3.22,
+"t0": 12.76,
+"cap": [
+[
+0.04,
+"achou um"
+],
+[
+0.6,
+"monte de"
+],
+[
+1.08,
+"cobras mortas"
+],
+[
+1.92,
+"num banco de"
+],
+[
+2.56,
+"areia."
+]
+]
+},
+{
+"env": "areia",
+"luz": "dia",
+"fx": [
+"limpa"
+],
+"cena": "CEN-109 · C20 drone subindo (V05) · nenhuma árvore em volta · V05",
+"acoes": [
+{
+"p": "jmen",
+"vis": true,
+"x": -0.6,
+"z": -1.3,
+"exp": "preocupado"
+}
+],
+"cam": {
+"p": [
+0,
+1.6,
+2.2,
+0,
+7,
+6
+],
+"l": [
+-0.5,
+0.8,
+-1.3,
+0,
+0,
+-6
+],
+"fov": 54,
+"c": "V05"
+},
+"dur": 1.7,
+"t0": 15.98,
+"cap": [
+[
+0.04,
+"Não tinha uma"
+],
+[
+0.82,
+"árvore,"
+]
+]
+},
+{
+"env": "areia",
+"luz": "dia",
+"fx": [
+"calor"
+],
+"cena": "CEN-109 · C22 · o sol forte e o ar tremendo de calor · V02",
+"cam": {
+"p": [
+-0.6,
+0.9,
+2.0,
+-0.4,
+1.0,
+1.6
+],
+"l": [
+6,
+14,
+-30
+],
+"fov": 54,
+"roll": [
+0,
+-5
+],
+"c": "V02"
+},
+"dur": 1.82,
+"t0": 17.68,
+"cap": [
+[
+0.04,
+"elas morreram"
+],
+[
+0.7,
+"de calor."
+]
+],
+"acoes": []
+},
+{
+"env": "areia",
+"luz": "dia",
+"fx": [
+"cobras"
+],
+"cena": "CEN-109 · C25 close · Jadav chora · E05 · V04",
+"acoes": [
+{
+"p": "jmen",
+"vis": true,
+"x": -0.6,
+"z": -1.3,
+"exp": "nervoso",
+"pose": "encolhido",
+"look": 1
+}
+],
+"cam": {
+"p": [
+0.3,
+1.75,
+0.5,
+0.25,
+1.73,
+0.3
+],
+"l": [
+-0.6,
+1.68,
+-1.3
+],
+"fov": 46,
+"c": "V04"
+},
+"dur": 1.32,
+"t0": 19.5,
+"cap": [
+[
+0.04,
+"Ele chorou e"
+]
+]
+},
+{
+"env": "areia",
+"luz": "dia",
+"fx": [
+"limpa"
+],
+"cena": "CEN-109 · C11 · ele decide fazer alguma coisa · E15 · M punho · V04",
+"acoes": [
+{
+"p": "jmen",
+"vis": true,
+"x": -0.6,
+"z": -1.3,
+"exp": "determinado",
+"pose": "punho",
+"look": 1
+}
+],
+"cam": {
+"p": [
+1.2,
+0.8,
+1.2,
+0.9,
+1.0,
+0.9
+],
+"l": [
+-0.6,
+1.3,
+-1.3
+],
+"fov": 50,
+"c": "V04"
+},
+"dur": 2.02,
+"t0": 20.82,
+"cap": [
+[
+0.04,
+"decidiu fazer"
+],
+[
+0.74,
+"alguma coisa."
+]
+]
+},
+{
+"env": "areia",
+"luz": "dia",
+"fx": [
+"muda1"
+],
+"cena": "CEN-109 · C25 close baixo · a primeira muda de bambu (V11) · V04",
+"acoes": [
+{
+"p": "jmen",
+"vis": true,
+"x": -0.1,
+"z": -1.3,
+"exp": "determinado",
+"pose": "segurando",
+"look": 1
+}
+],
+"cam": {
+"p": [
+1.3,
+0.35,
+0.2,
+1.1,
+0.32,
+-0.1
+],
+"l": [
+0.4,
+0.3,
+-1.0
+],
+"fov": 46,
+"c": "V04"
+},
+"dur": 2.72,
+"t0": 22.84,
+"cap": [
+[
+0.04,
+"Pegou umas"
+],
+[
+0.52,
+"mudas de"
+],
+[
+1.0,
+"bambu e"
+],
+[
+1.6,
+"plantou ali."
+]
+]
+},
+{
+"env": "areia",
+"luz": "dia",
+"fx": [
+"mudas"
+],
+"n0": 1,
+"n1": 4,
+"cena": "CEN-109 · C05 travelling · no dia seguinte, mais mudas (V11) · V17",
+"acoes": [
+{
+"p": "jmen",
+"vis": true,
+"x": -0.9,
+"z": -1.3,
+"exp": "feliz",
+"s": 0.85,
+"pose": "segurando",
+"look": 1
+}
+],
+"cam": {
+"p": [
+-1.6,
+1.2,
+2.0,
+0.6,
+1.2,
+2.0
+],
+"l": [
+-0.6,
+0.6,
+-1.2,
+0.6,
+0.6,
+-1.2
+],
+"fov": 52,
+"c": "V17"
+},
+"dur": 1.9,
+"t0": 25.56,
+"cap": [
+[
+0.04,
+"No dia"
+],
+[
+0.3,
+"seguinte,"
+],
+[
+1.04,
+"plantou mais,"
+]
+]
+},
+{
+"env": "areia",
+"luz": "dia",
+"fx": [
+"mudas"
+],
+"n0": 4,
+"n1": 9,
+"cena": "CEN-109 · C07 · e no outro, e no outro: o menino cresce a cada corte (V10) · V07",
+"acoes": [
+{
+"p": "jmen",
+"vis": true,
+"x": -1.0,
+"z": -1.3,
+"exp": "feliz",
+"s": 0.92,
+"look": 1
+},
+{
+"p": "jmen",
+"s": 1.0,
+"exp": "determinado",
+"pose": "segurando",
+"t": 0.96
+}
+],
+"cam": {
+"p": [
+1.6,
+1.4,
+2.4,
+1.4,
+1.4,
+2.1
+],
+"l": [
+-0.2,
+0.7,
+-1.2
+],
+"fov": 52,
+"c": "V07"
+},
+"dur": 1.46,
+"t0": 27.46,
+"cap": [
+[
+0.04,
+"e no outro,"
+],
+[
+0.98,
+"e no outro."
+]
+]
+},
+{
+"env": "areia",
+"luz": "dia",
+"fx": [
+"cresce"
+],
+"cena": "CEN-109 · C19 grua em arco · 30 anos: o sol gira e as árvores sobem do chão (V05) · V03",
+"cam": {
+"p": [
+0,
+4.5,
+9,
+0,
+4.5,
+9
+],
+"l": [
+0,
+1.0,
+-4
+],
+"arc": [
+-25,
+25
+],
+"fov": 56,
+"c": "V03"
+},
+"dur": 4.26,
+"t0": 28.92,
+"cap": [
+[
+0.04,
+"Por 30 anos,"
+],
+[
+1.74,
+"ele regou,"
+],
+[
+2.74,
+"cuidou e"
+],
+[
+3.5,
+"plantou,"
+]
+],
+"acoes": []
+},
+{
+"env": "floresta",
+"luz": "dia",
+"fx": [
+"limpa"
+],
+"cena": "CEN-110 · C17 primeiro plano desfocado · Jadav cuida das plantas, sozinho · E03 · V07",
+"acoes": [
+{
+"p": "jad",
+"vis": true,
+"x": 0.3,
+"z": -1.6,
+"exp": "feliz",
+"pose": "segurando",
+"look": 1
+}
+],
+"cam": {
+"p": [
+-1.4,
+1.2,
+0.6,
+-1.1,
+1.2,
+0.3
+],
+"l": [
+0.2,
+1.0,
+-1.6
+],
+"fov": 50,
+"foco": 2.4,
+"c": "V07"
+},
+"dur": 1.66,
+"t0": 33.18,
+"cap": [
+[
+0.04,
+"sem ninguém"
+],
+[
+0.66,
+"saber."
+]
+]
+},
+{
+"env": "barco",
+"luz": "dia",
+"fx": [
+"limpa"
+],
+"cena": "CEN-111 rio de barco · C05 travelling (V17) · o fotógrafo passa de barco · V17",
+"acoes": [
+{
+"p": "foto",
+"vis": true,
+"x": 0.7,
+"y": 0.3,
+"z": -1.6,
+"s": 0.8,
+"exp": "neutro",
+"look": -1
+}
+],
+"cam": {
+"p": [
+3.8,
+1.5,
+3.5,
+3.6,
+1.5,
+1.5
+],
+"l": [
+0.6,
+0.8,
+-1.2,
+0.4,
+0.8,
+-2.0
+],
+"fov": 52,
+"c": "V17"
+},
+"dur": 2.3,
+"t0": 34.84,
+"cap": [
+[
+0.04,
+"Até que um"
+],
+[
+0.48,
+"fotógrafo,"
+],
+[
+1.14,
+"passando de"
+],
+[
+1.64,
+"barco,"
+]
+]
+},
+{
+"env": "barco",
+"luz": "dia",
+"fx": [
+"limpa"
+],
+"cena": "CEN-111 · C24 por cima do ombro · ele baixa a câmera em choque · E04 · V07",
+"acoes": [
+{
+"p": "foto",
+"vis": true,
+"x": 0.7,
+"y": 0.3,
+"z": -1.6,
+"s": 0.8,
+"exp": "neutro",
+"look": -1
+},
+{
+"p": "foto",
+"exp": "choque",
+"t": 0.34
+}
+],
+"cam": {
+"p": [
+1.9,
+1.95,
+-0.9,
+1.8,
+1.9,
+-1.1
+],
+"l": [
+-6,
+2.2,
+-6
+],
+"fov": 56,
+"c": "V07"
+},
+"dur": 1.48,
+"t0": 37.14,
+"cap": [
+[
+0.04,
+"viu uma"
+],
+[
+0.36,
+"floresta"
+],
+[
+0.78,
+"enorme,"
+]
+]
+},
+{
+"env": "floresta",
+"luz": "dia",
+"fx": [
+"limpa"
+],
+"cena": "CEN-110 · C19 grua em arco · a borda da floresta encontra o rio (onde antes era areia) · V03",
+"cam": {
+"p": [
+34,
+4,
+20,
+34,
+4,
+20
+],
+"l": [
+20,
+3,
+-8
+],
+"arc": [
+-14,
+10
+],
+"fov": 52,
+"c": "V03"
+},
+"dur": 1.86,
+"t0": 38.62,
+"cap": [
+[
+0.04,
+"onde antes só"
+],
+[
+0.76,
+"tinha areia,"
+]
+],
+"acoes": []
+},
+{
+"env": "floresta",
+"luz": "dia",
+"fx": [
+"bicho"
+],
+"bicho": "elefante",
+"cena": "CEN-110 · C17 primeiro plano desfocado · um elefante aparece entre as folhas (V11) · V07",
+"cam": {
+"p": [
+0.4,
+1.4,
+2.4,
+0.2,
+1.4,
+2.1
+],
+"l": [
+-1.2,
+1.2,
+-4.2
+],
+"fov": 50,
+"foco": 6,
+"c": "V07"
+},
+"dur": 2.14,
+"t0": 40.48,
+"cap": [
+[
+0.04,
+"e lá dentro"
+],
+[
+0.58,
+"tinha"
+],
+[
+1.14,
+"elefante,"
+]
+],
+"acoes": []
+},
+{
+"env": "floresta",
+"luz": "dia",
+"fx": [
+"bicho"
+],
+"bicho": "rino",
+"cena": "CEN-110 · C07 · um rinoceronte (V11) · V07",
+"cam": {
+"p": [
+1.6,
+0.8,
+-0.6,
+1.5,
+0.8,
+-0.9
+],
+"l": [
+1.0,
+0.6,
+-3.2
+],
+"fov": 52,
+"c": "V07"
+},
+"dur": 1.2,
+"t0": 42.62,
+"cap": [
+[
+0.04,
+"rinoceronte,"
+]
+],
+"acoes": []
+},
+{
+"env": "floresta",
+"luz": "dia",
+"fx": [
+"bicho"
+],
+"bicho": "tigre",
+"cena": "CEN-110 · C25 close · até um tigre (V11) · V04",
+"cam": {
+"p": [
+-1.8,
+0.8,
+1.0,
+-1.6,
+0.8,
+0.7
+],
+"l": [
+-0.6,
+0.7,
+-2.6
+],
+"fov": 48,
+"c": "V04"
+},
+"dur": 1.12,
+"t0": 43.82,
+"cap": [
+[
+0.04,
+"até tigre."
+]
+],
+"acoes": []
+},
+{
+"env": "floresta",
+"luz": "dia",
+"fx": [
+"bichos"
+],
+"cena": "CEN-110 · C05 travelling · os bichos voltaram: elefante, veado e pássaros · V17",
+"cam": {
+"p": [
+-2.5,
+1.6,
+2.6,
+1.5,
+1.6,
+2.6
+],
+"l": [
+-1.5,
+1.2,
+-4,
+1.5,
+1.2,
+-4
+],
+"fov": 54,
+"c": "V17"
+},
+"dur": 3.3,
+"t0": 44.94,
+"cap": [
+[
+0.04,
+"Os animais"
+],
+[
+0.54,
+"voltaram pra"
+],
+[
+1.28,
+"um lugar que"
+],
+[
+1.92,
+"um menino"
+],
+[
+2.46,
+"construiu,"
+]
+],
+"acoes": []
+},
+{
+"env": "floresta",
+"luz": "dia",
+"fx": [
+"plantaF"
+],
+"cena": "CEN-110 · C07 · Jadav planta mais uma muda, sorrindo · E03 · V07",
+"acoes": [
+{
+"p": "jad",
+"vis": true,
+"x": -0.2,
+"z": -1.3,
+"exp": "feliz",
+"pose": "segurando",
+"look": 1
+}
+],
+"cam": {
+"p": [
+1.3,
+1.1,
+1.0,
+1.1,
+1.05,
+0.8
+],
+"l": [
+0.2,
+0.7,
+-1.3
+],
+"fov": 50,
+"c": "V07"
+},
+"dur": 1.38,
+"t0": 48.24,
+"cap": [
+[
+0.04,
+"muda por"
+],
+[
+0.54,
+"muda,"
+]
+]
+},
+{
+"env": "floresta",
+"luz": "dia",
+"fx": [
+"limpa"
+],
+"cena": "CEN-110 · C21 grua subindo (V04) · pela copa até o céu · E03 · V04",
+"acoes": [
+{
+"p": "jad",
+"vis": true,
+"x": 0,
+"z": -1.6,
+"exp": "feliz",
+"pose": "acenando"
+}
+],
+"cam": {
+"p": [
+0.4,
+1.3,
+1.4,
+0.8,
+16,
+8
+],
+"l": [
+0,
+1.0,
+-1.6,
+0,
+2,
+-14
+],
+"fov": 54,
+"c": "V04"
+},
+"dur": 2.18,
+"t0": 49.62,
+"cap": [
+[
+0.04,
+"e ele"
+],
+[
+0.2,
+"continua"
+],
+[
+0.7,
+"plantando até"
+],
+[
+1.44,
+"hoje."
+]
+]
+}
+]

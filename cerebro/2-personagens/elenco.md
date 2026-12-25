@@ -189,3 +189,6 @@ Peças novas do motor: objetos 3D `jato()` (avião de passageiros genérico), `n
 
 ## Elenco de "3 dias no fundo do mar" (roteiro 42)
 - **Harrison**: cozinheiro do rebocador, camiseta branca e cabelo curto escuro; passa o vídeo com água até o peito dentro da bolha de ar. **Mergulhador**: roupa de neoprene preta (`peito: 'neoprene'`) e capacete amarelo com lanterna. Fichas: `fichas/mar-*.png`.
+
+## Elenco de "O homem que plantou uma floresta" (roteiro 31)
+- **Jadav menino** (16 anos, camiseta branca, cabelo curto), **Jadav adulto** (camisa xadrez verde, lenço branco amarrado na testa, cabelo novo `lenco`, bigode) e o **fotógrafo** (colete bege, câmera, grisalho). Animais da floresta em recorte 2D de 4 patas (`bicho(tipo)`: elefante, rinoceronte, tigre, veado). Fichas: `fichas/flo-*.png`.

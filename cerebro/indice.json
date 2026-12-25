@@ -1,6 +1,6 @@
 {
  "gerado_por": "7-motor/ferramentas/gerar_biblioteca_visual.py",
- "total": 303,
+ "total": 307,
  "itens": [
   {
    "codigo": "PER-astro-pipo",
@@ -406,6 +406,48 @@
    "imagens": [
     "biblioteca-visual/personagens/fantasma-vigia.png",
     "2-personagens/fichas/fantasma-vigia.png"
+   ]
+  },
+  {
+   "codigo": "PER-flo-jmen",
+   "tipo": "personagem",
+   "nome": "Jadav menino",
+   "projeto": "flo",
+   "descricao": "papel: Jadav aos 16 anos (roteiro 31; desenho original) · cor: #F4F2EC · esc: #C8C4BA · exp: neutro · pose: parado · hair: curto",
+   "docs": [
+    "2-personagens/elenco.md"
+   ],
+   "imagens": [
+    "biblioteca-visual/personagens/flo-jmen.png",
+    "2-personagens/fichas/flo-jmen.png"
+   ]
+  },
+  {
+   "codigo": "PER-flo-jad",
+   "tipo": "personagem",
+   "nome": "Jadav adulto",
+   "projeto": "flo",
+   "descricao": "papel: Jadav adulto, o homem da floresta · cor: #3E8A4A · esc: #2A6A34 · exp: feliz · pose: parado · hair: lenco · peito: xadrez · bigode: #1e1612",
+   "docs": [
+    "2-personagens/elenco.md"
+   ],
+   "imagens": [
+    "biblioteca-visual/personagens/flo-jad.png",
+    "2-personagens/fichas/flo-jad.png"
+   ]
+  },
+  {
+   "codigo": "PER-flo-foto",
+   "tipo": "personagem",
+   "nome": "Fotógrafo",
+   "projeto": "flo",
+   "descricao": "papel: fotógrafo de barco (colete bege, câmera) · cor: #5A7AA0 · esc: #3E5A80 · exp: neutro · pose: segurando · hair: grisalho · peito: colete · prop: camera",
+   "docs": [
+    "2-personagens/elenco.md"
+   ],
+   "imagens": [
+    "biblioteca-visual/personagens/flo-foto.png",
+    "2-personagens/fichas/flo-foto.png"
    ]
   },
   {
@@ -2180,7 +2222,8 @@
     "5-referencias/quadros-chave/02-arvore-1guerra/s10_m_f0964.jpg",
     "4-cenarios/miniaturas/CEN-103N_cabine-noite.jpg",
     "4-cenarios/miniaturas/CEN-103_cabine-do-aviao.jpg",
-    "4-cenarios/miniaturas/CEN-104_janela-em-corte.jpg"
+    "4-cenarios/miniaturas/CEN-104_janela-em-corte.jpg",
+    "4-cenarios/miniaturas/CEN-109_banco-de-areia.jpg"
    ],
    "referencia": "5-referencias/folhas-de-contato/02-arvore-1guerra/",
    "nota_imagem": "primeira imagem = quadro do vídeo ORIGINAL (referência principal); as outras = nossas peças do motor"
@@ -2195,6 +2238,8 @@
    ],
    "imagens": [
     "5-referencias/quadros-chave/02-arvore-1guerra/s05_m_f0787.jpg",
+    "4-cenarios/miniaturas/CEN-110_floresta-densa.jpg",
+    "4-cenarios/miniaturas/CEN-111_rio-de-barco.jpg",
     "4-cenarios/miniaturas/CEN-112_tunel-da-mina.jpg",
     "4-cenarios/miniaturas/CEN-113_abrigo-subterraneo.jpg",
     "4-cenarios/miniaturas/CEN-114_deserto-torre-de-resgate.jpg",
@@ -3275,6 +3320,16 @@
    "tipo": "efeito",
    "nome": "Sol, calor e degradê de bolinhas",
    "descricao": "Raios de sol em setas descendo (V05) que param na faixa preta, cola que gruda (V09), borda que esquenta em vermelho e deforma o vidro (tremor), bolinhas que surgem em fileiras (V11) e viram degradê suave · Calor, materiais, vidro, explicação de engenharia",
+   "docs": [
+    "4-cenarios/06-objetos-e-elementos.md#Efeitos (VFX)"
+   ],
+   "imagens": []
+  },
+  {
+   "codigo": "FX34",
+   "tipo": "efeito",
+   "nome": "Mudas que crescem e bichos que surgem",
+   "descricao": "Mudas de bambu brotam em fileiras (V11), árvores sobem de escala até virar floresta (V05); animais de 4 patas recortados 2D aparecem com pop (V11) e sempre viram para a câmera · Natureza, plantar, passagem do tempo, animais",
    "docs": [
     "4-cenarios/06-objetos-e-elementos.md#Efeitos (VFX)"
    ],

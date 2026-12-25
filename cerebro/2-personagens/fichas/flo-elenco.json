@@ -1,0 +1,36 @@
+[
+ {
+  "id": "jmen",
+  "nome": "Jadav menino",
+  "papel": "Jadav aos 16 anos (roteiro 31; desenho original)",
+  "cor": "#F4F2EC",
+  "esc": "#C8C4BA",
+  "exp": "neutro",
+  "pose": "parado",
+  "hair": "curto"
+ },
+ {
+  "id": "jad",
+  "nome": "Jadav adulto",
+  "papel": "Jadav adulto, o homem da floresta",
+  "cor": "#3E8A4A",
+  "esc": "#2A6A34",
+  "exp": "feliz",
+  "pose": "parado",
+  "hair": "lenco",
+  "peito": "xadrez",
+  "bigode": "#1e1612"
+ },
+ {
+  "id": "foto",
+  "nome": "Fotógrafo",
+  "papel": "fotógrafo de barco (colete bege, câmera)",
+  "cor": "#5A7AA0",
+  "esc": "#3E5A80",
+  "exp": "neutro",
+  "pose": "segurando",
+  "hair": "grisalho",
+  "peito": "colete",
+  "prop": "camera"
+ }
+]
