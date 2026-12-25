@@ -1,6 +1,6 @@
 {
  "gerado_por": "7-motor/ferramentas/gerar_biblioteca_visual.py",
- "total": 350,
+ "total": 358,
  "itens": [
   {
    "codigo": "PER-arr-nina",
@@ -1459,6 +1459,90 @@
    ]
   },
   {
+   "codigo": "PER-tre-tom",
+   "tipo": "personagem",
+   "nome": "Tom",
+   "projeto": "tre",
+   "descricao": "papel: soldado de farda cáqui genérica (roteiro 45; quepe de pano, sem insígnia; desenho original) · cor: #9A8A5A · esc: #6E6038 · exp: feliz · pose: parado · hair: quepe · peito: farda",
+   "docs": [
+    "2-personagens/elenco.md"
+   ],
+   "imagens": [
+    "biblioteca-visual/personagens/tre-tom.png",
+    "2-personagens/fichas/tre-tom.png"
+   ]
+  },
+  {
+   "codigo": "PER-tre-karl",
+   "tipo": "personagem",
+   "nome": "Karl",
+   "projeto": "tre",
+   "descricao": "papel: soldado do outro lado (farda cinza genérica, capacete de ponta, bigode; sem insígnia) · cor: #7A8088 · esc: #565C64 · exp: feliz · pose: parado · hair: pickel · peito: farda · bigode: #4a3a2a",
+   "docs": [
+    "2-personagens/elenco.md"
+   ],
+   "imagens": [
+    "biblioteca-visual/personagens/tre-karl.png",
+    "2-personagens/fichas/tre-karl.png"
+   ]
+  },
+  {
+   "codigo": "PER-tre-s1",
+   "tipo": "personagem",
+   "nome": "Soldado cáqui",
+   "projeto": "tre",
+   "descricao": "papel: coro do lado do Tom · cor: #A0905E · esc: #74663C · exp: neutro · pose: parado · hair: quepe · peito: farda",
+   "docs": [
+    "2-personagens/elenco.md"
+   ],
+   "imagens": [
+    "biblioteca-visual/personagens/tre-s1.png",
+    "2-personagens/fichas/tre-s1.png"
+   ]
+  },
+  {
+   "codigo": "PER-tre-s2",
+   "tipo": "personagem",
+   "nome": "Soldado cinza",
+   "projeto": "tre",
+   "descricao": "papel: coro do lado do Karl · cor: #848A92 · esc: #5E646C · exp: neutro · pose: parado · hair: pickel · peito: farda",
+   "docs": [
+    "2-personagens/elenco.md"
+   ],
+   "imagens": [
+    "biblioteca-visual/personagens/tre-s2.png",
+    "2-personagens/fichas/tre-s2.png"
+   ]
+  },
+  {
+   "codigo": "PER-tre-s3",
+   "tipo": "personagem",
+   "nome": "Soldado cáqui 2",
+   "projeto": "tre",
+   "descricao": "papel: coro · cor: #94845A · esc: #6A5C36 · exp: neutro · pose: parado · hair: quepe · peito: farda",
+   "docs": [
+    "2-personagens/elenco.md"
+   ],
+   "imagens": [
+    "biblioteca-visual/personagens/tre-s3.png",
+    "2-personagens/fichas/tre-s3.png"
+   ]
+  },
+  {
+   "codigo": "PER-tre-s4",
+   "tipo": "personagem",
+   "nome": "Soldado cinza 2",
+   "projeto": "tre",
+   "descricao": "papel: coro · cor: #7E848C · esc: #585E66 · exp: neutro · pose: parado · hair: pickel · peito: farda · bigode: #3a2e22",
+   "docs": [
+    "2-personagens/elenco.md"
+   ],
+   "imagens": [
+    "biblioteca-visual/personagens/tre-s4.png",
+    "2-personagens/fichas/tre-s4.png"
+   ]
+  },
+  {
    "codigo": "PER-urso-wojtek",
    "tipo": "personagem",
    "nome": "Wojtek",
@@ -2806,7 +2890,9 @@
     "4-cenarios/miniaturas/CEN-144_vitrine.jpg",
     "4-cenarios/miniaturas/CEN-145_amanhecer-no-mar.jpg",
     "4-cenarios/miniaturas/CEN-146_aviao-em-raio-x.jpg",
-    "4-cenarios/miniaturas/CEN-147_laboratorio-de-testes.jpg"
+    "4-cenarios/miniaturas/CEN-147_laboratorio-de-testes.jpg",
+    "4-cenarios/miniaturas/CEN-148_trincheira-no-inverno.jpg",
+    "4-cenarios/miniaturas/CEN-149_terra-de-ninguem-com-neve.jpg"
    ],
    "referencia": "5-referencias/folhas-de-contato/02-arvore-1guerra/"
   },
@@ -3920,6 +4006,26 @@
    "tipo": "efeito",
    "nome": "Testes de resistência",
    "descricao": "Canhão de ar atira a caixa contra a placa de aço (V08, tremor, poeira), forno com chamas que crescem (V05), queda no mar com bolhas e o apito de sonar em ondas que se abrem (V11) · Mostrar que algo é forte, ciência, laboratório",
+   "docs": [
+    "4-cenarios/06-objetos-e-elementos.md#Efeitos (VFX)"
+   ],
+   "imagens": []
+  },
+  {
+   "codigo": "FX43",
+   "tipo": "efeito",
+   "nome": "Velinhas e canção ao longe",
+   "descricao": "Velinhas e arvorezinhas com luzinhas acendem uma a uma no parapeito (V11, pop), notas musicais desenhadas (sem letras) sobem e somem acima de quem canta · Natal, paz, momentos de emoção, música",
+   "docs": [
+    "4-cenarios/06-objetos-e-elementos.md#Efeitos (VFX)"
+   ],
+   "imagens": []
+  },
+  {
+   "codigo": "FX44",
+   "tipo": "efeito",
+   "nome": "Gelo rachando e revezamento",
+   "descricao": "Rachaduras escuras se abrem em sequência embaixo do time (V04, tremor) e a água escura cresce (V05); a caixa voa de um trenó para o outro em arco (V05) · Perigo, travessia, revezamento, entrega",
    "docs": [
     "4-cenarios/06-objetos-e-elementos.md#Efeitos (VFX)"
    ],

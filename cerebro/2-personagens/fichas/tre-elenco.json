@@ -1,0 +1,70 @@
+[
+ {
+  "id": "tom",
+  "nome": "Tom",
+  "papel": "soldado de farda cáqui genérica (roteiro 45; quepe de pano, sem insígnia; desenho original)",
+  "cor": "#9A8A5A",
+  "esc": "#6E6038",
+  "exp": "feliz",
+  "pose": "parado",
+  "hair": "quepe",
+  "peito": "farda"
+ },
+ {
+  "id": "karl",
+  "nome": "Karl",
+  "papel": "soldado do outro lado (farda cinza genérica, capacete de ponta, bigode; sem insígnia)",
+  "cor": "#7A8088",
+  "esc": "#565C64",
+  "exp": "feliz",
+  "pose": "parado",
+  "hair": "pickel",
+  "peito": "farda",
+  "bigode": "#4a3a2a"
+ },
+ {
+  "id": "s1",
+  "nome": "Soldado cáqui",
+  "papel": "coro do lado do Tom",
+  "cor": "#A0905E",
+  "esc": "#74663C",
+  "exp": "neutro",
+  "pose": "parado",
+  "hair": "quepe",
+  "peito": "farda"
+ },
+ {
+  "id": "s2",
+  "nome": "Soldado cinza",
+  "papel": "coro do lado do Karl",
+  "cor": "#848A92",
+  "esc": "#5E646C",
+  "exp": "neutro",
+  "pose": "parado",
+  "hair": "pickel",
+  "peito": "farda"
+ },
+ {
+  "id": "s3",
+  "nome": "Soldado cáqui 2",
+  "papel": "coro",
+  "cor": "#94845A",
+  "esc": "#6A5C36",
+  "exp": "neutro",
+  "pose": "parado",
+  "hair": "quepe",
+  "peito": "farda"
+ },
+ {
+  "id": "s4",
+  "nome": "Soldado cinza 2",
+  "papel": "coro",
+  "cor": "#7E848C",
+  "esc": "#585E66",
+  "exp": "neutro",
+  "pose": "parado",
+  "hair": "pickel",
+  "peito": "farda",
+  "bigode": "#3a2e22"
+ }
+]

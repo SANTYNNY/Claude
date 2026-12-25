@@ -216,3 +216,9 @@ Peças novas do motor: objetos 3D `jato()` (avião de passageiros genérico), `n
 
 ## Elenco de "A caixa-preta é laranja" (roteiro 44)
 - **Lia**: investigadora, macacão azul-marinho, coque escuro, lanterna. **Rafa**: cientista do laboratório, jaleco branco, cabelo curto, óculos redondos (`oc`). Fichas: `fichas/cai-*.png`.
+
+## Elenco de "A trégua de Natal de 1914" (roteiro 45)
+- **Tom**: farda cáqui genérica, quepe de pano (`quepe`). **Karl**: farda cinza genérica, capacete de ponta (`pickel`), bigode. Soldados do coro dos dois lados. Sem insígnias e sem armas. Prop novo `choco` (barra de chocolate sem marca). Fichas: `fichas/tre-*.png`.
+
+## Elenco de "O cachorro que salvou uma cidade" (roteiro 46)
+- **Togo**: husky pequeno preto e cinza, peito e focinho brancos, arreio vermelho (`arreio:true`), 4 patas. **Balto**: husky maior, preto. Time de huskies (cinza, marrom, claro). **Estátua do Balto** em bronze. **Seppala** e **outro condutor**: parka com capuz de pelo (campo novo `capuz`). **A doutora**: casaco vermelho com botões, coque. Prop novo `caixote` (caixa de madeira do remédio, sem letras). Fichas: `fichas/tog-*.png`.

@@ -1,0 +1,1474 @@
+[
+{
+"env": "terraD",
+"luz": "dia",
+"fx": [
+"bolaQ"
+],
+"cena": "CEN-149 · C16 lente aberta, câmera baixa (V02) · a bola de couro quica na neve (V09) · V02",
+"bx0": -0.5,
+"bx1": 0.5,
+"cam": {
+"p": [
+-0.3,
+1.7,
+-6.3,
+0.3,
+1.7,
+-6.5
+],
+"l": [
+0,
+1.9,
+-8
+],
+"fov": 60,
+"c": "V02"
+},
+"dur": 1.6,
+"t0": 0.0,
+"cap": [
+[
+0,
+"No meio da"
+],
+[
+0.5,
+"Primeira"
+],
+[
+0.86,
+"Guerra…"
+]
+],
+"acoes": []
+},
+{
+"env": "terraD",
+"luz": "dia",
+"fx": [
+"bolaQ"
+],
+"cena": "CEN-149 · C07 (V07) · soldados dos dois lados frente a frente, sorrindo · E03 · V07",
+"acoes": [
+{
+"p": "s1",
+"vis": true,
+"x": -0.6,
+"y": 1.5,
+"z": -8.6,
+"exp": "feliz",
+"look": 1
+},
+{
+"p": "s2",
+"vis": true,
+"x": 0.6,
+"y": 1.5,
+"z": -8.8,
+"exp": "feliz",
+"look": -1
+}
+],
+"cam": {
+"p": [
+0,
+2.9,
+-5.0,
+0,
+2.85,
+-5.3
+],
+"l": [
+0,
+2.55,
+-8.7
+],
+"fov": 52,
+"c": "V07"
+},
+"dur": 1.38,
+"t0": 1.6,
+"cap": [
+[
+0.04,
+"os inimigos"
+],
+[
+0.5,
+"pararam tudo"
+]
+]
+},
+{
+"env": "terraD",
+"luz": "dia",
+"fx": [
+"chute"
+],
+"cena": "CEN-149 · C05 travelling (V17) · o chute: a bola voa (V05) · V17",
+"ch": 0.2,
+"bA": [
+-0.8,
+-8.4
+],
+"bB": [
+1.6,
+-9.0
+],
+"acoes": [
+{
+"p": "s1",
+"vis": true,
+"x": -0.8,
+"y": 1.5,
+"z": -8.4,
+"exp": "feliz",
+"look": 1,
+"pose": "comemora"
+},
+{
+"p": "s2",
+"vis": true,
+"x": 1.5,
+"y": 1.5,
+"z": -9.0,
+"exp": "espanto",
+"look": -1
+}
+],
+"cam": {
+"p": [
+-1.2,
+2.7,
+-4.6,
+0.2,
+2.7,
+-4.8
+],
+"l": [
+-0.6,
+2.4,
+-8.6,
+0.8,
+2.4,
+-8.8
+],
+"fov": 54,
+"c": "V17"
+},
+"dur": 1.44,
+"t0": 2.98,
+"cap": [
+[
+0.04,
+"pra jogar"
+],
+[
+0.56,
+"bola."
+]
+]
+},
+{
+"env": "trinchN",
+"luz": "noite",
+"fx": [
+"velasT"
+],
+"cena": "CEN-148 · C20 drone (V05) · as duas trincheiras na noite de inverno, neve caindo · V05",
+"cam": {
+"p": [
+2.5,
+4.2,
+3.5,
+2.0,
+5.5,
+1.5
+],
+"l": [
+0,
+1.6,
+-9
+],
+"fov": 52,
+"c": "V05"
+},
+"dur": 2.68,
+"t0": 4.42,
+"cap": [
+[
+0.04,
+"Natal de"
+],
+[
+0.74,
+"1914."
+]
+],
+"acoes": []
+},
+{
+"env": "trinchN",
+"luz": "noite",
+"fx": [
+"limpa"
+],
+"cena": "CEN-148 · C04 descendo (V05) · Tom encolhido de frio na trincheira · E05 · V05",
+"acoes": [
+{
+"p": "tom",
+"vis": true,
+"x": 0,
+"y": 0.4,
+"z": -0.45,
+"exp": "preocupado",
+"look": 1,
+"pose": "encolhido"
+}
+],
+"cam": {
+"p": [
+0.9,
+2.8,
+2.2,
+0.8,
+2.0,
+1.8
+],
+"l": [
+0,
+1.8,
+-0.5,
+0,
+1.6,
+-0.5
+],
+"fov": 50,
+"c": "V05"
+},
+"dur": 2.98,
+"t0": 7.1,
+"cap": [
+[
+0.04,
+"Os soldados"
+],
+[
+0.56,
+"estavam há"
+],
+[
+1.28,
+"meses nas"
+],
+[
+1.96,
+"trincheiras,"
+]
+]
+},
+{
+"env": "trinchN",
+"luz": "noite",
+"fx": [
+"limpa"
+],
+"cena": "CEN-148 · C16 câmera baixa · a lama e as tábuas do chão · V02",
+"acoes": [
+{
+"p": "tom",
+"vis": true,
+"x": 0,
+"y": 0.4,
+"z": -0.45,
+"exp": "preocupado",
+"look": 1,
+"pose": "encolhido"
+}
+],
+"cam": {
+"p": [
+1.1,
+0.3,
+1.5,
+1.0,
+0.3,
+1.3
+],
+"l": [
+0.2,
+0.45,
+-0.3
+],
+"fov": 58,
+"c": "V02"
+},
+"dur": 0.82,
+"t0": 10.08,
+"cap": [
+[
+0.04,
+"na lama,"
+]
+]
+},
+{
+"env": "trinchN",
+"luz": "noite",
+"fx": [
+"limpa"
+],
+"cena": "CEN-148 · C25 close (V04) · o frio · E05 · V04",
+"acoes": [
+{
+"p": "tom",
+"vis": true,
+"x": 0,
+"y": 0.4,
+"z": -0.45,
+"exp": "nervoso",
+"look": 1,
+"pose": "encolhido"
+}
+],
+"cam": {
+"p": [
+0.35,
+2.05,
+0.75,
+0.32,
+2.02,
+0.55
+],
+"l": [
+0,
+1.95,
+-0.45
+],
+"fov": 44,
+"c": "V04"
+},
+"dur": 0.96,
+"t0": 10.9,
+"cap": [
+[
+0.04,
+"no frio,"
+]
+]
+},
+{
+"env": "trinchN",
+"luz": "noite",
+"fx": [
+"limpa"
+],
+"cena": "CEN-148 · C02 push-in (V04) · por cima dos sacos de areia: o inimigo a poucos metros · V04",
+"cam": {
+"p": [
+0,
+2.2,
+0.2,
+0,
+2.2,
+-1.6
+],
+"l": [
+0,
+1.9,
+-18
+],
+"fov": 46,
+"c": "V04"
+},
+"dur": 2.2,
+"t0": 11.86,
+"cap": [
+[
+0.04,
+"a poucos"
+],
+[
+0.56,
+"metros do"
+],
+[
+1.24,
+"inimigo."
+]
+],
+"acoes": []
+},
+{
+"env": "trinchN",
+"luz": "noite",
+"fx": [
+"limpa"
+],
+"cena": "CEN-148 · C07 · Tom espia por cima do parapeito · E18 · V07",
+"acoes": [
+{
+"p": "tom",
+"vis": true,
+"x": 0,
+"y": 0.6,
+"z": -0.45,
+"exp": "desconfiado",
+"look": -1
+}
+],
+"cam": {
+"p": [
+0.5,
+2.45,
+-2.5,
+0.45,
+2.42,
+-2.3
+],
+"l": [
+0,
+2.25,
+-0.45
+],
+"fov": 46,
+"c": "V07"
+},
+"dur": 1.46,
+"t0": 14.06,
+"cap": [
+[
+0.04,
+"Na véspera de"
+],
+[
+0.74,
+"Natal,"
+]
+]
+},
+{
+"env": "trinchN",
+"luz": "noite",
+"fx": [
+"velas"
+],
+"cena": "CEN-148 · C05 travelling (V17) · do outro lado, velinhas acendem uma a uma (V11) · V17",
+"v0": 0.15,
+"vd": 0.16,
+"cam": {
+"p": [
+-3,
+2.4,
+-14.6,
+3,
+2.4,
+-14.6
+],
+"l": [
+-3,
+1.95,
+-18,
+3,
+1.95,
+-18
+],
+"fov": 48,
+"c": "V17"
+},
+"dur": 2.82,
+"t0": 15.52,
+"cap": [
+[
+0.04,
+"de um lado,"
+],
+[
+0.74,
+"começaram a"
+],
+[
+1.34,
+"aparecer"
+],
+[
+1.74,
+"velinhas."
+]
+],
+"acoes": []
+},
+{
+"env": "trinchN",
+"luz": "noite",
+"fx": [
+"velasT"
+],
+"cena": "CEN-148 · C25 close · uma arvorezinha com luzinhas · V04",
+"cam": {
+"p": [
+-6.1,
+2.2,
+-16.9,
+-6.15,
+2.15,
+-17.1
+],
+"l": [
+-6.25,
+2.1,
+-17.95
+],
+"fov": 40,
+"c": "V04"
+},
+"dur": 0.68,
+"t0": 18.34,
+"cap": [
+[
+0.04,
+"Arvorezinhas."
+]
+],
+"acoes": []
+},
+{
+"env": "trinchN",
+"luz": "noite",
+"fx": [
+"cantam"
+],
+"cena": "CEN-148 · C07 (V07) · Karl canta Noite Feliz, notas no ar · E03 · V07",
+"canta": "karl",
+"acoes": [
+{
+"p": "karl",
+"vis": true,
+"x": 0,
+"y": 0.4,
+"z": -18.6,
+"exp": "feliz",
+"look": -1,
+"pose": "parado"
+}
+],
+"cam": {
+"p": [
+0.5,
+2.35,
+-16.3,
+0.45,
+2.32,
+-16.6
+],
+"l": [
+0,
+2.2,
+-18.6
+],
+"fov": 48,
+"c": "V07"
+},
+"dur": 3.3,
+"t0": 19.02,
+"cap": [
+[
+0.04,
+"E uma música:"
+],
+[
+1.86,
+"Noite Feliz."
+]
+]
+},
+{
+"env": "trinchN",
+"luz": "noite",
+"fx": [
+"velasT"
+],
+"cena": "CEN-148 · C02 push-in · Tom escuta em silêncio · E18 · V04",
+"acoes": [
+{
+"p": "tom",
+"vis": true,
+"x": 0,
+"y": 0.4,
+"z": -0.45,
+"exp": "desconfiado",
+"look": 1
+}
+],
+"cam": {
+"p": [
+0.4,
+2.0,
+1.9,
+0.3,
+2.0,
+1.3
+],
+"l": [
+0,
+1.9,
+-0.45
+],
+"fov": 48,
+"c": "V04"
+},
+"dur": 2.7,
+"t0": 22.32,
+"cap": [
+[
+0.04,
+"Do outro"
+],
+[
+0.46,
+"lado,"
+],
+[
+1.18,
+"depois de um"
+],
+[
+1.64,
+"silêncio…"
+]
+]
+},
+{
+"env": "trinchN",
+"luz": "noite",
+"fx": [
+"cantam"
+],
+"cena": "CEN-148 · C24 por cima do ombro (V07) · Tom e os colegas cantam de volta · E13 · V07",
+"canta": "tom",
+"acoes": [
+{
+"p": "tom",
+"vis": true,
+"x": 0,
+"y": 0.4,
+"z": -0.45,
+"exp": "alivio",
+"look": 1
+},
+{
+"p": "s1",
+"vis": true,
+"x": -1.0,
+"y": 0.4,
+"z": -0.4,
+"exp": "alivio",
+"look": 1
+},
+{
+"p": "s3",
+"vis": true,
+"x": 1.0,
+"y": 0.4,
+"z": -0.4,
+"exp": "alivio",
+"look": -1
+}
+],
+"cam": {
+"p": [
+0.2,
+2.25,
+1.9,
+0.1,
+2.2,
+1.6
+],
+"l": [
+0,
+2.0,
+-0.45
+],
+"fov": 54,
+"c": "V07"
+},
+"dur": 1.51,
+"t0": 25.02,
+"cap": [
+[
+0.04,
+"eles cantaram"
+],
+[
+0.66,
+"de volta."
+]
+]
+},
+{
+"env": "terraD",
+"luz": "dia",
+"fx": [
+"limpa"
+],
+"trans": "flash",
+"cena": "CEN-149 · C20 drone (V05) · no dia seguinte, a terra de ninguém coberta de neve · V05",
+"cam": {
+"p": [
+-3,
+6,
+4,
+-2,
+7.5,
+2
+],
+"l": [
+0,
+1.5,
+-9
+],
+"fov": 52,
+"c": "V05"
+},
+"dur": 1.25,
+"t0": 26.53,
+"cap": [
+[
+0.04,
+"No dia"
+],
+[
+0.57,
+"seguinte,"
+]
+],
+"acoes": []
+},
+{
+"env": "terraD",
+"luz": "dia",
+"fx": [
+"limpa"
+],
+"cena": "CEN-149 · C02 push-in · um soldado sobe com as mãos levantadas, sem arma (V04) · E15 · V04",
+"acoes": [
+{
+"p": "karl",
+"vis": true,
+"x": 0,
+"y": 0.4,
+"z": -18.8,
+"exp": "determinado",
+"look": -1,
+"pose": "erguendo"
+},
+{
+"p": "karl",
+"y2": 1.5,
+"dy2": 0.9,
+"t": 0.46
+}
+],
+"cam": {
+"p": [
+0.6,
+2.8,
+-13.5,
+0.5,
+2.7,
+-14.6
+],
+"l": [
+0,
+2.6,
+-18.6
+],
+"fov": 48,
+"c": "V04"
+},
+"dur": 1.74,
+"t0": 27.78,
+"cap": [
+[
+0.04,
+"um soldado"
+],
+[
+0.48,
+"levantou as"
+],
+[
+1.2,
+"mãos e"
+]
+]
+},
+{
+"env": "terraD",
+"luz": "dia",
+"fx": [
+"limpa"
+],
+"cena": "CEN-149 · C05 travelling (V17) · ele anda pela neve (M02, V05) · V17",
+"acoes": [
+{
+"p": "karl",
+"vis": true,
+"x": 0,
+"y": 1.5,
+"z": -16.2,
+"exp": "determinado",
+"look": -1,
+"pose": "erguendo",
+"walk": true,
+"vz": 1.1
+}
+],
+"cam": {
+"p": [
+2.2,
+2.9,
+-12,
+2.0,
+2.9,
+-10.4
+],
+"l": [
+0,
+2.5,
+-16,
+0,
+2.5,
+-14.4
+],
+"fov": 50,
+"c": "V17"
+},
+"dur": 2.46,
+"t0": 29.52,
+"cap": [
+[
+0.04,
+"saiu da"
+],
+[
+0.54,
+"trincheira,"
+],
+[
+1.34,
+"sem arma."
+]
+]
+},
+{
+"env": "terraD",
+"luz": "dia",
+"fx": [
+"limpa"
+],
+"cena": "CEN-149 · C25 close (V04) · ninguém atirou: Tom olha, sem acreditar · E04 · V04",
+"acoes": [
+{
+"p": "tom",
+"vis": true,
+"x": 0,
+"y": 0.6,
+"z": -0.45,
+"exp": "espanto",
+"look": -1
+}
+],
+"cam": {
+"p": [
+0.3,
+2.45,
+-2.3,
+0.28,
+2.43,
+-2.05
+],
+"l": [
+0,
+2.3,
+-0.45
+],
+"fov": 44,
+"c": "V04"
+},
+"dur": 1.36,
+"t0": 31.98,
+"cap": [
+[
+0.04,
+"Ninguém"
+],
+[
+0.42,
+"atirou."
+]
+]
+},
+{
+"env": "terraD",
+"luz": "dia",
+"fx": [
+"limpa"
+],
+"cena": "CEN-149 · C20 drone · os dois lados vão saindo e se encontram no meio (M02, V05) · V05",
+"acoes": [
+{
+"p": "s1",
+"vis": true,
+"x": -1.4,
+"y": 1.5,
+"z": -5.5,
+"walk": true,
+"vz": -0.8,
+"look": 1
+},
+{
+"p": "s3",
+"vis": true,
+"x": -0.4,
+"y": 1.5,
+"z": -5.0,
+"walk": true,
+"vz": -0.8,
+"look": 1
+},
+{
+"p": "s2",
+"vis": true,
+"x": 0.6,
+"y": 1.5,
+"z": -12.5,
+"walk": true,
+"vz": 0.8,
+"look": -1
+},
+{
+"p": "s4",
+"vis": true,
+"x": 1.5,
+"y": 1.5,
+"z": -13.0,
+"walk": true,
+"vz": 0.8,
+"look": -1
+}
+],
+"cam": {
+"p": [
+0.3,
+4.2,
+-1.8,
+0.2,
+4.6,
+-2.6
+],
+"l": [
+0,
+1.7,
+-10
+],
+"fov": 54,
+"c": "V05"
+},
+"dur": 2.7,
+"t0": 33.34,
+"cap": [
+[
+0.04,
+"Aos poucos,"
+],
+[
+0.96,
+"os dois lados"
+],
+[
+1.62,
+"foram saindo."
+]
+]
+},
+{
+"env": "terraD",
+"luz": "dia",
+"fx": [
+"limpa"
+],
+"cena": "CEN-149 · C19 grua em arco (V03) · Tom e Karl apertam as mãos · E03 · V03",
+"acoes": [
+{
+"p": "tom",
+"vis": true,
+"x": -0.5,
+"y": 1.5,
+"z": -9,
+"exp": "feliz",
+"look": 1,
+"pose": "apontando"
+},
+{
+"p": "karl",
+"vis": true,
+"x": 0.5,
+"y": 1.5,
+"z": -9,
+"exp": "feliz",
+"look": -1,
+"pose": "apontando"
+}
+],
+"cam": {
+"p": [
+0,
+2.9,
+-6.6,
+0,
+2.9,
+-6.6
+],
+"l": [
+0,
+2.6,
+-9
+],
+"arc": [
+-20,
+18
+],
+"fov": 48,
+"c": "V03"
+},
+"dur": 1.26,
+"t0": 36.04,
+"cap": [
+[
+0.04,
+"Apertaram as"
+],
+[
+0.7,
+"mãos,"
+]
+]
+},
+{
+"env": "terraD",
+"luz": "dia",
+"fx": [
+"limpa"
+],
+"cena": "CEN-149 · C07 · trocam chocolate · E03 · V07",
+"acoes": [
+{
+"p": "tom",
+"vis": true,
+"x": -0.45,
+"y": 1.5,
+"z": -9,
+"exp": "feliz",
+"look": 1,
+"pose": "segurando",
+"prop": "choco"
+},
+{
+"p": "karl",
+"vis": true,
+"x": 0.45,
+"y": 1.5,
+"z": -9,
+"exp": "feliz",
+"look": -1
+}
+],
+"cam": {
+"p": [
+0,
+2.9,
+-6.6,
+0,
+2.88,
+-6.85
+],
+"l": [
+0,
+2.6,
+-9
+],
+"fov": 50,
+"c": "V07"
+},
+"dur": 2.22,
+"t0": 37.3,
+"cap": [
+[
+0.04,
+"trocaram"
+],
+[
+0.38,
+"chocolate,"
+],
+[
+1.38,
+"cigarro,"
+]
+]
+},
+{
+"env": "terraD",
+"luz": "dia",
+"fx": [
+"limpa"
+],
+"cena": "CEN-149 · C25 close · e botões da farda · E03 · V04",
+"acoes": [
+{
+"p": "karl",
+"vis": true,
+"x": 0.45,
+"y": 1.5,
+"z": -9,
+"exp": "feliz",
+"look": -1,
+"pose": "segurando"
+},
+{
+"p": "tom",
+"vis": true,
+"x": -0.45,
+"y": 1.5,
+"z": -9,
+"exp": "feliz",
+"look": 1
+}
+],
+"cam": {
+"p": [
+0.4,
+3.0,
+-7.3,
+0.38,
+2.98,
+-7.5
+],
+"l": [
+0.35,
+2.85,
+-9
+],
+"fov": 46,
+"c": "V04"
+},
+"dur": 0.96,
+"t0": 39.52,
+"cap": [
+[
+0.04,
+"botões da"
+],
+[
+0.52,
+"farda"
+]
+]
+},
+{
+"env": "terraD",
+"luz": "dia",
+"fx": [
+"bolaQ"
+],
+"cena": "CEN-149 · C11 (V04) · em alguns lugares, alguém aparece com uma bola · E03 · V04",
+"acoes": [
+{
+"p": "s3",
+"vis": true,
+"x": -0.6,
+"y": 1.5,
+"z": -8.2,
+"exp": "feliz",
+"look": 1,
+"pose": "comemora"
+},
+{
+"p": "s2",
+"vis": true,
+"x": 0.7,
+"y": 1.5,
+"z": -8.8,
+"exp": "espanto",
+"look": -1
+}
+],
+"cam": {
+"p": [
+0,
+2.7,
+-4.8,
+0,
+2.7,
+-5.2
+],
+"l": [
+0,
+2.4,
+-8.5
+],
+"fov": 54,
+"c": "V04"
+},
+"dur": 3.38,
+"t0": 40.48,
+"cap": [
+[
+0.04,
+"e,"
+],
+[
+0.7,
+"em alguns"
+],
+[
+1.02,
+"lugares,"
+],
+[
+1.92,
+"alguém"
+],
+[
+2.12,
+"apareceu com"
+],
+[
+2.84,
+"uma bola…"
+]
+]
+},
+{
+"env": "terraD",
+"luz": "dia",
+"fx": [
+"jogo"
+],
+"cena": "CEN-149 · C05 travelling (V17) · futebol no meio da guerra: todos correm e riem (M03, V06) · V17",
+"acoes": [
+{
+"p": "tom",
+"vis": true,
+"x": -1.6,
+"y": 1.5,
+"z": -8.2,
+"exp": "feliz",
+"walk": true,
+"vx": 0.6,
+"look": 1
+},
+{
+"p": "karl",
+"vis": true,
+"x": 1.6,
+"y": 1.5,
+"z": -8.8,
+"exp": "feliz",
+"walk": true,
+"vx": -0.6,
+"look": -1
+},
+{
+"p": "s1",
+"vis": true,
+"x": -2.6,
+"y": 1.5,
+"z": -9.6,
+"exp": "feliz",
+"walk": true,
+"vx": 0.4,
+"look": 1
+},
+{
+"p": "s4",
+"vis": true,
+"x": 2.6,
+"y": 1.5,
+"z": -7.6,
+"exp": "feliz",
+"walk": true,
+"vx": -0.4,
+"look": -1
+}
+],
+"cam": {
+"p": [
+-1.4,
+3.0,
+-3.4,
+0.6,
+3.0,
+-3.6
+],
+"l": [
+-0.6,
+2.2,
+-8.6,
+0.5,
+2.2,
+-8.6
+],
+"fov": 58,
+"c": "V17"
+},
+"dur": 3.08,
+"t0": 43.86,
+"cap": [
+[
+0.04,
+"e teve"
+],
+[
+0.8,
+"futebol no"
+],
+[
+1.82,
+"meio da"
+],
+[
+2.3,
+"guerra."
+]
+]
+},
+{
+"env": "terraD",
+"luz": "dia",
+"fx": [
+"bolaParada"
+],
+"cena": "CEN-149 · C02 push-in (V04) · no ano seguinte, proibiram: a bola parada na neve, vento · V04",
+"cam": {
+"p": [
+1.0,
+2.2,
+-6.2,
+0.8,
+2.05,
+-6.9
+],
+"l": [
+0.3,
+1.65,
+-8.4
+],
+"fov": 50,
+"c": "V04"
+},
+"dur": 2.4,
+"t0": 46.94,
+"cap": [
+[
+0.04,
+"No ano"
+],
+[
+0.3,
+"seguinte,"
+],
+[
+1.06,
+"os chefes"
+],
+[
+1.54,
+"proibiram,"
+]
+],
+"acoes": []
+},
+{
+"env": "trinchN",
+"luz": "noite",
+"fx": [
+"velasT"
+],
+"cena": "CEN-148 · C20 drone subindo (V03) · céu estrelado sobre as duas trincheiras com velinhas · V05",
+"cam": {
+"p": [
+0,
+2.6,
+-2,
+0,
+9,
+3
+],
+"l": [
+0,
+1.8,
+-12
+],
+"fov": 52,
+"c": "V05"
+},
+"dur": 1.44,
+"t0": 49.34,
+"cap": [
+[
+0.04,
+"mas por um"
+],
+[
+0.62,
+"Natal,"
+]
+],
+"acoes": []
+},
+{
+"env": "trinchN",
+"luz": "noite",
+"fx": [
+"velasT"
+],
+"cena": "CEN-148 · C03 recuo (V03) · a guerra parou sozinha · V03",
+"cam": {
+"p": [
+-2,
+2.4,
+-14.5,
+-2.5,
+3.6,
+-10
+],
+"l": [
+-2,
+2.0,
+-18
+],
+"fov": 50,
+"c": "V03"
+},
+"dur": 1.73,
+"t0": 50.78,
+"cap": [
+[
+0.04,
+"a guerra"
+],
+[
+0.38,
+"parou"
+],
+[
+0.76,
+"sozinha."
+]
+],
+"acoes": []
+}
+]
