@@ -1,6 +1,6 @@
 {
  "gerado_por": "7-motor/ferramentas/gerar_biblioteca_visual.py",
- "total": 295,
+ "total": 298,
  "itens": [
   {
    "codigo": "PER-astro-pipo",
@@ -154,6 +154,34 @@
    "imagens": [
     "biblioteca-visual/personagens/aviao-publico2.png",
     "2-personagens/fichas/aviao-publico2.png"
+   ]
+  },
+  {
+   "codigo": "PER-bue-beto",
+   "tipo": "personagem",
+   "nome": "Beto",
+   "projeto": "bue",
+   "descricao": "papel: trabalhador de manutenção (roteiro 37) · cor: #2F6FB0 · esc: #1F4E80 · exp: neutro · pose: parado · hair: capacete · peito: refletivo · bigode: #3a2a22",
+   "docs": [
+    "2-personagens/elenco.md"
+   ],
+   "imagens": [
+    "biblioteca-visual/personagens/bue-beto.png",
+    "2-personagens/fichas/bue-beto.png"
+   ]
+  },
+  {
+   "codigo": "PER-bue-colega",
+   "tipo": "personagem",
+   "nome": "Colega",
+   "projeto": "bue",
+   "descricao": "papel: colega lá embaixo no bueiro · cor: #E8742A · esc: #B5541A · exp: neutro · pose: parado · hair: capacete · peito: macacao",
+   "docs": [
+    "2-personagens/elenco.md"
+   ],
+   "imagens": [
+    "biblioteca-visual/personagens/bue-colega.png",
+    "2-personagens/fichas/bue-colega.png"
    ]
   },
   {
@@ -2145,7 +2173,9 @@
    "imagens": [
     "5-referencias/quadros-chave/02-arvore-1guerra/s01_m_f0404.jpg",
     "4-cenarios/miniaturas/CEN-120_aviao-no-ceu.jpg",
-    "4-cenarios/miniaturas/CEN-126_olho-em-corte.jpg"
+    "4-cenarios/miniaturas/CEN-126_olho-em-corte.jpg",
+    "4-cenarios/miniaturas/CEN-127_rua-com-bueiro.jpg",
+    "4-cenarios/miniaturas/CEN-128_bueiro-em-corte.jpg"
    ],
    "referencia": "5-referencias/folhas-de-contato/02-arvore-1guerra/",
    "nota_imagem": "primeira imagem = quadro do vídeo ORIGINAL (referência principal); as outras = nossas peças do motor"
@@ -3167,6 +3197,16 @@
    "tipo": "efeito",
    "nome": "Fluxo de ar por um furo",
    "descricao": "Bolinhas brancas de ar subindo em fila (V05): sem furo param embaixo do objeto e tremem; com furo afunilam, passam pelo furinho que brilha e seguem para cima · Respiração, tampas, ventilação",
+   "docs": [
+    "4-cenarios/06-objetos-e-elementos.md#Efeitos (VFX)"
+   ],
+   "imagens": []
+  },
+  {
+   "codigo": "FX31",
+   "tipo": "efeito",
+   "nome": "Quadrada x redonda (largura constante)",
+   "descricao": "Tampa quadrada gira e mostra a diagonal (fita amarela) maior que o lado: virada na diagonal ela despenca no buraco (V08); a redonda gira em qualquer direção com a mesma régua e não cabe, rola (V06) e encaixa (V04 + V09) · Geometria, engenharia, \"por que tem esse formato\"",
    "docs": [
     "4-cenarios/06-objetos-e-elementos.md#Efeitos (VFX)"
    ],

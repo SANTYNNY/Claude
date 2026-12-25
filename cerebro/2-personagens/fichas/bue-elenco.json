@@ -1,0 +1,25 @@
+[
+ {
+  "id": "beto",
+  "nome": "Beto",
+  "papel": "trabalhador de manutenção (roteiro 37)",
+  "cor": "#2F6FB0",
+  "esc": "#1F4E80",
+  "exp": "neutro",
+  "pose": "parado",
+  "hair": "capacete",
+  "peito": "refletivo",
+  "bigode": "#3a2a22"
+ },
+ {
+  "id": "colega",
+  "nome": "Colega",
+  "papel": "colega lá embaixo no bueiro",
+  "cor": "#E8742A",
+  "esc": "#B5541A",
+  "exp": "neutro",
+  "pose": "parado",
+  "hair": "capacete",
+  "peito": "macacao"
+ }
+]

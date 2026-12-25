@@ -1,0 +1,924 @@
+[
+{
+"env": "ruaB",
+"luz": "dia",
+"fx": [
+"limpa"
+],
+"cena": "CEN-127 · C23 vista de cima (V02) · a tampa redonda no meio da rua · V02",
+"cam": {
+"p": [
+0,
+4.2,
+-0.2,
+0,
+3.2,
+-0.6
+],
+"l": [
+0,
+0,
+-1.5
+],
+"fov": 44,
+"c": "V02"
+},
+"dur": 2.9,
+"t0": 0.0,
+"cap": [
+[
+0,
+"Por que a"
+],
+[
+0.42,
+"maioria das"
+],
+[
+1.0,
+"tampas de"
+],
+[
+1.58,
+"bueiro é"
+],
+[
+2.1,
+"redonda."
+]
+],
+"acoes": []
+},
+{
+"env": "ruaB",
+"luz": "dia",
+"fx": [
+"limpa"
+],
+"cena": "CEN-127 · C16 lente aberta · Beto aponta a tampa · E18 · V02",
+"acoes": [
+{
+"p": "beto",
+"vis": true,
+"x": 0.95,
+"z": -1.45,
+"exp": "desconfiado",
+"pose": "apontando",
+"look": -1
+}
+],
+"cam": {
+"p": [
+-0.9,
+0.45,
+1.2,
+-0.6,
+0.5,
+0.9
+],
+"l": [
+0.1,
+0.6,
+-1.5
+],
+"fov": 60,
+"c": "V02"
+},
+"dur": 2.64,
+"t0": 2.9,
+"cap": [
+[
+0.04,
+"Não é moda,"
+],
+[
+1.14,
+"é geometria."
+]
+]
+},
+{
+"env": "ruaB",
+"luz": "dia",
+"fx": [
+"ergue"
+],
+"cena": "CEN-127 · C07 · Beto tenta erguer a tampa, pesada · E06 esforço · V09 · V07",
+"acoes": [
+{
+"p": "beto",
+"vis": true,
+"x": 0.7,
+"z": -1.3,
+"exp": "raiva",
+"pose": "puxando",
+"look": -1
+}
+],
+"cam": {
+"p": [
+1.6,
+1.0,
+0.9,
+1.3,
+0.95,
+0.6
+],
+"l": [
+0.3,
+0.6,
+-1.5
+],
+"fov": 50,
+"c": "V07"
+},
+"tremor": [
+0.9,
+0.6
+],
+"dur": 1.24,
+"t0": 5.54,
+"cap": [
+[
+0.04,
+"Uma tampa"
+],
+[
+0.52,
+"dessas pesa"
+]
+]
+},
+{
+"env": "ruaB",
+"luz": "dia",
+"fx": [
+"ergue"
+],
+"cena": "CEN-127 · C25 close · o rosto do Beto no esforço · E06 · V04",
+"acoes": [
+{
+"p": "beto",
+"vis": true,
+"x": 0.7,
+"z": -1.3,
+"exp": "raiva",
+"pose": "puxando",
+"look": -1
+}
+],
+"cam": {
+"p": [
+1.6,
+1.8,
+0.5,
+1.5,
+1.76,
+0.2
+],
+"l": [
+0.7,
+1.6,
+-1.3
+],
+"fov": 46,
+"c": "V04"
+},
+"tremor": [
+0,
+0.8
+],
+"dur": 1.58,
+"t0": 6.78,
+"cap": [
+[
+0.04,
+"mais que uma"
+],
+[
+0.7,
+"pessoa."
+]
+]
+},
+{
+"env": "corteB",
+"luz": "dia",
+"fx": [
+"paira"
+],
+"trans": "flash",
+"cena": "CEN-128 bueiro em corte · C04 descendo (V05) · o colega trabalha lá embaixo · E05 · V05",
+"acoes": [
+{
+"p": "colega",
+"vis": true,
+"x": 0,
+"y": -3.85,
+"z": -1.5,
+"s": 0.8,
+"exp": "preocupado",
+"look": 1
+}
+],
+"cam": {
+"p": [
+0,
+0.9,
+3.4,
+0,
+-1.7,
+3.6
+],
+"l": [
+0,
+0.3,
+-1.5,
+0,
+-2.8,
+-1.5
+],
+"fov": 50,
+"c": "V05"
+},
+"dur": 1.32,
+"t0": 8.36,
+"cap": [
+[
+0.04,
+"Se ela cair"
+],
+[
+0.52,
+"no buraco,"
+]
+]
+},
+{
+"env": "corteB",
+"luz": "dia",
+"fx": [
+"paira"
+],
+"cena": "CEN-128 · C25 close · o colega olha para cima, preocupado · E05 · V04",
+"acoes": [
+{
+"p": "colega",
+"vis": true,
+"x": 0,
+"y": -3.85,
+"z": -1.5,
+"s": 0.8,
+"exp": "preocupado",
+"look": 1
+}
+],
+"cam": {
+"p": [
+0.25,
+-2.75,
+-0.2,
+0.2,
+-2.8,
+-0.45
+],
+"l": [
+0,
+-2.95,
+-1.5
+],
+"fov": 46,
+"c": "V04"
+},
+"dur": 2.72,
+"t0": 9.68,
+"cap": [
+[
+0.04,
+"pode machucar"
+],
+[
+0.7,
+"feio quem"
+],
+[
+1.44,
+"estiver lá"
+],
+[
+1.9,
+"embaixo."
+]
+]
+},
+{
+"env": "corteB",
+"luz": "dia",
+"fx": [
+"quadra"
+],
+"cena": "CEN-128 · C02 push-in · aparece a tampa quadrada (V11) · V04",
+"cam": {
+"p": [
+0,
+1.6,
+3.4,
+0,
+1.4,
+2.6
+],
+"l": [
+0,
+0.7,
+-1.5
+],
+"fov": 44,
+"c": "V04"
+},
+"dur": 2.02,
+"t0": 12.4,
+"cap": [
+[
+0.04,
+"Agora,"
+],
+[
+0.5,
+"olha a tampa"
+],
+[
+1.06,
+"quadrada."
+]
+],
+"acoes": []
+},
+{
+"env": "corteB",
+"luz": "dia",
+"fx": [
+"diagonal"
+],
+"cena": "CEN-128 · C19 grua em arco · a quadrada vira na diagonal; a régua mostra a diagonal maior (V10) · V03",
+"cam": {
+"p": [
+0,
+1.4,
+3.0,
+0,
+1.4,
+3.0
+],
+"l": [
+0,
+0.8,
+-1.5
+],
+"arc": [
+-18,
+12
+],
+"fov": 44,
+"c": "V03"
+},
+"dur": 1.9,
+"t0": 14.42,
+"cap": [
+[
+0.04,
+"Se você virar"
+],
+[
+0.7,
+"ela na"
+],
+[
+1.06,
+"diagonal,"
+]
+],
+"acoes": []
+},
+{
+"env": "corteB",
+"luz": "dia",
+"fx": [
+"despenca"
+],
+"caiT": 2.06,
+"cena": "CEN-128 · C04 · ela passa pelo buraco e despenca (queda livre) · E04 · V05",
+"acoes": [
+{
+"p": "colega",
+"vis": true,
+"x": 0.25,
+"y": -3.85,
+"z": -1.3,
+"s": 0.8,
+"exp": "neutro",
+"look": 1
+},
+{
+"p": "colega",
+"exp": "choque",
+"t": 2.32
+}
+],
+"cam": {
+"p": [
+0.2,
+0.9,
+3.6,
+0.2,
+-1.5,
+3.8
+],
+"l": [
+0,
+0.5,
+-1.5,
+0,
+-2.8,
+-1.5
+],
+"fov": 52,
+"c": "V05"
+},
+"tremor": [
+2.2,
+0.5
+],
+"dur": 3.28,
+"t0": 16.32,
+"cap": [
+[
+0.04,
+"ela passa"
+],
+[
+0.54,
+"direitinho"
+],
+[
+1.38,
+"pelo buraco e"
+],
+[
+2.34,
+"despenca."
+]
+]
+},
+{
+"env": "corteB",
+"luz": "dia",
+"fx": [
+"redonda"
+],
+"cena": "CEN-128 · C07 · a redonda aparece (V11) · V07",
+"cam": {
+"p": [
+-0.6,
+1.5,
+2.8,
+-0.4,
+1.4,
+2.4
+],
+"l": [
+0,
+1.0,
+-1.5
+],
+"fov": 44,
+"c": "V07"
+},
+"dur": 1.12,
+"t0": 19.6,
+"cap": [
+[
+0.04,
+"A redonda"
+],
+[
+0.5,
+"não."
+]
+],
+"acoes": []
+},
+{
+"env": "corteB",
+"luz": "dia",
+"fx": [
+"gira"
+],
+"cena": "CEN-128 · C19 grua em arco · a redonda gira: a mesma largura por todo lado · V03",
+"cam": {
+"p": [
+0,
+1.6,
+2.6,
+0,
+1.6,
+2.6
+],
+"l": [
+0,
+1.0,
+-1.5
+],
+"arc": [
+16,
+-16
+],
+"fov": 44,
+"c": "V03"
+},
+"dur": 2.82,
+"t0": 20.72,
+"cap": [
+[
+0.04,
+"Ela tem a"
+],
+[
+0.54,
+"mesma largura"
+],
+[
+1.42,
+"pra qualquer"
+],
+[
+2.04,
+"lado."
+]
+],
+"acoes": []
+},
+{
+"env": "corteB",
+"luz": "dia",
+"fx": [
+"naoCabe"
+],
+"cena": "CEN-128 · C02 push-in · ela desce e fica presa na borda (V04) · V04",
+"cam": {
+"p": [
+1.4,
+1.0,
+2.4,
+1.0,
+0.9,
+1.6
+],
+"l": [
+0,
+0.55,
+-1.5
+],
+"fov": 44,
+"c": "V04"
+},
+"dur": 3.06,
+"t0": 23.54,
+"cap": [
+[
+0.04,
+"Não importa"
+],
+[
+0.56,
+"como você"
+],
+[
+1.08,
+"gire,"
+],
+[
+1.68,
+"ela não cabe"
+],
+[
+2.5,
+"no buraco."
+]
+],
+"acoes": []
+},
+{
+"env": "ruaB",
+"luz": "dia",
+"fx": [
+"rola"
+],
+"rx": [
+-2.4,
+0.2
+],
+"cena": "CEN-127 · C05 travelling (V17) · Beto rola a tampa como roda (M02) · E03 · V17",
+"acoes": [
+{
+"p": "beto",
+"vis": true,
+"x": -3.0,
+"z": -0.6,
+"exp": "feliz",
+"walk": true,
+"vx": 1.0
+}
+],
+"cam": {
+"p": [
+-1.6,
+0.9,
+2.4,
+1.2,
+0.9,
+2.4
+],
+"l": [
+-1.6,
+0.6,
+-1.0,
+1.2,
+0.6,
+-1.0
+],
+"fov": 52,
+"c": "V17"
+},
+"dur": 1.94,
+"t0": 26.6,
+"cap": [
+[
+0.04,
+"E de brinde,"
+],
+[
+1.16,
+"dá pra rolar"
+]
+]
+},
+{
+"env": "ruaB",
+"luz": "dia",
+"fx": [
+"rola"
+],
+"rx": [
+0.2,
+2.6
+],
+"cena": "CEN-127 · C16 lente aberta de frente · a tampa vem rolando na direção da câmera · V02",
+"acoes": [
+{
+"p": "beto",
+"vis": true,
+"x": -0.6,
+"z": -0.6,
+"exp": "feliz",
+"walk": true,
+"vx": 1.0
+}
+],
+"cam": {
+"p": [
+3.6,
+0.45,
+0.2,
+3.3,
+0.5,
+-0.2
+],
+"l": [
+1.0,
+0.5,
+-1.0
+],
+"fov": 56,
+"c": "V02"
+},
+"dur": 2.3,
+"t0": 28.54,
+"cap": [
+[
+0.04,
+"ela como uma"
+],
+[
+0.7,
+"roda,"
+],
+[
+1.2,
+"em vez de"
+],
+[
+1.58,
+"carregar."
+]
+]
+},
+{
+"env": "ruaB",
+"luz": "dia",
+"fx": [
+"giraEncaixe"
+],
+"cena": "CEN-127 · C16 lente aberta · a tampa gira no ar sobre o buraco · V02",
+"acoes": [
+{
+"p": "beto",
+"vis": true,
+"x": 1.1,
+"z": -1.9,
+"exp": "neutro",
+"look": -1
+}
+],
+"cam": {
+"p": [
+-0.7,
+0.35,
+0.4,
+-0.5,
+0.4,
+0.2
+],
+"l": [
+0,
+0.5,
+-1.5
+],
+"fov": 58,
+"c": "V02"
+},
+"dur": 1.02,
+"t0": 30.84,
+"cap": [
+[
+0.04,
+"E pra fechar,"
+]
+]
+},
+{
+"env": "ruaB",
+"luz": "dia",
+"fx": [
+"giraEncaixe"
+],
+"cena": "CEN-127 · C23 vista de cima · a tampa gira em qualquer posição · V02",
+"cam": {
+"p": [
+0,
+3.2,
+-1.2,
+0,
+2.6,
+-1.3
+],
+"l": [
+0,
+0.4,
+-1.5
+],
+"fov": 44,
+"roll": [
+0,
+25
+],
+"c": "V02"
+},
+"dur": 2.52,
+"t0": 31.86,
+"cap": [
+[
+0.04,
+"não precisa"
+],
+[
+0.6,
+"encaixar em"
+],
+[
+1.32,
+"uma posição"
+],
+[
+1.76,
+"certa."
+]
+],
+"acoes": []
+},
+{
+"env": "ruaB",
+"luz": "dia",
+"fx": [
+"encaixa"
+],
+"cena": "CEN-127 · C07 · caiu e encaixou (V08) + poeira · E03 · V07",
+"tremor": [
+0.4,
+0.4
+],
+"acoes": [
+{
+"p": "beto",
+"vis": true,
+"x": 1.1,
+"z": -1.9,
+"exp": "feliz",
+"pose": "comemora",
+"look": -1
+}
+],
+"cam": {
+"p": [
+0.9,
+1.1,
+1.2,
+0.75,
+1.0,
+0.9
+],
+"l": [
+0,
+0.1,
+-1.5
+],
+"fov": 50,
+"c": "V07"
+},
+"dur": 1.64,
+"t0": 34.38,
+"cap": [
+[
+0.04,
+"Caiu e"
+],
+[
+0.88,
+"encaixou."
+]
+]
+},
+{
+"env": "ruaB",
+"luz": "dia",
+"fx": [
+"limpa"
+],
+"cena": "CEN-127 · C20 drone subindo (V05) · a rua toda, a tampa no meio · E03 · V05",
+"acoes": [
+{
+"p": "beto",
+"vis": true,
+"x": 0.9,
+"z": -1.4,
+"exp": "feliz",
+"pose": "acenando"
+}
+],
+"cam": {
+"p": [
+0,
+1.4,
+1.6,
+0,
+6.0,
+2.2
+],
+"l": [
+0,
+0.5,
+-1.5,
+0,
+0,
+-2.5
+],
+"fov": 50,
+"c": "V05"
+},
+"dur": 2.9,
+"t0": 36.02,
+"cap": [
+[
+0.04,
+"A forma mais"
+],
+[
+0.8,
+"simples é a"
+],
+[
+1.86,
+"mais segura."
+]
+]
+}
+]
