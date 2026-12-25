@@ -1,6 +1,6 @@
 {
  "gerado_por": "7-motor/ferramentas/gerar_biblioteca_visual.py",
- "total": 301,
+ "total": 303,
  "itens": [
   {
    "codigo": "PER-astro-pipo",
@@ -980,6 +980,20 @@
    "imagens": [
     "biblioteca-visual/personagens/urso-veterano.png",
     "2-personagens/fichas/urso-veterano.png"
+   ]
+  },
+  {
+   "codigo": "PER-vid-duda",
+   "tipo": "personagem",
+   "nome": "Duda",
+   "projeto": "vid",
+   "descricao": "papel: motorista (roteiro 35) · cor: #F2C230 · esc: #C89A18 · exp: neutro · pose: parado · hair: bone",
+   "docs": [
+    "2-personagens/elenco.md"
+   ],
+   "imagens": [
+    "biblioteca-visual/personagens/vid-duda.png",
+    "2-personagens/fichas/vid-duda.png"
    ]
   },
   {
@@ -2201,6 +2215,8 @@
    "imagens": [
     "5-referencias/quadros-chave/02-arvore-1guerra/s01_m_f0404.jpg",
     "4-cenarios/miniaturas/CEN-120_aviao-no-ceu.jpg",
+    "4-cenarios/miniaturas/CEN-124_carro-na-rua.jpg",
+    "4-cenarios/miniaturas/CEN-125_para-brisa-em-corte.jpg",
     "4-cenarios/miniaturas/CEN-126_olho-em-corte.jpg",
     "4-cenarios/miniaturas/CEN-127_rua-com-bueiro.jpg",
     "4-cenarios/miniaturas/CEN-128_bueiro-em-corte.jpg"
@@ -3249,6 +3265,16 @@
    "tipo": "efeito",
    "nome": "Água subindo e bolha de ar",
    "descricao": "Nível da água sobe na cabine (V05), superfície ondulando, bolha de ar prateada no teto, bolhas subindo em fila, lanterna que chega com feixe (V04) · Afogamento, resgate, enchente",
+   "docs": [
+    "4-cenarios/06-objetos-e-elementos.md#Efeitos (VFX)"
+   ],
+   "imagens": []
+  },
+  {
+   "codigo": "FX33",
+   "tipo": "efeito",
+   "nome": "Sol, calor e degradê de bolinhas",
+   "descricao": "Raios de sol em setas descendo (V05) que param na faixa preta, cola que gruda (V09), borda que esquenta em vermelho e deforma o vidro (tremor), bolinhas que surgem em fileiras (V11) e viram degradê suave · Calor, materiais, vidro, explicação de engenharia",
    "docs": [
     "4-cenarios/06-objetos-e-elementos.md#Efeitos (VFX)"
    ],
