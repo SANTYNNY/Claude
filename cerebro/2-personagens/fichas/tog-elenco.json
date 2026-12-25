@@ -1,0 +1,95 @@
+[
+ {
+  "id": "togo",
+  "nome": "Togo",
+  "papel": "husky pequeno, preto e cinza com peito branco, cão-guia do trenó (roteiro 46; molde de 4 patas)",
+  "cor": "#3E4048",
+  "esc": "#24262C",
+  "exp": "determinado",
+  "pose": "parado",
+  "peito": "mascara"
+ },
+ {
+  "id": "balto",
+  "nome": "Balto",
+  "papel": "husky maior, preto, puxou o último trecho",
+  "cor": "#24252A",
+  "esc": "#141518",
+  "exp": "determinado",
+  "pose": "parado",
+  "peito": "mascara"
+ },
+ {
+  "id": "c1",
+  "nome": "Husky cinza",
+  "papel": "cão do time",
+  "cor": "#7A7E88",
+  "esc": "#565A64",
+  "exp": "determinado",
+  "pose": "parado",
+  "peito": "mascara"
+ },
+ {
+  "id": "c2",
+  "nome": "Husky marrom",
+  "papel": "cão do time",
+  "cor": "#8A5E3A",
+  "esc": "#62402A",
+  "exp": "determinado",
+  "pose": "parado",
+  "peito": "mascara"
+ },
+ {
+  "id": "c3",
+  "nome": "Husky claro",
+  "papel": "cão do time",
+  "cor": "#B8B4AC",
+  "esc": "#8E8A82",
+  "exp": "determinado",
+  "pose": "parado",
+  "peito": "mascara"
+ },
+ {
+  "id": "estatua",
+  "nome": "Estátua do Balto",
+  "papel": "estátua de bronze (sem arreio)",
+  "cor": "#8A6A38",
+  "esc": "#5A4224",
+  "exp": "determinado",
+  "pose": "parado"
+ },
+ {
+  "id": "sep",
+  "nome": "Seppala",
+  "papel": "condutor do trenó do Togo (parka de pele marrom com capuz, bigode)",
+  "cor": "#7A5232",
+  "esc": "#56381E",
+  "exp": "determinado",
+  "pose": "parado",
+  "hair": "capuz",
+  "peito": "gola",
+  "bigode": "#3a2a1a"
+ },
+ {
+  "id": "mush2",
+  "nome": "Outro condutor",
+  "papel": "condutor do revezamento (parka azul com capuz)",
+  "cor": "#2E4A6A",
+  "esc": "#1E3048",
+  "exp": "neutro",
+  "pose": "parado",
+  "hair": "capuz",
+  "peito": "gola"
+ },
+ {
+  "id": "dra",
+  "nome": "Doutora",
+  "papel": "médica da cidadezinha (casaco vermelho, coque, maleta)",
+  "cor": "#C8302C",
+  "esc": "#8E1E1C",
+  "exp": "preocupado",
+  "pose": "parado",
+  "hair": "coque",
+  "peito": "botoes"
+ }
+]

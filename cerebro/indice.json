@@ -1,6 +1,6 @@
 {
  "gerado_por": "7-motor/ferramentas/gerar_biblioteca_visual.py",
- "total": 358,
+ "total": 367,
  "itens": [
   {
    "codigo": "PER-arr-nina",
@@ -1274,6 +1274,132 @@
    "imagens": [
     "biblioteca-visual/personagens/taxis-ministro.png",
     "2-personagens/fichas/taxis-ministro.png"
+   ]
+  },
+  {
+   "codigo": "PER-tog-togo",
+   "tipo": "personagem",
+   "nome": "Togo",
+   "projeto": "tog",
+   "descricao": "papel: husky pequeno, preto e cinza com peito branco, cão-guia do trenó (roteiro 46; molde de 4 patas) · cor: #3E4048 · esc: #24262C · exp: determinado · pose: parado · peito: mascara",
+   "docs": [
+    "2-personagens/elenco.md"
+   ],
+   "imagens": [
+    "biblioteca-visual/personagens/tog-togo.png",
+    "2-personagens/fichas/tog-togo.png"
+   ]
+  },
+  {
+   "codigo": "PER-tog-balto",
+   "tipo": "personagem",
+   "nome": "Balto",
+   "projeto": "tog",
+   "descricao": "papel: husky maior, preto, puxou o último trecho · cor: #24252A · esc: #141518 · exp: determinado · pose: parado · peito: mascara",
+   "docs": [
+    "2-personagens/elenco.md"
+   ],
+   "imagens": [
+    "biblioteca-visual/personagens/tog-balto.png",
+    "2-personagens/fichas/tog-balto.png"
+   ]
+  },
+  {
+   "codigo": "PER-tog-c1",
+   "tipo": "personagem",
+   "nome": "Husky cinza",
+   "projeto": "tog",
+   "descricao": "papel: cão do time · cor: #7A7E88 · esc: #565A64 · exp: determinado · pose: parado · peito: mascara",
+   "docs": [
+    "2-personagens/elenco.md"
+   ],
+   "imagens": [
+    "biblioteca-visual/personagens/tog-c1.png",
+    "2-personagens/fichas/tog-c1.png"
+   ]
+  },
+  {
+   "codigo": "PER-tog-c2",
+   "tipo": "personagem",
+   "nome": "Husky marrom",
+   "projeto": "tog",
+   "descricao": "papel: cão do time · cor: #8A5E3A · esc: #62402A · exp: determinado · pose: parado · peito: mascara",
+   "docs": [
+    "2-personagens/elenco.md"
+   ],
+   "imagens": [
+    "biblioteca-visual/personagens/tog-c2.png",
+    "2-personagens/fichas/tog-c2.png"
+   ]
+  },
+  {
+   "codigo": "PER-tog-c3",
+   "tipo": "personagem",
+   "nome": "Husky claro",
+   "projeto": "tog",
+   "descricao": "papel: cão do time · cor: #B8B4AC · esc: #8E8A82 · exp: determinado · pose: parado · peito: mascara",
+   "docs": [
+    "2-personagens/elenco.md"
+   ],
+   "imagens": [
+    "biblioteca-visual/personagens/tog-c3.png",
+    "2-personagens/fichas/tog-c3.png"
+   ]
+  },
+  {
+   "codigo": "PER-tog-estatua",
+   "tipo": "personagem",
+   "nome": "Estátua do Balto",
+   "projeto": "tog",
+   "descricao": "papel: estátua de bronze (sem arreio) · cor: #8A6A38 · esc: #5A4224 · exp: determinado · pose: parado",
+   "docs": [
+    "2-personagens/elenco.md"
+   ],
+   "imagens": [
+    "biblioteca-visual/personagens/tog-estatua.png",
+    "2-personagens/fichas/tog-estatua.png"
+   ]
+  },
+  {
+   "codigo": "PER-tog-sep",
+   "tipo": "personagem",
+   "nome": "Seppala",
+   "projeto": "tog",
+   "descricao": "papel: condutor do trenó do Togo (parka de pele marrom com capuz, bigode) · cor: #7A5232 · esc: #56381E · exp: determinado · pose: parado · hair: capuz · peito: gola · bigode: #3a2a1a",
+   "docs": [
+    "2-personagens/elenco.md"
+   ],
+   "imagens": [
+    "biblioteca-visual/personagens/tog-sep.png",
+    "2-personagens/fichas/tog-sep.png"
+   ]
+  },
+  {
+   "codigo": "PER-tog-mush2",
+   "tipo": "personagem",
+   "nome": "Outro condutor",
+   "projeto": "tog",
+   "descricao": "papel: condutor do revezamento (parka azul com capuz) · cor: #2E4A6A · esc: #1E3048 · exp: neutro · pose: parado · hair: capuz · peito: gola",
+   "docs": [
+    "2-personagens/elenco.md"
+   ],
+   "imagens": [
+    "biblioteca-visual/personagens/tog-mush2.png",
+    "2-personagens/fichas/tog-mush2.png"
+   ]
+  },
+  {
+   "codigo": "PER-tog-dra",
+   "tipo": "personagem",
+   "nome": "Doutora",
+   "projeto": "tog",
+   "descricao": "papel: médica da cidadezinha (casaco vermelho, coque, maleta) · cor: #C8302C · esc: #8E1E1C · exp: preocupado · pose: parado · hair: coque · peito: botoes",
+   "docs": [
+    "2-personagens/elenco.md"
+   ],
+   "imagens": [
+    "biblioteca-visual/personagens/tog-dra.png",
+    "2-personagens/fichas/tog-dra.png"
    ]
   },
   {
@@ -2906,6 +3032,8 @@
    ],
    "imagens": [
     "5-referencias/quadros-chave/02-arvore-1guerra/s29_m_f1729.jpg",
+    "4-cenarios/miniaturas/CEN-150_cidadezinha-gelada.jpg",
+    "4-cenarios/miniaturas/CEN-151_mar-congelado.jpg",
     "4-cenarios/miniaturas/CEN-152_pele-em-corte.jpg",
     "4-cenarios/miniaturas/CEN-153_rua-de-inverno.jpg",
     "4-cenarios/miniaturas/CEN-154_sala-de-aula-com-mapa.jpg",
