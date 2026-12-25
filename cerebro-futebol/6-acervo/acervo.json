@@ -1,5 +1,5 @@
 {
- "total": 203,
+ "total": 204,
  "itens": [
   {
    "arquivo": "LEIA.md",
@@ -110,6 +110,13 @@
    "nome": "narracao",
    "kb": 7,
    "projeto": "haaland-gaiola"
+  },
+  {
+   "arquivo": "roteiros/companheiros-neymar-santos/roteiro.md",
+   "categoria": "roteiros",
+   "nome": "roteiro",
+   "kb": 14,
+   "projeto": "companheiros-neymar-santos"
   },
   {
    "arquivo": "pessoas/enrique-riquelme/png/F18_riquelme.png",
