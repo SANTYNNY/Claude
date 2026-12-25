@@ -1,0 +1,1068 @@
+[
+{
+"env": "lab",
+"luz": "interiorDia",
+"fx": [
+"gira"
+],
+"cena": "CEN-147 · C25 close de lente aberta (V04) · o gravador laranja girando no pedestal · V04",
+"cam": {
+"p": [
+0.7,
+1.4,
+0.9,
+0.6,
+1.35,
+0.6
+],
+"l": [
+0,
+1.05,
+-0.6
+],
+"fov": 44,
+"c": "V04"
+},
+"dur": 1.26,
+"t0": 0.0,
+"cap": [
+[
+0,
+"A caixa-preta"
+],
+[
+0.86,
+"do avião…"
+]
+],
+"acoes": []
+},
+{
+"env": "lab",
+"luz": "interiorDia",
+"fx": [
+"gira"
+],
+"cena": "CEN-147 · C17 (V07) · de outro ângulo: não é preta · V07",
+"cam": {
+"p": [
+-0.9,
+1.15,
+0.7,
+-0.8,
+1.15,
+0.5
+],
+"l": [
+0,
+1.05,
+-0.6
+],
+"fov": 42,
+"c": "V07"
+},
+"dur": 1.62,
+"t0": 1.26,
+"cap": [
+[
+0.04,
+"não é preta."
+]
+],
+"acoes": []
+},
+{
+"env": "lab",
+"luz": "interiorDia",
+"fx": [
+"gira"
+],
+"cena": "CEN-147 · C07 · ela é laranja; Rafa admira · E03 · V07",
+"acoes": [
+{
+"p": "rafa",
+"vis": true,
+"x": 0.8,
+"z": 0.3,
+"exp": "feliz",
+"look": -1
+}
+],
+"cam": {
+"p": [
+0.5,
+1.5,
+2.6,
+0.45,
+1.48,
+2.3
+],
+"l": [
+0.4,
+1.15,
+-0.3
+],
+"fov": 50,
+"c": "V07"
+},
+"dur": 0.84,
+"t0": 2.88,
+"cap": [
+[
+0.04,
+"ela é"
+],
+[
+0.4,
+"laranja."
+]
+]
+},
+{
+"env": "lab",
+"luz": "interiorDia",
+"fx": [
+"gira"
+],
+"cena": "CEN-147 · C02 push-in (V04) · e nem é uma caixa só · V04",
+"cam": {
+"p": [
+0,
+1.6,
+1.6,
+0,
+1.4,
+0.8
+],
+"l": [
+0,
+1.05,
+-0.6
+],
+"fov": 46,
+"c": "V04"
+},
+"dur": 1.98,
+"t0": 3.72,
+"cap": [
+[
+0.04,
+"e nem é"
+],
+[
+1.0,
+"uma caixa só."
+]
+],
+"acoes": []
+},
+{
+"env": "lab",
+"luz": "interiorDia",
+"fx": [
+"duas"
+],
+"cena": "CEN-147 · C07 · são duas: a segunda aparece (V11) · V07",
+"cam": {
+"p": [
+0.3,
+1.4,
+0.9,
+0.28,
+1.38,
+0.7
+],
+"l": [
+0.25,
+1.05,
+-0.55
+],
+"fov": 44,
+"c": "V07"
+},
+"dur": 1.14,
+"t0": 5.7,
+"cap": [
+[
+0.04,
+"são duas:"
+]
+],
+"acoes": []
+},
+{
+"env": "raioX",
+"luz": "interiorDia",
+"fx": [
+"ondas"
+],
+"cena": "CEN-146 · C02 push-in · anéis de som saem da cabine e correm até a cauda · V04",
+"cam": {
+"p": [
+6,
+3,
+14,
+5,
+2.5,
+11
+],
+"l": [
+0,
+0,
+0
+],
+"fov": 50,
+"c": "V04"
+},
+"dur": 2.26,
+"t0": 6.84,
+"cap": [
+[
+0.04,
+"Uma grava"
+],
+[
+0.76,
+"tudo que os"
+],
+[
+1.46,
+"pilotos falam"
+]
+],
+"acoes": []
+},
+{
+"env": "raioX",
+"luz": "interiorDia",
+"fx": [
+"dados"
+],
+"cena": "CEN-146 · C05 travelling (V17) · pulsos de dados saem das asas para a cauda · V17",
+"cam": {
+"p": [
+2,
+9,
+12,
+-2,
+9,
+12
+],
+"l": [
+0,
+0,
+0,
+-3,
+0,
+0
+],
+"fov": 52,
+"c": "V17"
+},
+"dur": 3.06,
+"t0": 9.1,
+"cap": [
+[
+0.04,
+"e a outra"
+],
+[
+0.68,
+"grava cada"
+],
+[
+1.5,
+"movimento do"
+],
+[
+2.3,
+"avião."
+]
+],
+"acoes": []
+},
+{
+"env": "raioX",
+"luz": "interiorDia",
+"fx": [
+"transp"
+],
+"cena": "CEN-146 · C05 travelling (V17) · o avião fica transparente; a câmera corre até a cauda · V17",
+"cam": {
+"p": [
+4,
+1.5,
+9,
+-4,
+1.2,
+6
+],
+"l": [
+2,
+0,
+0,
+-7,
+0,
+0
+],
+"fov": 48,
+"c": "V17"
+},
+"dur": 2.2,
+"t0": 12.16,
+"cap": [
+[
+0.04,
+"Elas ficam lá"
+],
+[
+0.8,
+"atrás,"
+],
+[
+1.4,
+"na cauda,"
+]
+],
+"acoes": []
+},
+{
+"env": "raioX",
+"luz": "interiorDia",
+"fx": [
+"cauda"
+],
+"cena": "CEN-146 · C25 close (V04) · os dois gravadores na cauda · V04",
+"cam": {
+"p": [
+-6.0,
+0.9,
+2.6,
+-6.4,
+0.7,
+2.0
+],
+"l": [
+-7.4,
+-0.1,
+0
+],
+"fov": 44,
+"foco": 2.4,
+"c": "V04"
+},
+"dur": 1.92,
+"t0": 14.36,
+"cap": [
+[
+0.04,
+"a parte que"
+],
+[
+0.52,
+"mais aguenta"
+],
+[
+1.32,
+"num acidente"
+]
+],
+"acoes": []
+},
+{
+"env": "lab",
+"luz": "interiorDia",
+"fx": [
+"limpa"
+],
+"cena": "CEN-147 · C11 (V04) · Lia, confiante: quase indestrutíveis · E15 · V04",
+"acoes": [
+{
+"p": "lia",
+"vis": true,
+"x": -0.6,
+"z": 0.5,
+"exp": "determinado",
+"look": 1,
+"pose": "cintura"
+},
+{
+"p": "rafa",
+"vis": true,
+"x": 0.65,
+"z": 0.5,
+"exp": "neutro",
+"look": -1
+}
+],
+"cam": {
+"p": [
+0,
+1.45,
+2.9,
+0,
+1.45,
+2.6
+],
+"l": [
+0,
+1.2,
+-0.2
+],
+"fov": 54,
+"c": "V04"
+},
+"dur": 2.78,
+"t0": 16.28,
+"cap": [
+[
+0.04,
+"e são quase"
+],
+[
+1.16,
+"indestrutíveis."
+]
+]
+},
+{
+"env": "lab",
+"luz": "interiorDia",
+"fx": [
+"canhao"
+],
+"cena": "CEN-147 · C16 lente aberta (V02) · o canhão dispara o gravador contra a placa (V08 → V09) · V02",
+"tiro": 0.5,
+"cam": {
+"p": [
+-0.9,
+1.3,
+-1.0,
+-0.7,
+1.3,
+-1.1
+],
+"l": [
+2.8,
+1.0,
+-2.2
+],
+"fov": 60,
+"c": "V02"
+},
+"dur": 1.36,
+"t0": 19.06,
+"cap": [
+[
+0.04,
+"Elas aguentam"
+],
+[
+0.66,
+"uma pancada"
+]
+],
+"acoes": []
+},
+{
+"env": "lab",
+"luz": "interiorDia",
+"fx": [
+"canhao"
+],
+"tremor": [
+0.08,
+0.4
+],
+"cena": "CEN-147 · C25 close (replay) · o impacto na placa, poeira · V04",
+"tiro": 0.35,
+"cam": {
+"p": [
+0.5,
+1.2,
+-0.2,
+0.55,
+1.18,
+-0.4
+],
+"l": [
+2.4,
+0.95,
+-2.2
+],
+"fov": 58,
+"c": "V04"
+},
+"dur": 2.7,
+"t0": 20.42,
+"cap": [
+[
+0.04,
+"três mil"
+],
+[
+0.76,
+"vezes mais"
+],
+[
+1.52,
+"forte que a"
+],
+[
+2.26,
+"gravidade"
+]
+],
+"acoes": []
+},
+{
+"env": "lab",
+"luz": "interiorDia",
+"fx": [
+"fogo"
+],
+"cena": "CEN-147 · C02 push-in · o gravador dentro do forno em chamas · V04",
+"cam": {
+"p": [
+0.9,
+1.05,
+-1.4,
+0.9,
+0.95,
+-2.1
+],
+"l": [
+0.9,
+0.7,
+-4.0
+],
+"fov": 50,
+"c": "V04"
+},
+"dur": 2.28,
+"t0": 23.12,
+"cap": [
+[
+0.04,
+"e fogo de"
+],
+[
+1.12,
+"mais de mil"
+],
+[
+1.86,
+"graus"
+]
+],
+"acoes": []
+},
+{
+"env": "lab",
+"luz": "interiorDia",
+"fx": [
+"fogo"
+],
+"cena": "CEN-147 · C07 · Rafa recua do calor · E04 · V07",
+"acoes": [
+{
+"p": "rafa",
+"vis": true,
+"x": 1.6,
+"z": -2.6,
+"exp": "choque",
+"look": -1
+}
+],
+"cam": {
+"p": [
+-0.3,
+1.4,
+-0.6,
+-0.35,
+1.4,
+-0.8
+],
+"l": [
+1.2,
+1.1,
+-3.2
+],
+"fov": 52,
+"c": "V07"
+},
+"dur": 0.8,
+"t0": 25.4,
+"cap": [
+[
+0.04,
+"por uma hora."
+]
+]
+},
+{
+"env": "fundo",
+"luz": "dia",
+"fx": [
+"cai"
+],
+"cena": "CEN-141 · C04 descendo (V05) · o gravador afunda e pousa na areia (V08) · V05",
+"cam": {
+"p": [
+1.2,
+3.5,
+2.0,
+1.0,
+1.2,
+1.4
+],
+"l": [
+0,
+3.0,
+-2,
+0,
+0.3,
+-2
+],
+"fov": 50,
+"c": "V05"
+},
+"dur": 1.72,
+"t0": 26.2,
+"cap": [
+[
+0.04,
+"Se caírem no"
+],
+[
+1.22,
+"mar,"
+]
+],
+"acoes": []
+},
+{
+"env": "fundo",
+"luz": "dia",
+"fx": [
+"apito"
+],
+"cena": "CEN-141 · C02 push-in · ondas de sinal saem do sinalizador · V04",
+"cam": {
+"p": [
+1.4,
+1.0,
+1.6,
+1.1,
+0.9,
+1.0
+],
+"l": [
+0.1,
+0.3,
+-2
+],
+"fov": 48,
+"c": "V04"
+},
+"dur": 1.66,
+"t0": 27.92,
+"cap": [
+[
+0.04,
+"começam a"
+],
+[
+0.54,
+"apitar sem"
+],
+[
+1.38,
+"parar"
+]
+],
+"acoes": []
+},
+{
+"env": "fundo",
+"luz": "dia",
+"fx": [
+"apito"
+],
+"cena": "CEN-141 · C20 drone (V05) · por pelo menos 30 dias, o sinal continua · V05",
+"cam": {
+"p": [
+2,
+3.5,
+4,
+3,
+5.5,
+5
+],
+"l": [
+0,
+0.2,
+-2
+],
+"fov": 52,
+"c": "V05"
+},
+"dur": 2.44,
+"t0": 29.58,
+"cap": [
+[
+0.04,
+"por pelo"
+],
+[
+0.66,
+"menos 30"
+],
+[
+1.34,
+"dias."
+]
+],
+"acoes": []
+},
+{
+"env": "lab",
+"luz": "interiorDia",
+"fx": [
+"gira"
+],
+"cena": "CEN-147 · C07 · Lia, desconfiada: e a cor? · E18 · V07",
+"acoes": [
+{
+"p": "lia",
+"vis": true,
+"x": -1.1,
+"z": -0.2,
+"exp": "desconfiado",
+"look": 1
+}
+],
+"cam": {
+"p": [
+-0.6,
+1.45,
+1.4,
+-0.65,
+1.45,
+1.15
+],
+"l": [
+-1.0,
+1.3,
+-0.2
+],
+"fov": 48,
+"c": "V07"
+},
+"dur": 1.46,
+"t0": 32.02,
+"cap": [
+[
+0.04,
+"Mas e a"
+],
+[
+0.68,
+"cor?"
+]
+]
+},
+{
+"env": "lab",
+"luz": "interiorDia",
+"fx": [
+"gira"
+],
+"cena": "CEN-147 · C11 · é simples · E03 · V04",
+"acoes": [
+{
+"p": "lia",
+"vis": true,
+"x": -1.1,
+"z": -0.2,
+"exp": "feliz",
+"look": 1,
+"pose": "apontando"
+}
+],
+"cam": {
+"p": [
+-0.3,
+1.4,
+1.8,
+-0.4,
+1.4,
+1.5
+],
+"l": [
+-0.6,
+1.2,
+-0.4
+],
+"fov": 50,
+"c": "V04"
+},
+"dur": 0.96,
+"t0": 33.48,
+"cap": [
+[
+0.04,
+"É simples:"
+]
+]
+},
+{
+"env": "destrocos",
+"luz": "alvorada",
+"fx": [
+"lanterna"
+],
+"cena": "CEN-155 · C24 por cima do ombro (V07) · Lia procura com a lanterna nos destroços cinzas · V07",
+"acha": 0.8,
+"acoes": [
+{
+"p": "lia",
+"vis": true,
+"x": -0.8,
+"z": 0.2,
+"exp": "determinado",
+"look": 1
+}
+],
+"cam": {
+"p": [
+-1.6,
+1.7,
+1.6,
+-1.5,
+1.65,
+1.3
+],
+"l": [
+0.6,
+0.6,
+-3,
+1.2,
+0.4,
+-3.2
+],
+"fov": 50,
+"c": "V07"
+},
+"dur": 1.16,
+"t0": 34.44,
+"cap": [
+[
+0.04,
+"no meio dos"
+],
+[
+0.6,
+"destroços"
+]
+]
+},
+{
+"env": "destrocos",
+"luz": "alvorada",
+"fx": [
+"achou"
+],
+"cena": "CEN-155 · C25 close (V04) · o laranja forte brilha no meio do cinza · V04",
+"cam": {
+"p": [
+2.5,
+0.9,
+-2.3,
+2.4,
+0.8,
+-2.5
+],
+"l": [
+1.6,
+0.25,
+-3.2
+],
+"fov": 46,
+"c": "V04"
+},
+"dur": 1.54,
+"t0": 35.6,
+"cap": [
+[
+0.04,
+"um laranja"
+],
+[
+0.76,
+"forte desse"
+]
+],
+"acoes": []
+},
+{
+"env": "destrocos",
+"luz": "alvorada",
+"fx": [
+"achou"
+],
+"cena": "CEN-155 · C03 recuo (V03) · lá de longe, só o laranja aparece · V03",
+"cam": {
+"p": [
+1.0,
+2.5,
+1.5,
+0.5,
+6,
+7
+],
+"l": [
+1.6,
+0,
+-3.2
+],
+"fov": 50,
+"c": "V03"
+},
+"dur": 1.74,
+"t0": 37.14,
+"cap": [
+[
+0.04,
+"você acha de"
+],
+[
+0.8,
+"longe."
+]
+],
+"acoes": []
+},
+{
+"env": "lab",
+"luz": "interiorDia",
+"fx": [
+"gira"
+],
+"cena": "CEN-147 · C07 · Rafa coça a cabeça: por que preta? · E18 · V07",
+"acoes": [
+{
+"p": "rafa",
+"vis": true,
+"x": 1.15,
+"z": -0.2,
+"exp": "desconfiado",
+"look": -1
+}
+],
+"cam": {
+"p": [
+0.6,
+1.45,
+1.4,
+0.65,
+1.45,
+1.15
+],
+"l": [
+1.1,
+1.3,
+-0.2
+],
+"fov": 48,
+"c": "V07"
+},
+"dur": 2.38,
+"t0": 38.88,
+"cap": [
+[
+0.04,
+"E por que"
+],
+[
+0.48,
+"chamam de"
+],
+[
+0.94,
+"caixa-preta?"
+]
+]
+},
+{
+"env": "lab",
+"luz": "interiorDia",
+"fx": [
+"gira"
+],
+"cena": "CEN-147 · C03 recuo (V03) · os dois dão de ombros e riem · E18 → E03 · V03",
+"acoes": [
+{
+"p": "lia",
+"vis": true,
+"x": -0.6,
+"z": 0.5,
+"exp": "desconfiado",
+"look": 1,
+"pose": "cintura"
+},
+{
+"p": "rafa",
+"vis": true,
+"x": 0.65,
+"z": 0.5,
+"exp": "desconfiado",
+"look": -1,
+"pose": "cintura"
+},
+{
+"p": "lia",
+"exp": "feliz",
+"t": 1.26
+},
+{
+"p": "rafa",
+"exp": "feliz",
+"t": 1.26
+}
+],
+"cam": {
+"p": [
+0,
+1.4,
+2.2,
+0,
+1.8,
+3.4
+],
+"l": [
+0,
+1.15,
+-0.3
+],
+"fov": 54,
+"c": "V03"
+},
+"dur": 2.47,
+"t0": 41.26,
+"cap": [
+[
+0.04,
+"Isso… ninguém"
+],
+[
+1.28,
+"sabe ao"
+],
+[
+1.78,
+"certo."
+]
+]
+}
+]

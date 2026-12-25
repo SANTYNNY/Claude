@@ -1,6 +1,6 @@
 {
  "gerado_por": "7-motor/ferramentas/gerar_biblioteca_visual.py",
- "total": 347,
+ "total": 350,
  "itens": [
   {
    "codigo": "PER-arr-nina",
@@ -252,6 +252,34 @@
    "imagens": [
     "biblioteca-visual/personagens/bue-colega.png",
     "2-personagens/fichas/bue-colega.png"
+   ]
+  },
+  {
+   "codigo": "PER-cai-lia",
+   "tipo": "personagem",
+   "nome": "Lia",
+   "projeto": "cai",
+   "descricao": "papel: investigadora de acidentes (roteiro 44; macacão azul-marinho, cabelo preso; desenho original) · cor: #2E4A7A · esc: #1E3256 · exp: determinado · pose: parado · hair: coque · peito: macacao",
+   "docs": [
+    "2-personagens/elenco.md"
+   ],
+   "imagens": [
+    "biblioteca-visual/personagens/cai-lia.png",
+    "2-personagens/fichas/cai-lia.png"
+   ]
+  },
+  {
+   "codigo": "PER-cai-rafa",
+   "tipo": "personagem",
+   "nome": "Rafa",
+   "projeto": "cai",
+   "descricao": "papel: técnico do laboratório (jaleco branco, óculos de proteção) · cor: #F4F2EC · esc: #C8C4BA · exp: neutro · pose: parado · hair: curto · peito: jaleco",
+   "docs": [
+    "2-personagens/elenco.md"
+   ],
+   "imagens": [
+    "biblioteca-visual/personagens/cai-rafa.png",
+    "2-personagens/fichas/cai-rafa.png"
    ]
   },
   {
@@ -2776,7 +2804,9 @@
     "4-cenarios/miniaturas/CEN-142_sala-de-alerta.jpg",
     "4-cenarios/miniaturas/CEN-143_terra-do-espaco.jpg",
     "4-cenarios/miniaturas/CEN-144_vitrine.jpg",
-    "4-cenarios/miniaturas/CEN-145_amanhecer-no-mar.jpg"
+    "4-cenarios/miniaturas/CEN-145_amanhecer-no-mar.jpg",
+    "4-cenarios/miniaturas/CEN-146_aviao-em-raio-x.jpg",
+    "4-cenarios/miniaturas/CEN-147_laboratorio-de-testes.jpg"
    ],
    "referencia": "5-referencias/folhas-de-contato/02-arvore-1guerra/"
   },
@@ -2792,7 +2822,8 @@
     "5-referencias/quadros-chave/02-arvore-1guerra/s29_m_f1729.jpg",
     "4-cenarios/miniaturas/CEN-152_pele-em-corte.jpg",
     "4-cenarios/miniaturas/CEN-153_rua-de-inverno.jpg",
-    "4-cenarios/miniaturas/CEN-154_sala-de-aula-com-mapa.jpg"
+    "4-cenarios/miniaturas/CEN-154_sala-de-aula-com-mapa.jpg",
+    "4-cenarios/miniaturas/CEN-155_campo-de-destrocos.jpg"
    ],
    "referencia": "5-referencias/folhas-de-contato/02-arvore-1guerra/",
    "nota_imagem": "primeira imagem = quadro do vídeo ORIGINAL (referência principal); as outras = nossas peças do motor"
@@ -3879,6 +3910,16 @@
    "tipo": "efeito",
    "nome": "Mapa que estica e rios de vento",
    "descricao": "Mapa plano que estica nas pontas (rota reta vira arco, V05), barbante esticado no globo mostrando o caminho mais curto, faixas de vento no céu (corrente de jato) que empurram o avião · Geografia, rotas de avião, por que o caminho curvo é o mais curto",
+   "docs": [
+    "4-cenarios/06-objetos-e-elementos.md#Efeitos (VFX)"
+   ],
+   "imagens": []
+  },
+  {
+   "codigo": "FX42",
+   "tipo": "efeito",
+   "nome": "Testes de resistência",
+   "descricao": "Canhão de ar atira a caixa contra a placa de aço (V08, tremor, poeira), forno com chamas que crescem (V05), queda no mar com bolhas e o apito de sonar em ondas que se abrem (V11) · Mostrar que algo é forte, ciência, laboratório",
    "docs": [
     "4-cenarios/06-objetos-e-elementos.md#Efeitos (VFX)"
    ],

@@ -1,0 +1,24 @@
+[
+ {
+  "id": "lia",
+  "nome": "Lia",
+  "papel": "investigadora de acidentes (roteiro 44; macacão azul-marinho, cabelo preso; desenho original)",
+  "cor": "#2E4A7A",
+  "esc": "#1E3256",
+  "exp": "determinado",
+  "pose": "parado",
+  "hair": "coque",
+  "peito": "macacao"
+ },
+ {
+  "id": "rafa",
+  "nome": "Rafa",
+  "papel": "técnico do laboratório (jaleco branco, óculos de proteção)",
+  "cor": "#F4F2EC",
+  "esc": "#C8C4BA",
+  "exp": "neutro",
+  "pose": "parado",
+  "hair": "curto",
+  "peito": "jaleco"
+ }
+]

@@ -213,3 +213,6 @@ Peças novas do motor: objetos 3D `jato()` (avião de passageiros genérico), `n
 
 ## Elenco de "Por que o avião não voa em linha reta?" (roteiro 48)
 - **Davi**: menino curioso, camiseta verde, boné laranja. **A comandante Bia**: uniforme azul-marinho genérico sem logo, quepe de piloto (`chofer`), terno com gravata. Fichas: `fichas/rot-*.png`.
+
+## Elenco de "A caixa-preta é laranja" (roteiro 44)
+- **Lia**: investigadora, macacão azul-marinho, coque escuro, lanterna. **Rafa**: cientista do laboratório, jaleco branco, cabelo curto, óculos redondos (`oc`). Fichas: `fichas/cai-*.png`.
