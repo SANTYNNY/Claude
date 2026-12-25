@@ -1,0 +1,1525 @@
+[
+{
+"env": "ceuT",
+"luz": "dia",
+"fx": [
+"cai"
+],
+"cena": "CEN-120T céu de tempestade · C22 vertigem (V02) · a poltrona girando entre as nuvens, a menina presa nela · E04 · V02",
+"acoes": [
+{
+"p": "jul",
+"vis": true,
+"x": 0,
+"y": 0.5,
+"z": 0.3,
+"s": 0.8,
+"exp": "choque",
+"pose": "encolhido"
+}
+],
+"cam": {
+"p": [
+2.2,
+0.9,
+2.6,
+1.6,
+0.7,
+2.0
+],
+"l": [
+0,
+0.8,
+0
+],
+"fov": 50,
+"roll": [
+-12,
+14
+],
+"c": "V02"
+},
+"dur": 3.14,
+"t0": 0.0,
+"cap": [
+[
+0,
+"Ela caiu de"
+],
+[
+0.7,
+"um avião a"
+],
+[
+1.34,
+"3 mil metros"
+],
+[
+2.62,
+"de altura"
+]
+]
+},
+{
+"env": "selva",
+"luz": "dia",
+"fx": [
+"acorda"
+],
+"cena": "CEN-131 floresta amazônica · C04 descendo (V05) · ela abre os olhos no chão da floresta · E16 · V05",
+"acoes": [
+{
+"p": "jul",
+"vis": true,
+"x": -0.2,
+"z": -1.2,
+"exp": "sono",
+"pose": "encolhido"
+},
+{
+"p": "jul",
+"exp": "espanto",
+"t": 0.68
+}
+],
+"cam": {
+"p": [
+0.4,
+4.5,
+1.2,
+0.3,
+1.5,
+1.4
+],
+"l": [
+-0.2,
+0.6,
+-1.2
+],
+"fov": 50,
+"c": "V05"
+},
+"dur": 2.4,
+"t0": 3.14,
+"cap": [
+[
+0.04,
+"e sobreviveu."
+]
+]
+},
+{
+"env": "ceuT",
+"luz": "dia",
+"fx": [
+"entardecer"
+],
+"cena": "CEN-120T ao entardecer · C05 travelling (V17) · avião de hélice sobre a selva, véspera de Natal · V17",
+"trans": "flash",
+"cam": {
+"p": [
+14,
+3,
+-6,
+10,
+3,
+6
+],
+"l": [
+0,
+0,
+0,
+0,
+0,
+8
+],
+"fov": 50,
+"c": "V17"
+},
+"dur": 4.14,
+"t0": 5.54,
+"cap": [
+[
+0.04,
+"Peru,"
+],
+[
+0.94,
+"véspera de"
+],
+[
+1.48,
+"Natal de"
+],
+[
+2.02,
+"1971,"
+]
+],
+"acoes": []
+},
+{
+"env": "ceuT",
+"luz": "dia",
+"fx": [
+"janela"
+],
+"cena": "CEN-120T · C25 close · Juliane, 17 anos, na poltrona, feliz, luz do entardecer · E03 · V04",
+"acoes": [
+{
+"p": "jul",
+"vis": true,
+"x": 0,
+"y": 0.5,
+"z": 0.3,
+"s": 0.8,
+"exp": "feliz",
+"look": 1
+}
+],
+"cam": {
+"p": [
+0.5,
+1.75,
+1.7,
+0.45,
+1.72,
+1.45
+],
+"l": [
+0,
+1.6,
+0.3
+],
+"fov": 40,
+"c": "V04"
+},
+"dur": 2.1,
+"t0": 9.68,
+"cap": [
+[
+0.04,
+"a Juliane,"
+],
+[
+0.88,
+"de 17 anos,"
+]
+]
+},
+{
+"env": "ceuT",
+"luz": "dia",
+"fx": [
+"entardecer"
+],
+"cena": "CEN-120T · C20 drone (V05) · o avião voa sobre a Amazônia · V05",
+"cam": {
+"p": [
+-6,
+8,
+10,
+-10,
+14,
+16
+],
+"l": [
+0,
+0,
+2,
+0,
+-10,
+6
+],
+"fov": 52,
+"c": "V05"
+},
+"dur": 1.28,
+"t0": 11.78,
+"cap": [
+[
+0.04,
+"voava sobre a"
+],
+[
+0.76,
+"Amazônia"
+]
+],
+"acoes": []
+},
+{
+"env": "ceuT",
+"luz": "dia",
+"fx": [
+"sacode"
+],
+"cena": "CEN-120T · C21 holandesa (V04) · o avião sacode entre nuvens escuras · tremor · V04",
+"tremor": [
+0,
+2.4
+],
+"cam": {
+"p": [
+6,
+1.5,
+6,
+5,
+1.2,
+9
+],
+"l": [
+0,
+0,
+2,
+0,
+0,
+5
+],
+"fov": 48,
+"roll": [
+0,
+-14
+],
+"c": "V04"
+},
+"dur": 2.38,
+"t0": 13.06,
+"cap": [
+[
+0.04,
+"quando o"
+],
+[
+0.44,
+"avião entrou"
+],
+[
+1.12,
+"numa"
+],
+[
+1.3,
+"tempestade."
+]
+],
+"acoes": []
+},
+{
+"env": "ceuT",
+"luz": "dia",
+"fx": [
+"raio"
+],
+"hit": 0.62,
+"cena": "CEN-120T · C07 · o raio atinge a asa: clarão, corte seco (V08) · FX clarão · V07",
+"tremor": [
+0.62,
+0.6
+],
+"cam": {
+"p": [
+-9,
+2.5,
+6,
+-8.5,
+2.3,
+7.5
+],
+"l": [
+-3,
+0,
+2,
+-3,
+0,
+4
+],
+"fov": 46,
+"c": "V07"
+},
+"dur": 2.16,
+"t0": 15.44,
+"cap": [
+[
+0.04,
+"Um raio"
+],
+[
+0.66,
+"atingiu a asa"
+],
+[
+1.74,
+"e"
+]
+],
+"acoes": []
+},
+{
+"env": "ceuT",
+"luz": "dia",
+"fx": [
+"parte"
+],
+"cena": "CEN-120T · C03 recuo (V03) · o avião se parte no ar, pedaços voando · V03",
+"trans": "flash",
+"tremor": [
+0,
+1.2
+],
+"cam": {
+"p": [
+-6,
+3,
+7,
+-10,
+5,
+11
+],
+"l": [
+-1,
+-1,
+0
+],
+"fov": 50,
+"c": "V03"
+},
+"dur": 2.06,
+"t0": 17.6,
+"cap": [
+[
+0.04,
+"o avião se"
+],
+[
+0.72,
+"partiu no ar."
+]
+],
+"acoes": []
+},
+{
+"env": "ceuT",
+"luz": "dia",
+"fx": [
+"cai"
+],
+"cena": "CEN-120T · C23 vista de cima (V02) · ela cai presa na poltrona, girando · E04 · V02",
+"acoes": [
+{
+"p": "jul",
+"vis": true,
+"x": 0,
+"y": 0.5,
+"z": 0.3,
+"s": 0.8,
+"exp": "choque",
+"pose": "encolhido"
+}
+],
+"cam": {
+"p": [
+0.2,
+4.5,
+1.8,
+0.1,
+3.2,
+1.2
+],
+"l": [
+0,
+0.6,
+0.2
+],
+"fov": 50,
+"roll": [
+0,
+25
+],
+"c": "V02"
+},
+"dur": 2.06,
+"t0": 19.66,
+"cap": [
+[
+0.04,
+"Ela caiu"
+],
+[
+0.64,
+"ainda presa"
+],
+[
+1.34,
+"na poltrona"
+]
+]
+},
+{
+"env": "selva",
+"luz": "dia",
+"fx": [
+"acorda"
+],
+"cena": "CEN-131 · C16 lente aberta baixa · acordou no chão da floresta, a poltrona ao lado · E16 · V02",
+"acoes": [
+{
+"p": "jul",
+"vis": true,
+"x": -0.3,
+"z": -1.0,
+"exp": "espanto",
+"pose": "encolhido"
+}
+],
+"cam": {
+"p": [
+0.9,
+0.45,
+1.4,
+0.8,
+0.5,
+1.1
+],
+"l": [
+-0.1,
+0.7,
+-1.2
+],
+"fov": 62,
+"c": "V02"
+},
+"dur": 2.1,
+"t0": 21.72,
+"cap": [
+[
+0.04,
+"e acordou no"
+],
+[
+0.94,
+"chão da"
+],
+[
+1.34,
+"floresta,"
+]
+]
+},
+{
+"env": "selva",
+"luz": "dia",
+"fx": [
+"acorda"
+],
+"cena": "CEN-131 · C03 recuo (V03) · pequenina entre árvores gigantes, machucada e sozinha · E05 · V03",
+"acoes": [
+{
+"p": "jul",
+"vis": true,
+"x": -0.3,
+"z": -1.0,
+"exp": "preocupado"
+}
+],
+"cam": {
+"p": [
+0.3,
+1.4,
+1.2,
+1.5,
+6,
+9
+],
+"l": [
+-0.3,
+1.0,
+-1.0,
+-0.3,
+3,
+-3
+],
+"fov": 52,
+"c": "V03"
+},
+"dur": 1.88,
+"t0": 23.82,
+"cap": [
+[
+0.04,
+"machucada e"
+],
+[
+1.38,
+"sozinha."
+]
+]
+},
+{
+"env": "selva",
+"luz": "dia",
+"fx": [
+"limpa"
+],
+"cena": "CEN-131 · C25 close (V04) · mas ela sabia uma coisa · E15 determinada · V04",
+"acoes": [
+{
+"p": "jul",
+"vis": true,
+"x": 0,
+"z": -1.0,
+"exp": "determinado",
+"look": -1
+}
+],
+"cam": {
+"p": [
+0.45,
+1.55,
+0.3,
+0.4,
+1.52,
+0.05
+],
+"l": [
+0,
+1.4,
+-1.0
+],
+"fov": 44,
+"c": "V04"
+},
+"dur": 2.14,
+"t0": 25.7,
+"cap": [
+[
+0.04,
+"Mas ela sabia"
+],
+[
+1.16,
+"uma coisa."
+]
+]
+},
+{
+"env": "selva",
+"luz": "dia",
+"fx": [
+"sepia"
+],
+"cena": "CEN-131 em lembrança (sépia) · C17 primeiro plano desfocado (V07) · os pais estudavam a selva: o pai com o binóculo · E03 · V07",
+"acoes": [
+{
+"p": "pai",
+"vis": true,
+"x": -0.4,
+"z": -1.5,
+"exp": "feliz",
+"pose": "segurando",
+"prop": "binoculo",
+"look": 1
+}
+],
+"cam": {
+"p": [
+1.4,
+1.3,
+1.6,
+1.2,
+1.3,
+1.3
+],
+"l": [
+-0.4,
+1.2,
+-1.5
+],
+"fov": 48,
+"foco": [
+2.5,
+2.4
+],
+"c": "V07"
+},
+"dur": 2.26,
+"t0": 27.84,
+"cap": [
+[
+0.04,
+"Os pais dela"
+],
+[
+0.74,
+"estudavam a"
+],
+[
+1.54,
+"selva e"
+]
+]
+},
+{
+"env": "selva",
+"luz": "dia",
+"fx": [
+"sepia"
+],
+"cena": "CEN-131 em lembrança · C07 · o pai ensina, a filha escuta · E03 · V07",
+"acoes": [
+{
+"p": "pai",
+"vis": true,
+"x": -0.7,
+"z": -1.6,
+"exp": "feliz",
+"pose": "apontando",
+"look": 1
+},
+{
+"p": "jul",
+"vis": true,
+"x": 0.5,
+"z": -1.2,
+"s": 0.85,
+"exp": "feliz",
+"look": -1
+}
+],
+"cam": {
+"p": [
+0,
+1.3,
+2.4,
+-0.1,
+1.28,
+2.1
+],
+"l": [
+-0.1,
+1.1,
+-1.4
+],
+"fov": 50,
+"c": "V07"
+},
+"dur": 1.44,
+"t0": 30.1,
+"cap": [
+[
+0.04,
+"o pai tinha"
+],
+[
+0.54,
+"ensinado."
+]
+]
+},
+{
+"env": "selva",
+"luz": "dia",
+"fx": [
+"sepia"
+],
+"cena": "CEN-131 em lembrança · C25 close · \"se você se perder, procura água\" · E15 · V04",
+"acoes": [
+{
+"p": "pai",
+"vis": true,
+"x": 0,
+"z": -1.4,
+"exp": "determinado",
+"pose": "apontando",
+"look": 1
+}
+],
+"cam": {
+"p": [
+-0.4,
+1.65,
+-0.3,
+-0.35,
+1.62,
+-0.5
+],
+"l": [
+0,
+1.5,
+-1.4
+],
+"fov": 44,
+"c": "V04"
+},
+"dur": 1.32,
+"t0": 31.54,
+"cap": [
+[
+0.04,
+"Se você se"
+],
+[
+0.54,
+"perder,"
+]
+]
+},
+{
+"env": "selva",
+"luz": "dia",
+"fx": [
+"riacho"
+],
+"cena": "CEN-131 · C02 push-in (V04) · a água brilhando entre as folhas · V04",
+"cam": {
+"p": [
+1.2,
+1.0,
+-6,
+1.7,
+0.7,
+-8
+],
+"l": [
+2.6,
+0.1,
+-11
+],
+"fov": 50,
+"c": "V04"
+},
+"dur": 1.38,
+"t0": 32.86,
+"cap": [
+[
+0.04,
+"procura água."
+]
+],
+"acoes": []
+},
+{
+"env": "rioS",
+"luz": "dia",
+"fx": [
+"rioDia"
+],
+"cena": "CEN-132 rio na selva · C20 drone (V05) · segue o rio · V05",
+"cam": {
+"p": [
+0,
+10,
+8,
+0,
+16,
+2
+],
+"l": [
+0,
+0,
+-10,
+0,
+0,
+-30
+],
+"fov": 54,
+"c": "V05"
+},
+"dur": 0.9,
+"t0": 34.24,
+"cap": [
+[
+0.04,
+"Segue o rio."
+]
+],
+"acoes": []
+},
+{
+"env": "rioS",
+"luz": "dia",
+"fx": [
+"rioDia"
+],
+"cena": "CEN-132 · C05 travelling (V17) · o rio leva até as pessoas · V17",
+"cam": {
+"p": [
+3,
+2.2,
+6,
+1,
+2.2,
+1
+],
+"l": [
+-1,
+1.5,
+-20,
+-2,
+1.2,
+-28
+],
+"fov": 50,
+"c": "V17"
+},
+"dur": 2.18,
+"t0": 35.14,
+"cap": [
+[
+0.04,
+"O rio leva"
+],
+[
+0.84,
+"até as"
+],
+[
+1.32,
+"pessoas."
+]
+],
+"acoes": []
+},
+{
+"env": "selva",
+"luz": "dia",
+"fx": [
+"riacho"
+],
+"cena": "CEN-131 · C24 por cima do ombro (V07) · ela acha o riacho e se levanta · E15 · V07",
+"acoes": [
+{
+"p": "jul",
+"vis": true,
+"x": 1.2,
+"z": -4.5,
+"exp": "determinado",
+"look": 1
+}
+],
+"cam": {
+"p": [
+0.6,
+1.6,
+-2.6,
+0.7,
+1.58,
+-2.9
+],
+"l": [
+2.6,
+0.4,
+-10
+],
+"fov": 52,
+"c": "V07"
+},
+"dur": 2.14,
+"t0": 37.32,
+"cap": [
+[
+0.04,
+"Então ela"
+],
+[
+0.84,
+"achou um"
+],
+[
+1.22,
+"riacho e"
+]
+]
+},
+{
+"env": "rioS",
+"luz": "dia",
+"fx": [
+"rioDia"
+],
+"cena": "CEN-132 · C05 travelling · foi andando pela margem (M02, V06) · V17",
+"acoes": [
+{
+"p": "jul",
+"vis": true,
+"x": -4.4,
+"z": -2,
+"exp": "determinado",
+"walk": true,
+"vz": -1.0,
+"look": 1
+}
+],
+"cam": {
+"p": [
+-1.6,
+1.4,
+0.8,
+-1.6,
+1.4,
+-1.0
+],
+"l": [
+-4.4,
+1.0,
+-2.5,
+-4.4,
+1.0,
+-4.0
+],
+"fov": 50,
+"c": "V17"
+},
+"dur": 1.66,
+"t0": 39.46,
+"cap": [
+[
+0.04,
+"foi,"
+],
+[
+0.78,
+"andando,"
+]
+]
+},
+{
+"env": "rioS",
+"luz": "dia",
+"fx": [
+"nada"
+],
+"ox": -1.5,
+"oz": -4,
+"cena": "CEN-132 · C07 · nadando no rio marrom (ondinhas) · E10 · V07",
+"acoes": [
+{
+"p": "jul",
+"vis": true,
+"x": -1.5,
+"y": -0.55,
+"z": -4,
+"exp": "esforco",
+"look": -1
+}
+],
+"cam": {
+"p": [
+0,
+1.0,
+-1.2,
+-0.2,
+0.9,
+-1.6
+],
+"l": [
+-1.5,
+0.5,
+-4
+],
+"fov": 48,
+"c": "V07"
+},
+"dur": 0.86,
+"t0": 41.12,
+"cap": [
+[
+0.04,
+"nadando,"
+]
+]
+},
+{
+"env": "rioS",
+"luz": "dia",
+"fx": [
+"rioDia"
+],
+"cena": "CEN-132 · C25 close · com fome · E05 · V04",
+"acoes": [
+{
+"p": "jul",
+"vis": true,
+"x": -4.4,
+"z": -4,
+"exp": "preocupado",
+"look": 1
+}
+],
+"cam": {
+"p": [
+-3.9,
+1.6,
+-2.9,
+-3.95,
+1.58,
+-3.1
+],
+"l": [
+-4.4,
+1.45,
+-4
+],
+"fov": 44,
+"c": "V04"
+},
+"dur": 0.86,
+"t0": 41.98,
+"cap": [
+[
+0.04,
+"com fome,"
+]
+]
+},
+{
+"env": "selva",
+"luz": "dia",
+"fx": [
+"limpa"
+],
+"cena": "CEN-131 · C07 · picada de inseto, as borboletas em volta · E09 · V07",
+"acoes": [
+{
+"p": "jul",
+"vis": true,
+"x": 0,
+"z": -1.0,
+"exp": "nervoso",
+"pose": "encolhido"
+}
+],
+"cam": {
+"p": [
+-0.6,
+1.3,
+1.0,
+-0.5,
+1.3,
+0.7
+],
+"l": [
+0,
+1.1,
+-1.0
+],
+"fov": 48,
+"c": "V07"
+},
+"dur": 1.62,
+"t0": 42.84,
+"cap": [
+[
+0.04,
+"picada de"
+],
+[
+0.68,
+"inseto."
+]
+]
+},
+{
+"env": "rioS",
+"luz": "dia",
+"fx": [
+"rioDia"
+],
+"cena": "CEN-132 · C05 · um dia: andando (V10) · V17",
+"acoes": [
+{
+"p": "jul",
+"vis": true,
+"x": -4.4,
+"z": -6,
+"exp": "determinado",
+"walk": true,
+"vz": -0.8,
+"look": 1
+}
+],
+"cam": {
+"p": [
+-2,
+1.2,
+-3.4,
+-2,
+1.2,
+-4.0
+],
+"l": [
+-4.4,
+1.0,
+-6.5,
+-4.4,
+1.0,
+-7.2
+],
+"fov": 50,
+"c": "V17"
+},
+"dur": 0.8,
+"t0": 44.46,
+"cap": [
+[
+0.04,
+"Um dia,"
+]
+]
+},
+{
+"env": "rioS",
+"luz": "dia",
+"fx": [
+"nada"
+],
+"ox": 1,
+"oz": -10,
+"cena": "CEN-132 · C23 vista de cima · cinco dias: nadando (V10) · V02",
+"acoes": [
+{
+"p": "jul",
+"vis": true,
+"x": 1,
+"y": -0.55,
+"z": -10,
+"exp": "esforco",
+"look": -1
+}
+],
+"cam": {
+"p": [
+1.6,
+5.5,
+-7.6,
+1.5,
+5,
+-8.2
+],
+"l": [
+1,
+0,
+-10
+],
+"fov": 48,
+"roll": [
+0,
+8
+],
+"c": "V02"
+},
+"dur": 1.3,
+"t0": 45.26,
+"cap": [
+[
+0.04,
+"cinco dias,"
+]
+]
+},
+{
+"env": "rioS",
+"luz": "noite",
+"fx": [
+"noiteR"
+],
+"cena": "CEN-132 à noite · C02 push-in · dez dias: dormindo na margem (V10) · E17 · V04",
+"acoes": [
+{
+"p": "jul",
+"vis": true,
+"x": -4.6,
+"z": -8,
+"exp": "sono",
+"pose": "encolhido",
+"look": 1
+}
+],
+"cam": {
+"p": [
+-2.6,
+1.0,
+-5.6,
+-3.2,
+0.9,
+-6.6
+],
+"l": [
+-4.6,
+1.35,
+-8
+],
+"fov": 50,
+"c": "V04"
+},
+"dur": 1.16,
+"t0": 46.56,
+"cap": [
+[
+0.04,
+"dez dias."
+]
+]
+},
+{
+"env": "rioS",
+"luz": "alvorada",
+"fx": [
+"rioDia"
+],
+"cena": "CEN-132 na alvorada · C05 travelling · no décimo primeiro dia, ela segue (M02) · V17",
+"acoes": [
+{
+"p": "jul",
+"vis": true,
+"x": -4.4,
+"z": -17,
+"exp": "determinado",
+"walk": true,
+"vz": -0.8,
+"look": 1
+}
+],
+"cam": {
+"p": [
+-1.5,
+1.4,
+-14,
+-1.6,
+1.4,
+-15.5
+],
+"l": [
+-4.4,
+1.0,
+-17.5,
+-4.6,
+1.0,
+-19.5
+],
+"fov": 50,
+"c": "V17"
+},
+"dur": 1.44,
+"t0": 47.72,
+"cap": [
+[
+0.04,
+"No décimo"
+],
+[
+0.62,
+"primeiro dia,"
+]
+]
+},
+{
+"env": "rioS",
+"luz": "dia",
+"fx": [
+"rioDia"
+],
+"cena": "CEN-132 · C19 grua em arco (V03) · o barco e a cabana aparecem na curva do rio · E13 · V03",
+"acoes": [
+{
+"p": "jul",
+"vis": true,
+"x": -3.8,
+"z": -20,
+"exp": "alivio",
+"look": 1
+}
+],
+"cam": {
+"p": [
+-2.2,
+1.6,
+-16.8,
+-1.4,
+3.2,
+-16
+],
+"l": [
+-3.8,
+1.2,
+-20,
+-6,
+1.5,
+-27
+],
+"fov": 50,
+"c": "V03"
+},
+"dur": 2.54,
+"t0": 49.16,
+"cap": [
+[
+0.04,
+"ela viu um"
+],
+[
+0.6,
+"barco na"
+],
+[
+1.14,
+"margem e uma"
+],
+[
+2.12,
+"cabana."
+]
+]
+},
+{
+"env": "rioS",
+"luz": "dia",
+"fx": [
+"rioDia"
+],
+"cena": "CEN-132 · C07 · trabalhadores chegam e veem a menina · E04 · V07",
+"acoes": [
+{
+"p": "jul",
+"vis": true,
+"x": -3.7,
+"z": -23.5,
+"exp": "alivio",
+"look": -1
+},
+{
+"p": "trab1",
+"vis": true,
+"x": -4.7,
+"z": -25.0,
+"exp": "espanto",
+"look": 1
+},
+{
+"p": "trab2",
+"vis": true,
+"x": -5.4,
+"z": -24.2,
+"exp": "espanto",
+"look": 1
+},
+{
+"p": "trab1",
+"exp": "feliz",
+"t": 2.06
+},
+{
+"p": "trab2",
+"exp": "feliz",
+"t": 2.06
+}
+],
+"cam": {
+"p": [
+-2.2,
+1.5,
+-20.2,
+-2.4,
+1.48,
+-20.7
+],
+"l": [
+-4.5,
+1.1,
+-24.4
+],
+"fov": 50,
+"c": "V07"
+},
+"dur": 3.22,
+"t0": 51.7,
+"cap": [
+[
+0.04,
+"Uns"
+],
+[
+0.56,
+"trabalhadores"
+],
+[
+1.12,
+"chegaram e"
+],
+[
+2.08,
+"encontraram a"
+],
+[
+2.82,
+"menina"
+]
+]
+},
+{
+"env": "rioS",
+"luz": "dia",
+"fx": [
+"rioDia"
+],
+"cena": "CEN-132 · C20 drone subindo (V05) · a menina que caiu do céu · E03 · V05",
+"acoes": [
+{
+"p": "jul",
+"vis": true,
+"x": -3.7,
+"z": -23.5,
+"exp": "feliz",
+"look": -1
+},
+{
+"p": "trab1",
+"vis": true,
+"x": -4.7,
+"z": -25.0,
+"exp": "feliz",
+"look": 1
+},
+{
+"p": "trab2",
+"vis": true,
+"x": -5.4,
+"z": -24.2,
+"exp": "feliz",
+"look": 1
+}
+],
+"cam": {
+"p": [
+-3,
+2.0,
+-20,
+2,
+18,
+-12
+],
+"l": [
+-5,
+1,
+-24,
+-4,
+0,
+-40
+],
+"fov": 52,
+"c": "V05"
+},
+"dur": 1.77,
+"t0": 54.92,
+"cap": [
+[
+0.04,
+"que tinha"
+],
+[
+0.48,
+"caído do céu."
+]
+]
+}
+]

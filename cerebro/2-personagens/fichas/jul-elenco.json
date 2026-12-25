@@ -1,0 +1,46 @@
+[
+ {
+  "id": "jul",
+  "nome": "Juliane",
+  "papel": "menina de 17 anos que caiu do céu (roteiro 39; desenho original)",
+  "cor": "#9CC8E8",
+  "esc": "#6E9EC4",
+  "exp": "neutro",
+  "pose": "parado",
+  "hair": "coque"
+ },
+ {
+  "id": "pai",
+  "nome": "O pai",
+  "papel": "biólogo, em lembrança (chapéu de explorador, colete bege, binóculo)",
+  "cor": "#C8B48A",
+  "esc": "#A08C64",
+  "exp": "feliz",
+  "pose": "apontando",
+  "hair": "chapeu",
+  "peito": "colete",
+  "bigode": "#4a3326"
+ },
+ {
+  "id": "trab1",
+  "nome": "Trabalhador 1",
+  "papel": "trabalhador da selva (camisa xadrez, chapéu de palha)",
+  "cor": "#C84A3A",
+  "esc": "#9A3024",
+  "exp": "espanto",
+  "pose": "parado",
+  "hair": "palha",
+  "peito": "xadrez"
+ },
+ {
+  "id": "trab2",
+  "nome": "Trabalhador 2",
+  "papel": "trabalhador da selva (coro)",
+  "cor": "#3A7AC8",
+  "esc": "#2A5A9A",
+  "exp": "espanto",
+  "pose": "parado",
+  "hair": "palha",
+  "peito": "xadrez"
+ }
+]

@@ -198,3 +198,6 @@ Peças novas do motor: objetos 3D `jato()` (avião de passageiros genérico), `n
 
 ## Elenco de "O cachorro que esperou na estação" (roteiro 38)
 - **Hachiko**: akita creme (#E8C48A) no molde de 4 patas (`quad: true`), orelhas em pé, peito e focinho brancos, rabo enrolado. **Hachiko velho**: pelo mais pálido, deitado (`deita: true`, pose nova do cachorro). **Estátua**: o mesmo molde em bronze (#9A7A48). **Professor** (terno marrom, chapéu, bigode) e o coro da estação (passageira, passageiro, menino). Fichas: `fichas/hac-*.png`.
+
+## Elenco de "Ela caiu do céu" (roteiro 39)
+- **Juliane**: vestido azul-claro, cabelo loiro preso em coque (cor do cabelo pelo campo novo `hc`). **O pai** em lembrança (chapéu de explorador, colete bege, binóculo, bigode) e dois **trabalhadores** (camisa xadrez, chapéu de palha). Fichas: `fichas/jul-*.png`.

@@ -1,6 +1,6 @@
 {
  "gerado_por": "7-motor/ferramentas/gerar_biblioteca_visual.py",
- "total": 322,
+ "total": 327,
  "itens": [
   {
    "codigo": "PER-astro-pipo",
@@ -546,6 +546,62 @@
    "imagens": [
     "biblioteca-visual/personagens/hac-p3.png",
     "2-personagens/fichas/hac-p3.png"
+   ]
+  },
+  {
+   "codigo": "PER-jul-jul",
+   "tipo": "personagem",
+   "nome": "Juliane",
+   "projeto": "jul",
+   "descricao": "papel: menina de 17 anos que caiu do céu (roteiro 39; desenho original) · cor: #9CC8E8 · esc: #6E9EC4 · exp: neutro · pose: parado · hair: coque",
+   "docs": [
+    "2-personagens/elenco.md"
+   ],
+   "imagens": [
+    "biblioteca-visual/personagens/jul-jul.png",
+    "2-personagens/fichas/jul-jul.png"
+   ]
+  },
+  {
+   "codigo": "PER-jul-pai",
+   "tipo": "personagem",
+   "nome": "O pai",
+   "projeto": "jul",
+   "descricao": "papel: biólogo, em lembrança (chapéu de explorador, colete bege, binóculo) · cor: #C8B48A · esc: #A08C64 · exp: feliz · pose: apontando · hair: chapeu · peito: colete · bigode: #4a3326",
+   "docs": [
+    "2-personagens/elenco.md"
+   ],
+   "imagens": [
+    "biblioteca-visual/personagens/jul-pai.png",
+    "2-personagens/fichas/jul-pai.png"
+   ]
+  },
+  {
+   "codigo": "PER-jul-trab1",
+   "tipo": "personagem",
+   "nome": "Trabalhador 1",
+   "projeto": "jul",
+   "descricao": "papel: trabalhador da selva (camisa xadrez, chapéu de palha) · cor: #C84A3A · esc: #9A3024 · exp: espanto · pose: parado · hair: palha · peito: xadrez",
+   "docs": [
+    "2-personagens/elenco.md"
+   ],
+   "imagens": [
+    "biblioteca-visual/personagens/jul-trab1.png",
+    "2-personagens/fichas/jul-trab1.png"
+   ]
+  },
+  {
+   "codigo": "PER-jul-trab2",
+   "tipo": "personagem",
+   "nome": "Trabalhador 2",
+   "projeto": "jul",
+   "descricao": "papel: trabalhador da selva (coro) · cor: #3A7AC8 · esc: #2A5A9A · exp: espanto · pose: parado · hair: palha · peito: xadrez",
+   "docs": [
+    "2-personagens/elenco.md"
+   ],
+   "imagens": [
+    "biblioteca-visual/personagens/jul-trab2.png",
+    "2-personagens/fichas/jul-trab2.png"
    ]
   },
   {
@@ -2441,6 +2497,7 @@
    ],
    "imagens": [
     "5-referencias/quadros-chave/02-arvore-1guerra/s01_m_f0404.jpg",
+    "4-cenarios/miniaturas/CEN-120T_ceu-tempestade.jpg",
     "4-cenarios/miniaturas/CEN-120_aviao-no-ceu.jpg",
     "4-cenarios/miniaturas/CEN-121_vilarejo.jpg",
     "4-cenarios/miniaturas/CEN-122_paredao.jpg",
@@ -2466,6 +2523,8 @@
    "imagens": [
     "5-referencias/quadros-chave/02-arvore-1guerra/s11_m_f1112.jpg",
     "4-cenarios/miniaturas/CEN-130_praca-da-estacao.jpg",
+    "4-cenarios/miniaturas/CEN-131_floresta-amazonica.jpg",
+    "4-cenarios/miniaturas/CEN-132_rio-na-selva.jpg",
     "4-cenarios/miniaturas/CEN-137_sala-de-aula.jpg",
     "4-cenarios/miniaturas/CEN-138_garganta-em-corte.jpg",
     "4-cenarios/miniaturas/CEN-139_mar-tempestade.jpg",
@@ -3537,6 +3596,16 @@
    "tipo": "efeito",
    "nome": "Trem a vapor chegando e saindo",
    "descricao": "O trem entra freando (V04) ou sai acelerando (V05) com fumaça que sobe e se espalha; troca de clima no mesmo lugar (sol, chuva, neve no chão) para mostrar a passagem dos dias (V10) · Espera, viagem, passagem do tempo",
+   "docs": [
+    "4-cenarios/06-objetos-e-elementos.md#Efeitos (VFX)"
+   ],
+   "imagens": []
+  },
+  {
+   "codigo": "FX37",
+   "tipo": "efeito",
+   "nome": "Raio na asa e avião que se parte",
+   "descricao": "Avião sacode (tremor), raio 3D com clarão de luz (V08), a asa se solta e gira (V05) com pedaços voando; queda com nuvens subindo em volta da poltrona girando · Acidente aéreo, queda, tempestade",
    "docs": [
     "4-cenarios/06-objetos-e-elementos.md#Efeitos (VFX)"
    ],
