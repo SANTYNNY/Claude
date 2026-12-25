@@ -192,7 +192,7 @@ Deixa o like, se inscreve, e até o próximo vídeo.
 - **Felipe Anderson** (Palmeiras) e **Alan Patrick** (Internacional) jogaram o Brasileirão 2026. Fonte: [Band](https://www.band.com.br/esportes/futebol/ao-vivo/palmeiras-x-internacional-brasileiro-serie-a-2026).
 
 ### Conferir antes de gravar
-- **Santos 10x0 Naviraiense** (Copa do Brasil 2010): vem da memória e não foi checado nesta pesquisa. Confirme ou corte a frase.
+- ✅ **Santos 10x0 Naviraiense** confirmado: 10/03/2010, Vila Belmiro, com 3 gols do André e 2 do Neymar ([CBF](https://www.cbf.com.br/futebol-brasileiro/noticias/copa-brasil-masculino/a/santos-o-campeao-da-copa-do-brasil-2010)).
 - **Danilo capitão na Juventus:** é amplamente noticiado, mas não foi checado aqui. Se preferir, troque por "virou um dos líderes".
 - **Rafael no Real Salt Lake:** os dados vão até o começo de 2026; ele pode ter mudado de clube.
 

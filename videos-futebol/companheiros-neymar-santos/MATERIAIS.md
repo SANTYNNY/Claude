@@ -109,7 +109,7 @@ São trechos curtos: de 5 a 20 s de cada lance bastam, e eu corto. Pode mandar a
 | **V02** | **Gol do Danilo na final de 2011** | 3 |
 | V03 | Santos levantando a taça da Libertadores 2011 / festa no Pacaembu | 3 |
 | V04 | Santos 2010: compilação de lances, dancinhas e gols (Neymar, Ganso, Robinho, André) | 3 |
-| V05 | Santos 10 x 0 Naviraiense, Copa do Brasil 2010 (só se o fato for confirmado) | 3 |
+| V05 | Santos 10 x 0 Naviraiense, Copa do Brasil 2010 (fato confirmado) | 3 |
 | V06 | Ganso no Santos: passes e lances de 2010/2011 | 4 |
 | V07 | Ganso no Fluminense: lances e a comemoração da Libertadores 2023 | 4 |
 | V08 | Danilo: lances no Real Madrid e na Juventus | 5 |
@@ -123,11 +123,52 @@ São trechos curtos: de 5 a 20 s de cada lance bastam, e eu corto. Pode mandar a
 | V16 | Neymar: gols ou lances pelo Santos em 2026 | 8 |
 | V17 | Qualquer lance bonito do Santos de 2010/2011 (para a parte do inscreva-se: só vídeo rodando) | 2, 10 |
 
-**Pesquisa no YouTube** (procure em canal de fã):
-- "Neymar gol final Libertadores 2011 Peñarol"
-- "Santos 2010 meninos da vila melhores momentos"
-- "Ganso Santos 2010 skills"
-- "Danilo gol final Libertadores 2011"
+### Links para baixar (conferidos: são canais de fã, compilação ou arquivo, nenhum de FIFA/CONMEBOL/Globo/ESPN/TNT/clube)
+| Código | Link | Canal | O que tem |
+|---|---|---|---|
+| **V01** | https://www.youtube.com/watch?v=0CD7TwaOpHE | Eduardo Augusto | Gol do Neymar na final de 2011 |
+| **V02** | https://www.youtube.com/watch?v=CLTNyssVscs | ELANTI96 | Gol do Danilo na final de 2011 (HD) |
+| V01/V02/V03 | https://www.youtube.com/watch?v=uy71caKq6CY | GeFot 1000 | Melhores momentos da final de 2011 (os dois gols + festa) |
+| V03 | https://www.youtube.com/watch?v=jSqMbyLpB1g | Igor Talyuli | Final 2011 no Pacaembu (festa e taça) |
+| V03 (reserva) | https://www.youtube.com/watch?v=gg6rUO1L67A | João Silverio | Final 2011 completa, Santos tricampeão |
+| V03 (reserva) | https://www.youtube.com/watch?v=C_9wkkWjsYo | RECordando | Final 2011 (narração em espanhol) |
+| V04 | https://www.youtube.com/watch?v=ngcRlHMj9Bw | lynck2008 | Geração Meninos da Vila 2010 (gols) |
+| V04 | https://www.youtube.com/watch?v=TXM3uqsYEVE | Vê se Cola | Neymar e Ganso em 2010 |
+| V04 | https://www.youtube.com/watch?v=qz6Mu4QLBiw | leotricolor533 | Santos 3 x 0 São Paulo, Paulistão 2010 |
+| V04 | https://www.youtube.com/watch?v=5T_nrJzKpQg | Carlinhos Souza 2 | Top 10 gols da Copa do Brasil 2010 |
+| V04 | https://www.youtube.com/watch?v=BS0FGpkd1RI | jotaprestes | Santos recebendo as medalhas da Copa do Brasil 2010 |
+| **V05** | https://www.youtube.com/watch?v=z0WypcM9Yis | @deetergente | Santos 10 x 0 Naviraiense, gols (fato confirmado: 10/03/2010) |
+| V05 (reserva) | https://www.youtube.com/watch?v=vQTdXa_-3V4 | Aditya Shah | Santos 10 x 0 Naviraiense |
+| V06 | https://www.youtube.com/watch?v=6ai83b3-pjA | Scout90 -Brazil- | Ganso no Santos: passes, assistências e gols (HD) |
+| V06 | https://www.youtube.com/watch?v=mG0RjzUHgmI | g Element | Ganso no Santos x São Paulo |
+| V07 | https://www.youtube.com/watch?v=Ae2VOQNbdzg | Scout90 -EXTRA- | Ganso no Fluminense (HD) |
+| V07 | https://www.youtube.com/watch?v=cS3BazWwC8A | Fabiano Artiles | Fluminense campeão da Libertadores 2023 (festa) |
+| V08 | https://www.youtube.com/watch?v=oEXTC6HjcdY | TheScoutReport | Danilo chegando ao Real Madrid (2015) |
+| V10 | https://www.youtube.com/watch?v=vTYxfJpXOp8 | MajorK TV | Alex Sandro: os 10 gols pela Juventus |
+| V10 | https://www.youtube.com/watch?v=O0lrx8RGInc | pallucciogene | Alex Sandro chegando à Juventus (2015) |
+| V11 | https://www.youtube.com/watch?v=EGH2mIvVvIY | LazioArchive | Felipe Anderson: todos os gols pela Lazio (2013–2018) |
+| V11 | https://www.youtube.com/watch?v=asynppp4JHk | Fortaleza Productions | Felipe Anderson na Lazio |
+| V12 | https://www.youtube.com/watch?v=hmMWq8yfVTg | Futcrown | Alan Patrick no Inter (2025, HD) |
+| V12 | https://www.youtube.com/watch?v=PBkHKcaSleM | LS Gols HD | Os 5 gols do Alan Patrick na Libertadores 2025 |
+| V13 | https://www.youtube.com/watch?v=KBc97wLwCs0 | Antony10015 | Santos 2 x 1 Corinthians 2010, show do menino André |
+| V14 | https://www.youtube.com/watch?v=03uX4cDYObk | ProjetoMF | Todos os gols do Santos na Libertadores 2011 (Zé Love, Neymar, Ganso...) |
+| V15 | https://www.youtube.com/watch?v=Pxdx9p_ivfU | Terra Brasil | Neymar apresentado à torcida na Vila (portal de notícias; não achei de canal de fã) |
+| V15 (reserva) | https://www.youtube.com/watch?v=yR5-jrofSOM | CGTN Sports Scene | Volta do Neymar à Vila (agência de notícias) |
+| **V16** | https://www.youtube.com/watch?v=68FeJcHBaZw | Scout90 | Neymar no Santos 2025/2026: lances, assistências e gols (HD) |
+| V16 | https://www.youtube.com/watch?v=yIrb5AD-75Y | Futcrown | Neymar no Santos 2026 (HD) |
+| V16 | https://www.youtube.com/watch?v=hj0tPmsRV-w | Henrique Productions | Neymar no Santos 2026 (HD) |
+| Rafael | https://www.youtube.com/watch?v=7PRyIb6-HeM | mike202ful | Rafael: defesas pelo Santos e Seleção |
+| Rafael | https://www.youtube.com/watch?v=L59ny6Nh37I | Matheus Fonseca | Rafael no Napoli (defesas) |
+
+**Sem link bom (só achei em canal grande ou não achei):**
+- **V09** (Danilo e Alex Sandro na Seleção 2026): só canais da CBF e de TV. Uso foto.
+- Danilo na Juventus: só no canal oficial da Juventus. Uso o vídeo do Real Madrid e fotos.
+
+**Deixei de fora de propósito:**
+- vídeos dos canais CONMEBOL, Globo HD, ge tv, ESPN, TNT, Band, Juventus, Lance!, UOL e Jovem Pan;
+- o canal FUTFLIX, que faz vídeos sobre o mesmo tema ("que fim levou"). Não vale usar material de concorrente.
+
+**Dica:** muitos desses vídeos têm a marca do canal no canto. Isso não é problema: eles entram em card com borda branca, sem cortar a marca.
 
 ---
 
@@ -188,7 +229,7 @@ Só para cenas sem pessoa real. Pessoa real, só com foto real.
 
 ## 6. VOCÊ GRAVA
 - **Narração** em MP3, seguindo o roteiro (`ROTEIRO.md`).
-- Antes de gravar, confira os 3 pontos marcados nas notas do roteiro (10 x 0 no Naviraiense, Danilo capitão na Juventus e o clube atual do Rafael).
+- Antes de gravar, confira os 3 pontos marcados nas notas do roteiro (Danilo capitão na Juventus e o clube atual do Rafael; o 10 x 0 já foi confirmado).
 
 ---
 
