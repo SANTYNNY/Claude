@@ -1,0 +1,1552 @@
+[
+{
+"env": "espaco",
+"luz": "noite",
+"fx": [
+"limpa"
+],
+"cena": "CEN-143 Terra vista do espaço · C20 drone (V03) · um satélite passa sobre a Terra · V05",
+"cam": {
+"p": [
+3,
+2.6,
+4,
+4.5,
+4.5,
+7
+],
+"l": [
+0.8,
+1.2,
+-1,
+0.5,
+0,
+-3
+],
+"fov": 50,
+"c": "V05"
+},
+"dur": 2.18,
+"t0": 0.0,
+"cap": [
+[
+0,
+"Esse homem"
+],
+[
+0.58,
+"salvou o"
+],
+[
+1.44,
+"mundo,"
+]
+],
+"acoes": []
+},
+{
+"env": "alerta",
+"luz": "noite",
+"fx": [
+"calmo"
+],
+"n": 1,
+"cena": "CEN-142 sala de alerta · C07 · Stanislav de braços cruzados olha a tela · E18 · V07",
+"acoes": [
+{
+"p": "stan",
+"vis": true,
+"x": 0.3,
+"z": -2.0,
+"exp": "desconfiado",
+"pose": "cruzados",
+"look": -1
+}
+],
+"cam": {
+"p": [
+1.4,
+1.6,
+0,
+1.3,
+1.58,
+-0.3
+],
+"l": [
+0,
+1.7,
+-4
+],
+"fov": 50,
+"c": "V07"
+},
+"dur": 2.92,
+"t0": 2.18,
+"cap": [
+[
+0.04,
+"desconfiando"
+],
+[
+0.82,
+"de um"
+],
+[
+1.06,
+"computador."
+]
+]
+},
+{
+"env": "alerta",
+"luz": "noite",
+"fx": [
+"calmo"
+],
+"cena": "CEN-142 · C05 travelling (V17) · 1983, a sala azul e calma, de madrugada · V17",
+"cam": {
+"p": [
+-3,
+2.4,
+2.6,
+2,
+2.4,
+2.6
+],
+"l": [
+-1,
+2.0,
+-5,
+1,
+2.0,
+-5
+],
+"fov": 56,
+"c": "V17"
+},
+"dur": 1.96,
+"t0": 5.1,
+"cap": [
+[
+0.04,
+"1983."
+]
+],
+"acoes": []
+},
+{
+"env": "espaco",
+"luz": "noite",
+"fx": [
+"limpa"
+],
+"cena": "CEN-143 · C05 · a Guerra Fria: a Terra dividida em silêncio · V17",
+"cam": {
+"p": [
+-5,
+1,
+8,
+-2,
+1.5,
+8
+],
+"l": [
+0,
+-4,
+-4
+],
+"fov": 50,
+"c": "V17"
+},
+"dur": 1.48,
+"t0": 7.06,
+"cap": [
+[
+0.04,
+"A Guerra"
+],
+[
+0.44,
+"Fria."
+]
+],
+"acoes": []
+},
+{
+"env": "alerta",
+"luz": "noite",
+"fx": [
+"calmo"
+],
+"cena": "CEN-142 · C05 travelling · Stanislav de plantão, com café · E09 · V17",
+"acoes": [
+{
+"p": "stan",
+"vis": true,
+"x": -0.5,
+"z": -0.9,
+"exp": "tedio",
+"pose": "cruzados",
+"look": 1
+}
+],
+"cam": {
+"p": [
+-1.6,
+1.5,
+1.0,
+-0.6,
+1.5,
+1.2
+],
+"l": [
+-0.5,
+1.3,
+-0.9
+],
+"fov": 50,
+"c": "V17"
+},
+"dur": 1.66,
+"t0": 8.54,
+"cap": [
+[
+0.04,
+"O Stanislav"
+],
+[
+0.84,
+"estava de"
+],
+[
+1.26,
+"plantão"
+]
+]
+},
+{
+"env": "alerta",
+"luz": "noite",
+"fx": [
+"calmo"
+],
+"cena": "CEN-142 · C19 grua em arco (V03) · a sala de alerta, operadores de fones · V03",
+"acoes": [
+{
+"p": "stan",
+"vis": true,
+"x": 0,
+"z": -1.6,
+"exp": "tedio",
+"pose": "parado",
+"look": -1
+},
+{
+"p": "op1",
+"vis": true,
+"x": -2.4,
+"z": -2.7,
+"exp": "neutro",
+"look": -1
+},
+{
+"p": "op2",
+"vis": true,
+"x": 2.4,
+"z": -2.7,
+"exp": "neutro",
+"look": 1
+}
+],
+"cam": {
+"p": [
+0,
+3.0,
+3.6,
+0,
+3.0,
+3.6
+],
+"l": [
+0,
+1.4,
+-2.5
+],
+"arc": [
+-25,
+20
+],
+"fov": 56,
+"c": "V03"
+},
+"dur": 2.32,
+"t0": 10.2,
+"cap": [
+[
+0.04,
+"numa sala de"
+],
+[
+0.72,
+"alerta,"
+],
+[
+1.34,
+"de madrugada,"
+]
+]
+},
+{
+"env": "espaco",
+"luz": "noite",
+"fx": [
+"limpa"
+],
+"cena": "CEN-143 · C25 close · vigiando os satélites · V04",
+"cam": {
+"p": [
+3.6,
+2.4,
+2.2,
+3.3,
+2.3,
+1.8
+],
+"l": [
+1.3,
+1.4,
+-1
+],
+"fov": 46,
+"c": "V04"
+},
+"dur": 1.74,
+"t0": 12.52,
+"cap": [
+[
+0.04,
+"vigiando os"
+],
+[
+0.64,
+"satélites."
+]
+],
+"acoes": []
+},
+{
+"env": "alerta",
+"luz": "noite",
+"fx": [
+"alarme"
+],
+"alT": 0.98,
+"cena": "CEN-142 · C16 lente aberta · a sirene toca, a luz vira vermelha, todos pulam (V08) · E04 coro · FX alarme · V02",
+"tremor": [
+0.98,
+0.5
+],
+"acoes": [
+{
+"p": "stan",
+"vis": true,
+"x": 0,
+"z": -1.6,
+"exp": "tedio",
+"pose": "parado",
+"look": -1
+},
+{
+"p": "op1",
+"vis": true,
+"x": -2.4,
+"z": -2.7,
+"exp": "neutro",
+"look": -1
+},
+{
+"p": "op2",
+"vis": true,
+"x": 2.4,
+"z": -2.7,
+"exp": "neutro",
+"look": 1
+},
+{
+"p": "stan",
+"exp": "choque",
+"pose": "encolhido",
+"t": 1.0
+},
+{
+"p": "op1",
+"exp": "choque",
+"t": 1.0
+},
+{
+"p": "op2",
+"exp": "choque",
+"t": 1.0
+}
+],
+"cam": {
+"p": [
+0,
+0.9,
+1.8,
+0,
+0.9,
+1.5
+],
+"l": [
+0,
+1.6,
+-3
+],
+"fov": 64,
+"c": "V02"
+},
+"dur": 2.3,
+"t0": 14.26,
+"cap": [
+[
+0.04,
+"De repente,"
+],
+[
+1.0,
+"a sirene"
+],
+[
+1.36,
+"tocou."
+]
+]
+},
+{
+"env": "alerta",
+"luz": "noite",
+"fx": [
+"contagem"
+],
+"al": 1,
+"n0": 0,
+"n1": 0,
+"cena": "CEN-142 · C02 push-in (V04) · a tela pisca vermelho · V04",
+"cam": {
+"p": [
+0,
+2.4,
+-1.5,
+0,
+2.4,
+-3.0
+],
+"l": [
+0,
+2.4,
+-6
+],
+"fov": 50,
+"c": "V04"
+},
+"dur": 1.68,
+"t0": 16.56,
+"cap": [
+[
+0.04,
+"A tela piscou"
+],
+[
+0.78,
+"vermelho."
+]
+],
+"acoes": []
+},
+{
+"env": "alerta",
+"luz": "noite",
+"fx": [
+"contagem"
+],
+"al": 1,
+"n0": 0,
+"n1": 1,
+"nt": [
+0.15
+],
+"cena": "CEN-142 · C07 · um míssil na tela: um ponto e uma seta surgem (V11) · V07",
+"acoes": [
+{
+"p": "stan",
+"vis": true,
+"x": -0.8,
+"z": -2.6,
+"exp": "choque",
+"pose": "parado",
+"look": -1
+}
+],
+"cam": {
+"p": [
+1.2,
+1.9,
+-0.4,
+1.1,
+1.9,
+-0.7
+],
+"l": [
+-0.3,
+2.2,
+-5.9
+],
+"fov": 52,
+"c": "V07"
+},
+"dur": 2.5,
+"t0": 18.24,
+"cap": [
+[
+0.04,
+"Um míssil"
+],
+[
+0.54,
+"inimigo tinha"
+],
+[
+1.28,
+"sido lançado."
+]
+]
+},
+{
+"env": "alerta",
+"luz": "noite",
+"fx": [
+"contagem"
+],
+"al": 1,
+"n0": 1,
+"n1": 5,
+"nt": [
+0.7,
+1.48,
+2.29,
+2.44
+],
+"cena": "CEN-142 · C02 push-in · dois, três, cinco pontinhos (V11) · V04",
+"cam": {
+"p": [
+0.3,
+2.4,
+-2.0,
+0.2,
+2.4,
+-3.3
+],
+"l": [
+0,
+2.4,
+-6
+],
+"fov": 50,
+"c": "V04"
+},
+"dur": 3.48,
+"t0": 20.74,
+"cap": [
+[
+0.04,
+"Depois,"
+],
+[
+0.74,
+"dois,"
+],
+[
+1.52,
+"três,"
+],
+[
+2.48,
+"cinco."
+]
+],
+"acoes": []
+},
+{
+"env": "alerta",
+"luz": "noite",
+"fx": [
+"telefone"
+],
+"n": 5,
+"al": 1,
+"cena": "CEN-142 · C07 · a ordem era avisar os chefes · E14 · V07",
+"acoes": [
+{
+"p": "stan",
+"vis": true,
+"x": -0.3,
+"z": -0.9,
+"exp": "nervoso",
+"pose": "parado",
+"look": 1
+}
+],
+"cam": {
+"p": [
+0.9,
+1.5,
+0.9,
+0.85,
+1.48,
+0.6
+],
+"l": [
+0,
+1.3,
+-0.8
+],
+"fov": 48,
+"c": "V07"
+},
+"dur": 2.94,
+"t0": 24.22,
+"cap": [
+[
+0.04,
+"A ordem era"
+],
+[
+0.7,
+"clara,"
+],
+[
+1.44,
+"avisar os"
+],
+[
+2.08,
+"chefes."
+]
+]
+},
+{
+"env": "alerta",
+"luz": "noite",
+"fx": [
+"telefone"
+],
+"n": 5,
+"al": 1,
+"cena": "CEN-142 · C25 close (V07) · o telefone vermelho na mesa · V04",
+"cam": {
+"p": [
+1.3,
+1.5,
+0.9,
+1.2,
+1.45,
+0.7
+],
+"l": [
+0.35,
+0.9,
+-0.5
+],
+"fov": 36,
+"foco": [
+1.6,
+1.5
+],
+"c": "V04"
+},
+"dur": 2.12,
+"t0": 27.16,
+"cap": [
+[
+0.04,
+"E a resposta"
+],
+[
+0.58,
+"podia ser um"
+],
+[
+1.38,
+"contra-ataque."
+]
+],
+"acoes": []
+},
+{
+"env": "espaco",
+"luz": "noite",
+"fx": [
+"limpa"
+],
+"cena": "CEN-143 · C02 push-in · o mundo inteiro em jogo · V04",
+"cam": {
+"p": [
+0,
+3,
+12,
+0,
+2,
+9
+],
+"l": [
+0,
+-6,
+-4
+],
+"fov": 50,
+"c": "V04"
+},
+"dur": 1.78,
+"t0": 29.28,
+"cap": [
+[
+0.04,
+"Uma guerra"
+],
+[
+0.82,
+"nuclear."
+]
+],
+"acoes": []
+},
+{
+"env": "alerta",
+"luz": "noite",
+"fx": [
+"contagem"
+],
+"al": 1,
+"n0": 5,
+"n1": 5,
+"cena": "CEN-142 · C19 grua em arco · gota de suor, poucos minutos · E14 · V03",
+"acoes": [
+{
+"p": "stan",
+"vis": true,
+"x": 0,
+"z": -1.4,
+"exp": "nervoso",
+"pose": "parado",
+"look": -1
+}
+],
+"cam": {
+"p": [
+0,
+1.6,
+0.2,
+0,
+1.6,
+0.2
+],
+"l": [
+0,
+1.5,
+-1.4
+],
+"arc": [
+-35,
+30
+],
+"fov": 48,
+"c": "V03"
+},
+"dur": 1.9,
+"t0": 31.06,
+"cap": [
+[
+0.04,
+"Ele tinha"
+],
+[
+0.56,
+"poucos"
+],
+[
+1.0,
+"minutos,"
+]
+]
+},
+{
+"env": "alerta",
+"luz": "noite",
+"fx": [
+"contagem"
+],
+"al": 1,
+"n0": 5,
+"n1": 5,
+"cena": "CEN-142 · C24 por cima do ombro (V07) · alguma coisa não batia · E18 · V07",
+"acoes": [
+{
+"p": "stan",
+"vis": true,
+"x": -0.4,
+"z": -1.6,
+"exp": "desconfiado",
+"pose": "cruzados",
+"look": -1
+}
+],
+"cam": {
+"p": [
+0.1,
+1.75,
+-0.6,
+0.05,
+1.72,
+-0.8
+],
+"l": [
+-0.3,
+2.2,
+-5.9
+],
+"fov": 54,
+"c": "V07"
+},
+"dur": 2.22,
+"t0": 32.96,
+"cap": [
+[
+0.04,
+"mas alguma"
+],
+[
+0.62,
+"coisa não"
+],
+[
+1.2,
+"batia."
+]
+]
+},
+{
+"env": "alerta",
+"luz": "noite",
+"fx": [
+"contagem"
+],
+"al": 1,
+"n0": 5,
+"n1": 60,
+"nt": [
+0.3,
+0.33999999999999997,
+0.38,
+0.42,
+0.45999999999999996,
+0.5,
+0.54,
+0.5800000000000001,
+0.62,
+0.6599999999999999,
+0.7,
+0.74,
+0.78,
+0.8200000000000001,
+0.8600000000000001,
+0.8999999999999999,
+0.94,
+0.98,
+1.02,
+1.06,
+1.1,
+1.14,
+1.18,
+1.22,
+1.26,
+1.3,
+1.34,
+1.3800000000000001,
+1.4200000000000002,
+1.46,
+1.5,
+1.54,
+1.58,
+1.62,
+1.6600000000000001,
+1.7000000000000002,
+1.74,
+1.78,
+1.82,
+1.86,
+1.9000000000000001,
+1.9400000000000002,
+1.98,
+2.02,
+2.06,
+2.1,
+2.14,
+2.18,
+2.2199999999999998,
+2.26,
+2.3,
+2.34,
+2.38,
+2.42,
+2.46
+],
+"cena": "CEN-142 · C02 · se fosse de verdade: centenas de setas na tela (V11) · V04",
+"cam": {
+"p": [
+0,
+2.4,
+-1.8,
+0,
+2.4,
+-2.6
+],
+"l": [
+0,
+2.4,
+-6
+],
+"fov": 52,
+"c": "V04"
+},
+"dur": 3.48,
+"t0": 35.18,
+"cap": [
+[
+0.04,
+"Se fosse um"
+],
+[
+0.52,
+"ataque de"
+],
+[
+1.0,
+"verdade,"
+],
+[
+1.68,
+"seriam"
+],
+[
+2.06,
+"centenas de"
+],
+[
+2.9,
+"mísseis,"
+]
+],
+"acoes": []
+},
+{
+"env": "alerta",
+"luz": "noite",
+"fx": [
+"contagem"
+],
+"al": 1,
+"n0": 5,
+"n1": 5,
+"cena": "CEN-142 · C07 · não cinco · E18 · V07",
+"acoes": [
+{
+"p": "stan",
+"vis": true,
+"x": 0.5,
+"z": -2.4,
+"exp": "desconfiado",
+"pose": "cruzados",
+"look": -1
+}
+],
+"cam": {
+"p": [
+-1.0,
+1.7,
+-0.4,
+-0.9,
+1.68,
+-0.7
+],
+"l": [
+0.3,
+2.0,
+-5
+],
+"fov": 52,
+"c": "V07"
+},
+"dur": 0.96,
+"t0": 38.66,
+"cap": [
+[
+0.04,
+"não cinco."
+]
+]
+},
+{
+"env": "alerta",
+"luz": "noite",
+"fx": [
+"contagem"
+],
+"al": 1,
+"n0": 5,
+"n1": 5,
+"cena": "CEN-142 · C25 close · o monitor do radar do chão: vazio, sem nada · V04",
+"cam": {
+"p": [
+0.45,
+1.3,
+-2.85,
+0.42,
+1.28,
+-3.0
+],
+"l": [
+0.4,
+1.12,
+-3.85
+],
+"fov": 40,
+"foco": [
+0.8,
+0.75
+],
+"c": "V04"
+},
+"dur": 2.4,
+"t0": 39.62,
+"cap": [
+[
+0.04,
+"E o radar"
+],
+[
+0.5,
+"do chão não"
+],
+[
+1.3,
+"via nada."
+]
+],
+"acoes": []
+},
+{
+"env": "alerta",
+"luz": "noite",
+"fx": [
+"telefone"
+],
+"pega": 1,
+"pegaT": 0.48,
+"n": 5,
+"al": 1,
+"cena": "CEN-142 · C11 · ele pega o telefone (V04) · V04",
+"acoes": [
+{
+"p": "stan",
+"vis": true,
+"x": -0.1,
+"z": -0.95,
+"exp": "determinado",
+"pose": "parado",
+"look": 1
+}
+],
+"cam": {
+"p": [
+1.4,
+1.5,
+1.5,
+1.3,
+1.48,
+1.2
+],
+"l": [
+0.1,
+1.2,
+-0.7
+],
+"fov": 50,
+"c": "V04"
+},
+"dur": 1.82,
+"t0": 42.02,
+"cap": [
+[
+0.04,
+"Então,"
+],
+[
+0.44,
+"ele pegou o"
+],
+[
+0.94,
+"telefone e"
+]
+]
+},
+{
+"env": "alerta",
+"luz": "noite",
+"fx": [
+"telefone"
+],
+"n": 5,
+"al": 1,
+"cena": "CEN-142 · C25 close · \"é defeito do sistema\", firme · E15 · V04",
+"acoes": [
+{
+"p": "stan",
+"vis": true,
+"x": -0.1,
+"z": -0.95,
+"exp": "determinado",
+"pose": "celular",
+"look": 1
+}
+],
+"cam": {
+"p": [
+0.45,
+1.65,
+0.25,
+0.42,
+1.62,
+0.05
+],
+"l": [
+-0.1,
+1.5,
+-0.95
+],
+"fov": 44,
+"c": "V04"
+},
+"dur": 2.42,
+"t0": 43.84,
+"cap": [
+[
+0.04,
+"disse,"
+],
+[
+0.74,
+"é defeito do"
+],
+[
+1.48,
+"sistema."
+]
+]
+},
+{
+"env": "alerta",
+"luz": "noite",
+"fx": [
+"espera"
+],
+"n": 5,
+"al": 1,
+"cena": "CEN-142 · C02 push-in lento (V05) · e esperou: o relógio sem números · V04",
+"cam": {
+"p": [
+2.6,
+2.8,
+-2.3,
+3.2,
+2.95,
+-2.6
+],
+"l": [
+4.88,
+3.2,
+-3
+],
+"fov": 46,
+"c": "V04"
+},
+"dur": 1.2,
+"t0": 46.26,
+"cap": [
+[
+0.04,
+"E esperou."
+]
+],
+"acoes": []
+},
+{
+"env": "alerta",
+"luz": "noite",
+"fx": [
+"espera"
+],
+"n": 5,
+"al": 1,
+"cena": "CEN-142 · C02 · um minuto, dez, vinte: todos esperando (V05) · E14 · V04",
+"acoes": [
+{
+"p": "stan",
+"vis": true,
+"x": 0,
+"z": -1.6,
+"exp": "nervoso",
+"pose": "parado",
+"look": -1
+},
+{
+"p": "op1",
+"vis": true,
+"x": -2.4,
+"z": -2.7,
+"exp": "nervoso",
+"look": -1
+},
+{
+"p": "op2",
+"vis": true,
+"x": 2.4,
+"z": -2.7,
+"exp": "nervoso",
+"look": 1
+}
+],
+"cam": {
+"p": [
+0,
+2.0,
+3.2,
+0,
+1.8,
+2.2
+],
+"l": [
+0,
+1.4,
+-2.5
+],
+"fov": 56,
+"c": "V04"
+},
+"dur": 2.74,
+"t0": 47.46,
+"cap": [
+[
+0.04,
+"Um minuto,"
+],
+[
+1.0,
+"dez,"
+],
+[
+2.02,
+"vinte,"
+]
+]
+},
+{
+"env": "alerta",
+"luz": "noite",
+"fx": [
+"alivio"
+],
+"n": 0,
+"cena": "CEN-142 · C07 · nada caiu: a sala volta ao azul · E13 · V07",
+"acoes": [
+{
+"p": "stan",
+"vis": true,
+"x": 0,
+"z": -1.6,
+"exp": "alivio",
+"pose": "parado",
+"look": -1
+},
+{
+"p": "op1",
+"vis": true,
+"x": -2.4,
+"z": -2.7,
+"exp": "alivio",
+"look": -1
+},
+{
+"p": "op2",
+"vis": true,
+"x": 2.4,
+"z": -2.7,
+"exp": "alivio",
+"look": 1
+}
+],
+"cam": {
+"p": [
+-1.2,
+1.6,
+1.6,
+-1.0,
+1.55,
+1.3
+],
+"l": [
+0,
+1.3,
+-2
+],
+"fov": 52,
+"c": "V07"
+},
+"dur": 1.24,
+"t0": 50.2,
+"cap": [
+[
+0.04,
+"nada caiu."
+]
+]
+},
+{
+"env": "alerta",
+"luz": "noite",
+"fx": [
+"alivio"
+],
+"n": 0,
+"cena": "CEN-142 · C25 close · ele estava certo · E03 · V04",
+"acoes": [
+{
+"p": "stan",
+"vis": true,
+"x": 0,
+"z": -1.6,
+"exp": "feliz",
+"pose": "punho",
+"look": 1
+}
+],
+"cam": {
+"p": [
+0.4,
+1.7,
+-0.4,
+0.38,
+1.68,
+-0.6
+],
+"l": [
+0,
+1.55,
+-1.6
+],
+"fov": 44,
+"c": "V04"
+},
+"dur": 1.28,
+"t0": 51.44,
+"cap": [
+[
+0.04,
+"Ele estava"
+],
+[
+0.46,
+"certo."
+]
+]
+},
+{
+"env": "espaco",
+"luz": "noite",
+"fx": [
+"reflexo"
+],
+"cena": "CEN-143 · C21 grua · o sol bate nas nuvens e o brilho engana o satélite (FX reflexo, V11) · V04",
+"cam": {
+"p": [
+2.0,
+0.6,
+3.2,
+2.4,
+1.2,
+3.8
+],
+"l": [
+0,
+0,
+-1.6
+],
+"fov": 52,
+"roll": [
+0,
+-8
+],
+"c": "V04"
+},
+"dur": 1.96,
+"t0": 52.72,
+"cap": [
+[
+0.04,
+"Era o sol"
+],
+[
+0.58,
+"batendo nas"
+],
+[
+1.26,
+"nuvens,"
+]
+],
+"acoes": []
+},
+{
+"env": "espaco",
+"luz": "noite",
+"fx": [
+"reflexo"
+],
+"cena": "CEN-143 · C25 close · enganando os satélites · V04",
+"cam": {
+"p": [
+3.4,
+2.4,
+2.0,
+3.2,
+2.3,
+1.7
+],
+"l": [
+1.3,
+1.3,
+-1
+],
+"fov": 46,
+"c": "V04"
+},
+"dur": 1.02,
+"t0": 54.68,
+"cap": [
+[
+0.04,
+"enganando os"
+],
+[
+0.56,
+"satélites."
+]
+],
+"acoes": []
+},
+{
+"env": "alerta",
+"luz": "noite",
+"fx": [
+"alivio"
+],
+"n": 0,
+"cena": "CEN-142 · C03 recuo (V03) · um homem, uma decisão · E13 · V03",
+"acoes": [
+{
+"p": "stan",
+"vis": true,
+"x": -0.3,
+"z": -0.9,
+"exp": "alivio",
+"pose": "parado",
+"look": 1
+}
+],
+"cam": {
+"p": [
+0.5,
+1.5,
+0.8,
+1.5,
+2.6,
+3.2
+],
+"l": [
+-0.3,
+1.3,
+-0.9
+],
+"fov": 50,
+"c": "V03"
+},
+"dur": 2.3,
+"t0": 55.7,
+"cap": [
+[
+0.04,
+"Um homem,"
+],
+[
+1.54,
+"uma decisão"
+]
+]
+},
+{
+"env": "espaco",
+"luz": "noite",
+"fx": [
+"limpa"
+],
+"cena": "CEN-143 · C20 drone recuando (V05) · e o mundo nem ficou sabendo · V05",
+"cam": {
+"p": [
+1.5,
+1.6,
+1.5,
+6,
+6,
+18
+],
+"l": [
+0.8,
+0.8,
+-1,
+0,
+-6,
+-4
+],
+"fov": 50,
+"c": "V05"
+},
+"dur": 2.37,
+"t0": 58.0,
+"cap": [
+[
+0.04,
+"e o mundo"
+],
+[
+0.88,
+"nem ficou"
+],
+[
+1.6,
+"sabendo."
+]
+],
+"acoes": []
+}
+]

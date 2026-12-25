@@ -1,0 +1,33 @@
+[
+ {
+  "id": "stan",
+  "nome": "Stanislav",
+  "papel": "oficial de plantão (roteiro 43; camisa cinza-esverdeada genérica, sem insígnia; desenho original)",
+  "cor": "#7A8A6A",
+  "esc": "#5A6A4C",
+  "exp": "desconfiado",
+  "pose": "cruzados",
+  "hair": "curto",
+  "peito": "gola"
+ },
+ {
+  "id": "op1",
+  "nome": "Operadora",
+  "papel": "operadora com fones (coro)",
+  "cor": "#5A7A9A",
+  "esc": "#3E5A7A",
+  "exp": "neutro",
+  "pose": "parado",
+  "hair": "fones"
+ },
+ {
+  "id": "op2",
+  "nome": "Operador",
+  "papel": "operador com fones (coro)",
+  "cor": "#6A6A7A",
+  "esc": "#4A4A5A",
+  "exp": "neutro",
+  "pose": "parado",
+  "hair": "fones"
+ }
+]

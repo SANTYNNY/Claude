@@ -204,3 +204,6 @@ Peças novas do motor: objetos 3D `jato()` (avião de passageiros genérico), `n
 
 ## Elenco de "Ele sobreviveu a duas bombas" (roteiro 40)
 - **Tsutomu** (camisa branca com gola, cabelo curto, óculos redondos pelo campo novo `oc`, maleta) em quatro fases: jovem, **enfaixado** (faixa na cabeça, campo novo `faixa`), aos 60 (grisalho) e aos 93 (cabelo e bigode brancos). **O chefe** (terno escuro, topete) e um **passageiro** do trem. Fichas: `fichas/dua-*.png`.
+
+## Elenco de "O homem que desconfiou do computador" (roteiro 43)
+- **Stanislav**: camisa cinza-esverdeada genérica sem insígnia, cabelo curto escuro, quase sempre de braços cruzados e desconfiado. **Operadores** com fones (coro). Fichas: `fichas/pet-*.png`.

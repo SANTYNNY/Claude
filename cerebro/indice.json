@@ -1,6 +1,6 @@
 {
  "gerado_por": "7-motor/ferramentas/gerar_biblioteca_visual.py",
- "total": 334,
+ "total": 338,
  "itens": [
   {
    "codigo": "PER-astro-pipo",
@@ -1036,6 +1036,48 @@
    "imagens": [
     "biblioteca-visual/personagens/onoda-morador.png",
     "2-personagens/fichas/onoda-morador.png"
+   ]
+  },
+  {
+   "codigo": "PER-pet-stan",
+   "tipo": "personagem",
+   "nome": "Stanislav",
+   "projeto": "pet",
+   "descricao": "papel: oficial de plantão (roteiro 43; camisa cinza-esverdeada genérica, sem insígnia; desenho original) · cor: #7A8A6A · esc: #5A6A4C · exp: desconfiado · pose: cruzados · hair: curto · peito: gola",
+   "docs": [
+    "2-personagens/elenco.md"
+   ],
+   "imagens": [
+    "biblioteca-visual/personagens/pet-stan.png",
+    "2-personagens/fichas/pet-stan.png"
+   ]
+  },
+  {
+   "codigo": "PER-pet-op1",
+   "tipo": "personagem",
+   "nome": "Operadora",
+   "projeto": "pet",
+   "descricao": "papel: operadora com fones (coro) · cor: #5A7A9A · esc: #3E5A7A · exp: neutro · pose: parado · hair: fones",
+   "docs": [
+    "2-personagens/elenco.md"
+   ],
+   "imagens": [
+    "biblioteca-visual/personagens/pet-op1.png",
+    "2-personagens/fichas/pet-op1.png"
+   ]
+  },
+  {
+   "codigo": "PER-pet-op2",
+   "tipo": "personagem",
+   "nome": "Operador",
+   "projeto": "pet",
+   "descricao": "papel: operador com fones (coro) · cor: #6A6A7A · esc: #4A4A5A · exp: neutro · pose: parado · hair: fones",
+   "docs": [
+    "2-personagens/elenco.md"
+   ],
+   "imagens": [
+    "biblioteca-visual/personagens/pet-op2.png",
+    "2-personagens/fichas/pet-op2.png"
    ]
   },
   {
@@ -2633,6 +2675,8 @@
    "imagens": [
     "4-cenarios/miniaturas/CEN-140_cabine-afundada.jpg",
     "4-cenarios/miniaturas/CEN-141_fundo-do-mar.jpg",
+    "4-cenarios/miniaturas/CEN-142_sala-de-alerta.jpg",
+    "4-cenarios/miniaturas/CEN-143_terra-do-espaco.jpg",
     "4-cenarios/miniaturas/CEN-144_vitrine.jpg",
     "4-cenarios/miniaturas/CEN-145_amanhecer-no-mar.jpg"
    ],
@@ -3704,6 +3748,16 @@
    "tipo": "efeito",
    "nome": "Clarão branco (com respeito)",
    "descricao": "Plano branco preso na frente da câmera: sobe em 0,12 s e some com V03 (flash), luz do cenário estoura, tremor; depois só poeira e silêncio, sem mostrar vítimas · Explosão, revelação, susto, momentos históricos delicados",
+   "docs": [
+    "4-cenarios/06-objetos-e-elementos.md#Efeitos (VFX)"
+   ],
+   "imagens": []
+  },
+  {
+   "codigo": "FX39",
+   "tipo": "efeito",
+   "nome": "Alarme e tela de alerta",
+   "descricao": "Luz da sala vira vermelha e pisca, sirenes acesas, telão com pontos e setas que surgem um a um com bipe (V11), monitor de radar varrendo vazio, relógio girando na espera (V05) · Emergência, contagem, tensão, sistemas",
    "docs": [
     "4-cenarios/06-objetos-e-elementos.md#Efeitos (VFX)"
    ],
