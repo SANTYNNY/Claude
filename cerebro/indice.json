@@ -1,6 +1,6 @@
 {
  "gerado_por": "7-motor/ferramentas/gerar_biblioteca_visual.py",
- "total": 327,
+ "total": 334,
  "itens": [
   {
    "codigo": "PER-astro-pipo",
@@ -350,6 +350,90 @@
    "imagens": [
     "biblioteca-visual/personagens/dorme-caio.png",
     "2-personagens/fichas/dorme-caio.png"
+   ]
+  },
+  {
+   "codigo": "PER-dua-tsu",
+   "tipo": "personagem",
+   "nome": "Tsutomu",
+   "projeto": "dua",
+   "descricao": "papel: engenheiro (roteiro 40; camisa branca, óculos redondos, maleta; desenho original) · cor: #F4F2EC · esc: #C8C4BA · exp: neutro · pose: parado · hair: curto · peito: gola",
+   "docs": [
+    "2-personagens/elenco.md"
+   ],
+   "imagens": [
+    "biblioteca-visual/personagens/dua-tsu.png",
+    "2-personagens/fichas/dua-tsu.png"
+   ]
+  },
+  {
+   "codigo": "PER-dua-tsuF",
+   "tipo": "personagem",
+   "nome": "Tsutomu enfaixado",
+   "projeto": "dua",
+   "descricao": "papel: depois da explosão: faixa na cabeça · cor: #E8E4DA · esc: #BEB8AC · exp: preocupado · pose: parado · hair: curto · peito: gola",
+   "docs": [
+    "2-personagens/elenco.md"
+   ],
+   "imagens": [
+    "biblioteca-visual/personagens/dua-tsuF.png",
+    "2-personagens/fichas/dua-tsuF.png"
+   ]
+  },
+  {
+   "codigo": "PER-dua-tsu60",
+   "tipo": "personagem",
+   "nome": "Tsutomu aos 60",
+   "projeto": "dua",
+   "descricao": "papel: mais velho, grisalho · cor: #7A8A9A · esc: #5A6A7A · exp: neutro · pose: parado · hair: grisalho",
+   "docs": [
+    "2-personagens/elenco.md"
+   ],
+   "imagens": [
+    "biblioteca-visual/personagens/dua-tsu60.png",
+    "2-personagens/fichas/dua-tsu60.png"
+   ]
+  },
+  {
+   "codigo": "PER-dua-tsuV",
+   "tipo": "personagem",
+   "nome": "Tsutomu aos 93",
+   "projeto": "dua",
+   "descricao": "papel: velho, cabelo branco · cor: #8A7A68 · esc: #6A5A4A · exp: neutro · pose: parado · hair: grisalho · bigode: #E8E8E8",
+   "docs": [
+    "2-personagens/elenco.md"
+   ],
+   "imagens": [
+    "biblioteca-visual/personagens/dua-tsuV.png",
+    "2-personagens/fichas/dua-tsuV.png"
+   ]
+  },
+  {
+   "codigo": "PER-dua-chefe",
+   "tipo": "personagem",
+   "nome": "O chefe",
+   "projeto": "dua",
+   "descricao": "papel: chefe do escritório (terno escuro, desenho original) · cor: #2E3440 · esc: #1E232C · exp: desconfiado · pose: cruzados · hair: topete · peito: terno",
+   "docs": [
+    "2-personagens/elenco.md"
+   ],
+   "imagens": [
+    "biblioteca-visual/personagens/dua-chefe.png",
+    "2-personagens/fichas/dua-chefe.png"
+   ]
+  },
+  {
+   "codigo": "PER-dua-pas",
+   "tipo": "personagem",
+   "nome": "Passageiro",
+   "projeto": "dua",
+   "descricao": "papel: coro do trem · cor: #6A5A48 · esc: #4A3E30 · exp: tedio · pose: parado · hair: chapeu",
+   "docs": [
+    "2-personagens/elenco.md"
+   ],
+   "imagens": [
+    "biblioteca-visual/personagens/dua-pas.png",
+    "2-personagens/fichas/dua-pas.png"
    ]
   },
   {
@@ -2525,6 +2609,10 @@
     "4-cenarios/miniaturas/CEN-130_praca-da-estacao.jpg",
     "4-cenarios/miniaturas/CEN-131_floresta-amazonica.jpg",
     "4-cenarios/miniaturas/CEN-132_rio-na-selva.jpg",
+    "4-cenarios/miniaturas/CEN-133_rua-japonesa-anos-40.jpg",
+    "4-cenarios/miniaturas/CEN-134_trem-por-dentro.jpg",
+    "4-cenarios/miniaturas/CEN-135_escritorio-fabrica.jpg",
+    "4-cenarios/miniaturas/CEN-136_jardim-em-paz.jpg",
     "4-cenarios/miniaturas/CEN-137_sala-de-aula.jpg",
     "4-cenarios/miniaturas/CEN-138_garganta-em-corte.jpg",
     "4-cenarios/miniaturas/CEN-139_mar-tempestade.jpg",
@@ -3606,6 +3694,16 @@
    "tipo": "efeito",
    "nome": "Raio na asa e avião que se parte",
    "descricao": "Avião sacode (tremor), raio 3D com clarão de luz (V08), a asa se solta e gira (V05) com pedaços voando; queda com nuvens subindo em volta da poltrona girando · Acidente aéreo, queda, tempestade",
+   "docs": [
+    "4-cenarios/06-objetos-e-elementos.md#Efeitos (VFX)"
+   ],
+   "imagens": []
+  },
+  {
+   "codigo": "FX38",
+   "tipo": "efeito",
+   "nome": "Clarão branco (com respeito)",
+   "descricao": "Plano branco preso na frente da câmera: sobe em 0,12 s e some com V03 (flash), luz do cenário estoura, tremor; depois só poeira e silêncio, sem mostrar vítimas · Explosão, revelação, susto, momentos históricos delicados",
    "docs": [
     "4-cenarios/06-objetos-e-elementos.md#Efeitos (VFX)"
    ],

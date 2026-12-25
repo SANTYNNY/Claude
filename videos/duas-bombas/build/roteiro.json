@@ -1,0 +1,1405 @@
+[
+{
+"env": "jardim",
+"luz": "dia",
+"fx": [
+"limpa"
+],
+"cena": "CEN-136 jardim em paz · C02 push-in (V04) · Tsutomu velho olha o céu, vento leve, pétalas · E13 · V04",
+"acoes": [
+{
+"p": "tsuV",
+"vis": true,
+"x": -0.3,
+"z": -1.2,
+"exp": "alivio",
+"look": 1
+}
+],
+"cam": {
+"p": [
+0.9,
+1.4,
+2.8,
+0.6,
+1.5,
+1.6
+],
+"l": [
+-0.3,
+1.5,
+-1.2
+],
+"fov": 50,
+"c": "V04"
+},
+"dur": 2.98,
+"t0": 0.0,
+"cap": [
+[
+0,
+"Esse homem"
+],
+[
+0.58,
+"sobreviveu a"
+],
+[
+1.5,
+"uma bomba"
+],
+[
+2.06,
+"atômica,"
+]
+]
+},
+{
+"env": "ruaJ",
+"luz": "dia",
+"fx": [
+"clarao"
+],
+"fl": 0.25,
+"cena": "CEN-133 · C07 · corte seco: o clarão branco (FX clarão, V08) · V07",
+"tremor": [
+0.25,
+0.8
+],
+"cam": {
+"p": [
+0,
+1.5,
+6,
+0,
+1.6,
+5.5
+],
+"l": [
+0,
+3,
+-10
+],
+"fov": 54,
+"c": "V07"
+},
+"dur": 2.58,
+"t0": 2.98,
+"cap": [
+[
+0.04,
+"e três dias"
+],
+[
+0.8,
+"depois a"
+],
+[
+1.72,
+"outra."
+]
+],
+"acoes": []
+},
+{
+"env": "ruaJ",
+"luz": "dia",
+"fx": [
+"bonde"
+],
+"cena": "CEN-133 rua japonesa dos anos 40 · C05 travelling (V17) · Japão, 1945, verão · V17",
+"trans": "flash",
+"cam": {
+"p": [
+-2,
+2.0,
+7,
+1.5,
+2.0,
+7
+],
+"l": [
+-1,
+2.0,
+-10,
+1,
+2.0,
+-10
+],
+"fov": 54,
+"c": "V17"
+},
+"dur": 3.0,
+"t0": 5.56,
+"cap": [
+[
+0.04,
+"Japão,"
+],
+[
+0.78,
+"1945."
+]
+],
+"acoes": []
+},
+{
+"env": "ruaJ",
+"luz": "dia",
+"fx": [
+"limpa"
+],
+"cena": "CEN-133 · C05 travelling · Tsutomu, engenheiro, com a maleta, chega a trabalho (M02, V06) · E01 · V17",
+"acoes": [
+{
+"p": "tsu",
+"vis": true,
+"x": -1.6,
+"z": 1.0,
+"exp": "neutro",
+"prop": "mala",
+"pose": "mala",
+"walk": true,
+"vx": 0.8,
+"look": 1
+}
+],
+"cam": {
+"p": [
+-1.6,
+1.4,
+4.2,
+0.3,
+1.4,
+4.2
+],
+"l": [
+-1.4,
+1.2,
+1.0,
+0.5,
+1.2,
+1.0
+],
+"fov": 50,
+"c": "V17"
+},
+"dur": 1.78,
+"t0": 8.56,
+"cap": [
+[
+0.04,
+"O Tsutomu era"
+],
+[
+0.94,
+"engenheiro e"
+]
+]
+},
+{
+"env": "tremD",
+"luz": "dia",
+"fx": [
+"limpa"
+],
+"cena": "CEN-134 · C07 · ele vai de trem a trabalho para Hiroshima, maleta no colo · E01 · V07",
+"acoes": [
+{
+"p": "tsu",
+"vis": true,
+"x": -0.95,
+"z": -0.95,
+"exp": "neutro",
+"prop": "mala",
+"pose": "mala",
+"look": -1
+},
+{
+"p": "pas",
+"vis": true,
+"x": 0.95,
+"z": -3.0,
+"exp": "tedio",
+"look": -1
+}
+],
+"cam": {
+"p": [
+0.6,
+1.5,
+0.9,
+0.5,
+1.48,
+0.6
+],
+"l": [
+-0.95,
+1.3,
+-0.95
+],
+"fov": 50,
+"c": "V07"
+},
+"dur": 2.46,
+"t0": 10.34,
+"cap": [
+[
+0.04,
+"foi a"
+],
+[
+0.28,
+"trabalho para"
+],
+[
+0.88,
+"a cidade de"
+],
+[
+1.46,
+"Hiroshima."
+]
+]
+},
+{
+"env": "ruaJ",
+"luz": "dia",
+"fx": [
+"limpa"
+],
+"cena": "CEN-133 · C16 lente aberta baixa · último dia da viagem: ele anda para a fábrica (M02) · V02",
+"acoes": [
+{
+"p": "tsu",
+"vis": true,
+"x": 0.6,
+"z": 0,
+"exp": "feliz",
+"prop": "mala",
+"pose": "mala",
+"walk": true,
+"vz": -0.9,
+"look": 1
+}
+],
+"cam": {
+"p": [
+0.9,
+0.5,
+2.4,
+0.9,
+0.5,
+1.6
+],
+"l": [
+0.5,
+1.4,
+-2,
+0.5,
+1.4,
+-3
+],
+"fov": 62,
+"c": "V02"
+},
+"dur": 2.02,
+"t0": 12.8,
+"cap": [
+[
+0.04,
+"Na manhã do"
+],
+[
+0.66,
+"último dia da"
+],
+[
+1.36,
+"viagem,"
+]
+]
+},
+{
+"env": "ruaJ",
+"luz": "dia",
+"fx": [
+"limpa"
+],
+"cena": "CEN-133 · C20 drone (V05) · a rua de manhã vista do alto, ele pequenininho a caminho · V05",
+"acoes": [
+{
+"p": "tsu",
+"vis": true,
+"x": 0.6,
+"z": 0,
+"exp": "feliz",
+"prop": "mala",
+"pose": "mala",
+"walk": true,
+"vz": -0.9,
+"look": 1
+}
+],
+"cam": {
+"p": [
+2,
+6,
+4,
+2.5,
+8,
+5
+],
+"l": [
+0.4,
+0,
+-2,
+0.3,
+0,
+-4
+],
+"fov": 52,
+"c": "V05"
+},
+"dur": 1.16,
+"t0": 14.82,
+"cap": [
+[
+0.04,
+"ele andava"
+],
+[
+0.48,
+"para a"
+],
+[
+0.76,
+"fábrica"
+]
+]
+},
+{
+"env": "ruaJ",
+"luz": "dia",
+"fx": [
+"claraoRua"
+],
+"fl": 0.7,
+"cena": "CEN-133 · C07 · ele olha pra cima: a tela estoura em branco · E04 · FX clarão · V07",
+"tremor": [
+0.7,
+1.0
+],
+"acoes": [
+{
+"p": "tsu",
+"vis": true,
+"x": 0.2,
+"z": -0.4,
+"exp": "neutro",
+"prop": "mala",
+"pose": "mala",
+"look": 1
+},
+{
+"p": "tsu",
+"exp": "choque",
+"t": 0.32
+}
+],
+"cam": {
+"p": [
+0.8,
+1.1,
+1.6,
+0.7,
+1.0,
+1.4
+],
+"l": [
+0,
+1.9,
+-1
+],
+"fov": 50,
+"c": "V07"
+},
+"dur": 2.22,
+"t0": 15.98,
+"cap": [
+[
+0.04,
+"quando viu um"
+],
+[
+0.74,
+"clarão no"
+],
+[
+1.46,
+"céu."
+]
+]
+},
+{
+"env": "jardim",
+"luz": "dia",
+"fx": [
+"limpa"
+],
+"cena": "CEN-136 · C03 recuo (V03) · respeito: o jardim, as pombas e o sino lembram a primeira bomba · V03",
+"cam": {
+"p": [
+1.0,
+2.2,
+-2.5,
+3,
+4,
+2
+],
+"l": [
+1.6,
+2.2,
+-5
+],
+"fov": 50,
+"c": "V03"
+},
+"dur": 2.9,
+"t0": 18.2,
+"cap": [
+[
+0.04,
+"Era a"
+],
+[
+0.32,
+"primeira"
+],
+[
+0.82,
+"bomba atômica"
+],
+[
+1.82,
+"da história."
+]
+],
+"acoes": []
+},
+{
+"env": "ruaJ",
+"luz": "dia",
+"fx": [
+"poeira"
+],
+"cena": "CEN-133 coberta de poeira · C21 holandesa (V04) · em silêncio, ele se levanta com a faixa · E05 · FX poeira · V04",
+"acoes": [
+{
+"p": "tsuF",
+"vis": true,
+"x": 0,
+"z": -0.6,
+"exp": "preocupado",
+"pose": "encolhido"
+},
+{
+"p": "tsuF",
+"pose": "parado",
+"t": 2.66
+},
+{
+"p": "tsuF",
+"exp": "alivio",
+"t": 2.78
+}
+],
+"cam": {
+"p": [
+0.9,
+1.3,
+1.8,
+0.8,
+1.25,
+1.5
+],
+"l": [
+0,
+1.3,
+-0.6
+],
+"fov": 50,
+"roll": [
+0,
+-12
+],
+"c": "V04"
+},
+"dur": 1.26,
+"t0": 21.1,
+"cap": [
+[
+0.04,
+"Ele ficou"
+],
+[
+0.4,
+"queimado,"
+]
+]
+},
+{
+"env": "ruaJ",
+"luz": "dia",
+"fx": [
+"poeira"
+],
+"cena": "CEN-133 com poeira · C25 close (V07) · quase surdo, mas vivo · E05 · V04",
+"acoes": [
+{
+"p": "tsuF",
+"vis": true,
+"x": 0,
+"z": -0.6,
+"exp": "preocupado"
+},
+{
+"p": "tsuF",
+"exp": "alivio",
+"t": 1.52
+}
+],
+"cam": {
+"p": [
+-0.35,
+1.65,
+0.4,
+-0.32,
+1.62,
+0.2
+],
+"l": [
+0,
+1.5,
+-0.6
+],
+"fov": 44,
+"c": "V04"
+},
+"dur": 2.38,
+"t0": 22.36,
+"cap": [
+[
+0.04,
+"quase surdo,"
+],
+[
+1.42,
+"mas vivo."
+]
+]
+},
+{
+"env": "tremD",
+"luz": "dia",
+"fx": [
+"limpa"
+],
+"cena": "CEN-134 trem de época por dentro · C24 por cima do ombro (V07) · pega o trem de volta, cansado · E09 · V07",
+"acoes": [
+{
+"p": "tsuF",
+"vis": true,
+"x": -0.95,
+"z": -0.95,
+"exp": "tedio",
+"look": -1
+},
+{
+"p": "pas",
+"vis": true,
+"x": 0.95,
+"z": -3.0,
+"exp": "tedio",
+"look": -1
+}
+],
+"cam": {
+"p": [
+0.5,
+1.6,
+1.1,
+0.4,
+1.58,
+0.8
+],
+"l": [
+-1.6,
+1.4,
+-1.6
+],
+"fov": 52,
+"c": "V07"
+},
+"dur": 2.82,
+"t0": 24.74,
+"cap": [
+[
+0.04,
+"No dia"
+],
+[
+0.32,
+"seguinte,"
+],
+[
+0.98,
+"pegou um trem"
+],
+[
+1.54,
+"e voltou pra"
+],
+[
+2.28,
+"casa,"
+]
+]
+},
+{
+"env": "tremD",
+"luz": "dia",
+"fx": [
+"limpa"
+],
+"cena": "CEN-134 · C05 · a paisagem passa: voltando para Nagasaki · V17",
+"acoes": [
+{
+"p": "tsuF",
+"vis": true,
+"x": -0.95,
+"z": -0.95,
+"exp": "sono",
+"look": -1
+}
+],
+"cam": {
+"p": [
+0.9,
+1.5,
+0.6,
+0.9,
+1.5,
+-0.4
+],
+"l": [
+-0.9,
+1.4,
+-1.0,
+-0.9,
+1.4,
+-2.0
+],
+"fov": 50,
+"c": "V17"
+},
+"dur": 0.54,
+"t0": 27.56,
+"cap": [
+[
+0.04,
+"em Nagasaki."
+]
+]
+},
+{
+"env": "escrit",
+"luz": "dia",
+"fx": [
+"limpa"
+],
+"cena": "CEN-135 escritório da fábrica · C11 · dois dias depois, todo enfaixado · E05 · V04",
+"acoes": [
+{
+"p": "tsuF",
+"vis": true,
+"x": -0.8,
+"z": -1.4,
+"exp": "preocupado",
+"pose": "apontando",
+"look": 1
+},
+{
+"p": "chefe",
+"vis": true,
+"x": 0.9,
+"z": -1.6,
+"exp": "desconfiado",
+"pose": "cruzados",
+"look": -1
+}
+],
+"cam": {
+"p": [
+0,
+1.5,
+2.2,
+0,
+1.45,
+1.8
+],
+"l": [
+0,
+1.2,
+-1.5
+],
+"fov": 52,
+"c": "V04"
+},
+"dur": 1.86,
+"t0": 28.1,
+"cap": [
+[
+0.04,
+"Dois dias"
+],
+[
+1.08,
+"depois,"
+]
+]
+},
+{
+"env": "escrit",
+"luz": "dia",
+"fx": [
+"limpa"
+],
+"cena": "CEN-135 · C25 close · todo enfaixado · E05 · V04",
+"acoes": [
+{
+"p": "tsuF",
+"vis": true,
+"x": -0.8,
+"z": -1.4,
+"exp": "preocupado",
+"look": 1
+}
+],
+"cam": {
+"p": [
+-1.2,
+1.65,
+-0.4,
+-1.15,
+1.62,
+-0.6
+],
+"l": [
+-0.8,
+1.5,
+-1.4
+],
+"fov": 44,
+"c": "V04"
+},
+"dur": 1.24,
+"t0": 29.96,
+"cap": [
+[
+0.04,
+"todo"
+],
+[
+0.22,
+"enfaixado,"
+]
+]
+},
+{
+"env": "escrit",
+"luz": "dia",
+"fx": [
+"limpa"
+],
+"cena": "CEN-135 · C25 close · ele conta pro chefe o que viu · E04 · V04",
+"acoes": [
+{
+"p": "tsuF",
+"vis": true,
+"x": -0.8,
+"z": -1.4,
+"exp": "espanto",
+"pose": "erguendo",
+"look": 1
+},
+{
+"p": "chefe",
+"vis": false,
+"x": 0.9,
+"z": -1.6
+}
+],
+"cam": {
+"p": [
+-0.2,
+1.6,
+-0.2,
+-0.25,
+1.58,
+-0.45
+],
+"l": [
+-0.8,
+1.45,
+-1.4
+],
+"fov": 44,
+"c": "V04"
+},
+"dur": 0.76,
+"t0": 31.2,
+"cap": [
+[
+0.04,
+"ele contava"
+],
+[
+0.58,
+"para o"
+]
+]
+},
+{
+"env": "escrit",
+"luz": "dia",
+"fx": [
+"limpa"
+],
+"cena": "CEN-135 · C25 close · o chefe não acredita · E18 · V04",
+"acoes": [
+{
+"p": "chefe",
+"vis": true,
+"x": 0.9,
+"z": -1.6,
+"exp": "desconfiado",
+"pose": "cruzados",
+"look": -1
+}
+],
+"cam": {
+"p": [
+0.3,
+1.6,
+-0.4,
+0.35,
+1.58,
+-0.6
+],
+"l": [
+0.9,
+1.45,
+-1.6
+],
+"fov": 44,
+"c": "V04"
+},
+"dur": 1.54,
+"t0": 31.96,
+"cap": [
+[
+0.04,
+"chefe o que"
+],
+[
+0.54,
+"tinha visto,"
+]
+]
+},
+{
+"env": "escrit",
+"luz": "dia",
+"fx": [
+"janela"
+],
+"fl": 0.78,
+"cena": "CEN-135 · C02 push-in · a janela estoura em branco de novo (V08) · FX clarão · V04",
+"tremor": [
+0.78,
+1.0
+],
+"acoes": [
+{
+"p": "tsuF",
+"vis": true,
+"x": -0.8,
+"z": -1.4,
+"exp": "choque",
+"look": 1
+},
+{
+"p": "chefe",
+"vis": true,
+"x": 0.9,
+"z": -1.6,
+"exp": "choque",
+"look": -1
+}
+],
+"cam": {
+"p": [
+0,
+1.6,
+1.6,
+0,
+1.6,
+0.9
+],
+"l": [
+0,
+1.8,
+-4.8
+],
+"fov": 52,
+"c": "V04"
+},
+"dur": 2.34,
+"t0": 33.5,
+"cap": [
+[
+0.04,
+"quando o céu"
+],
+[
+0.52,
+"ficou branco"
+],
+[
+1.42,
+"de novo."
+]
+]
+},
+{
+"env": "ruaJ",
+"luz": "dia",
+"fx": [
+"poeira"
+],
+"cena": "CEN-133 coberta de poeira · C04 descendo (V05) · a segunda bomba, na cidade dele · respeito, sem mostrar vítimas · V05",
+"cam": {
+"p": [
+0,
+7,
+6,
+0,
+3,
+5
+],
+"l": [
+0,
+1,
+-6
+],
+"fov": 54,
+"c": "V05"
+},
+"dur": 1.34,
+"t0": 35.84,
+"cap": [
+[
+0.04,
+"A segunda"
+],
+[
+0.54,
+"bomba,"
+]
+],
+"acoes": []
+},
+{
+"env": "jardim",
+"luz": "dia",
+"fx": [
+"limpa"
+],
+"cena": "CEN-136 · C02 push-in · na cidade dele: o sino em silêncio, respeito · V04",
+"cam": {
+"p": [
+-0.5,
+1.8,
+-1.5,
+0.2,
+2.0,
+-3.0
+],
+"l": [
+1.6,
+2.2,
+-5
+],
+"fov": 50,
+"c": "V04"
+},
+"dur": 1.56,
+"t0": 37.18,
+"cap": [
+[
+0.04,
+"na cidade"
+],
+[
+0.66,
+"dele,"
+]
+],
+"acoes": []
+},
+{
+"env": "ruaJ",
+"luz": "dia",
+"fx": [
+"poeira"
+],
+"cena": "CEN-133 · C07 · ele se levanta protegendo os olhos e sobrevive outra vez · E15 · V07",
+"acoes": [
+{
+"p": "tsuF",
+"vis": true,
+"x": 0,
+"z": -0.6,
+"exp": "esforco",
+"pose": "erguendo"
+},
+{
+"p": "tsuF",
+"exp": "determinado",
+"pose": "parado",
+"t": 1.0
+}
+],
+"cam": {
+"p": [
+-0.8,
+1.0,
+1.8,
+-0.7,
+1.0,
+1.5
+],
+"l": [
+0,
+1.4,
+-0.6
+],
+"fov": 50,
+"c": "V07"
+},
+"dur": 2.18,
+"t0": 38.74,
+"cap": [
+[
+0.04,
+"e ele"
+],
+[
+0.28,
+"sobreviveu"
+],
+[
+1.02,
+"outra vez."
+]
+]
+},
+{
+"env": "jardim",
+"luz": "dia",
+"fx": [
+"limpa"
+],
+"cena": "CEN-136 · C07 · envelhece em cortes: aos 40 (V10) · V07",
+"acoes": [
+{
+"p": "tsu",
+"vis": true,
+"x": -0.3,
+"z": -1.2,
+"exp": "feliz",
+"look": 1
+}
+],
+"cam": {
+"p": [
+0.6,
+1.5,
+1.4,
+0.55,
+1.48,
+1.2
+],
+"l": [
+-0.3,
+1.4,
+-1.2
+],
+"fov": 48,
+"c": "V07"
+},
+"dur": 1.06,
+"t0": 40.92,
+"cap": [
+[
+0.04,
+"O Tsutomu"
+],
+[
+0.68,
+"viveu"
+]
+]
+},
+{
+"env": "jardim",
+"luz": "dia",
+"fx": [
+"limpa"
+],
+"cena": "CEN-136 · C07 · aos 60 (V10) · V07",
+"acoes": [
+{
+"p": "tsu60",
+"vis": true,
+"x": -0.3,
+"z": -1.2,
+"exp": "feliz",
+"look": 1
+}
+],
+"cam": {
+"p": [
+-0.4,
+1.5,
+1.4,
+-0.35,
+1.48,
+1.2
+],
+"l": [
+-0.3,
+1.4,
+-1.2
+],
+"fov": 48,
+"c": "V07"
+},
+"dur": 0.34,
+"t0": 41.98,
+"cap": [
+[
+0.04,
+"até os"
+]
+]
+},
+{
+"env": "jardim",
+"luz": "dia",
+"fx": [
+"limpa"
+],
+"cena": "CEN-136 · C07 · aos 93 anos (V10) · E03 · V07",
+"acoes": [
+{
+"p": "tsuV",
+"vis": true,
+"x": -0.3,
+"z": -1.2,
+"exp": "feliz",
+"look": 1
+}
+],
+"cam": {
+"p": [
+0.2,
+1.5,
+1.2,
+0.15,
+1.48,
+1.0
+],
+"l": [
+-0.3,
+1.4,
+-1.2
+],
+"fov": 48,
+"c": "V07"
+},
+"dur": 1.22,
+"t0": 42.32,
+"cap": [
+[
+0.04,
+"93 anos"
+]
+]
+},
+{
+"env": "jardim",
+"luz": "dia",
+"fx": [
+"limpa"
+],
+"cena": "CEN-136 · C05 travelling · passou a vida contando a história (M06 gesto) · V17",
+"acoes": [
+{
+"p": "tsuV",
+"vis": true,
+"x": -1.4,
+"z": -2,
+"exp": "feliz",
+"pose": "apontando",
+"look": 1
+}
+],
+"cam": {
+"p": [
+1.4,
+1.4,
+2.0,
+-0.2,
+1.4,
+2.0
+],
+"l": [
+-0.5,
+1.2,
+-2,
+-1.4,
+1.2,
+-2
+],
+"fov": 50,
+"c": "V17"
+},
+"dur": 1.66,
+"t0": 43.54,
+"cap": [
+[
+0.04,
+"e passou a"
+],
+[
+0.92,
+"vida inteira"
+]
+]
+},
+{
+"env": "jardim",
+"luz": "dia",
+"fx": [
+"limpa"
+],
+"cena": "CEN-136 · C25 close · contando a história dele · E03 · V04",
+"acoes": [
+{
+"p": "tsuV",
+"vis": true,
+"x": -1.4,
+"z": -2,
+"exp": "feliz",
+"pose": "apontando",
+"look": 1
+}
+],
+"cam": {
+"p": [
+-1.0,
+1.7,
+-0.8,
+-1.05,
+1.68,
+-1.0
+],
+"l": [
+-1.4,
+1.55,
+-2
+],
+"fov": 44,
+"c": "V04"
+},
+"dur": 1.12,
+"t0": 45.2,
+"cap": [
+[
+0.04,
+"contando a"
+],
+[
+0.52,
+"história dele"
+]
+]
+},
+{
+"env": "jardim",
+"luz": "dia",
+"fx": [
+"voa"
+],
+"voa": 1,
+"cena": "CEN-136 · C20 drone subindo (V03) · pra que nunca mais acontecesse: as pombas voam · V05",
+"acoes": [
+{
+"p": "tsuV",
+"vis": true,
+"x": -0.3,
+"z": -1.2,
+"exp": "alivio",
+"look": 1
+}
+],
+"cam": {
+"p": [
+0.3,
+1.6,
+1.0,
+1,
+9,
+6
+],
+"l": [
+-0.3,
+1.5,
+-1.2,
+0,
+3,
+-8
+],
+"fov": 52,
+"c": "V05"
+},
+"dur": 2.45,
+"t0": 46.32,
+"cap": [
+[
+0.04,
+"pra que nunca"
+],
+[
+0.94,
+"mais"
+],
+[
+1.38,
+"acontecesse."
+]
+]
+}
+]

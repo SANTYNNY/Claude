@@ -201,3 +201,6 @@ Peças novas do motor: objetos 3D `jato()` (avião de passageiros genérico), `n
 
 ## Elenco de "Ela caiu do céu" (roteiro 39)
 - **Juliane**: vestido azul-claro, cabelo loiro preso em coque (cor do cabelo pelo campo novo `hc`). **O pai** em lembrança (chapéu de explorador, colete bege, binóculo, bigode) e dois **trabalhadores** (camisa xadrez, chapéu de palha). Fichas: `fichas/jul-*.png`.
+
+## Elenco de "Ele sobreviveu a duas bombas" (roteiro 40)
+- **Tsutomu** (camisa branca com gola, cabelo curto, óculos redondos pelo campo novo `oc`, maleta) em quatro fases: jovem, **enfaixado** (faixa na cabeça, campo novo `faixa`), aos 60 (grisalho) e aos 93 (cabelo e bigode brancos). **O chefe** (terno escuro, topete) e um **passageiro** do trem. Fichas: `fichas/dua-*.png`.
