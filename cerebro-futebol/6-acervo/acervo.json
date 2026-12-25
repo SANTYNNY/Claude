@@ -1,5 +1,5 @@
 {
- "total": 204,
+ "total": 193,
  "itens": [
   {
    "arquivo": "LEIA.md",
@@ -262,19 +262,6 @@
    "transparente": false
   },
   {
-   "arquivo": "pessoas/henry/fotos/sem-indice.jpg",
-   "categoria": "pessoas",
-   "nome": "sem-indice",
-   "kb": 71,
-   "pessoa": "henry",
-   "tipo": "fotos",
-   "dim": [
-    739,
-    415
-   ],
-   "transparente": false
-  },
-  {
    "arquivo": "pessoas/mino-raiola/png/F06_raiola.png",
    "categoria": "pessoas",
    "nome": "F06_raiola",
@@ -509,19 +496,6 @@
    "transparente": false
   },
   {
-   "arquivo": "pessoas/robinho/fotos/sem-indice.jpg",
-   "categoria": "pessoas",
-   "nome": "sem-indice",
-   "kb": 75,
-   "pessoa": "robinho",
-   "tipo": "fotos",
-   "dim": [
-    620,
-    390
-   ],
-   "transparente": false
-  },
-  {
    "arquivo": "pessoas/felipe-melo/fotos/f18_felipe_melo.jpg",
    "categoria": "pessoas",
    "nome": "f18_felipe_melo",
@@ -531,32 +505,6 @@
    "dim": [
     1265,
     760
-   ],
-   "transparente": false
-  },
-  {
-   "arquivo": "pessoas/felipe-melo/fotos/sem-indice.jpg",
-   "categoria": "pessoas",
-   "nome": "sem-indice",
-   "kb": 196,
-   "pessoa": "felipe-melo",
-   "tipo": "fotos",
-   "dim": [
-    1265,
-    760
-   ],
-   "transparente": false
-  },
-  {
-   "arquivo": "pessoas/ronaldo/fotos/sem-indice.jpg",
-   "categoria": "pessoas",
-   "nome": "sem-indice",
-   "kb": 53,
-   "pessoa": "ronaldo",
-   "tipo": "fotos",
-   "dim": [
-    679,
-    452
    ],
    "transparente": false
   },
@@ -629,19 +577,6 @@
    "arquivo": "pessoas/gotze/fotos/f21_gotze.jpg",
    "categoria": "pessoas",
    "nome": "f21_gotze",
-   "kb": 91,
-   "pessoa": "gotze",
-   "tipo": "fotos",
-   "dim": [
-    620,
-    400
-   ],
-   "transparente": false
-  },
-  {
-   "arquivo": "pessoas/gotze/fotos/sem-indice.jpg",
-   "categoria": "pessoas",
-   "nome": "sem-indice",
    "kb": 91,
    "pessoa": "gotze",
    "tipo": "fotos",
@@ -1133,32 +1068,6 @@
    "transparente": false
   },
   {
-   "arquivo": "pessoas/haaland/fotos/sem-indice.jpg",
-   "categoria": "pessoas",
-   "nome": "sem-indice",
-   "kb": 134,
-   "pessoa": "haaland",
-   "tipo": "fotos",
-   "dim": [
-    888,
-    629
-   ],
-   "transparente": false
-  },
-  {
-   "arquivo": "pessoas/adriano/fotos/sem-indice.jpg",
-   "categoria": "pessoas",
-   "nome": "sem-indice",
-   "kb": 50,
-   "pessoa": "adriano",
-   "tipo": "fotos",
-   "dim": [
-    764,
-    401
-   ],
-   "transparente": false
-  },
-  {
    "arquivo": "pessoas/marcelo-teixeira/png/santos.png",
    "categoria": "pessoas",
    "nome": "santos",
@@ -1289,19 +1198,6 @@
    "transparente": false
   },
   {
-   "arquivo": "pessoas/neymar/fotos/sem-indice.jpg",
-   "categoria": "pessoas",
-   "nome": "sem-indice",
-   "kb": 536,
-   "pessoa": "neymar",
-   "tipo": "fotos",
-   "dim": [
-    1920,
-    1080
-   ],
-   "transparente": false
-  },
-  {
    "arquivo": "pessoas/gabigol/png/santos.png",
    "categoria": "pessoas",
    "nome": "santos",
@@ -1393,35 +1289,9 @@
    "transparente": false
   },
   {
-   "arquivo": "pessoas/kaka/fotos/sem-indice.jpg",
-   "categoria": "pessoas",
-   "nome": "sem-indice",
-   "kb": 84,
-   "pessoa": "kaka",
-   "tipo": "fotos",
-   "dim": [
-    845,
-    475
-   ],
-   "transparente": false
-  },
-  {
    "arquivo": "pessoas/di-maria/fotos/f22_di_maria.jpg",
    "categoria": "pessoas",
    "nome": "f22_di_maria",
-   "kb": 214,
-   "pessoa": "di-maria",
-   "tipo": "fotos",
-   "dim": [
-    1296,
-    729
-   ],
-   "transparente": false
-  },
-  {
-   "arquivo": "pessoas/di-maria/fotos/sem-indice.jpg",
-   "categoria": "pessoas",
-   "nome": "sem-indice",
    "kb": 214,
    "pessoa": "di-maria",
    "tipo": "fotos",
@@ -1454,19 +1324,6 @@
    "dim": [
     888,
     724
-   ],
-   "transparente": false
-  },
-  {
-   "arquivo": "pessoas/ronaldinho/fotos/sem-indice.jpg",
-   "categoria": "pessoas",
-   "nome": "sem-indice",
-   "kb": 57,
-   "pessoa": "ronaldinho",
-   "tipo": "fotos",
-   "dim": [
-    751,
-    408
    ],
    "transparente": false
   },
