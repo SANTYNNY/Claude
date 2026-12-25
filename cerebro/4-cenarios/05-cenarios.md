@@ -129,6 +129,9 @@ Todos são **3D estilizados**: geometria limpa, texturas simples mas com detalhe
 | CEN-143 | **Terra vista do espaço** | Planeta com continentes genéricos e atmosfera azul, estrelas, sol forte, satélite genérico dourado com painéis azuis; raios de sol que batem nas nuvens e refletem no satélite | Espaço, satélites, explicação científica | `videos/petrov-alarme` |
 | CEN-144 | **Vitrine de objetos girando** | Pedestal branco, fundo azul escuro com luzes coloridas desfocadas, holofote; objetos (aqui tampas de todas as cores) girando e flutuando | Mostrar "todos os modelos", regra que vale para todos | `videos/caneta-tampa` |
 | CEN-145 | **Amanhecer no mar** | Mar calmo com sol nascendo no horizonte, céu rosa e laranja, reflexo dourado na água | Final feliz, resgate, recomeço | `videos/fundo-do-mar` |
+| CEN-152 | **Pele em corte (arrepio)** | A pele vista por dentro, gigante: superfície bege com poros e pelinhos de madeira saindo, camada rosa com vasinhos e o músculo eretor de cada pelo (rampa rosa) que encolhe e levanta o pelo (V04); bolhas de ar quente ficam presas entre os pelos em pé | Corpo humano por dentro, explicação de reflexo, pele, cabelo | `videos/arrepio` |
+| CEN-153 | **Rua de inverno** | Calçada com neve fina, casinhas claras ao fundo, árvore pelada, folhas secas voando com o vento e bafo saindo da boca (vento) | Frio, inverno, rua de bairro, passagem de tempo | `videos/arrepio` |
+| CEN-154 | **Sala de aula com mapa** | Lousa verde, mapa-múndi de pano sem nomes que pode esticar (rota reta vira curva), globo com calota de gelo, barbante vermelho esticado entre dois pontos, carteiras | Geografia, explicação de mapa, escola, rotas | `videos/aviao-rota` |
 
 ## Regras comuns dos cenários
 - **Sempre há profundidade:** primeiro plano (objeto desfocado ou parcialmente visível), personagem no meio, fundo detalhado.

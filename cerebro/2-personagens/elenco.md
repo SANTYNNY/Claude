@@ -207,3 +207,6 @@ Peças novas do motor: objetos 3D `jato()` (avião de passageiros genérico), `n
 
 ## Elenco de "O homem que desconfiou do computador" (roteiro 43)
 - **Stanislav**: camisa cinza-esverdeada genérica sem insígnia, cabelo curto escuro, quase sempre de braços cruzados e desconfiado. **Operadores** com fones (coro). Fichas: `fichas/pet-*.png`.
+
+## Elenco de "Por que a gente se arrepia?" (roteiro 47)
+- **Nina**: uniforme amarelo-sol, cabelo cacheado escuro com faixa amarela, cachecol cinza; versão **com fones** (`fone:true`: faixa rosa e conchas desenhadas por cima do cabelo). **O ancestral peludo** (corpo marrom com tufos de pelo `peludo:true`, bigode). **Bolinha**, gato cinza listrado de 4 patas (`quad`, `gato:true`, focinho de gato com bigodes) e a versão **eriçada** (`erica:true`, espetos de pelo). Fichas: `fichas/arr-*.png`.

@@ -1,7 +1,77 @@
 {
  "gerado_por": "7-motor/ferramentas/gerar_biblioteca_visual.py",
- "total": 338,
+ "total": 345,
  "itens": [
+  {
+   "codigo": "PER-arr-nina",
+   "tipo": "personagem",
+   "nome": "Nina",
+   "projeto": "arr",
+   "descricao": "papel: menina que se arrepia (roteiro 47; moletom amarelo, cabelo cacheado; desenho original) · cor: #F2C230 · esc: #C8981A · exp: neutro · pose: parado · hair: cacheado · peito: cachecol",
+   "docs": [
+    "2-personagens/elenco.md"
+   ],
+   "imagens": [
+    "biblioteca-visual/personagens/arr-nina.png",
+    "2-personagens/fichas/arr-nina.png"
+   ]
+  },
+  {
+   "codigo": "PER-arr-ninaF",
+   "tipo": "personagem",
+   "nome": "Nina de fones",
+   "projeto": "arr",
+   "descricao": "papel: Nina ouvindo música · cor: #F2C230 · esc: #C8981A · exp: alivio · pose: parado · hair: cacheado · peito: cachecol",
+   "docs": [
+    "2-personagens/elenco.md"
+   ],
+   "imagens": [
+    "biblioteca-visual/personagens/arr-ninaF.png",
+    "2-personagens/fichas/arr-ninaF.png"
+   ]
+  },
+  {
+   "codigo": "PER-arr-peludo",
+   "tipo": "personagem",
+   "nome": "Ancestral peludo",
+   "projeto": "arr",
+   "descricao": "papel: antepassado peludo cartunesco e amigável (desenho original) · cor: #8A5A32 · esc: #5E3C1E · exp: feliz · pose: parado · hair: cacheado · bigode: #6A4424",
+   "docs": [
+    "2-personagens/elenco.md"
+   ],
+   "imagens": [
+    "biblioteca-visual/personagens/arr-peludo.png",
+    "2-personagens/fichas/arr-peludo.png"
+   ]
+  },
+  {
+   "codigo": "PER-arr-gato",
+   "tipo": "personagem",
+   "nome": "Bolinha",
+   "projeto": "arr",
+   "descricao": "papel: gato cinza listrado (molde de 4 patas) · cor: #A6A6AE · esc: #76767E · exp: neutro · pose: parado",
+   "docs": [
+    "2-personagens/elenco.md"
+   ],
+   "imagens": [
+    "biblioteca-visual/personagens/arr-gato.png",
+    "2-personagens/fichas/arr-gato.png"
+   ]
+  },
+  {
+   "codigo": "PER-arr-gatoE",
+   "tipo": "personagem",
+   "nome": "Bolinha eriçado",
+   "projeto": "arr",
+   "descricao": "papel: o gato com o pelo em pé · cor: #A6A6AE · esc: #76767E · exp: bravo · pose: parado",
+   "docs": [
+    "2-personagens/elenco.md"
+   ],
+   "imagens": [
+    "biblioteca-visual/personagens/arr-gatoE.png",
+    "2-personagens/fichas/arr-gatoE.png"
+   ]
+  },
   {
    "codigo": "PER-astro-pipo",
    "tipo": "personagem",
@@ -2691,7 +2761,9 @@
     "4-cenarios/05-cenarios.md#Guerra / Trincheiras (vídeo 02)"
    ],
    "imagens": [
-    "5-referencias/quadros-chave/02-arvore-1guerra/s29_m_f1729.jpg"
+    "5-referencias/quadros-chave/02-arvore-1guerra/s29_m_f1729.jpg",
+    "4-cenarios/miniaturas/CEN-152_pele-em-corte.jpg",
+    "4-cenarios/miniaturas/CEN-153_rua-de-inverno.jpg"
    ],
    "referencia": "5-referencias/folhas-de-contato/02-arvore-1guerra/",
    "nota_imagem": "primeira imagem = quadro do vídeo ORIGINAL (referência principal); as outras = nossas peças do motor"
@@ -3758,6 +3830,26 @@
    "tipo": "efeito",
    "nome": "Alarme e tela de alerta",
    "descricao": "Luz da sala vira vermelha e pisca, sirenes acesas, telão com pontos e setas que surgem um a um com bipe (V11), monitor de radar varrendo vazio, relógio girando na espera (V05) · Emergência, contagem, tensão, sistemas",
+   "docs": [
+    "4-cenarios/06-objetos-e-elementos.md#Efeitos (VFX)"
+   ],
+   "imagens": []
+  },
+  {
+   "codigo": "FX40",
+   "tipo": "efeito",
+   "nome": "Pelo em pé (arrepio)",
+   "descricao": "Pelinhos da pele levantam em onda (V04) quando o músculo eretor encolhe; no bicho peludo (gato) o pelo vira espetos e ele dobra de tamanho; no humano só pontinhos (pulso) e um tremor rápido · Frio, susto, música que emociona, reflexos do corpo",
+   "docs": [
+    "4-cenarios/06-objetos-e-elementos.md#Efeitos (VFX)"
+   ],
+   "imagens": []
+  },
+  {
+   "codigo": "FX41",
+   "tipo": "efeito",
+   "nome": "Mapa que estica e rios de vento",
+   "descricao": "Mapa plano que estica nas pontas (rota reta vira arco, V05), barbante esticado no globo mostrando o caminho mais curto, faixas de vento no céu (corrente de jato) que empurram o avião · Geografia, rotas de avião, por que o caminho curvo é o mais curto",
    "docs": [
     "4-cenarios/06-objetos-e-elementos.md#Efeitos (VFX)"
    ],

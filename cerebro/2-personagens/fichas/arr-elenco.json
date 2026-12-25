@@ -1,0 +1,53 @@
+[
+ {
+  "id": "nina",
+  "nome": "Nina",
+  "papel": "menina que se arrepia (roteiro 47; moletom amarelo, cabelo cacheado; desenho original)",
+  "cor": "#F2C230",
+  "esc": "#C8981A",
+  "exp": "neutro",
+  "pose": "parado",
+  "hair": "cacheado",
+  "peito": "cachecol"
+ },
+ {
+  "id": "ninaF",
+  "nome": "Nina de fones",
+  "papel": "Nina ouvindo música",
+  "cor": "#F2C230",
+  "esc": "#C8981A",
+  "exp": "alivio",
+  "pose": "parado",
+  "hair": "cacheado",
+  "peito": "cachecol"
+ },
+ {
+  "id": "peludo",
+  "nome": "Ancestral peludo",
+  "papel": "antepassado peludo cartunesco e amigável (desenho original)",
+  "cor": "#8A5A32",
+  "esc": "#5E3C1E",
+  "exp": "feliz",
+  "pose": "parado",
+  "hair": "cacheado",
+  "bigode": "#6A4424"
+ },
+ {
+  "id": "gato",
+  "nome": "Bolinha",
+  "papel": "gato cinza listrado (molde de 4 patas)",
+  "cor": "#A6A6AE",
+  "esc": "#76767E",
+  "exp": "neutro",
+  "pose": "parado"
+ },
+ {
+  "id": "gatoE",
+  "nome": "Bolinha eriçado",
+  "papel": "o gato com o pelo em pé",
+  "cor": "#A6A6AE",
+  "esc": "#76767E",
+  "exp": "bravo",
+  "pose": "parado"
+ }
+]
