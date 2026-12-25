@@ -1,6 +1,6 @@
 {
  "gerado_por": "7-motor/ferramentas/gerar_biblioteca_visual.py",
- "total": 345,
+ "total": 347,
  "itens": [
   {
    "codigo": "PER-arr-nina",
@@ -1148,6 +1148,34 @@
    "imagens": [
     "biblioteca-visual/personagens/pet-op2.png",
     "2-personagens/fichas/pet-op2.png"
+   ]
+  },
+  {
+   "codigo": "PER-rot-davi",
+   "tipo": "personagem",
+   "nome": "Davi",
+   "projeto": "rot",
+   "descricao": "papel: menino curioso (roteiro 48; camiseta verde, boné laranja; desenho original) · cor: #3EAA6E · esc: #2A7A4A · exp: neutro · pose: parado · hair: bone",
+   "docs": [
+    "2-personagens/elenco.md"
+   ],
+   "imagens": [
+    "biblioteca-visual/personagens/rot-davi.png",
+    "2-personagens/fichas/rot-davi.png"
+   ]
+  },
+  {
+   "codigo": "PER-rot-bia",
+   "tipo": "personagem",
+   "nome": "Comandante Bia",
+   "projeto": "rot",
+   "descricao": "papel: pilota (uniforme azul-marinho genérico, sem logo; quepe) · cor: #1E2E5A · esc: #121C3C · exp: feliz · pose: parado · hair: chofer · peito: terno",
+   "docs": [
+    "2-personagens/elenco.md"
+   ],
+   "imagens": [
+    "biblioteca-visual/personagens/rot-bia.png",
+    "2-personagens/fichas/rot-bia.png"
    ]
   },
   {
@@ -2763,7 +2791,8 @@
    "imagens": [
     "5-referencias/quadros-chave/02-arvore-1guerra/s29_m_f1729.jpg",
     "4-cenarios/miniaturas/CEN-152_pele-em-corte.jpg",
-    "4-cenarios/miniaturas/CEN-153_rua-de-inverno.jpg"
+    "4-cenarios/miniaturas/CEN-153_rua-de-inverno.jpg",
+    "4-cenarios/miniaturas/CEN-154_sala-de-aula-com-mapa.jpg"
    ],
    "referencia": "5-referencias/folhas-de-contato/02-arvore-1guerra/",
    "nota_imagem": "primeira imagem = quadro do vídeo ORIGINAL (referência principal); as outras = nossas peças do motor"

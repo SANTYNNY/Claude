@@ -1,0 +1,912 @@
+[
+{
+"env": "aula",
+"luz": "interiorDia",
+"fx": [
+"rotaMapa"
+],
+"cena": "CEN-154 · C02 push-in (V04) · no mapa plano, o aviãozinho faz um arco enorme (V05) · V04",
+"cam": {
+"p": [
+-0.1,
+1.85,
+-1.3,
+-0.1,
+1.85,
+-1.9
+],
+"l": [
+-0.2,
+1.9,
+-6
+],
+"fov": 52,
+"c": "V04"
+},
+"r0": 0.4,
+"rd": 2.6,
+"dur": 3.28,
+"t0": 0.0,
+"cap": [
+[
+0,
+"Já reparou"
+],
+[
+0.62,
+"que no mapa"
+],
+[
+1.14,
+"o avião faz"
+],
+[
+1.74,
+"uma curva"
+],
+[
+2.24,
+"enorme?"
+]
+],
+"acoes": []
+},
+{
+"env": "aula",
+"luz": "interiorDia",
+"fx": [
+"rotaFeita"
+],
+"cena": "CEN-154 · C07 (V07) · Davi coça a cabeça, desconfiado · E18 · V07",
+"acoes": [
+{
+"p": "davi",
+"vis": true,
+"x": -1.0,
+"z": -1.2,
+"exp": "desconfiado",
+"look": -1
+}
+],
+"cam": {
+"p": [
+-0.4,
+1.4,
+0.6,
+-0.45,
+1.4,
+0.35
+],
+"l": [
+-1.0,
+1.3,
+-1.2
+],
+"fov": 48,
+"c": "V07"
+},
+"dur": 0.86,
+"t0": 3.28,
+"cap": [
+[
+0.04,
+"Parece que o"
+],
+[
+0.6,
+"piloto"
+]
+]
+},
+{
+"env": "aula",
+"luz": "interiorDia",
+"fx": [
+"rotaFeita"
+],
+"cena": "CEN-154 · C05 travelling (V17) · o mapa com a curva; Davi de costas olha · V17",
+"acoes": [
+{
+"p": "davi",
+"vis": true,
+"x": -1.0,
+"z": -2.6,
+"exp": "neutro",
+"look": 1
+}
+],
+"cam": {
+"p": [
+-1.6,
+1.5,
+-0.2,
+-0.6,
+1.5,
+-0.4
+],
+"l": [
+-0.6,
+1.6,
+-6,
+0.2,
+1.6,
+-6
+],
+"fov": 52,
+"c": "V17"
+},
+"dur": 1.3,
+"t0": 4.14,
+"cap": [
+[
+0.04,
+"errou o"
+],
+[
+0.48,
+"caminho,"
+]
+]
+},
+{
+"env": "aula",
+"luz": "interiorDia",
+"fx": [
+"rotaFeita"
+],
+"cena": "CEN-154 · C11 (V04) · a comandante Bia entra sorrindo · E03 · V04",
+"acoes": [
+{
+"p": "davi",
+"vis": true,
+"x": -1.0,
+"z": -1.2,
+"exp": "desconfiado",
+"look": 1
+},
+{
+"p": "bia",
+"vis": true,
+"x": 1.6,
+"z": -1.5,
+"exp": "feliz",
+"look": -1,
+"walk": true,
+"vx": -0.9
+},
+{
+"p": "bia",
+"walk": false,
+"pose": "apontando",
+"t": 0.74
+}
+],
+"cam": {
+"p": [
+-0.2,
+1.45,
+1.6,
+-0.3,
+1.45,
+1.2
+],
+"l": [
+-0.3,
+1.2,
+-1.4
+],
+"fov": 50,
+"c": "V04"
+},
+"dur": 1.82,
+"t0": 5.44,
+"cap": [
+[
+0.04,
+"mas o errado"
+],
+[
+0.76,
+"é o mapa."
+]
+]
+},
+{
+"env": "aula",
+"luz": "interiorDia",
+"fx": [
+"gira"
+],
+"cena": "CEN-154 · C19 grua em arco (V03) · o globo gira: a Terra é redonda · V03",
+"cam": {
+"p": [
+1.3,
+1.4,
+0.1,
+1.3,
+1.4,
+0.1
+],
+"l": [
+1.3,
+1.22,
+-1.0
+],
+"arc": [
+-20,
+18
+],
+"fov": 48,
+"c": "V03"
+},
+"dur": 1.28,
+"t0": 7.26,
+"cap": [
+[
+0.04,
+"A terra é"
+],
+[
+0.8,
+"redonda"
+]
+],
+"acoes": []
+},
+{
+"env": "aula",
+"luz": "interiorDia",
+"fx": [
+"limpa"
+],
+"cena": "CEN-154 · C02 push-in (V04) · e o mapa é plano · V04",
+"cam": {
+"p": [
+0.3,
+1.6,
+1.2,
+0.2,
+1.7,
+-0.2
+],
+"l": [
+0,
+1.8,
+-6
+],
+"fov": 50,
+"c": "V04"
+},
+"dur": 1.92,
+"t0": 8.54,
+"cap": [
+[
+0.04,
+"e o mapa"
+],
+[
+0.8,
+"é plano."
+]
+],
+"acoes": []
+},
+{
+"env": "aula",
+"luz": "interiorDia",
+"fx": [
+"estica"
+],
+"cena": "CEN-154 · C02 · pra caber no papel, o norte do mapa estica (V05) · V04",
+"cam": {
+"p": [
+0,
+1.85,
+-2.0,
+0,
+1.85,
+-2.5
+],
+"l": [
+0,
+1.9,
+-6
+],
+"fov": 54,
+"c": "V04"
+},
+"dur": 2.46,
+"t0": 10.46,
+"cap": [
+[
+0.04,
+"Pra caber no"
+],
+[
+0.58,
+"papel,"
+],
+[
+1.2,
+"ele estica"
+],
+[
+1.7,
+"tudo,"
+]
+],
+"acoes": []
+},
+{
+"env": "aula",
+"luz": "interiorDia",
+"fx": [
+"esticado"
+],
+"tremor": [
+0.1,
+0.2
+],
+"cena": "CEN-154 · C25 close (V04) · perto dos polos tudo fica enorme; Davi espantado · E16 · V04",
+"acoes": [
+{
+"p": "davi",
+"vis": true,
+"x": -0.9,
+"z": -2.9,
+"exp": "espanto",
+"look": 1
+}
+],
+"cam": {
+"p": [
+-0.2,
+2.2,
+-2.9,
+-0.25,
+2.25,
+-3.3
+],
+"l": [
+-0.2,
+2.35,
+-6
+],
+"fov": 50,
+"c": "V04"
+},
+"dur": 2.32,
+"t0": 12.92,
+"cap": [
+[
+0.04,
+"principalmente"
+],
+[
+0.72,
+"perto dos"
+],
+[
+1.4,
+"polos."
+]
+]
+},
+{
+"env": "aula",
+"luz": "interiorDia",
+"fx": [
+"limpa"
+],
+"cena": "CEN-154 · C07 (V07) · Bia aponta o globo · E03 · V07",
+"acoes": [
+{
+"p": "bia",
+"vis": true,
+"x": 0.4,
+"z": -1.0,
+"exp": "feliz",
+"look": 1,
+"pose": "apontando"
+},
+{
+"p": "davi",
+"vis": true,
+"x": -0.6,
+"z": -0.8,
+"exp": "neutro",
+"look": 1
+}
+],
+"cam": {
+"p": [
+0.6,
+1.45,
+1.6,
+0.5,
+1.45,
+1.3
+],
+"l": [
+0.5,
+1.2,
+-1.0
+],
+"fov": 52,
+"c": "V07"
+},
+"dur": 1.42,
+"t0": 15.24,
+"cap": [
+[
+0.04,
+"Agora pega um"
+],
+[
+0.82,
+"globo e"
+]
+]
+},
+{
+"env": "aula",
+"luz": "interiorDia",
+"fx": [
+"barbante"
+],
+"cena": "CEN-154 · C25 close (V04) · o barbante vermelho se estica no globo, lá por cima · V04",
+"cam": {
+"p": [
+1.3,
+1.4,
+0.5,
+1.3,
+1.36,
+0.2
+],
+"l": [
+1.3,
+1.25,
+-1.0
+],
+"fov": 44,
+"c": "V04"
+},
+"dur": 2.52,
+"t0": 16.66,
+"cap": [
+[
+0.04,
+"estica um"
+],
+[
+0.52,
+"barbante"
+],
+[
+0.92,
+"entre duas"
+],
+[
+1.5,
+"cidades."
+]
+],
+"acoes": []
+},
+{
+"env": "aula",
+"luz": "interiorDia",
+"fx": [
+"barbanteF"
+],
+"cena": "CEN-154 · C19 grua em arco · o caminho mais curto passa por cima · V03",
+"cam": {
+"p": [
+1.3,
+1.5,
+0.0,
+1.3,
+1.5,
+0.0
+],
+"l": [
+1.3,
+1.25,
+-1.0
+],
+"arc": [
+22,
+-10
+],
+"fov": 42,
+"c": "V03"
+},
+"dur": 2.54,
+"t0": 19.18,
+"cap": [
+[
+0.04,
+"O caminho"
+],
+[
+0.32,
+"mais curto"
+],
+[
+1.2,
+"passa lá por"
+],
+[
+2.02,
+"cima,"
+]
+],
+"acoes": []
+},
+{
+"env": "aula",
+"luz": "interiorDia",
+"fx": [
+"barbanteF"
+],
+"cena": "CEN-154 · C02 push-in · perto do polo (calota branca) · V04",
+"cam": {
+"p": [
+1.2,
+1.95,
+-0.4,
+1.22,
+1.85,
+-0.55
+],
+"l": [
+1.3,
+1.45,
+-1.0
+],
+"fov": 44,
+"c": "V04"
+},
+"dur": 1.16,
+"t0": 21.72,
+"cap": [
+[
+0.04,
+"perto do"
+],
+[
+0.46,
+"polo."
+]
+],
+"acoes": []
+},
+{
+"env": "espaco",
+"luz": "noite",
+"fx": [
+"rotaTerra"
+],
+"cena": "CEN-143 · C20 drone (V05) · a rota curva por cima da Terra, o avião segue (V05) · V05",
+"cam": {
+"p": [
+0,
+13,
+25,
+0,
+14,
+22
+],
+"l": [
+0,
+-4.5,
+-4
+],
+"fov": 46,
+"c": "V05"
+},
+"rd": 3.6,
+"dur": 2.24,
+"t0": 22.88,
+"cap": [
+[
+0.04,
+"Por isso,"
+],
+[
+0.54,
+"um voo de"
+],
+[
+1.0,
+"Nova York pra"
+],
+[
+1.82,
+"Tóquio"
+]
+],
+"acoes": []
+},
+{
+"env": "espaco",
+"luz": "noite",
+"fx": [
+"rotaTerra"
+],
+"cena": "CEN-143 · C02 push-in · passando perto do polo · V04",
+"cam": {
+"p": [
+7,
+9,
+13,
+6,
+8,
+11
+],
+"l": [
+0,
+-2.5,
+-4
+],
+"fov": 48,
+"c": "V04"
+},
+"r0k": 0.45,
+"dur": 1.62,
+"t0": 25.12,
+"cap": [
+[
+0.04,
+"passa pelo"
+],
+[
+0.64,
+"Alasca."
+]
+],
+"acoes": []
+},
+{
+"env": "ceuAv",
+"luz": "dia",
+"fx": [
+"limpa"
+],
+"cena": "CEN-120 · C05 travelling (V17) · o avião entre as nuvens · V17",
+"cam": {
+"p": [
+24,
+6,
+26,
+18,
+5,
+26
+],
+"l": [
+0,
+0,
+0,
+1,
+0,
+0
+],
+"fov": 46,
+"c": "V17"
+},
+"dur": 1.02,
+"t0": 26.74,
+"cap": [
+[
+0.04,
+"E ainda tem"
+],
+[
+0.56,
+"o vento:"
+]
+],
+"acoes": []
+},
+{
+"env": "ceuAv",
+"luz": "dia",
+"fx": [
+"vento"
+],
+"cena": "CEN-120 · C20 drone (V05) · faixas de vento brilham lá no alto · V05",
+"cam": {
+"p": [
+30,
+14,
+30,
+24,
+12,
+24
+],
+"l": [
+0,
+0,
+-4
+],
+"fov": 52,
+"c": "V05"
+},
+"dur": 2.58,
+"t0": 27.76,
+"cap": [
+[
+0.04,
+"Lá no alto"
+],
+[
+1.1,
+"existem rios"
+],
+[
+2.02,
+"de vento"
+]
+],
+"acoes": []
+},
+{
+"env": "ceuAv",
+"luz": "dia",
+"fx": [
+"carona"
+],
+"cena": "CEN-120 · C05 (V17) · o avião entra no rio de vento e pega carona (V03) · V17",
+"cam": {
+"p": [
+10,
+3,
+22,
+18,
+3,
+20
+],
+"l": [
+2,
+0,
+0,
+9,
+0,
+0
+],
+"fov": 48,
+"c": "V17"
+},
+"dur": 2.2,
+"t0": 30.34,
+"cap": [
+[
+0.04,
+"e o piloto"
+],
+[
+0.76,
+"pega a carona"
+],
+[
+1.46,
+"neles."
+]
+],
+"acoes": []
+},
+{
+"env": "aula",
+"luz": "interiorDia",
+"fx": [
+"rotaFeita"
+],
+"cena": "CEN-154 · C07 · Davi e Bia comemoram · E03 · V07",
+"acoes": [
+{
+"p": "davi",
+"vis": true,
+"x": -0.5,
+"z": -1.0,
+"exp": "feliz",
+"look": 1,
+"pose": "comemora"
+},
+{
+"p": "bia",
+"vis": true,
+"x": 0.4,
+"z": -1.1,
+"exp": "feliz",
+"look": -1,
+"pose": "comemora"
+}
+],
+"cam": {
+"p": [
+0,
+1.4,
+1.5,
+0,
+1.42,
+1.25
+],
+"l": [
+0,
+1.25,
+-1.0
+],
+"fov": 52,
+"c": "V07"
+},
+"dur": 0.78,
+"t0": 32.54,
+"cap": [
+[
+0.04,
+"No fim,"
+]
+]
+},
+{
+"env": "aula",
+"luz": "interiorDia",
+"fx": [
+"rotaFeita"
+],
+"cena": "CEN-154 · C03 recuo (V03) · o mapa com a curva: o caminho mais curto · E03 · V03",
+"acoes": [
+{
+"p": "davi",
+"vis": true,
+"x": -0.5,
+"z": -1.0,
+"exp": "feliz",
+"look": 1
+},
+{
+"p": "bia",
+"vis": true,
+"x": 0.4,
+"z": -1.1,
+"exp": "feliz",
+"look": -1,
+"pose": "acenando"
+}
+],
+"cam": {
+"p": [
+0,
+1.55,
+1.0,
+0,
+1.75,
+1.95
+],
+"l": [
+0,
+1.6,
+-4
+],
+"fov": 54,
+"c": "V03"
+},
+"dur": 2.08,
+"t0": 33.32,
+"cap": [
+[
+0.04,
+"a curva é"
+],
+[
+0.76,
+"o caminho"
+],
+[
+1.04,
+"mais curto."
+]
+]
+}
+]

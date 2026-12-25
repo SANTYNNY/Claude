@@ -1,0 +1,23 @@
+[
+ {
+  "id": "davi",
+  "nome": "Davi",
+  "papel": "menino curioso (roteiro 48; camiseta verde, boné laranja; desenho original)",
+  "cor": "#3EAA6E",
+  "esc": "#2A7A4A",
+  "exp": "neutro",
+  "pose": "parado",
+  "hair": "bone"
+ },
+ {
+  "id": "bia",
+  "nome": "Comandante Bia",
+  "papel": "pilota (uniforme azul-marinho genérico, sem logo; quepe)",
+  "cor": "#1E2E5A",
+  "esc": "#121C3C",
+  "exp": "feliz",
+  "pose": "parado",
+  "hair": "chofer",
+  "peito": "terno"
+ }
+]
