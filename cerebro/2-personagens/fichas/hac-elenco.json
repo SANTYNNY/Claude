@@ -1,0 +1,74 @@
+[
+ {
+  "id": "hachi",
+  "nome": "Hachiko",
+  "papel": "akita que esperou na estação (roteiro 38; molde de 4 patas)",
+  "cor": "#E8C48A",
+  "esc": "#C89A5A",
+  "exp": "feliz",
+  "pose": "parado",
+  "peito": "mascara"
+ },
+ {
+  "id": "hachiV",
+  "nome": "Hachiko velho",
+  "papel": "Hachiko no fim da vida (pelo mais pálido)",
+  "cor": "#E0CFAE",
+  "esc": "#B8A280",
+  "exp": "sono",
+  "pose": "parado",
+  "peito": "mascara"
+ },
+ {
+  "id": "estatua",
+  "nome": "Estátua",
+  "papel": "estátua de bronze do Hachiko",
+  "cor": "#9A7A48",
+  "esc": "#6A5230",
+  "exp": "neutro",
+  "pose": "parado"
+ },
+ {
+  "id": "prof",
+  "nome": "Professor",
+  "papel": "o dono (terno marrom, chapéu, bigode; desenho original)",
+  "cor": "#7A5A3A",
+  "esc": "#5A3E24",
+  "exp": "feliz",
+  "pose": "parado",
+  "hair": "chapeu",
+  "peito": "terno",
+  "bigode": "#3a2a22"
+ },
+ {
+  "id": "p1",
+  "nome": "Passageira",
+  "papel": "coro da estação",
+  "cor": "#C84A5A",
+  "esc": "#9A2A3A",
+  "exp": "neutro",
+  "pose": "parado",
+  "hair": "coque"
+ },
+ {
+  "id": "p2",
+  "nome": "Passageiro",
+  "papel": "coro da estação",
+  "cor": "#3A5A8A",
+  "esc": "#22406A",
+  "exp": "neutro",
+  "pose": "parado",
+  "hair": "chapeu"
+ },
+ {
+  "id": "p3",
+  "nome": "Menino",
+  "papel": "menino que traz comida",
+  "cor": "#E8A030",
+  "esc": "#B87A18",
+  "exp": "feliz",
+  "pose": "parado",
+  "hair": "curto",
+  "prop": "pedaco"
+ }
+]

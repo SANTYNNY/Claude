@@ -1,0 +1,1429 @@
+[
+{
+"env": "estacao",
+"luz": "dia",
+"fx": [
+"tremPassa"
+],
+"cena": "CEN-129 estação · C03 recuo (V03) · Hachiko sozinho na plataforma, o trem passando · V03",
+"acoes": [
+{
+"p": "hachi",
+"vis": true,
+"x": -0.6,
+"y": 0.92,
+"z": -1.0,
+"s": 0.7,
+"exp": "neutro",
+"look": -1
+}
+],
+"cam": {
+"p": [
+0.6,
+1.7,
+0.9,
+1.2,
+3.0,
+4.0
+],
+"l": [
+-0.6,
+1.3,
+-1.0,
+-1.2,
+1.0,
+-4
+],
+"fov": 52,
+"c": "V03"
+},
+"dur": 4.88,
+"t0": 0.0,
+"cap": [
+[
+0,
+"Esse cachorro"
+],
+[
+0.8,
+"esperou o"
+],
+[
+1.4,
+"dono na"
+],
+[
+1.78,
+"estação por"
+],
+[
+2.9,
+"quase 10"
+],
+[
+3.76,
+"anos."
+]
+]
+},
+{
+"env": "praca",
+"luz": "dia",
+"fx": [
+"limpa"
+],
+"cena": "CEN-130 praça da estação · C05 travelling (V17) · a estação de época, 1924 · V17",
+"trans": "flash",
+"cam": {
+"p": [
+-5,
+2.0,
+8,
+-1,
+2.0,
+8
+],
+"l": [
+-3,
+2.5,
+-12,
+1,
+2.5,
+-12
+],
+"fov": 54,
+"c": "V17"
+},
+"dur": 3.0,
+"t0": 4.88,
+"cap": [
+[
+0.04,
+"Japão,"
+],
+[
+0.88,
+"1924."
+]
+],
+"acoes": []
+},
+{
+"env": "praca",
+"luz": "dia",
+"fx": [
+"limpa"
+],
+"cena": "CEN-130 · C07 · o professor faz carinho, Hachiko balança o rabo · E03 · V07",
+"acoes": [
+{
+"p": "hachi",
+"vis": true,
+"x": -0.3,
+"z": 0,
+"s": 0.7,
+"exp": "feliz",
+"look": 1
+},
+{
+"p": "prof",
+"vis": true,
+"x": 0.6,
+"z": -0.2,
+"exp": "feliz",
+"pose": "apontando",
+"look": -1
+}
+],
+"cam": {
+"p": [
+0.6,
+1.4,
+3.2,
+0.4,
+1.35,
+2.8
+],
+"l": [
+0.1,
+1.0,
+0
+],
+"fov": 50,
+"c": "V07"
+},
+"dur": 3.36,
+"t0": 7.88,
+"cap": [
+[
+0.04,
+"O Hachiko era"
+],
+[
+0.88,
+"um"
+],
+[
+1.0,
+"cachorrinho"
+],
+[
+1.48,
+"que morava"
+],
+[
+2.02,
+"com um"
+],
+[
+2.38,
+"professor."
+]
+]
+},
+{
+"env": "estacao",
+"luz": "dia",
+"fx": [
+"tremSai"
+],
+"cena": "CEN-129 · C05 travelling (V17) · o professor vai de trem; Hachiko olha o trem sair · V17",
+"acoes": [
+{
+"p": "hachi",
+"vis": true,
+"x": -0.8,
+"y": 0.92,
+"z": 1.2,
+"s": 0.7,
+"exp": "neutro",
+"look": -1
+}
+],
+"cam": {
+"p": [
+1.4,
+1.8,
+3.4,
+1.4,
+1.8,
+1.4
+],
+"l": [
+-2,
+1.4,
+0,
+-2.6,
+1.4,
+-4
+],
+"fov": 52,
+"c": "V17"
+},
+"dur": 3.12,
+"t0": 11.24,
+"cap": [
+[
+0.04,
+"Todo dia,"
+],
+[
+0.88,
+"o professor"
+],
+[
+1.24,
+"pegava o trem"
+],
+[
+2.08,
+"para o"
+],
+[
+2.28,
+"trabalho."
+]
+]
+},
+{
+"env": "praca",
+"luz": "dia",
+"fx": [
+"dourado"
+],
+"cena": "CEN-130 · C05 · no fim da tarde ele trota até a estação (M02, V06) · V17",
+"acoes": [
+{
+"p": "hachi",
+"vis": true,
+"x": -2.6,
+"z": 1.0,
+"s": 0.7,
+"exp": "feliz",
+"walk": true,
+"vx": 1.2,
+"look": 1
+}
+],
+"cam": {
+"p": [
+-2.4,
+1.1,
+4.2,
+0.9,
+1.1,
+4.2
+],
+"l": [
+-2.0,
+0.7,
+1.0,
+1.3,
+0.7,
+1.0
+],
+"fov": 52,
+"c": "V17"
+},
+"dur": 3.16,
+"t0": 14.36,
+"cap": [
+[
+0.04,
+"E todo fim"
+],
+[
+0.64,
+"de tarde,"
+],
+[
+1.48,
+"o Hachiko ia"
+],
+[
+2.3,
+"até a estação"
+]
+]
+},
+{
+"env": "estacao",
+"luz": "dia",
+"fx": [
+"fimTarde"
+],
+"cena": "CEN-129 · C24 por cima do ombro · esperando ele voltar · V07",
+"acoes": [
+{
+"p": "hachi",
+"vis": true,
+"x": -1.0,
+"y": 0.92,
+"z": 0,
+"s": 0.7,
+"exp": "neutro",
+"look": -1
+}
+],
+"cam": {
+"p": [
+-0.3,
+1.75,
+1.6,
+-0.35,
+1.72,
+1.4
+],
+"l": [
+-4.4,
+1.2,
+-10
+],
+"fov": 54,
+"c": "V07"
+},
+"dur": 1.5,
+"t0": 17.52,
+"cap": [
+[
+0.04,
+"esperar ele"
+],
+[
+0.6,
+"voltar."
+]
+]
+},
+{
+"env": "estacao",
+"luz": "dia",
+"fx": [
+"tremChega"
+],
+"cena": "CEN-129 · C16 lente aberta baixa · um dia, o trem chega (V04) · V02",
+"acoes": [
+{
+"p": "hachi",
+"vis": true,
+"x": -1.0,
+"y": 0.92,
+"z": 1.0,
+"s": 0.7,
+"exp": "feliz",
+"look": -1
+}
+],
+"cam": {
+"p": [
+-2.0,
+1.1,
+4.5,
+-2.2,
+1.1,
+4.2
+],
+"l": [
+-4.4,
+1.6,
+-6
+],
+"fov": 60,
+"c": "V02"
+},
+"dur": 2.66,
+"t0": 19.02,
+"cap": [
+[
+0.04,
+"Até que um"
+],
+[
+0.6,
+"dia,"
+],
+[
+1.38,
+"o trem chegou"
+],
+[
+2.08,
+"e"
+]
+]
+},
+{
+"env": "estacao",
+"luz": "dia",
+"fx": [
+"tremParado"
+],
+"cena": "CEN-129 · C24 · as pessoas descem, o professor não (M02) · V07",
+"acoes": [
+{
+"p": "hachi",
+"vis": true,
+"x": -0.8,
+"y": 0.92,
+"z": 1.4,
+"s": 0.7,
+"exp": "feliz",
+"look": -1
+},
+{
+"p": "p1",
+"vis": true,
+"x": -1.4,
+"y": 0.92,
+"z": -1.0,
+"exp": "neutro",
+"walk": true,
+"vz": 0.6
+},
+{
+"p": "p2",
+"vis": true,
+"x": -1.0,
+"y": 0.92,
+"z": -3.0,
+"exp": "neutro",
+"walk": true,
+"vz": 0.7
+},
+{
+"p": "hachi",
+"exp": "preocupado",
+"t": 0.48
+}
+],
+"cam": {
+"p": [
+-0.4,
+1.6,
+3.6,
+-0.45,
+1.58,
+3.3
+],
+"l": [
+-1.4,
+1.3,
+-3
+],
+"fov": 52,
+"c": "V07"
+},
+"dur": 1.8,
+"t0": 21.68,
+"cap": [
+[
+0.04,
+"o professor"
+],
+[
+0.5,
+"não desceu."
+]
+]
+},
+{
+"env": "estacao",
+"luz": "dia",
+"fx": [
+"chapeu"
+],
+"cena": "CEN-129 · C02 push-in lento · o banco vazio e o chapéu dele · V04",
+"cam": {
+"p": [
+-0.2,
+1.75,
+-0.9,
+0.1,
+1.7,
+-1.3
+],
+"l": [
+0.9,
+1.35,
+-2.3
+],
+"fov": 50,
+"c": "V04"
+},
+"dur": 2.02,
+"t0": 23.48,
+"cap": [
+[
+0.04,
+"Ele tinha"
+],
+[
+0.42,
+"morrido no"
+],
+[
+1.08,
+"trabalho."
+]
+],
+"acoes": []
+},
+{
+"env": "estacao",
+"luz": "dia",
+"fx": [
+"semTrem"
+],
+"cena": "CEN-129 · C25 close · Hachiko inclina a cabeça, não entende · E18 · V07 · V04",
+"acoes": [
+{
+"p": "hachi",
+"vis": true,
+"x": -0.8,
+"y": 0.92,
+"z": 0,
+"s": 0.7,
+"exp": "preocupado",
+"look": -1,
+"inclina": true
+}
+],
+"cam": {
+"p": [
+0.2,
+1.5,
+1.2,
+0.15,
+1.48,
+1.0
+],
+"l": [
+-0.5,
+1.35,
+0
+],
+"fov": 44,
+"c": "V04"
+},
+"dur": 1.78,
+"t0": 25.5,
+"cap": [
+[
+0.04,
+"O Hachiko não"
+],
+[
+0.86,
+"entendeu."
+]
+]
+},
+{
+"env": "praca",
+"luz": "dia",
+"fx": [
+"limpa"
+],
+"cena": "CEN-130 · C05 · no dia seguinte, ele volta (M02) · V17",
+"acoes": [
+{
+"p": "hachi",
+"vis": true,
+"x": 2.5,
+"z": 0,
+"s": 0.7,
+"exp": "neutro",
+"walk": true,
+"vx": -1.4,
+"look": -1
+}
+],
+"cam": {
+"p": [
+3,
+1.3,
+4.2,
+-0.5,
+1.3,
+4.2
+],
+"l": [
+2.5,
+0.8,
+0,
+-1,
+0.8,
+0
+],
+"fov": 52,
+"c": "V17"
+},
+"dur": 2.2,
+"t0": 27.28,
+"cap": [
+[
+0.04,
+"E no dia"
+],
+[
+0.4,
+"seguinte,"
+],
+[
+1.26,
+"voltou pra a"
+],
+[
+1.78,
+"estação."
+]
+]
+},
+{
+"env": "estacao",
+"luz": "dia",
+"fx": [
+"semTrem"
+],
+"cena": "CEN-129 · C07 · e no outro (V10) · V07",
+"acoes": [
+{
+"p": "hachi",
+"vis": true,
+"x": -1.0,
+"y": 0.92,
+"z": -0.5,
+"s": 0.7,
+"exp": "neutro",
+"look": -1
+}
+],
+"cam": {
+"p": [
+1.0,
+1.4,
+2.0,
+0.9,
+1.38,
+1.7
+],
+"l": [
+-0.8,
+1.2,
+-0.5
+],
+"fov": 50,
+"c": "V07"
+},
+"dur": 1.42,
+"t0": 29.48,
+"cap": [
+[
+0.04,
+"E no outro,"
+]
+]
+},
+{
+"env": "estacao",
+"luz": "dia",
+"fx": [
+"semTrem"
+],
+"cena": "CEN-129 · C23 vista de cima · e no outro (V10) · V02",
+"acoes": [
+{
+"p": "hachi",
+"vis": true,
+"x": -1.0,
+"y": 0.92,
+"z": -0.5,
+"s": 0.7,
+"exp": "neutro",
+"look": -1
+}
+],
+"cam": {
+"p": [
+-3.4,
+4.2,
+1.6,
+-3.2,
+3.9,
+1.2
+],
+"l": [
+-1.0,
+0.9,
+-0.6
+],
+"fov": 46,
+"roll": [
+0,
+10
+],
+"c": "V02"
+},
+"dur": 1.0,
+"t0": 30.9,
+"cap": [
+[
+0.04,
+"e no outro."
+]
+]
+},
+{
+"env": "estacao",
+"luz": "dia",
+"fx": [
+"sol"
+],
+"cena": "CEN-129 · C05 · com sol (V10) · V17",
+"acoes": [
+{
+"p": "hachi",
+"vis": true,
+"x": -1.0,
+"y": 0.92,
+"z": -0.5,
+"s": 0.7,
+"exp": "neutro",
+"look": -1
+}
+],
+"cam": {
+"p": [
+-0.2,
+1.2,
+1.8,
+0.2,
+1.2,
+1.8
+],
+"l": [
+-1.0,
+1.1,
+-0.5
+],
+"fov": 50,
+"c": "V17"
+},
+"dur": 0.96,
+"t0": 31.9,
+"cap": [
+[
+0.04,
+"Com sol,"
+]
+]
+},
+{
+"env": "estacao",
+"luz": "dia",
+"fx": [
+"chuva"
+],
+"cena": "CEN-129 · C05 · com chuva (V10) · FX chuva · V17",
+"acoes": [
+{
+"p": "hachi",
+"vis": true,
+"x": -1.0,
+"y": 0.92,
+"z": -0.5,
+"s": 0.7,
+"exp": "preocupado",
+"look": -1
+}
+],
+"cam": {
+"p": [
+0.6,
+1.3,
+2.2,
+0.3,
+1.3,
+2.2
+],
+"l": [
+-1.0,
+1.1,
+-0.5
+],
+"fov": 50,
+"c": "V17"
+},
+"dur": 0.98,
+"t0": 32.86,
+"cap": [
+[
+0.04,
+"com chuva,"
+]
+]
+},
+{
+"env": "estacao",
+"luz": "dia",
+"fx": [
+"neve"
+],
+"cena": "CEN-129 · C05 · com neve (V10) · FX neve · V17",
+"acoes": [
+{
+"p": "hachi",
+"vis": true,
+"x": -1.0,
+"y": 0.92,
+"z": -0.5,
+"s": 0.7,
+"exp": "neutro",
+"look": -1
+}
+],
+"cam": {
+"p": [
+-0.8,
+1.4,
+2.4,
+-0.4,
+1.4,
+2.4
+],
+"l": [
+-1.0,
+1.1,
+-0.5
+],
+"fov": 50,
+"c": "V17"
+},
+"dur": 0.88,
+"t0": 33.84,
+"cap": [
+[
+0.04,
+"com neve,"
+]
+]
+},
+{
+"env": "estacao",
+"luz": "dia",
+"fx": [
+"relogio"
+],
+"cena": "CEN-129 · C02 push-in · o relógio sem números e o trem chegando: sempre na mesma hora · V04",
+"acoes": [
+{
+"p": "hachi",
+"vis": true,
+"x": -1.0,
+"y": 0.92,
+"z": -0.5,
+"s": 0.7,
+"exp": "feliz",
+"look": -1
+}
+],
+"cam": {
+"p": [
+-1.6,
+1.9,
+-3.2,
+-1.3,
+2.2,
+-4.0
+],
+"l": [
+1.0,
+3.0,
+-6
+],
+"fov": 50,
+"c": "V04"
+},
+"dur": 2.44,
+"t0": 34.72,
+"cap": [
+[
+0.04,
+"sempre na"
+],
+[
+0.82,
+"mesma hora do"
+],
+[
+1.76,
+"trem."
+]
+]
+},
+{
+"env": "estacao",
+"luz": "dia",
+"fx": [
+"semTrem"
+],
+"cena": "CEN-129 · C05 travelling · as pessoas começam a reparar · E18 (M11) · V17",
+"acoes": [
+{
+"p": "hachi",
+"vis": true,
+"x": -1.0,
+"y": 0.92,
+"z": -0.5,
+"s": 0.7,
+"exp": "neutro",
+"look": -1
+},
+{
+"p": "p1",
+"vis": true,
+"x": 0.2,
+"y": 0.92,
+"z": -1.6,
+"exp": "desconfiado",
+"look": -1
+},
+{
+"p": "p2",
+"vis": true,
+"x": 0.6,
+"y": 0.92,
+"z": 0.4,
+"exp": "desconfiado",
+"look": -1
+}
+],
+"cam": {
+"p": [
+1.6,
+1.5,
+3.0,
+-0.4,
+1.5,
+3.0
+],
+"l": [
+0.4,
+1.2,
+-0.8,
+-0.6,
+1.2,
+-0.8
+],
+"fov": 52,
+"c": "V17"
+},
+"dur": 2.04,
+"t0": 37.16,
+"cap": [
+[
+0.04,
+"As pessoas"
+],
+[
+0.5,
+"começaram a"
+],
+[
+1.18,
+"reparar."
+]
+]
+},
+{
+"env": "estacao",
+"luz": "dia",
+"fx": [
+"semTrem"
+],
+"cena": "CEN-129 · C07 · o menino traz comida, a moça faz carinho · E03 · V07",
+"acoes": [
+{
+"p": "hachi",
+"vis": true,
+"x": -1.0,
+"y": 0.92,
+"z": -0.5,
+"s": 0.7,
+"exp": "feliz",
+"look": -1
+},
+{
+"p": "p3",
+"vis": true,
+"x": -0.1,
+"y": 0.92,
+"z": -0.6,
+"s": 0.8,
+"exp": "feliz",
+"pose": "segurando",
+"look": -1
+},
+{
+"p": "p1",
+"vis": true,
+"x": -1.6,
+"y": 0.92,
+"z": -1.3,
+"exp": "feliz",
+"pose": "apontando",
+"look": 1
+}
+],
+"cam": {
+"p": [
+0.3,
+1.4,
+2.2,
+0.2,
+1.38,
+1.9
+],
+"l": [
+-0.8,
+1.1,
+-0.7
+],
+"fov": 50,
+"c": "V07"
+},
+"dur": 2.26,
+"t0": 39.2,
+"cap": [
+[
+0.04,
+"Davam comida,"
+],
+[
+1.06,
+"faziam"
+],
+[
+1.3,
+"carinho."
+]
+]
+},
+{
+"env": "estacao",
+"luz": "dia",
+"fx": [
+"jornal"
+],
+"cena": "CEN-129 · C25 close · o jornal com a foto dele (sem letras legíveis) (V11) · V04",
+"cam": {
+"p": [
+0.2,
+1.6,
+-0.1,
+0.25,
+1.55,
+-0.4
+],
+"l": [
+0.4,
+1.35,
+-1.8
+],
+"fov": 46,
+"c": "V04"
+},
+"dur": 1.38,
+"t0": 41.46,
+"cap": [
+[
+0.04,
+"Um jornal"
+],
+[
+0.64,
+"contou a"
+],
+[
+1.06,
+"história"
+]
+],
+"acoes": []
+},
+{
+"env": "estacao",
+"luz": "dia",
+"fx": [
+"semTrem"
+],
+"cena": "CEN-129 · C19 grua em arco · a multidão em volta, emocionada · E13 · V03",
+"acoes": [
+{
+"p": "hachi",
+"vis": true,
+"x": -1.0,
+"y": 0.92,
+"z": -0.5,
+"s": 0.7,
+"exp": "feliz",
+"look": -1
+},
+{
+"p": "p1",
+"vis": true,
+"x": -0.1,
+"y": 0.92,
+"z": -1.4,
+"exp": "alivio",
+"look": -1
+},
+{
+"p": "p2",
+"vis": true,
+"x": 0.3,
+"y": 0.92,
+"z": 0.3,
+"exp": "alivio",
+"look": -1
+},
+{
+"p": "p3",
+"vis": true,
+"x": -0.4,
+"y": 0.92,
+"z": 0.6,
+"s": 0.8,
+"exp": "alivio",
+"look": -1
+},
+{
+"p": "prof",
+"vis": false,
+"x": 0.9,
+"y": 0.92,
+"z": -0.6
+}
+],
+"cam": {
+"p": [
+0,
+2.6,
+3.2,
+0,
+2.6,
+3.2
+],
+"l": [
+-0.5,
+1.2,
+-0.5
+],
+"arc": [
+-25,
+20
+],
+"fov": 52,
+"c": "V03"
+},
+"dur": 2.68,
+"t0": 42.84,
+"cap": [
+[
+0.04,
+"e o Japão"
+],
+[
+0.94,
+"inteiro se"
+],
+[
+1.68,
+"emocionou."
+]
+]
+},
+{
+"env": "estacao",
+"luz": "dia",
+"fx": [
+"fimTarde"
+],
+"cena": "CEN-129 ao entardecer · C02 push-in lento · Hachiko velho deitado na plataforma · E17 · V04",
+"acoes": [
+{
+"p": "hachiV",
+"vis": true,
+"x": -1.0,
+"y": 0.92,
+"z": -0.5,
+"s": 0.7,
+"exp": "sono",
+"look": -1,
+"deita": true
+}
+],
+"cam": {
+"p": [
+0.8,
+1.6,
+2.4,
+0.5,
+1.45,
+1.6
+],
+"l": [
+-0.9,
+1.1,
+-0.5
+],
+"fov": 50,
+"c": "V04"
+},
+"dur": 3.48,
+"t0": 45.52,
+"cap": [
+[
+0.04,
+"O Hachiko"
+],
+[
+0.62,
+"esperou até o"
+],
+[
+1.54,
+"último dia da"
+],
+[
+2.48,
+"vida dele."
+]
+]
+},
+{
+"env": "praca",
+"luz": "dia",
+"fx": [
+"dourado"
+],
+"est": 1,
+"cena": "CEN-130 · C05 travelling · hoje, na frente da estação, luz dourada · V17",
+"acoes": [
+{
+"p": "estatua",
+"vis": true,
+"x": 0,
+"y": 1.1,
+"z": -3,
+"s": 1.1,
+"exp": "neutro",
+"look": 1
+}
+],
+"cam": {
+"p": [
+-4,
+2.0,
+5,
+-1,
+2.0,
+4
+],
+"l": [
+-2,
+2.2,
+-10,
+0,
+1.6,
+-3
+],
+"fov": 52,
+"c": "V17"
+},
+"dur": 2.28,
+"t0": 49.0,
+"cap": [
+[
+0.04,
+"E hoje,"
+],
+[
+0.72,
+"na frente"
+],
+[
+1.16,
+"daquela"
+],
+[
+1.5,
+"estação,"
+]
+]
+},
+{
+"env": "praca",
+"luz": "dia",
+"fx": [
+"dourado"
+],
+"est": 1,
+"cena": "CEN-130 · C07 · a estátua de bronze dele · V07",
+"acoes": [
+{
+"p": "estatua",
+"vis": true,
+"x": 0,
+"y": 1.1,
+"z": -3,
+"s": 1.1,
+"exp": "neutro",
+"look": 1
+}
+],
+"cam": {
+"p": [
+0.8,
+1.6,
+-0.6,
+0.7,
+1.6,
+-0.9
+],
+"l": [
+0,
+1.6,
+-3
+],
+"fov": 46,
+"c": "V07"
+},
+"dur": 1.44,
+"t0": 51.28,
+"cap": [
+[
+0.04,
+"tem uma"
+],
+[
+0.3,
+"estátua dele."
+]
+]
+},
+{
+"env": "praca",
+"luz": "dia",
+"fx": [
+"dourado"
+],
+"est": 1,
+"cena": "CEN-130 · C20 drone subindo (V03) · esperando até hoje · V05",
+"acoes": [
+{
+"p": "estatua",
+"vis": true,
+"x": 0,
+"y": 1.1,
+"z": -3,
+"s": 1.1,
+"exp": "neutro",
+"look": 1
+}
+],
+"cam": {
+"p": [
+0.4,
+1.8,
+0,
+1.0,
+9,
+6
+],
+"l": [
+0,
+1.5,
+-3,
+0,
+1,
+-6
+],
+"fov": 52,
+"c": "V05"
+},
+"dur": 1.64,
+"t0": 52.72,
+"cap": [
+[
+0.04,
+"Esperando até"
+],
+[
+0.96,
+"hoje."
+]
+]
+}
+]
