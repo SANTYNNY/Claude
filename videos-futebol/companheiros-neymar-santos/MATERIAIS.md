@@ -157,12 +157,17 @@ São trechos curtos: de 5 a 20 s de cada lance bastam, e eu corto. Pode mandar a
 | **V16** | https://www.youtube.com/watch?v=68FeJcHBaZw | Scout90 | Neymar no Santos 2025/2026: lances, assistências e gols (HD) |
 | V16 | https://www.youtube.com/watch?v=yIrb5AD-75Y | Futcrown | Neymar no Santos 2026 (HD) |
 | V16 | https://www.youtube.com/watch?v=hj0tPmsRV-w | Henrique Productions | Neymar no Santos 2026 (HD) |
+| V09 | https://www.youtube.com/watch?v=m7plG51jTFw | football plus | Alex Sandro: lances, assistências e desarmes (HD) |
+| **V17** | https://www.youtube.com/watch?v=mM1fdkuQLZo | RIBEIRO | Neymar no Santos 2011/2012, clipes limpos em 4K (para o inscreva-se e o fecho) |
+| V17 | https://www.youtube.com/watch?v=IJGorSmEJM4 | FutebolArte98 | Neymar 2011, gols e dribles (HD) |
+| V17 | https://www.youtube.com/watch?v=RkwK5K5Xd0w | Fut Mandrake | Neymar no Santos 2010–2013 |
+| V06 (extra) | https://www.youtube.com/watch?v=UUOeijc-NFU | Scout90 -Brazil- | Ganso: dribles e gols pelo Santos (HD) |
 | Rafael | https://www.youtube.com/watch?v=7PRyIb6-HeM | mike202ful | Rafael: defesas pelo Santos e Seleção |
 | Rafael | https://www.youtube.com/watch?v=L59ny6Nh37I | Matheus Fonseca | Rafael no Napoli (defesas) |
 
-**Sem link bom (só achei em canal grande ou não achei):**
-- **V09** (Danilo e Alex Sandro na Seleção 2026): só canais da CBF e de TV. Uso foto.
-- Danilo na Juventus: só no canal oficial da Juventus. Uso o vídeo do Real Madrid e fotos.
+**Sem link de canal de fã:**
+- **V09, a parte do Danilo:** não achei o Danilo na Seleção 2026 nem na Juventus fora de canal oficial (CBF, Juventus, TV). Para ele uso o vídeo do Real Madrid (V08) e fotos.
+- **V09, Alex Sandro na Copa 2026:** o único vídeo com esse nome é do Fanatiz, uma plataforma de transmissão, então ficou de fora. Uso o link do football plus acima.
 
 **Deixei de fora de propósito:**
 - vídeos dos canais CONMEBOL, Globo HD, ge tv, ESPN, TNT, Band, Juventus, Lance!, UOL e Jovem Pan;
