@@ -1,4 +1,5 @@
-"""Áudio do vídeo completo (8:04): narração comprimida + trilha sintetizada que muda de clima por bloco
+import os
+"""Áudio do vídeo (companheiros do Neymar): narração comprimida + trilha sintetizada que muda de clima por bloco
 (tensa / épica / suspense / emocional), com ducking e cortes de silêncio antes das viradas,
 + SFX baixos tirados dos eventos do vídeo (video_completo.py ... eventos). Final em -14 LUFS.
 Uso: python3 audio_completo.py <eventos.json> <saida.wav>
@@ -10,19 +11,29 @@ from scipy.signal import butter, sosfilt
 from audio_previa_v2 import tecla, papel, toque, carimbo, caneta, brilho
 from audio_previa import whoosh, impacto, riser
 
-SR = 48000; DUR = 484.0; N = int(SR * DUR)
+SR = 48000; DUR = float(os.environ.get("DUR_AUDIO", 77.5)); N = int(SR * DUR)
 rng = np.random.default_rng(21)
 def lp(x, fc, o=2): return sosfilt(butter(o, fc, 'low', fs=SR, output='sos'), x)
 def hp(x, fc, o=2): return sosfilt(butter(o, fc, 'high', fs=SR, output='sos'), x)
 def bp(x, a, b, o=2): return sosfilt(butter(o, [a, b], 'band', fs=SR, output='sos'), x)
 
-BLOCOS = [(0, 69.42, 'tensa'), (69.42, 117.78, 'epica'), (117.78, 147.88, 'suspense'), (147.88, 172.16, 'epica'),
-          (172.16, 193.10, 'emocional'), (193.10, 248.40, 'tensa'), (248.40, 294.60, 'suspense'), (294.60, 324.10, 'epica'),
-          (324.10, 413.06, 'tensa'), (413.06, 455.90, 'suspense'), (455.90, 484.0, 'emocional')]
-CORTES = [25.7, 36.14, 144.3, 172.16, 246.1, 265.2, 294.6, 324.1, 413.06]   # silêncio curto antes da virada
-IMPACTOS = [(3.06, 0.55), (25.7, 0.3), (36.14, 0.35), (41.42, 0.2), (59.22, 0.25), (147.88, 0.35), (172.16, 0.3),
-            (246.1, 0.3), (267.82, 0.45), (294.6, 0.3), (324.1, 0.35), (413.06, 0.35), (474.12, 0.3)]
-LUZ = [8.75, 40.55, 141.1, 460.2]
+BLOCOS = [(0, 43.15, 'agitada'), (43.15, 103.9, 'epica'), (103.9, 178.6, 'suspense'), (178.6, 249.6, 'epica'),
+          (249.6, 332.5, 'tensa'), (332.5, 357.7, 'suspense'), (357.7, 388.2, 'epica'), (388.2, 424.0, 'emocional'), (424.0, 452.0, 'emocional')]
+CORTES = [10.7, 32.55, 103.7, 332.3]   # silêncio curto antes da virada
+IMPACTOS = [(10.84, 0.45), (22.52, 0.5), (30.62, 0.4), (46.05, 0.4), (103.9, 0.45), (332.5, 0.5)]
+LUZ = [5.5, 43.15]
+_EM = 'dados/emendas.json'
+EMENDAS = json.load(open(_EM)) if os.path.exists(_EM) else []
+def novo(x):  # tempo da narração original -> tempo da narração emendada (igual ao video.py)
+    d = 0.0
+    for a, b, n in EMENDAS:
+        if x >= b: d += n - (b - a)
+        elif x > a: return a + d + (x - a) * n / (b - a)
+    return x + d
+BLOCOS = [(novo(a), novo(b), k) for a, b, k in BLOCOS]; CORTES = [novo(c) for c in CORTES]
+IMPACTOS = [(novo(a), g) for a, g in IMPACTOS]; LUZ = [novo(x) for x in LUZ]
+BLOCOS = [(a, min(b, DUR), k) for a, b, k in BLOCOS if a < DUR - 1]
+CORTES = [c for c in CORTES if c < DUR - 1]; IMPACTOS = [x for x in IMPACTOS if x[0] < DUR - 1]; LUZ = [x for x in LUZ if x < DUR - 1]
 
 def nota(f, n, dec=1.2):
     tt = np.arange(n) / SR
@@ -72,6 +83,29 @@ def secao(kind, a, b):
         for k in np.arange(np.ceil(a / (4 / 3)) * 4 / 3, b, 4 / 3):
             i = int((k - a) * SR); L = min(int(0.5 * SR), n - i)
             if L > 0: x[i:i + L] += kick(L) * 0.6
+    elif kind == 'agitada':  # ~140 bpm: bumbo em todo tempo, palma no 2 e 4, chimbal no contratempo, baixo em colcheias e arpejo
+        bt = 60 / 140; prog = [(110.0, 130.81, 164.81), (87.31, 110.0, 130.81), (130.81, 164.81, 196.0), (98.0, 123.47, 146.83)]
+        for j, k in enumerate(np.arange(np.ceil(a / bt) * bt, b, bt)):
+            i = int((k - a) * SR); L = min(int(0.35 * SR), n - i)
+            if L <= 0: continue
+            nb = int(round(k / bt))
+            x[i:i + L] += kick(L) * 1.0
+            if nb % 2 == 1:
+                x[i:i + L] += bp(rng.normal(0, 1, L), 900, 4000) * np.exp(-np.arange(L) / SR * 22) * 0.6
+            ih = i + int(bt / 2 * SR); Lh = min(int(0.06 * SR), n - ih)
+            if Lh > 0: x[ih:ih + Lh] += hp(rng.normal(0, 1, Lh), 7000, 4) * np.exp(-np.arange(Lh) / SR * 70) * 0.35
+            ch = prog[(nb // 8) % 4]
+            for h in range(2):
+                ib = i + int(h * bt / 2 * SR); Lb = min(int(bt / 2 * SR), n - ib)
+                if Lb <= 0: continue
+                tb = np.arange(Lb) / SR
+                x[ib:ib + Lb] += lp(2 * ((tb * ch[0] / 2) % 1) - 1, 380, 2) * 0.35 * np.exp(-tb * 5)
+            for h in range(4):
+                ia_ = i + int(h * bt / 4 * SR); La = min(int(bt / 4 * SR), n - ia_)
+                if La <= 0: continue
+                ta = np.arange(La) / SR
+                x[ia_:ia_ + La] += np.sin(2 * np.pi * ch[h % 3] * 4 * ta) * np.exp(-ta * 18) * 0.06
+        x += lp(sum(2 * ((t * f) % 1) - 1 for f in (220.0, 261.63, 329.63)), 900, 2) * 0.06
     elif kind == 'emocional':
         acordes = [(220.0, 261.63, 329.63, 440.0), (174.61, 220.0, 261.63, 349.23), (130.81, 196.0, 261.63, 329.63), (196.0, 246.94, 293.66, 392.0)]
         passo = 0.43
@@ -99,7 +133,7 @@ def trilha():
     for c in CORTES:
         ia, ib = int((c - 0.45) * SR), int(c * SR); g[ia:ib] = 0
         g[ia - 2400:ia] = np.minimum(g[ia - 2400:ia], np.linspace(1, 0, 2400))
-    fim = int(482.5 * SR); g[fim:] *= np.linspace(1, 0, N - fim)
+    fim = int((DUR - 1.5) * SR); g[fim:] *= np.linspace(1, 0, N - fim)
     return m * g
 
 def sfx(eventos):
@@ -134,7 +168,7 @@ def rms_env(x, win=0.08):
 
 if __name__ == '__main__':
     eventos = json.load(open(sys.argv[1]))
-    raw = subprocess.run(['ffmpeg', '-v', 'error', '-i', 'narracao/narracao.mp3', '-ac', '1', '-ar', str(SR), '-f', 'f32le', '-'], capture_output=True).stdout
+    raw = subprocess.run(['ffmpeg', '-v', 'error', '-i', ('narracao/narracao_final.mp3' if os.path.exists('narracao/narracao_final.mp3') else 'narracao/narracao.mp3'), '-ac', '1', '-ar', str(SR), '-f', 'f32le', '-'], capture_output=True).stdout
     v = np.frombuffer(raw, np.float32).astype(np.float64); v = np.pad(v, (0, max(0, N - len(v))))[:N]
     env = rms_env(v) + 1e-4; alvo = np.percentile(env[env > 0.01], 70)
     v = np.tanh(v * np.clip((alvo / env) ** 0.45, 0.6, 2.2) * 1.1) * 0.9
