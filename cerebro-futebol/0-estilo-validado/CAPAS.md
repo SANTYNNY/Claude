@@ -101,3 +101,11 @@ Folha: `referencias-capas/capas_virais_santos.jpg`, com as capas virais sobre Sa
   - `capa_T2` "EM 6 MESES": curva vermelha caindo até o Z-4 e verde subindo até o logo da Libertadores, com o Neymar ao lado.
   - `capa_T3` "CUIDADO, / BRASIL": rosto grande e fundo escuro.
 - Resultado: ainda a registrar.
+
+## Companheiros do Neymar no Santos (dez/2026)
+Título: "O QUE ACONTECEU COM OS COMPANHEIROS DO NEYMAR NO SANTOS?". Código: `7-motor/capas/companheiros_capa_c.py` (roda em `videos-futebol/companheiros-neymar-santos/capa/`).
+- `capa_C1` "15 ANOS DEPOIS... / O QUE SOBROU?": tela dividida (Gustavo Marques), 2010 em cor à esquerda; HOJE à direita com Danilo e Alex Sandro na Seleção (check verde) e André e Zé Love em P&B (X vermelho).
+- `capa_C2` "QUEM VINGOU?": Neymar e Ganso de 2010 gritando, recorte grande sobre estádio escuro, texto branco + vermelho embaixo (modelo "HOW BAD?"). **Favorita**: a mais legível a 320 px e a que puxa a pergunta do título.
+- `capa_C3` "15 DESTINOS": Neymar jovem no centro com contorno branco sobre fundo vermelho, André e Zé Love em P&B dos lados (Victorando).
+- Sem o Robinho com ❌ na capa (tema sensível).
+- Resultado: ainda a registrar.

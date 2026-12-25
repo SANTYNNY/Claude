@@ -1,5 +1,5 @@
 {
- "total": 269,
+ "total": 272,
  "itens": [
   {
    "arquivo": "LEIA.md",
@@ -2611,6 +2611,42 @@
    "nome": "capa_n3",
    "kb": 1694,
    "projeto": "haaland-gaiola",
+   "dim": [
+    1280,
+    720
+   ],
+   "transparente": false
+  },
+  {
+   "arquivo": "capas/companheiros-neymar-santos/capa_c1.png",
+   "categoria": "capas",
+   "nome": "capa_c1",
+   "kb": 1721,
+   "projeto": "companheiros-neymar-santos",
+   "dim": [
+    1280,
+    720
+   ],
+   "transparente": false
+  },
+  {
+   "arquivo": "capas/companheiros-neymar-santos/capa_c2.png",
+   "categoria": "capas",
+   "nome": "capa_c2",
+   "kb": 1724,
+   "projeto": "companheiros-neymar-santos",
+   "dim": [
+    1280,
+    720
+   ],
+   "transparente": false
+  },
+  {
+   "arquivo": "capas/companheiros-neymar-santos/capa_c3.png",
+   "categoria": "capas",
+   "nome": "capa_c3",
+   "kb": 1725,
+   "projeto": "companheiros-neymar-santos",
    "dim": [
     1280,
     720
