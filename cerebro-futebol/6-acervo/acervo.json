@@ -1,5 +1,5 @@
 {
- "total": 194,
+ "total": 268,
  "itens": [
   {
    "arquivo": "LEIA.md",
@@ -23,6 +23,28 @@
    "categoria": "objetos",
    "nome": "contrato-assinado-2034",
    "kb": 341,
+   "dim": [
+    2000,
+    1125
+   ],
+   "transparente": false
+  },
+  {
+   "arquivo": "objetos/contrato-camisa-branca.jpg",
+   "categoria": "objetos",
+   "nome": "contrato-camisa-branca",
+   "kb": 300,
+   "dim": [
+    2000,
+    1125
+   ],
+   "transparente": false
+  },
+  {
+   "arquivo": "objetos/corredor-presidio.jpg",
+   "categoria": "objetos",
+   "nome": "corredor-presidio",
+   "kb": 352,
    "dim": [
     2000,
     1125
@@ -59,6 +81,28 @@
    "dim": [
     539,
     303
+   ],
+   "transparente": false
+  },
+  {
+   "arquivo": "objetos/vestiario-antigo.jpg",
+   "categoria": "objetos",
+   "nome": "vestiario-antigo",
+   "kb": 470,
+   "dim": [
+    2000,
+    1125
+   ],
+   "transparente": false
+  },
+  {
+   "arquivo": "objetos/vila-belmiro-noite.jpg",
+   "categoria": "objetos",
+   "nome": "vila-belmiro-noite",
+   "kb": 331,
+   "dim": [
+    2000,
+    1125
    ],
    "transparente": false
   },
@@ -148,6 +192,32 @@
    "dim": [
     686,
     447
+   ],
+   "transparente": false
+  },
+  {
+   "arquivo": "pessoas/felipe-anderson/fotos/companheiros_f24_felipe_anderson_santos.jpg",
+   "categoria": "pessoas",
+   "nome": "companheiros_f24_felipe_anderson_santos",
+   "kb": 39,
+   "pessoa": "felipe-anderson",
+   "tipo": "fotos",
+   "dim": [
+    596,
+    335
+   ],
+   "transparente": false
+  },
+  {
+   "arquivo": "pessoas/felipe-anderson/fotos/companheiros_f25_felipe_anderson_hoje.jpg",
+   "categoria": "pessoas",
+   "nome": "companheiros_f25_felipe_anderson_hoje",
+   "kb": 95,
+   "pessoa": "felipe-anderson",
+   "tipo": "fotos",
+   "dim": [
+    900,
+    600
    ],
    "transparente": false
   },
@@ -490,6 +560,32 @@
    "transparente": false
   },
   {
+   "arquivo": "pessoas/robinho/fotos/companheiros_f07_robinho_santos.jpg",
+   "categoria": "pessoas",
+   "nome": "companheiros_f07_robinho_santos",
+   "kb": 75,
+   "pessoa": "robinho",
+   "tipo": "fotos",
+   "dim": [
+    620,
+    390
+   ],
+   "transparente": false
+  },
+  {
+   "arquivo": "pessoas/robinho/fotos/companheiros_f38_robinho_entrevista.jpg",
+   "categoria": "pessoas",
+   "nome": "companheiros_f38_robinho_entrevista",
+   "kb": 31,
+   "pessoa": "robinho",
+   "tipo": "fotos",
+   "dim": [
+    480,
+    320
+   ],
+   "transparente": false
+  },
+  {
    "arquivo": "pessoas/robinho/fotos/f15_robinho_santos.jpg",
    "categoria": "pessoas",
    "nome": "f15_robinho_santos",
@@ -499,6 +595,110 @@
    "dim": [
     620,
     390
+   ],
+   "transparente": false
+  },
+  {
+   "arquivo": "pessoas/alan-patrick/fotos/companheiros_f26_alan_patrick_santos.jpg",
+   "categoria": "pessoas",
+   "nome": "companheiros_f26_alan_patrick_santos",
+   "kb": 45,
+   "pessoa": "alan-patrick",
+   "tipo": "fotos",
+   "dim": [
+    537,
+    372
+   ],
+   "transparente": false
+  },
+  {
+   "arquivo": "pessoas/alan-patrick/fotos/companheiros_f27_alan_patrick_inter.jpg",
+   "categoria": "pessoas",
+   "nome": "companheiros_f27_alan_patrick_inter",
+   "kb": 54,
+   "pessoa": "alan-patrick",
+   "tipo": "fotos",
+   "dim": [
+    739,
+    415
+   ],
+   "transparente": false
+  },
+  {
+   "arquivo": "pessoas/danilo/fotos/companheiros_f06_danilo_santos.jpg",
+   "categoria": "pessoas",
+   "nome": "companheiros_f06_danilo_santos",
+   "kb": 148,
+   "pessoa": "danilo",
+   "tipo": "fotos",
+   "dim": [
+    1086,
+    652
+   ],
+   "transparente": false
+  },
+  {
+   "arquivo": "pessoas/danilo/fotos/companheiros_f16_danilo_porto.jpg",
+   "categoria": "pessoas",
+   "nome": "companheiros_f16_danilo_porto",
+   "kb": 82,
+   "pessoa": "danilo",
+   "tipo": "fotos",
+   "dim": [
+    690,
+    436
+   ],
+   "transparente": false
+  },
+  {
+   "arquivo": "pessoas/danilo/fotos/companheiros_f17_danilo_real_madrid.jpg",
+   "categoria": "pessoas",
+   "nome": "companheiros_f17_danilo_real_madrid",
+   "kb": 334,
+   "pessoa": "danilo",
+   "tipo": "fotos",
+   "dim": [
+    1922,
+    1075
+   ],
+   "transparente": false
+  },
+  {
+   "arquivo": "pessoas/danilo/fotos/companheiros_f18_danilo_juventus.jpg",
+   "categoria": "pessoas",
+   "nome": "companheiros_f18_danilo_juventus",
+   "kb": 55,
+   "pessoa": "danilo",
+   "tipo": "fotos",
+   "dim": [
+    783,
+    391
+   ],
+   "transparente": false
+  },
+  {
+   "arquivo": "pessoas/danilo/fotos/companheiros_f19_danilo_flamengo.jpg",
+   "categoria": "pessoas",
+   "nome": "companheiros_f19_danilo_flamengo",
+   "kb": 147,
+   "pessoa": "danilo",
+   "tipo": "fotos",
+   "dim": [
+    987,
+    555
+   ],
+   "transparente": false
+  },
+  {
+   "arquivo": "pessoas/danilo/fotos/companheiros_f23_alex_sandro_danilo_selecao.jpg",
+   "categoria": "pessoas",
+   "nome": "companheiros_f23_alex_sandro_danilo_selecao",
+   "kb": 120,
+   "pessoa": "danilo",
+   "tipo": "fotos",
+   "dim": [
+    1080,
+    675
    ],
    "transparente": false
   },
@@ -659,6 +859,58 @@
    "transparente": false
   },
   {
+   "arquivo": "pessoas/rafael-cabral/fotos/companheiros_f35_rafael_santos.jpg",
+   "categoria": "pessoas",
+   "nome": "companheiros_f35_rafael_santos",
+   "kb": 45,
+   "pessoa": "rafael-cabral",
+   "tipo": "fotos",
+   "dim": [
+    596,
+    335
+   ],
+   "transparente": false
+  },
+  {
+   "arquivo": "pessoas/rafael-cabral/fotos/companheiros_f36_rafael_napoli.jpg",
+   "categoria": "pessoas",
+   "nome": "companheiros_f36_rafael_napoli",
+   "kb": 92,
+   "pessoa": "rafael-cabral",
+   "tipo": "fotos",
+   "dim": [
+    699,
+    439
+   ],
+   "transparente": false
+  },
+  {
+   "arquivo": "pessoas/rafael-cabral/fotos/companheiros_f37_rafael_real_salt_lake.jpg",
+   "categoria": "pessoas",
+   "nome": "companheiros_f37_rafael_real_salt_lake",
+   "kb": 109,
+   "pessoa": "rafael-cabral",
+   "tipo": "fotos",
+   "dim": [
+    984,
+    656
+   ],
+   "transparente": false
+  },
+  {
+   "arquivo": "pessoas/andre/fotos/companheiros_f29_andre_hoje.jpg",
+   "categoria": "pessoas",
+   "nome": "companheiros_f29_andre_hoje",
+   "kb": 112,
+   "pessoa": "andre",
+   "tipo": "fotos",
+   "dim": [
+    950,
+    593
+   ],
+   "transparente": false
+  },
+  {
    "arquivo": "pessoas/arthur/png/santos.png",
    "categoria": "pessoas",
    "nome": "santos",
@@ -707,6 +959,45 @@
    "dim": [
     738,
     415
+   ],
+   "transparente": false
+  },
+  {
+   "arquivo": "pessoas/santos/fotos/companheiros_f01_santos_taca_2011.jpg",
+   "categoria": "pessoas",
+   "nome": "companheiros_f01_santos_taca_2011",
+   "kb": 265,
+   "pessoa": "santos",
+   "tipo": "fotos",
+   "dim": [
+    976,
+    550
+   ],
+   "transparente": false
+  },
+  {
+   "arquivo": "pessoas/santos/fotos/companheiros_f04_pacaembu.jpg",
+   "categoria": "pessoas",
+   "nome": "companheiros_f04_pacaembu",
+   "kb": 132,
+   "pessoa": "santos",
+   "tipo": "fotos",
+   "dim": [
+    1024,
+    576
+   ],
+   "transparente": false
+  },
+  {
+   "arquivo": "pessoas/santos/fotos/companheiros_f08_santos_paulistao_2010.jpg",
+   "categoria": "pessoas",
+   "nome": "companheiros_f08_santos_paulistao_2010",
+   "kb": 183,
+   "pessoa": "santos",
+   "tipo": "fotos",
+   "dim": [
+    1024,
+    683
    ],
    "transparente": false
   },
@@ -1075,6 +1366,32 @@
    "transparente": false
   },
   {
+   "arquivo": "pessoas/ze-love/fotos/companheiros_f33_ze_love_santos.jpg",
+   "categoria": "pessoas",
+   "nome": "companheiros_f33_ze_love_santos",
+   "kb": 60,
+   "pessoa": "ze-love",
+   "tipo": "fotos",
+   "dim": [
+    615,
+    300
+   ],
+   "transparente": false
+  },
+  {
+   "arquivo": "pessoas/ze-love/fotos/companheiros_f34_ze_love_hoje.jpg",
+   "categoria": "pessoas",
+   "nome": "companheiros_f34_ze_love_hoje",
+   "kb": 115,
+   "pessoa": "ze-love",
+   "tipo": "fotos",
+   "dim": [
+    990,
+    619
+   ],
+   "transparente": false
+  },
+  {
    "arquivo": "pessoas/marcelo-teixeira/png/santos.png",
    "categoria": "pessoas",
    "nome": "santos",
@@ -1140,6 +1457,136 @@
    "transparente": true
   },
   {
+   "arquivo": "pessoas/neymar/fotos/companheiros_f02_neymar_ganso.jpg",
+   "categoria": "pessoas",
+   "nome": "companheiros_f02_neymar_ganso",
+   "kb": 80,
+   "pessoa": "neymar",
+   "tipo": "fotos",
+   "dim": [
+    739,
+    415
+   ],
+   "transparente": false
+  },
+  {
+   "arquivo": "pessoas/neymar/fotos/companheiros_f03_neymar_2011.jpg",
+   "categoria": "pessoas",
+   "nome": "companheiros_f03_neymar_2011",
+   "kb": 405,
+   "pessoa": "neymar",
+   "tipo": "fotos",
+   "dim": [
+    1920,
+    887
+   ],
+   "transparente": false
+  },
+  {
+   "arquivo": "pessoas/neymar/fotos/companheiros_f05_neymar_camisa_final.jpg",
+   "categoria": "pessoas",
+   "nome": "companheiros_f05_neymar_camisa_final",
+   "kb": 65,
+   "pessoa": "neymar",
+   "tipo": "fotos",
+   "dim": [
+    744,
+    496
+   ],
+   "transparente": false
+  },
+  {
+   "arquivo": "pessoas/neymar/fotos/companheiros_f28_andre_neymar.jpg",
+   "categoria": "pessoas",
+   "nome": "companheiros_f28_andre_neymar",
+   "kb": 703,
+   "pessoa": "neymar",
+   "tipo": "fotos",
+   "dim": [
+    2000,
+    1334
+   ],
+   "transparente": false
+  },
+  {
+   "arquivo": "pessoas/neymar/fotos/companheiros_f39_neymar_barcelona.jpg",
+   "categoria": "pessoas",
+   "nome": "companheiros_f39_neymar_barcelona",
+   "kb": 145,
+   "pessoa": "neymar",
+   "tipo": "fotos",
+   "dim": [
+    1024,
+    679
+   ],
+   "transparente": false
+  },
+  {
+   "arquivo": "pessoas/neymar/fotos/companheiros_f40_neymar_psg.jpg",
+   "categoria": "pessoas",
+   "nome": "companheiros_f40_neymar_psg",
+   "kb": 278,
+   "pessoa": "neymar",
+   "tipo": "fotos",
+   "dim": [
+    1920,
+    1080
+   ],
+   "transparente": false
+  },
+  {
+   "arquivo": "pessoas/neymar/fotos/companheiros_f41_neymar_al_hilal.jpg",
+   "categoria": "pessoas",
+   "nome": "companheiros_f41_neymar_al_hilal",
+   "kb": 468,
+   "pessoa": "neymar",
+   "tipo": "fotos",
+   "dim": [
+    2000,
+    1334
+   ],
+   "transparente": false
+  },
+  {
+   "arquivo": "pessoas/neymar/fotos/companheiros_f42_neymar_volta_vila_microfone.jpg",
+   "categoria": "pessoas",
+   "nome": "companheiros_f42_neymar_volta_vila_microfone",
+   "kb": 76,
+   "pessoa": "neymar",
+   "tipo": "fotos",
+   "dim": [
+    750,
+    421
+   ],
+   "transparente": false
+  },
+  {
+   "arquivo": "pessoas/neymar/fotos/companheiros_f42b_neymar_santos_beijo.jpg",
+   "categoria": "pessoas",
+   "nome": "companheiros_f42b_neymar_santos_beijo",
+   "kb": 246,
+   "pessoa": "neymar",
+   "tipo": "fotos",
+   "dim": [
+    1296,
+    728
+   ],
+   "transparente": false
+  },
+  {
+   "arquivo": "pessoas/neymar/fotos/companheiros_f44_neymar_ganso_selfie.jpg",
+   "categoria": "pessoas",
+   "nome": "companheiros_f44_neymar_ganso_selfie",
+   "kb": 52,
+   "pessoa": "neymar",
+   "tipo": "fotos",
+   "dim": [
+    399,
+    501
+   ],
+   "transparente": false
+  },
+  {
    "arquivo": "pessoas/neymar/fotos/f16_neymar_santos.jpg",
    "categoria": "pessoas",
    "nome": "f16_neymar_santos",
@@ -1201,6 +1648,84 @@
    "dim": [
     739,
     415
+   ],
+   "transparente": false
+  },
+  {
+   "arquivo": "pessoas/alex-sandro/fotos/companheiros_f20_alex_sandro_santos.jpg",
+   "categoria": "pessoas",
+   "nome": "companheiros_f20_alex_sandro_santos",
+   "kb": 49,
+   "pessoa": "alex-sandro",
+   "tipo": "fotos",
+   "dim": [
+    480,
+    360
+   ],
+   "transparente": false
+  },
+  {
+   "arquivo": "pessoas/alex-sandro/fotos/companheiros_f21_alex_sandro_juventus.jpg",
+   "categoria": "pessoas",
+   "nome": "companheiros_f21_alex_sandro_juventus",
+   "kb": 165,
+   "pessoa": "alex-sandro",
+   "tipo": "fotos",
+   "dim": [
+    1280,
+    720
+   ],
+   "transparente": false
+  },
+  {
+   "arquivo": "pessoas/alex-sandro/fotos/companheiros_f22_alex_sandro_flamengo.jpg",
+   "categoria": "pessoas",
+   "nome": "companheiros_f22_alex_sandro_flamengo",
+   "kb": 47,
+   "pessoa": "alex-sandro",
+   "tipo": "fotos",
+   "dim": [
+    596,
+    335
+   ],
+   "transparente": false
+  },
+  {
+   "arquivo": "pessoas/arouca/fotos/companheiros_f32_arouca_santos.jpg",
+   "categoria": "pessoas",
+   "nome": "companheiros_f32_arouca_santos",
+   "kb": 109,
+   "pessoa": "arouca",
+   "tipo": "fotos",
+   "dim": [
+    950,
+    593
+   ],
+   "transparente": false
+  },
+  {
+   "arquivo": "pessoas/wesley/fotos/companheiros_f30_wesley_robinho_santos.jpg",
+   "categoria": "pessoas",
+   "nome": "companheiros_f30_wesley_robinho_santos",
+   "kb": 111,
+   "pessoa": "wesley",
+   "tipo": "fotos",
+   "dim": [
+    606,
+    455
+   ],
+   "transparente": false
+  },
+  {
+   "arquivo": "pessoas/wesley/fotos/companheiros_f31_wesley_werder.jpg",
+   "categoria": "pessoas",
+   "nome": "companheiros_f31_wesley_werder",
+   "kb": 68,
+   "pessoa": "wesley",
+   "tipo": "fotos",
+   "dim": [
+    615,
+    300
    ],
    "transparente": false
   },
@@ -1292,6 +1817,97 @@
    "dim": [
     1024,
     576
+   ],
+   "transparente": false
+  },
+  {
+   "arquivo": "pessoas/paulo-henrique-ganso/fotos/companheiros_f09_ganso_santos_jovem.jpg",
+   "categoria": "pessoas",
+   "nome": "companheiros_f09_ganso_santos_jovem",
+   "kb": 32,
+   "pessoa": "paulo-henrique-ganso",
+   "tipo": "fotos",
+   "dim": [
+    595,
+    397
+   ],
+   "transparente": false
+  },
+  {
+   "arquivo": "pessoas/paulo-henrique-ganso/fotos/companheiros_f10_ganso_machucado.jpg",
+   "categoria": "pessoas",
+   "nome": "companheiros_f10_ganso_machucado",
+   "kb": 62,
+   "pessoa": "paulo-henrique-ganso",
+   "tipo": "fotos",
+   "dim": [
+    615,
+    300
+   ],
+   "transparente": false
+  },
+  {
+   "arquivo": "pessoas/paulo-henrique-ganso/fotos/companheiros_f11_ganso_sao_paulo.jpg",
+   "categoria": "pessoas",
+   "nome": "companheiros_f11_ganso_sao_paulo",
+   "kb": 591,
+   "pessoa": "paulo-henrique-ganso",
+   "tipo": "fotos",
+   "dim": [
+    2440,
+    1372
+   ],
+   "transparente": false
+  },
+  {
+   "arquivo": "pessoas/paulo-henrique-ganso/fotos/companheiros_f12_ganso_sevilla.jpg",
+   "categoria": "pessoas",
+   "nome": "companheiros_f12_ganso_sevilla",
+   "kb": 365,
+   "pessoa": "paulo-henrique-ganso",
+   "tipo": "fotos",
+   "dim": [
+    1920,
+    1081
+   ],
+   "transparente": false
+  },
+  {
+   "arquivo": "pessoas/paulo-henrique-ganso/fotos/companheiros_f13_ganso_amiens.jpg",
+   "categoria": "pessoas",
+   "nome": "companheiros_f13_ganso_amiens",
+   "kb": 82,
+   "pessoa": "paulo-henrique-ganso",
+   "tipo": "fotos",
+   "dim": [
+    615,
+    300
+   ],
+   "transparente": false
+  },
+  {
+   "arquivo": "pessoas/paulo-henrique-ganso/fotos/companheiros_f14_ganso_taca_2023.jpg",
+   "categoria": "pessoas",
+   "nome": "companheiros_f14_ganso_taca_2023",
+   "kb": 88,
+   "pessoa": "paulo-henrique-ganso",
+   "tipo": "fotos",
+   "dim": [
+    547,
+    365
+   ],
+   "transparente": false
+  },
+  {
+   "arquivo": "pessoas/paulo-henrique-ganso/fotos/companheiros_f15_ganso_fluminense.jpg",
+   "categoria": "pessoas",
+   "nome": "companheiros_f15_ganso_fluminense",
+   "kb": 447,
+   "pessoa": "paulo-henrique-ganso",
+   "tipo": "fotos",
+   "dim": [
+    2000,
+    1250
    ],
    "transparente": false
   },
@@ -1995,6 +2611,28 @@
    "transparente": false
   },
   {
+   "arquivo": "escudos/al-hilal.png",
+   "categoria": "escudos",
+   "nome": "al-hilal",
+   "kb": 129,
+   "dim": [
+    869,
+    1125
+   ],
+   "transparente": true
+  },
+  {
+   "arquivo": "escudos/amiens.png",
+   "categoria": "escudos",
+   "nome": "amiens",
+   "kb": 85,
+   "dim": [
+    417,
+    499
+   ],
+   "transparente": true
+  },
+  {
    "arquivo": "escudos/arsenal.webp",
    "categoria": "escudos",
    "nome": "arsenal",
@@ -2002,6 +2640,17 @@
    "dim": [
     1702,
     2000
+   ],
+   "transparente": true
+  },
+  {
+   "arquivo": "escudos/atletico-mineiro.png",
+   "categoria": "escudos",
+   "nome": "atletico-mineiro",
+   "kb": 124,
+   "dim": [
+    1522,
+    1826
    ],
    "transparente": true
   },
@@ -2028,6 +2677,17 @@
    "transparente": true
   },
   {
+   "arquivo": "escudos/bordeaux.png",
+   "categoria": "escudos",
+   "nome": "bordeaux",
+   "kb": 64,
+   "dim": [
+    241,
+    300
+   ],
+   "transparente": true
+  },
+  {
    "arquivo": "escudos/borussia-dortmund.webp",
    "categoria": "escudos",
    "nome": "borussia-dortmund",
@@ -2046,6 +2706,28 @@
    "dim": [
     266,
     300
+   ],
+   "transparente": true
+  },
+  {
+   "arquivo": "escudos/cabofriense.png",
+   "categoria": "escudos",
+   "nome": "cabofriense",
+   "kb": 21,
+   "dim": [
+    250,
+    150
+   ],
+   "transparente": true
+  },
+  {
+   "arquivo": "escudos/corinthians.png",
+   "categoria": "escudos",
+   "nome": "corinthians",
+   "kb": 82,
+   "dim": [
+    395,
+    500
    ],
    "transparente": true
   },
@@ -2072,6 +2754,17 @@
    "transparente": true
   },
   {
+   "arquivo": "escudos/dinamo-de-kiev.png",
+   "categoria": "escudos",
+   "nome": "dinamo-de-kiev",
+   "kb": 819,
+   "dim": [
+    1205,
+    2000
+   ],
+   "transparente": true
+  },
+  {
    "arquivo": "escudos/flamengo.png",
    "categoria": "escudos",
    "nome": "flamengo",
@@ -2079,6 +2772,61 @@
    "dim": [
     1124,
     1368
+   ],
+   "transparente": true
+  },
+  {
+   "arquivo": "escudos/fluminense.png",
+   "categoria": "escudos",
+   "nome": "fluminense",
+   "kb": 126,
+   "dim": [
+    428,
+    495
+   ],
+   "transparente": true
+  },
+  {
+   "arquivo": "escudos/genoa.png",
+   "categoria": "escudos",
+   "nome": "genoa",
+   "kb": 22,
+   "dim": [
+    272,
+    364
+   ],
+   "transparente": true
+  },
+  {
+   "arquivo": "escudos/internacional.png",
+   "categoria": "escudos",
+   "nome": "internacional",
+   "kb": 958,
+   "dim": [
+    1665,
+    1665
+   ],
+   "transparente": true
+  },
+  {
+   "arquivo": "escudos/juventus.png",
+   "categoria": "escudos",
+   "nome": "juventus",
+   "kb": 32,
+   "dim": [
+    724,
+    1436
+   ],
+   "transparente": true
+  },
+  {
+   "arquivo": "escudos/lazio.png",
+   "categoria": "escudos",
+   "nome": "lazio",
+   "kb": 29,
+   "dim": [
+    325,
+    218
    ],
    "transparente": true
   },
@@ -2116,6 +2864,61 @@
    "transparente": true
   },
   {
+   "arquivo": "escudos/napoli.png",
+   "categoria": "escudos",
+   "nome": "napoli",
+   "kb": 395,
+   "dim": [
+    2000,
+    2000
+   ],
+   "transparente": true
+  },
+  {
+   "arquivo": "escudos/palmeiras.png",
+   "categoria": "escudos",
+   "nome": "palmeiras",
+   "kb": 291,
+   "dim": [
+    1276,
+    1276
+   ],
+   "transparente": true
+  },
+  {
+   "arquivo": "escudos/penarol.png",
+   "categoria": "escudos",
+   "nome": "penarol",
+   "kb": 26,
+   "dim": [
+    438,
+    589
+   ],
+   "transparente": true
+  },
+  {
+   "arquivo": "escudos/porto.png",
+   "categoria": "escudos",
+   "nome": "porto",
+   "kb": 120,
+   "dim": [
+    376,
+    500
+   ],
+   "transparente": true
+  },
+  {
+   "arquivo": "escudos/psg.png",
+   "categoria": "escudos",
+   "nome": "psg",
+   "kb": 188,
+   "dim": [
+    1280,
+    1281
+   ],
+   "transparente": true
+  },
+  {
    "arquivo": "escudos/rb-salzburg.png",
    "categoria": "escudos",
    "nome": "rb-salzburg",
@@ -2134,6 +2937,17 @@
    "dim": [
     350,
     500
+   ],
+   "transparente": true
+  },
+  {
+   "arquivo": "escudos/real-salt-lake.png",
+   "categoria": "escudos",
+   "nome": "real-salt-lake",
+   "kb": 684,
+   "dim": [
+    2000,
+    2000
    ],
    "transparente": true
   },
@@ -2292,6 +3106,83 @@
    "transparente": true
   },
   {
+   "arquivo": "escudos/sevilla.png",
+   "categoria": "escudos",
+   "nome": "sevilla",
+   "kb": 60,
+   "dim": [
+    247,
+    300
+   ],
+   "transparente": true
+  },
+  {
+   "arquivo": "escudos/shakhtar-donetsk.png",
+   "categoria": "escudos",
+   "nome": "shakhtar-donetsk",
+   "kb": 49,
+   "dim": [
+    306,
+    480
+   ],
+   "transparente": true
+  },
+  {
+   "arquivo": "escudos/sport.png",
+   "categoria": "escudos",
+   "nome": "sport",
+   "kb": 69,
+   "dim": [
+    414,
+    483
+   ],
+   "transparente": true
+  },
+  {
+   "arquivo": "escudos/vasco.png",
+   "categoria": "escudos",
+   "nome": "vasco",
+   "kb": 523,
+   "dim": [
+    1582,
+    2000
+   ],
+   "transparente": true
+  },
+  {
+   "arquivo": "escudos/werder-bremen.png",
+   "categoria": "escudos",
+   "nome": "werder-bremen",
+   "kb": 462,
+   "dim": [
+    1000,
+    1500
+   ],
+   "transparente": true
+  },
+  {
+   "arquivo": "escudos/west-ham.png",
+   "categoria": "escudos",
+   "nome": "west-ham",
+   "kb": 40,
+   "dim": [
+    386,
+    429
+   ],
+   "transparente": true
+  },
+  {
+   "arquivo": "logos/paulistao/e26_paulistao_fpf.png",
+   "categoria": "logos",
+   "nome": "e26_paulistao_fpf",
+   "kb": 139,
+   "dim": [
+    372,
+    463
+   ],
+   "transparente": true
+  },
+  {
    "arquivo": "logos/canetando/logo_canetando.png",
    "categoria": "logos",
    "nome": "logo_canetando",
@@ -2310,6 +3201,17 @@
    "dim": [
     1280,
     1002
+   ],
+   "transparente": true
+  },
+  {
+   "arquivo": "logos/copa-do-brasil/e27_copa_do_brasil.png",
+   "categoria": "logos",
+   "nome": "e27_copa_do_brasil",
+   "kb": 59,
+   "dim": [
+    500,
+    282
    ],
    "transparente": true
   },

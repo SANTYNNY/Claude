@@ -100,70 +100,52 @@ Lista feita a partir do roteiro, bloco por bloco.
 
 ---
 
-## 2. VÍDEOS (V)
-São trechos curtos: de 5 a 20 s de cada lance bastam, e eu corto. Pode mandar a compilação inteira que eu acho o trecho.
+## 2. VÍDEOS (V): código, o que é e o link do lado
 
-| Código | O que é | Bloco |
-|---|---|---|
-| **V01** | **Gol do Neymar na final da Libertadores 2011 contra o Peñarol** (com som original: é a pausa do vídeo) | 3 |
-| **V02** | **Gol do Danilo na final de 2011** | 3 |
-| V03 | Santos levantando a taça da Libertadores 2011 / festa no Pacaembu | 3 |
-| V04 | Santos 2010: compilação de lances, dancinhas e gols (Neymar, Ganso, Robinho, André) | 3 |
-| V05 | Santos 10 x 0 Naviraiense, Copa do Brasil 2010 (fato confirmado) | 3 |
-| V06 | Ganso no Santos: passes e lances de 2010/2011 | 4 |
-| V07 | Ganso no Fluminense: lances e a comemoração da Libertadores 2023 | 4 |
-| V08 | Danilo: lances no Real Madrid e na Juventus | 5 |
-| V09 | Danilo e Alex Sandro pela Seleção (2026, se tiver) | 5 |
-| V10 | Alex Sandro: lances na Juventus | 5 |
-| V11 | Felipe Anderson: gols pela Lazio | 5 |
-| V12 | Alan Patrick: gols pelo Internacional | 5 |
-| V13 | André: gols pelo Santos em 2010 | 6 |
-| V14 | Zé Love no Santos 2011 | 6 |
-| V15 | Neymar: chegada à Vila em 2025 (festa da torcida) | 8 |
-| V16 | Neymar: gols ou lances pelo Santos em 2026 | 8 |
-| V17 | Qualquer lance bonito do Santos de 2010/2011 (para a parte do inscreva-se: só vídeo rodando) | 2, 10 |
+São trechos curtos: de 5 a 20 s de cada lance bastam, e eu corto. Mande com o código no nome (ex.: `V01.mp4`).
 
-### Links para baixar (conferidos: são canais de fã, compilação ou arquivo, nenhum de FIFA/CONMEBOL/Globo/ESPN/TNT/clube)
-| Código | Link | Canal | O que tem |
-|---|---|---|---|
-| **V01** | https://www.youtube.com/watch?v=0CD7TwaOpHE | Eduardo Augusto | Gol do Neymar na final de 2011 |
-| **V02** | https://www.youtube.com/watch?v=CLTNyssVscs | ELANTI96 | Gol do Danilo na final de 2011 (HD) |
-| V01/V02/V03 | https://www.youtube.com/watch?v=uy71caKq6CY | GeFot 1000 | Melhores momentos da final de 2011 (os dois gols + festa) |
-| V03 | https://www.youtube.com/watch?v=jSqMbyLpB1g | Igor Talyuli | Final 2011 no Pacaembu (festa e taça) |
-| V03 (reserva) | https://www.youtube.com/watch?v=gg6rUO1L67A | João Silverio | Final 2011 completa, Santos tricampeão |
-| V03 (reserva) | https://www.youtube.com/watch?v=C_9wkkWjsYo | RECordando | Final 2011 (narração em espanhol) |
-| V04 | https://www.youtube.com/watch?v=ngcRlHMj9Bw | lynck2008 | Geração Meninos da Vila 2010 (gols) |
-| V04 | https://www.youtube.com/watch?v=TXM3uqsYEVE | Vê se Cola | Neymar e Ganso em 2010 |
-| V04 | https://www.youtube.com/watch?v=qz6Mu4QLBiw | leotricolor533 | Santos 3 x 0 São Paulo, Paulistão 2010 |
-| V04 | https://www.youtube.com/watch?v=5T_nrJzKpQg | Carlinhos Souza 2 | Top 10 gols da Copa do Brasil 2010 |
-| V04 | https://www.youtube.com/watch?v=BS0FGpkd1RI | jotaprestes | Santos recebendo as medalhas da Copa do Brasil 2010 |
-| **V05** | https://www.youtube.com/watch?v=z0WypcM9Yis | @deetergente | Santos 10 x 0 Naviraiense, gols (fato confirmado: 10/03/2010) |
-| V05 (reserva) | https://www.youtube.com/watch?v=vQTdXa_-3V4 | Aditya Shah | Santos 10 x 0 Naviraiense |
-| V06 | https://www.youtube.com/watch?v=6ai83b3-pjA | Scout90 -Brazil- | Ganso no Santos: passes, assistências e gols (HD) |
-| V06 | https://www.youtube.com/watch?v=mG0RjzUHgmI | g Element | Ganso no Santos x São Paulo |
-| V07 | https://www.youtube.com/watch?v=Ae2VOQNbdzg | Scout90 -EXTRA- | Ganso no Fluminense (HD) |
-| V07 | https://www.youtube.com/watch?v=cS3BazWwC8A | Fabiano Artiles | Fluminense campeão da Libertadores 2023 (festa) |
-| V08 | https://www.youtube.com/watch?v=oEXTC6HjcdY | TheScoutReport | Danilo chegando ao Real Madrid (2015) |
-| V10 | https://www.youtube.com/watch?v=vTYxfJpXOp8 | MajorK TV | Alex Sandro: os 10 gols pela Juventus |
-| V10 | https://www.youtube.com/watch?v=O0lrx8RGInc | pallucciogene | Alex Sandro chegando à Juventus (2015) |
-| V11 | https://www.youtube.com/watch?v=EGH2mIvVvIY | LazioArchive | Felipe Anderson: todos os gols pela Lazio (2013–2018) |
-| V11 | https://www.youtube.com/watch?v=asynppp4JHk | Fortaleza Productions | Felipe Anderson na Lazio |
-| V12 | https://www.youtube.com/watch?v=hmMWq8yfVTg | Futcrown | Alan Patrick no Inter (2025, HD) |
-| V12 | https://www.youtube.com/watch?v=PBkHKcaSleM | LS Gols HD | Os 5 gols do Alan Patrick na Libertadores 2025 |
-| V13 | https://www.youtube.com/watch?v=KBc97wLwCs0 | Antony10015 | Santos 2 x 1 Corinthians 2010, show do menino André |
-| V14 | https://www.youtube.com/watch?v=03uX4cDYObk | ProjetoMF | Todos os gols do Santos na Libertadores 2011 (Zé Love, Neymar, Ganso...) |
-| V15 | https://www.youtube.com/watch?v=Pxdx9p_ivfU | Terra Brasil | Neymar apresentado à torcida na Vila (portal de notícias; não achei de canal de fã) |
-| V15 (reserva) | https://www.youtube.com/watch?v=yR5-jrofSOM | CGTN Sports Scene | Volta do Neymar à Vila (agência de notícias) |
-| **V16** | https://www.youtube.com/watch?v=68FeJcHBaZw | Scout90 | Neymar no Santos 2025/2026: lances, assistências e gols (HD) |
-| V16 | https://www.youtube.com/watch?v=yIrb5AD-75Y | Futcrown | Neymar no Santos 2026 (HD) |
-| V16 | https://www.youtube.com/watch?v=hj0tPmsRV-w | Henrique Productions | Neymar no Santos 2026 (HD) |
-| V09 | https://www.youtube.com/watch?v=m7plG51jTFw | football plus | Alex Sandro: lances, assistências e desarmes (HD) |
-| **V17** | https://www.youtube.com/watch?v=mM1fdkuQLZo | RIBEIRO | Neymar no Santos 2011/2012, clipes limpos em 4K (para o inscreva-se e o fecho) |
-| V17 | https://www.youtube.com/watch?v=IJGorSmEJM4 | FutebolArte98 | Neymar 2011, gols e dribles (HD) |
-| V17 | https://www.youtube.com/watch?v=RkwK5K5Xd0w | Fut Mandrake | Neymar no Santos 2010–2013 |
-| V06 (extra) | https://www.youtube.com/watch?v=UUOeijc-NFU | Scout90 -Brazil- | Ganso: dribles e gols pelo Santos (HD) |
-| Rafael | https://www.youtube.com/watch?v=7PRyIb6-HeM | mike202ful | Rafael: defesas pelo Santos e Seleção |
-| Rafael | https://www.youtube.com/watch?v=L59ny6Nh37I | Matheus Fonseca | Rafael no Napoli (defesas) |
+Todos os links são de canais de fã, compilação ou arquivo (conferidos).
+
+| Código | O que é | Bloco | Link para baixar | Canal |
+|---|---|---|---|---|
+| **V01** | Gol do Neymar na final da Libertadores 2011 contra o Peñarol (com som original) | 3 | https://www.youtube.com/watch?v=0CD7TwaOpHE | Eduardo Augusto |
+| **V02** | Gol do Danilo na final de 2011 | 3 | https://www.youtube.com/watch?v=CLTNyssVscs | ELANTI96 |
+| **V03** | Santos levantando a taça da Libertadores 2011 / festa no Pacaembu | 3 | https://www.youtube.com/watch?v=jSqMbyLpB1g | Igor Talyuli |
+| V03 (reserva) | Final 2011 completa, Santos tricampeão |  | https://www.youtube.com/watch?v=gg6rUO1L67A | João Silverio |
+| V03 (reserva) | Final 2011 (narração em espanhol) |  | https://www.youtube.com/watch?v=C_9wkkWjsYo | RECordando |
+| V03 (reserva) | Melhores momentos da final de 2011 (os dois gols + festa) |  | https://www.youtube.com/watch?v=uy71caKq6CY | GeFot 1000 |
+| **V04** | Santos 2010: compilação de lances, dancinhas e gols (Neymar, Ganso, Robinho, André) | 3 | https://www.youtube.com/watch?v=ngcRlHMj9Bw | lynck2008 |
+| V04 (reserva) | Neymar e Ganso em 2010 |  | https://www.youtube.com/watch?v=TXM3uqsYEVE | Vê se Cola |
+| V04 (reserva) | Santos 3 x 0 São Paulo, Paulistão 2010 |  | https://www.youtube.com/watch?v=qz6Mu4QLBiw | leotricolor533 |
+| V04 (reserva) | Top 10 gols da Copa do Brasil 2010 |  | https://www.youtube.com/watch?v=5T_nrJzKpQg | Carlinhos Souza 2 |
+| V04 (reserva) | Santos recebendo as medalhas da Copa do Brasil 2010 |  | https://www.youtube.com/watch?v=BS0FGpkd1RI | jotaprestes |
+| **V05** | Santos 10 x 0 Naviraiense, Copa do Brasil 2010 (fato confirmado) | 3 | https://www.youtube.com/watch?v=z0WypcM9Yis | @deetergente |
+| V05 (reserva) | Santos 10 x 0 Naviraiense |  | https://www.youtube.com/watch?v=vQTdXa_-3V4 | Aditya Shah |
+| **V06** | Ganso no Santos: passes e lances de 2010/2011 | 4 | https://www.youtube.com/watch?v=6ai83b3-pjA | Scout90 -Brazil- |
+| V06 (reserva) | Ganso no Santos x São Paulo |  | https://www.youtube.com/watch?v=mG0RjzUHgmI | g Element |
+| V06 (extra) | Ganso: dribles e gols pelo Santos (HD) |  | https://www.youtube.com/watch?v=UUOeijc-NFU | Scout90 -Brazil- |
+| **V07** | Ganso no Fluminense: lances e a comemoração da Libertadores 2023 | 4 | https://www.youtube.com/watch?v=Ae2VOQNbdzg | Scout90 -EXTRA- |
+| V07 (reserva) | Fluminense campeão da Libertadores 2023 (festa) |  | https://www.youtube.com/watch?v=cS3BazWwC8A | Fabiano Artiles |
+| **V08** | Danilo: lances no Real Madrid e na Juventus | 5 | https://www.youtube.com/watch?v=oEXTC6HjcdY | TheScoutReport |
+| **V09** | Danilo e Alex Sandro pela Seleção (2026, se tiver) | 5 | https://www.youtube.com/watch?v=m7plG51jTFw | football plus |
+| **V10** | Alex Sandro: lances na Juventus | 5 | https://www.youtube.com/watch?v=vTYxfJpXOp8 | MajorK TV |
+| V10 (reserva) | Alex Sandro chegando à Juventus (2015) |  | https://www.youtube.com/watch?v=O0lrx8RGInc | pallucciogene |
+| **V11** | Felipe Anderson: gols pela Lazio | 5 | https://www.youtube.com/watch?v=EGH2mIvVvIY | LazioArchive |
+| V11 (reserva) | Felipe Anderson na Lazio |  | https://www.youtube.com/watch?v=asynppp4JHk | Fortaleza Productions |
+| **V12** | Alan Patrick: gols pelo Internacional | 5 | https://www.youtube.com/watch?v=hmMWq8yfVTg | Futcrown |
+| V12 (reserva) | Os 5 gols do Alan Patrick na Libertadores 2025 |  | https://www.youtube.com/watch?v=PBkHKcaSleM | LS Gols HD |
+| **V13** | André: gols pelo Santos em 2010 | 6 | https://www.youtube.com/watch?v=KBc97wLwCs0 | Antony10015 |
+| **V14** | Zé Love no Santos 2011 | 6 | https://www.youtube.com/watch?v=03uX4cDYObk | ProjetoMF |
+| **V15** | Neymar: chegada à Vila em 2025 (festa da torcida) | 8 | https://www.youtube.com/watch?v=Pxdx9p_ivfU | Terra Brasil |
+| V15 (reserva) | Volta do Neymar à Vila (agência de notícias) |  | https://www.youtube.com/watch?v=yR5-jrofSOM | CGTN Sports Scene |
+| **V16** | Neymar: gols ou lances pelo Santos em 2026 | 8 | https://www.youtube.com/watch?v=68FeJcHBaZw | Scout90 |
+| V16 (reserva) | Neymar no Santos 2026 (HD) |  | https://www.youtube.com/watch?v=yIrb5AD-75Y | Futcrown |
+| V16 (reserva) | Neymar no Santos 2026 (HD) |  | https://www.youtube.com/watch?v=hj0tPmsRV-w | Henrique Productions |
+| **V17** | Qualquer lance bonito do Santos de 2010/2011 (para a parte do inscreva-se: só vídeo rodando) | 2, 10 | https://www.youtube.com/watch?v=mM1fdkuQLZo | RIBEIRO |
+| V17 (reserva) | Neymar 2011, gols e dribles (HD) |  | https://www.youtube.com/watch?v=IJGorSmEJM4 | FutebolArte98 |
+| V17 (reserva) | Neymar no Santos 2010–2013 |  | https://www.youtube.com/watch?v=RkwK5K5Xd0w | Fut Mandrake |
+| RAFAEL | Rafael: defesas pelo Santos e Seleção | 6 | https://www.youtube.com/watch?v=7PRyIb6-HeM | mike202ful |
+| RAFAEL | Rafael no Napoli (defesas) | 6 | https://www.youtube.com/watch?v=L59ny6Nh37I | Matheus Fonseca |
 
 **Sem link de canal de fã:**
 - **V09, a parte do Danilo:** não achei o Danilo na Seleção 2026 nem na Juventus fora de canal oficial (CBF, Juventus, TV). Para ele uso o vídeo do Real Madrid (V08) e fotos.
