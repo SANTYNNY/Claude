@@ -1,5 +1,5 @@
 {
- "total": 268,
+ "total": 269,
  "itens": [
   {
    "arquivo": "LEIA.md",
@@ -159,7 +159,14 @@
    "arquivo": "roteiros/companheiros-neymar-santos/materiais.md",
    "categoria": "roteiros",
    "nome": "materiais",
-   "kb": 13,
+   "kb": 12,
+   "projeto": "companheiros-neymar-santos"
+  },
+  {
+   "arquivo": "roteiros/companheiros-neymar-santos/narracao.mp3",
+   "categoria": "roteiros",
+   "nome": "narracao",
+   "kb": 10735,
    "projeto": "companheiros-neymar-santos"
   },
   {

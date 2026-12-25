@@ -6,7 +6,7 @@ W = json.load(open('dados/palavras_bruta.json'))
 raw = subprocess.run(['ffmpeg','-v','error','-i','narracao/bruta.wav','-ac','1','-ar',str(SR),'-f','f32le','-'],capture_output=True).stdout
 a = np.frombuffer(raw, np.float32).copy()
 # (fim da frase, pausa desejada em s)
-ALVO = [('2027.', 32.0, 0.95), ('canal.', 41.0, 1.0), ('América.', 96.0, 0.95), ('assim.', 102.0, 1.15),
+ALVO = [('2027.', 32.0, 0.95), ('canal.', 41.0, 1.0), ('placar.', 85.0, 7.0), ('América.', 96.0, 0.95), ('assim.', 102.0, 1.15),
         ('história.', 176.0, 1.15), ('Mundo.', 203.0, 0.85), ('seleção.', 231.0, 0.85), ('Internacional.', 245.0, 0.95),
         ('começou.', 277.5, 0.85), ('semana.', 320.5, 0.85), ('Unidos.', 330.0, 1.15), ('grades.', 354.0, 1.25),
         ('2027.', 384.0, 1.05), ('Belmiro.', 421.0, 1.15)]

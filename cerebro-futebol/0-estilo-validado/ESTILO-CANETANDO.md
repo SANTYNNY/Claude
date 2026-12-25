@@ -141,3 +141,12 @@ Depois rode `gerar_acervo.py` e registre neste documento o que o usuário aprovo
 - **Só aparece em cidade, estádio ou jogo/competição importante** (ex.: BARCELONA, VILA BELMIRO, MARACANÃ, MINEIRÃO, PEQUIM 2008, QUARTAS 2010, RÚSSIA 2018, OITAVAS 2026).
 - **Não** usar em nome de jogador (Ronaldo, Neymar, Henry, Götze, Haaland...) nem em frase descritiva (idade, doença, apelido).
 - No código: lista `LEGENDA_OK` em `videos-futebol/messi-brasileiro/video.py`; a função `legenda()` ignora o que não estiver nela.
+
+### Companheiros do Neymar no Santos (dez/2026, `videos-futebol/companheiros-neymar-santos/video.py`)
+- Prévia do 1º minuto aprovada ("ficou bom"): híbrido, fotos 3D, polaroids, post-its, legenda só em estádio/jogo importante.
+- **Vídeos sem moldura/card branco** (pedido do usuário): sempre "só o vídeo", com o desfoque e o filtro (`cheio` + `filtro_video`).
+  - Vídeo 16:9: tela cheia.
+  - Vídeo 4:3 com marca d'água de outro canal: inteiro na altura da tela, por cima de uma cópia dele mesmo desfocada, com borda suave, sem moldura (`inteiro()`, lista `FIT`). Assim nada é cortado e a marca continua lá.
+  - O card com borda branca (`card`, `cseq`) **não se usa mais**.
+- Marca d'água de outros canais continua sem ser removida (o usuário pediu "tire alguma marca"; a regra do canal é não remover). Quando incomodar, troca-se o trecho.
+- Narração: pausas maiores só nas trocas de assunto (`dados/pausas.py`); pausa de 7 s com o som original do gol (lista `ORIG` no `audio_completo.py`).

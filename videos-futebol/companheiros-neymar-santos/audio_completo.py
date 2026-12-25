@@ -17,11 +17,16 @@ def lp(x, fc, o=2): return sosfilt(butter(o, fc, 'low', fs=SR, output='sos'), x)
 def hp(x, fc, o=2): return sosfilt(butter(o, fc, 'high', fs=SR, output='sos'), x)
 def bp(x, a, b, o=2): return sosfilt(butter(o, [a, b], 'band', fs=SR, output='sos'), x)
 
-BLOCOS = [(0, 43.15, 'agitada'), (43.15, 103.9, 'epica'), (103.9, 178.6, 'suspense'), (178.6, 249.6, 'epica'),
-          (249.6, 332.5, 'tensa'), (332.5, 357.7, 'suspense'), (357.7, 388.2, 'epica'), (388.2, 424.0, 'emocional'), (424.0, 452.0, 'emocional')]
-CORTES = [10.7, 32.55, 103.7, 332.3]   # silêncio curto antes da virada
-IMPACTOS = [(10.84, 0.45), (22.52, 0.5), (30.62, 0.4), (46.05, 0.4), (103.9, 0.45), (332.5, 0.5)]
-LUZ = [5.5, 43.15]
+BLOCOS = [(0, 43.15, 'agitada'), (43.15, 84.9, 'epica'), (92.6, 109.34, 'epica'), (109.6, 186.84, 'suspense'),
+          (186.84, 257.27, 'epica'), (257.27, 343.48, 'tensa'), (343.48, 368.45, 'suspense'), (368.45, 399.02, 'epica'),
+          (399.02, 436.59, 'emocional'), (436.59, 459.0, 'emocional')]
+CORTES = [10.7, 32.55, 109.3, 257.2, 343.4]   # silêncio curto antes da virada
+IMPACTOS = [(10.84, 0.45), (22.52, 0.5), (30.62, 0.4), (46.05, 0.4), (109.34, 0.5), (151.4, 0.4), (257.5, 0.45),
+            (346.8, 0.5), (353.4, 0.4), (366.0, 0.4), (424.0, 0.4)]
+LUZ = [5.5, 43.15, 103.1, 164.4]
+RISERS = [25.7, 36.14, 109.34, 160.05, 257.27, 343.48, 399.02]
+# som original do lance (pausa do roteiro): (tempo no vídeo, fonte, início na fonte, duração)
+ORIG = [(85.2, 'V03', 61.5, 5.15), (90.35, 'V03', 46.5, 2.25)]
 _EM = 'dados/emendas.json'
 EMENDAS = json.load(open(_EM)) if os.path.exists(_EM) else []
 def novo(x):  # tempo da narração original -> tempo da narração emendada (igual ao video.py)
@@ -133,6 +138,8 @@ def trilha():
     for c in CORTES:
         ia, ib = int((c - 0.45) * SR), int(c * SR); g[ia:ib] = 0
         g[ia - 2400:ia] = np.minimum(g[ia - 2400:ia], np.linspace(1, 0, 2400))
+    for a, src, ini, d in ORIG:  # música baixa durante o som original
+        ia, ib = int((a - 0.3) * SR), int((a + d + 0.3) * SR); g[ia:ib] *= 0.15
     fim = int((DUR - 1.5) * SR); g[fim:] *= np.linspace(1, 0, N - fim)
     return m * g
 
@@ -158,7 +165,7 @@ def sfx(eventos):
         elif kind == 'contador':
             for tt in np.arange(t0, t0 + ex, 0.035): put(tecla(), tt, 0.05)
     for tt, gv in IMPACTOS: put(impacto(), tt, gv)
-    for c in [25.7, 36.14, 144.3, 246.1, 324.1, 413.06]: put(riser(1.4), c - 1.4 - 0.45, 0.11)
+    for c in RISERS: put(riser(1.4), c - 1.4 - 0.45, 0.11)
     for tt in LUZ: put(brilho(0.6), tt, 0.10)
     return s
 
@@ -177,7 +184,15 @@ if __name__ == '__main__':
     meter = pyln.Meter(SR); lv = meter.integrated_loudness(v)
     m = m * (10 ** ((lv - 17 - meter.integrated_loudness(m)) / 20)) * duck
     s = sfx(eventos); s = s / (np.max(np.abs(s)) + 1e-9) * 0.5
-    mix = v + m + s
+    o = np.zeros(N)
+    for a, src, ini, d in ORIG:
+        r = subprocess.run(['ffmpeg', '-v', 'error', '-ss', str(ini), '-t', str(d), '-i', f'fontes/{src}.mp4', '-ac', '1', '-ar', str(SR), '-f', 'f32le', '-'], capture_output=True).stdout
+        x = np.frombuffer(r, np.float32).astype(np.float64)
+        if not len(x): continue
+        fd = int(0.12 * SR); x[:fd] *= np.linspace(0, 1, fd); x[-fd:] *= np.linspace(1, 0, fd)
+        x = x * 10 ** ((lv - 2 - meter.integrated_loudness(np.pad(x, (0, SR)))) / 20)
+        i0 = int(a * SR); o[i0:i0 + len(x)] += x[:N - i0]
+    mix = v + m + s + o
     mix = mix * 10 ** ((-14 - meter.integrated_loudness(mix)) / 20)
     if np.max(np.abs(mix)) > 0.89: mix = np.tanh(mix / 0.89) * 0.89
     mix = np.clip(mix * 10 ** ((-14 - meter.integrated_loudness(mix)) / 20), -0.95, 0.95)
