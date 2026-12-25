@@ -1,0 +1,23 @@
+[
+ {
+  "id": "harrison",
+  "nome": "Harrison",
+  "papel": "cozinheiro do rebocador (roteiro 42; desenho original)",
+  "cor": "#F4F2EC",
+  "esc": "#C8C4BA",
+  "exp": "neutro",
+  "pose": "parado",
+  "hair": "curto"
+ },
+ {
+  "id": "merg",
+  "nome": "Mergulhador",
+  "papel": "mergulhador de resgate (neoprene preto, faixas amarelas, sem logo)",
+  "cor": "#26262C",
+  "esc": "#141418",
+  "exp": "determinado",
+  "pose": "parado",
+  "hair": "capacete",
+  "peito": "neoprene"
+ }
+]

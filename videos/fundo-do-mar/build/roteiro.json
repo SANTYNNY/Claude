@@ -1,0 +1,1384 @@
+[
+{
+"env": "fundo",
+"luz": "noite",
+"fx": [
+"silencio"
+],
+"cena": "CEN-141 fundo do mar · C04 descendo (V05) · o barco virado na areia · V05",
+"cam": {
+"p": [
+2.5,
+7.0,
+3.0,
+2.0,
+2.6,
+1.2
+],
+"l": [
+0.5,
+3.0,
+-7,
+0.5,
+1.2,
+-7
+],
+"fov": 50,
+"c": "V05"
+},
+"dur": 3.16,
+"t0": 0.0,
+"cap": [
+[
+0,
+"Esse homem"
+],
+[
+0.5,
+"ficou três"
+],
+[
+1.3,
+"dias preso no"
+],
+[
+2.38,
+"fundo do mar"
+]
+],
+"acoes": []
+},
+{
+"env": "amanhecer",
+"luz": "alvorada",
+"fx": [
+"limpa"
+],
+"cena": "CEN-145 mar ao amanhecer · C11 · Harrison sai da água puxando o ar · E13 · V04",
+"trans": "flash",
+"acoes": [
+{
+"p": "harrison",
+"vis": true,
+"x": 0,
+"y": -1.7,
+"z": -1.5,
+"exp": "alivio"
+},
+{
+"p": "harrison",
+"y2": -0.9,
+"dy2": 0.5,
+"t": 0.62
+}
+],
+"cam": {
+"p": [
+0.3,
+0.6,
+1.6,
+0.2,
+0.7,
+1.2
+],
+"l": [
+0,
+0.4,
+-1.5
+],
+"fov": 50,
+"c": "V04"
+},
+"dur": 1.96,
+"t0": 3.16,
+"cap": [
+[
+0.04,
+"e saiu vivo."
+]
+]
+},
+{
+"env": "tempestade",
+"luz": "noite",
+"fx": [
+"calmo"
+],
+"amp": 0.35,
+"cena": "CEN-139 · C20 drone (V05) · o rebocador no mar à noite · V05",
+"cam": {
+"p": [
+8,
+5,
+6,
+7,
+6,
+3
+],
+"l": [
+0,
+1,
+-4
+],
+"fov": 50,
+"c": "V05"
+},
+"dur": 2.26,
+"t0": 5.12,
+"cap": [
+[
+0.04,
+"Nigéria,"
+],
+[
+0.86,
+"2013."
+]
+],
+"acoes": []
+},
+{
+"env": "cabineF",
+"luz": "interiorDia",
+"fx": [
+"seca"
+],
+"cena": "CEN-140 cabine de pé · C07 · Harrison, o cozinheiro, com o garfo · E03 · V07",
+"acoes": [
+{
+"p": "harrison",
+"vis": true,
+"x": 0,
+"z": -1.2,
+"exp": "feliz",
+"pose": "segurando",
+"prop": "garfo"
+}
+],
+"cam": {
+"p": [
+0.2,
+1.4,
+1.6,
+0.1,
+1.35,
+1.2
+],
+"l": [
+0,
+1.0,
+-1.2
+],
+"fov": 56,
+"c": "V07"
+},
+"dur": 3.16,
+"t0": 7.38,
+"cap": [
+[
+0.04,
+"O Harrison"
+],
+[
+0.48,
+"era"
+],
+[
+0.92,
+"cozinheiro"
+],
+[
+1.54,
+"num barco"
+],
+[
+2.06,
+"rebocador."
+]
+]
+},
+{
+"env": "tempestade",
+"luz": "noite",
+"fx": [
+"madrugada"
+],
+"amp": 1,
+"raios": 1,
+"cena": "CEN-139 · C05 travelling (V17) · madrugada, chuva e raios · V17",
+"cam": {
+"p": [
+-6,
+2.2,
+4,
+-3,
+2.0,
+5
+],
+"l": [
+0,
+1.2,
+-4
+],
+"fov": 52,
+"c": "V17"
+},
+"dur": 1.1,
+"t0": 10.54,
+"cap": [
+[
+0.04,
+"Era"
+],
+[
+0.2,
+"madrugada,"
+]
+],
+"acoes": []
+},
+{
+"env": "cabineF",
+"luz": "interiorDia",
+"fx": [
+"seca"
+],
+"cena": "CEN-140 · C24 por cima do ombro · Harrison na pia (banheiro) · E09 · V07",
+"acoes": [
+{
+"p": "harrison",
+"vis": true,
+"x": 0.9,
+"z": -0.6,
+"exp": "sono",
+"look": 1
+}
+],
+"cam": {
+"p": [
+-0.6,
+1.5,
+0.9,
+-0.5,
+1.45,
+0.6
+],
+"l": [
+1.4,
+1.2,
+-0.9
+],
+"fov": 54,
+"c": "V07"
+},
+"dur": 1.38,
+"t0": 11.64,
+"cap": [
+[
+0.04,
+"ele estava no"
+],
+[
+0.52,
+"banheiro."
+]
+]
+},
+{
+"env": "tempestade",
+"luz": "noite",
+"fx": [
+"ondaG"
+],
+"amp": 1.2,
+"raios": 1,
+"onda": 8,
+"cena": "CEN-139 · C21 holandesa · a onda gigante cresce (V04) + raios · V04",
+"cam": {
+"p": [
+10,
+1.4,
+-1.5,
+9,
+1.8,
+-1.0
+],
+"l": [
+0,
+2.6,
+-8
+],
+"fov": 54,
+"roll": [
+0,
+-8
+],
+"c": "V04"
+},
+"dur": 1.28,
+"t0": 13.02,
+"cap": [
+[
+0.04,
+"Quando uma"
+],
+[
+0.44,
+"onda gigante"
+]
+],
+"acoes": []
+},
+{
+"env": "tempestade",
+"luz": "noite",
+"fx": [
+"vira"
+],
+"amp": 1.2,
+"raios": 1,
+"viraT": 1,
+"cena": "CEN-139 · C07 · o rebocador vira de ponta-cabeça (V08) · V07",
+"tremor": [
+0.5,
+0.8
+],
+"cam": {
+"p": [
+-5,
+2.6,
+4,
+-4.4,
+2.2,
+3.4
+],
+"l": [
+0,
+0.8,
+-4
+],
+"fov": 50,
+"roll": [
+0,
+6
+],
+"c": "V07"
+},
+"dur": 2.44,
+"t0": 14.3,
+"cap": [
+[
+0.04,
+"virou o barco"
+],
+[
+0.92,
+"de ponta"
+],
+[
+1.44,
+"cabeça,"
+]
+],
+"acoes": []
+},
+{
+"env": "cabineF",
+"luz": "interiorDia",
+"fx": [
+"enche"
+],
+"cena": "CEN-140 · C21 · a cabine gira e a água entra de uma vez · E04 · V04",
+"tremor": [
+0.05,
+0.8
+],
+"acoes": [
+{
+"p": "harrison",
+"vis": true,
+"x": -0.2,
+"z": -0.8,
+"exp": "choque",
+"pose": "encolhido"
+}
+],
+"cam": {
+"p": [
+0.4,
+1.6,
+1.6,
+0.3,
+1.5,
+1.3
+],
+"l": [
+0,
+1.0,
+-1.2
+],
+"fov": 58,
+"roll": [
+0,
+-10
+],
+"c": "V04"
+},
+"dur": 1.34,
+"t0": 16.74,
+"cap": [
+[
+0.04,
+"a água entrou"
+],
+[
+0.7,
+"de uma vez"
+]
+]
+},
+{
+"env": "fundo",
+"luz": "noite",
+"fx": [
+"afunda"
+],
+"cena": "CEN-141 · C04 acompanhando (V05) · o barco afunda, bolhas subindo · V05",
+"cam": {
+"p": [
+4,
+9,
+4,
+3.6,
+6,
+3.6
+],
+"l": [
+0.5,
+11,
+-7,
+0.5,
+6.5,
+-7
+],
+"fov": 52,
+"c": "V05"
+},
+"dur": 2.18,
+"t0": 18.08,
+"cap": [
+[
+0.04,
+"e o barco"
+],
+[
+1.14,
+"foi"
+],
+[
+1.34,
+"afundando,"
+]
+],
+"acoes": []
+},
+{
+"env": "fundo",
+"luz": "noite",
+"fx": [
+"pousa"
+],
+"cena": "CEN-141 · C16 lente aberta de baixo · o barco pousa a 30 m (V08) + nuvem de areia · V02",
+"tremor": [
+1.1,
+0.5
+],
+"cam": {
+"p": [
+-3.0,
+0.4,
+-0.5,
+-2.6,
+0.5,
+-0.9
+],
+"l": [
+0.5,
+1.6,
+-7
+],
+"fov": 60,
+"c": "V02"
+},
+"dur": 3.18,
+"t0": 20.26,
+"cap": [
+[
+0.04,
+"até parar a"
+],
+[
+1.02,
+"30 metros de"
+],
+[
+2.06,
+"profundidade."
+]
+],
+"acoes": []
+},
+{
+"env": "cabineF",
+"luz": "interiorDia",
+"fx": [
+"afundada"
+],
+"cena": "CEN-140 de ponta-cabeça · C02 push-in · cabine alagada, Harrison procura · E15 · V04",
+"acoes": [
+{
+"p": "harrison",
+"vis": true,
+"x": 0.2,
+"y": 1.05,
+"z": -1.4,
+"s": 0.75,
+"exp": "determinado",
+"look": 1
+}
+],
+"cam": {
+"p": [
+-0.2,
+2.3,
+1.6,
+-0.2,
+2.25,
+1.0
+],
+"l": [
+0.3,
+1.8,
+-1.2
+],
+"fov": 56,
+"c": "V04"
+},
+"dur": 2.1,
+"t0": 23.44,
+"cap": [
+[
+0.04,
+"Mas o"
+],
+[
+0.4,
+"Harrison"
+],
+[
+0.7,
+"achou uma"
+],
+[
+1.3,
+"coisa."
+]
+]
+},
+{
+"env": "cabineF",
+"luz": "interiorDia",
+"fx": [
+"bolhaAr"
+],
+"cena": "CEN-140 · C07 · o cantinho com a bolha de ar brilhando · V07",
+"cam": {
+"p": [
+-0.4,
+2.25,
+1.3,
+-0.2,
+2.2,
+1.0
+],
+"l": [
+1.0,
+2.25,
+-0.6
+],
+"fov": 52,
+"c": "V07"
+},
+"dur": 2.84,
+"t0": 25.54,
+"cap": [
+[
+0.04,
+"Um cantinho"
+],
+[
+0.74,
+"da cabine"
+],
+[
+1.34,
+"onde ficou"
+],
+[
+1.86,
+"uma bolha de"
+],
+[
+2.64,
+"ar."
+]
+],
+"acoes": []
+},
+{
+"env": "cabineF",
+"luz": "interiorDia",
+"fx": [
+"bolhaAr"
+],
+"cena": "CEN-140 · C11 · ele enfia a cabeça na bolha e respira (V04) · E13 · V04",
+"acoes": [
+{
+"p": "harrison",
+"vis": true,
+"x": 0.95,
+"y": 0.3,
+"z": -0.45,
+"s": 0.75,
+"exp": "preocupado"
+},
+{
+"p": "harrison",
+"y2": 1.05,
+"dy2": 0.5,
+"exp": "alivio",
+"t": 1.02
+}
+],
+"cam": {
+"p": [
+-0.3,
+2.2,
+1.2,
+-0.2,
+2.25,
+0.9
+],
+"l": [
+0.95,
+2.1,
+-0.45
+],
+"fov": 50,
+"c": "V04"
+},
+"dur": 3.2,
+"t0": 28.38,
+"cap": [
+[
+0.04,
+"Ele enfiou a"
+],
+[
+1.18,
+"cabeça ali e"
+],
+[
+2.36,
+"esperou,"
+]
+]
+},
+{
+"env": "cabineF",
+"luz": "noite",
+"fx": [
+"escuro"
+],
+"cena": "CEN-140 no escuro · C02 push-in lento · só o rosto iluminado · E05 · V04",
+"acoes": [
+{
+"p": "harrison",
+"vis": true,
+"x": 0.95,
+"y": 1.05,
+"z": -0.45,
+"s": 0.75,
+"exp": "preocupado"
+}
+],
+"cam": {
+"p": [
+0.2,
+2.3,
+1.1,
+0.4,
+2.3,
+0.6
+],
+"l": [
+0.95,
+2.2,
+-0.45
+],
+"fov": 46,
+"c": "V04"
+},
+"dur": 2.68,
+"t0": 31.58,
+"cap": [
+[
+0.04,
+"no escuro"
+],
+[
+0.56,
+"total,"
+],
+[
+1.58,
+"com frio,"
+]
+]
+},
+{
+"env": "fundo",
+"luz": "noite",
+"fx": [
+"silencio"
+],
+"cena": "CEN-141 · C03 recuo (V03) · lá fora, só o barulho do mar · V03",
+"cam": {
+"p": [
+3.5,
+2.4,
+0,
+5.5,
+3.0,
+3.5
+],
+"l": [
+0.5,
+1.2,
+-7
+],
+"fov": 50,
+"c": "V03"
+},
+"dur": 1.92,
+"t0": 34.26,
+"cap": [
+[
+0.04,
+"ouvindo só o"
+],
+[
+0.82,
+"barulho do"
+],
+[
+1.32,
+"mar,"
+]
+],
+"acoes": []
+},
+{
+"env": "cabineF",
+"luz": "noite",
+"fx": [
+"escuro"
+],
+"cena": "CEN-140 · C24 · sem comida, sem saber · E05 · V07",
+"acoes": [
+{
+"p": "harrison",
+"vis": true,
+"x": 0.95,
+"y": 1.05,
+"z": -0.45,
+"s": 0.75,
+"exp": "tedio"
+}
+],
+"cam": {
+"p": [
+1.35,
+2.4,
+0.9,
+1.3,
+2.35,
+0.7
+],
+"l": [
+0.95,
+2.2,
+-0.45
+],
+"fov": 48,
+"c": "V07"
+},
+"dur": 3.04,
+"t0": 36.18,
+"cap": [
+[
+0.04,
+"sem comida,"
+],
+[
+1.08,
+"sem saber se"
+],
+[
+1.9,
+"alguém viria."
+]
+]
+},
+{
+"env": "cabineF",
+"luz": "noite",
+"fx": [
+"escuro"
+],
+"cena": "CEN-140 · C07 · um dia: olhos fechados · E17 · V07",
+"acoes": [
+{
+"p": "harrison",
+"vis": true,
+"x": 0.95,
+"y": 1.05,
+"z": -0.45,
+"s": 0.75,
+"exp": "sono"
+}
+],
+"cam": {
+"p": [
+0.1,
+2.3,
+0.8,
+0.15,
+2.3,
+0.65
+],
+"l": [
+0.95,
+2.2,
+-0.45
+],
+"fov": 46,
+"c": "V07"
+},
+"dur": 1.0,
+"t0": 39.22,
+"cap": [
+[
+0.04,
+"Um dia,"
+]
+]
+},
+{
+"env": "cabineF",
+"luz": "noite",
+"fx": [
+"escuro"
+],
+"cena": "CEN-140 · C21 · dois dias: tremendo de frio · E05 · V04",
+"acoes": [
+{
+"p": "harrison",
+"vis": true,
+"x": 0.95,
+"y": 1.05,
+"z": -0.45,
+"s": 0.75,
+"exp": "nervoso"
+}
+],
+"cam": {
+"p": [
+1.6,
+2.2,
+0.9,
+1.5,
+2.2,
+0.7
+],
+"l": [
+0.95,
+2.2,
+-0.45
+],
+"fov": 46,
+"roll": [
+4,
+-4
+],
+"c": "V04"
+},
+"dur": 1.4,
+"t0": 40.22,
+"cap": [
+[
+0.04,
+"dois dias."
+]
+]
+},
+{
+"env": "fundo",
+"luz": "noite",
+"fx": [
+"lanternaLonge"
+],
+"cena": "CEN-141 · C02 push-in · no terceiro dia, uma luz ao longe · V04",
+"cam": {
+"p": [
+1.6,
+2.4,
+-0.2,
+0.8,
+2.4,
+-1.4
+],
+"l": [
+-5,
+2.0,
+-11
+],
+"fov": 50,
+"c": "V04"
+},
+"dur": 1.82,
+"t0": 41.62,
+"cap": [
+[
+0.04,
+"Até que,"
+],
+[
+0.56,
+"no terceiro"
+],
+[
+1.14,
+"dia,"
+]
+],
+"acoes": []
+},
+{
+"env": "cabineF",
+"luz": "noite",
+"fx": [
+"luzAgua"
+],
+"cena": "CEN-140 · C24 por cima do ombro · uma luz se mexendo na água · E18 · V07",
+"acoes": [
+{
+"p": "harrison",
+"vis": true,
+"x": 0.95,
+"y": 1.05,
+"z": -0.45,
+"s": 0.75,
+"exp": "desconfiado",
+"look": -1
+}
+],
+"cam": {
+"p": [
+1.6,
+2.55,
+0.5,
+1.5,
+2.5,
+0.3
+],
+"l": [
+-0.4,
+1.6,
+-1.8
+],
+"fov": 54,
+"c": "V07"
+},
+"dur": 2.32,
+"t0": 43.44,
+"cap": [
+[
+0.04,
+"ele viu uma"
+],
+[
+0.46,
+"luz se"
+],
+[
+1.0,
+"mexendo na"
+],
+[
+1.58,
+"água."
+]
+]
+},
+{
+"env": "fundo",
+"luz": "noite",
+"fx": [
+"mergLuz"
+],
+"cena": "CEN-141 · C05 travelling (V17) · o mergulhador nada até o barco (M02) · V17",
+"acoes": [
+{
+"p": "merg",
+"vis": true,
+"x": -4,
+"y": 1.6,
+"z": -4.5,
+"exp": "determinado",
+"float": true,
+"vx": 1.4
+}
+],
+"cam": {
+"p": [
+-4,
+2.2,
+-0.5,
+-1.5,
+2.0,
+-0.5
+],
+"l": [
+-4,
+2,
+-5,
+-1,
+1.8,
+-5
+],
+"fov": 50,
+"c": "V17"
+},
+"dur": 1.42,
+"t0": 45.76,
+"cap": [
+[
+0.04,
+"Era um"
+],
+[
+0.28,
+"mergulhador."
+]
+]
+},
+{
+"env": "cabineF",
+"luz": "noite",
+"fx": [
+"resgate"
+],
+"cena": "CEN-140 · C07 · Harrison estica a mão para a luz · E15 · V07",
+"acoes": [
+{
+"p": "harrison",
+"vis": true,
+"x": 0.95,
+"y": 1.05,
+"z": -0.45,
+"s": 0.75,
+"exp": "determinado",
+"pose": "apontando",
+"look": -1
+}
+],
+"cam": {
+"p": [
+0.2,
+2.3,
+1.2,
+0.1,
+2.3,
+1.0
+],
+"l": [
+0.8,
+2.0,
+-0.5
+],
+"fov": 50,
+"c": "V07"
+},
+"dur": 1.28,
+"t0": 47.18,
+"cap": [
+[
+0.04,
+"Ele esticou a"
+],
+[
+0.66,
+"mão e"
+]
+]
+},
+{
+"env": "fundo",
+"luz": "noite",
+"fx": [
+"mergLuz"
+],
+"cena": "CEN-141 · C07 · o mergulhador leva um susto e pula (V08 → V09) · E04 · V07",
+"acoes": [
+{
+"p": "merg",
+"vis": true,
+"x": -0.6,
+"y": 1.6,
+"z": -4.6,
+"exp": "determinado",
+"float": true
+},
+{
+"p": "merg",
+"exp": "choque",
+"pose": "encolhido",
+"y2": 2.1,
+"dy2": 0.35,
+"cv": "V09",
+"t": 0.58
+}
+],
+"cam": {
+"p": [
+-2.4,
+2.0,
+-1.8,
+-2.1,
+2.0,
+-2.2
+],
+"l": [
+-0.6,
+2.4,
+-4.6
+],
+"fov": 50,
+"c": "V07"
+},
+"tremor": [
+0.6,
+0.3
+],
+"dur": 2.54,
+"t0": 48.46,
+"cap": [
+[
+0.04,
+"o mergulhador"
+],
+[
+0.6,
+"quase morreu"
+],
+[
+1.54,
+"de susto."
+]
+]
+},
+{
+"env": "cabineF",
+"luz": "noite",
+"fx": [
+"resgate"
+],
+"cena": "CEN-140 · C16 · os dois na bolha, o rosto iluminado pela lanterna · E13 · V02",
+"acoes": [
+{
+"p": "harrison",
+"vis": true,
+"x": 0.95,
+"y": 1.05,
+"z": -0.45,
+"s": 0.75,
+"exp": "alivio"
+},
+{
+"p": "merg",
+"vis": true,
+"x": 0.2,
+"y": 1.05,
+"z": -0.2,
+"s": 0.75,
+"exp": "feliz",
+"look": 1
+}
+],
+"cam": {
+"p": [
+0.5,
+2.35,
+1.4,
+0.55,
+2.3,
+1.1
+],
+"l": [
+0.55,
+2.1,
+-0.35
+],
+"fov": 54,
+"c": "V02"
+},
+"dur": 2.1,
+"t0": 51.0,
+"cap": [
+[
+0.04,
+"Tinha alguém"
+],
+[
+0.44,
+"vivo ali"
+],
+[
+1.08,
+"embaixo."
+]
+]
+},
+{
+"env": "fundo",
+"luz": "noite",
+"fx": [
+"sobem"
+],
+"cena": "CEN-141 · C21 grua acompanhando (V05) · os dois sobem rumo à luz · V04",
+"acoes": [
+{
+"p": "harrison",
+"vis": true,
+"x": 0,
+"y": 0.8,
+"z": -3.2,
+"exp": "alivio",
+"float": true,
+"vy": 1.0
+},
+{
+"p": "merg",
+"vis": true,
+"x": 0.7,
+"y": 0.8,
+"z": -3.4,
+"exp": "feliz",
+"float": true,
+"vy": 1.0
+}
+],
+"cam": {
+"p": [
+2.2,
+1.0,
+0.5,
+2.2,
+4.0,
+0.8
+],
+"l": [
+0.3,
+1.8,
+-3.3,
+0.3,
+4.0,
+-3.3
+],
+"fov": 52,
+"c": "V04"
+},
+"dur": 2.0,
+"t0": 53.1,
+"cap": [
+[
+0.04,
+"Sessenta"
+],
+[
+0.7,
+"horas debaixo"
+],
+[
+1.32,
+"baixo do mar"
+]
+]
+},
+{
+"env": "amanhecer",
+"luz": "alvorada",
+"fx": [
+"limpa"
+],
+"cena": "CEN-145 · C19 grua subindo (V04) · ele volta à superfície, o sol nascendo · E03 · V03",
+"acoes": [
+{
+"p": "harrison",
+"vis": true,
+"x": 0,
+"y": -1.0,
+"z": -1.5,
+"exp": "feliz",
+"pose": "acenando"
+}
+],
+"cam": {
+"p": [
+0.4,
+0.7,
+1.5,
+0.8,
+3.2,
+3.2
+],
+"l": [
+0,
+0.6,
+-1.5,
+2,
+2.5,
+-30
+],
+"fov": 52,
+"c": "V03"
+},
+"dur": 2.29,
+"t0": 55.1,
+"cap": [
+[
+0.04,
+"e ele voltou"
+],
+[
+1.2,
+"pra a"
+],
+[
+1.44,
+"superfície."
+]
+]
+}
+]

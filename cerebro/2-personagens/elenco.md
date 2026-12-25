@@ -186,3 +186,6 @@ Peças novas do motor: objetos 3D `jato()` (avião de passageiros genérico), `n
 
 ## Elenco de "As bolinhas pretas no vidro do carro" (roteiro 35)
 - **Duda**: motorista de camiseta amarela (#F2C230) e boné azul virado para trás (cabelo novo `bone`).
+
+## Elenco de "3 dias no fundo do mar" (roteiro 42)
+- **Harrison**: cozinheiro do rebocador, camiseta branca e cabelo curto escuro; passa o vídeo com água até o peito dentro da bolha de ar. **Mergulhador**: roupa de neoprene preta (`peito: 'neoprene'`) e capacete amarelo com lanterna. Fichas: `fichas/mar-*.png`.

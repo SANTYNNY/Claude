@@ -1,6 +1,6 @@
 {
  "gerado_por": "7-motor/ferramentas/gerar_biblioteca_visual.py",
- "total": 298,
+ "total": 301,
  "itens": [
   {
    "codigo": "PER-astro-pipo",
@@ -406,6 +406,34 @@
    "imagens": [
     "biblioteca-visual/personagens/fantasma-vigia.png",
     "2-personagens/fichas/fantasma-vigia.png"
+   ]
+  },
+  {
+   "codigo": "PER-mar-harrison",
+   "tipo": "personagem",
+   "nome": "Harrison",
+   "projeto": "mar",
+   "descricao": "papel: cozinheiro do rebocador (roteiro 42; desenho original) · cor: #F4F2EC · esc: #C8C4BA · exp: neutro · pose: parado · hair: curto",
+   "docs": [
+    "2-personagens/elenco.md"
+   ],
+   "imagens": [
+    "biblioteca-visual/personagens/mar-harrison.png",
+    "2-personagens/fichas/mar-harrison.png"
+   ]
+  },
+  {
+   "codigo": "PER-mar-merg",
+   "tipo": "personagem",
+   "nome": "Mergulhador",
+   "projeto": "mar",
+   "descricao": "papel: mergulhador de resgate (neoprene preto, faixas amarelas, sem logo) · cor: #26262C · esc: #141418 · exp: determinado · pose: parado · hair: capacete · peito: neoprene",
+   "docs": [
+    "2-personagens/elenco.md"
+   ],
+   "imagens": [
+    "biblioteca-visual/personagens/mar-merg.png",
+    "2-personagens/fichas/mar-merg.png"
    ]
   },
   {
@@ -2192,6 +2220,7 @@
     "5-referencias/quadros-chave/02-arvore-1guerra/s11_m_f1112.jpg",
     "4-cenarios/miniaturas/CEN-137_sala-de-aula.jpg",
     "4-cenarios/miniaturas/CEN-138_garganta-em-corte.jpg",
+    "4-cenarios/miniaturas/CEN-139_mar-tempestade.jpg",
     "4-cenarios/miniaturas/CEN-13_gabinete-dia.jpg",
     "4-cenarios/miniaturas/CEN-13_gabinete-noite.jpg"
    ],
@@ -2207,7 +2236,10 @@
     "4-cenarios/05-cenarios.md#Guerra / Trincheiras (vídeo 02)"
    ],
    "imagens": [
-    "4-cenarios/miniaturas/CEN-144_vitrine.jpg"
+    "4-cenarios/miniaturas/CEN-140_cabine-afundada.jpg",
+    "4-cenarios/miniaturas/CEN-141_fundo-do-mar.jpg",
+    "4-cenarios/miniaturas/CEN-144_vitrine.jpg",
+    "4-cenarios/miniaturas/CEN-145_amanhecer-no-mar.jpg"
    ],
    "referencia": "5-referencias/folhas-de-contato/02-arvore-1guerra/"
   },
@@ -3207,6 +3239,16 @@
    "tipo": "efeito",
    "nome": "Quadrada x redonda (largura constante)",
    "descricao": "Tampa quadrada gira e mostra a diagonal (fita amarela) maior que o lado: virada na diagonal ela despenca no buraco (V08); a redonda gira em qualquer direção com a mesma régua e não cabe, rola (V06) e encaixa (V04 + V09) · Geometria, engenharia, \"por que tem esse formato\"",
+   "docs": [
+    "4-cenarios/06-objetos-e-elementos.md#Efeitos (VFX)"
+   ],
+   "imagens": []
+  },
+  {
+   "codigo": "FX32",
+   "tipo": "efeito",
+   "nome": "Água subindo e bolha de ar",
+   "descricao": "Nível da água sobe na cabine (V05), superfície ondulando, bolha de ar prateada no teto, bolhas subindo em fila, lanterna que chega com feixe (V04) · Afogamento, resgate, enchente",
    "docs": [
     "4-cenarios/06-objetos-e-elementos.md#Efeitos (VFX)"
    ],
