@@ -1,5 +1,5 @@
 {
- "total": 193,
+ "total": 194,
  "itens": [
   {
    "arquivo": "LEIA.md",
@@ -110,6 +110,13 @@
    "nome": "narracao",
    "kb": 7,
    "projeto": "haaland-gaiola"
+  },
+  {
+   "arquivo": "roteiros/companheiros-neymar-santos/materiais.md",
+   "categoria": "roteiros",
+   "nome": "materiais",
+   "kb": 8,
+   "projeto": "companheiros-neymar-santos"
   },
   {
    "arquivo": "roteiros/companheiros-neymar-santos/roteiro.md",
