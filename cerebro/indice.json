@@ -1,6 +1,6 @@
 {
  "gerado_por": "7-motor/ferramentas/gerar_biblioteca_visual.py",
- "total": 307,
+ "total": 314,
  "itens": [
   {
    "codigo": "PER-astro-pipo",
@@ -588,6 +588,90 @@
    "imagens": [
     "biblioteca-visual/personagens/min-fam.png",
     "2-personagens/fichas/min-fam.png"
+   ]
+  },
+  {
+   "codigo": "PER-mon-dash",
+   "tipo": "personagem",
+   "nome": "Dashrath",
+   "projeto": "mon",
+   "descricao": "papel: Dashrath jovem (roteiro 34; desenho original) · cor: #F4F2EC · esc: #C8C4BA · exp: neutro · pose: parado · hair: lenco · bigode: #1e1612",
+   "docs": [
+    "2-personagens/elenco.md"
+   ],
+   "imagens": [
+    "biblioteca-visual/personagens/mon-dash.png",
+    "2-personagens/fichas/mon-dash.png"
+   ]
+  },
+  {
+   "codigo": "PER-mon-dashV",
+   "tipo": "personagem",
+   "nome": "Dashrath velho",
+   "projeto": "mon",
+   "descricao": "papel: Dashrath depois de 22 anos: barba branca, roupa gasta · cor: #E4DED0 · esc: #B8B0A0 · exp: neutro · pose: parado · hair: lenco · bigode: #F2F2F0",
+   "docs": [
+    "2-personagens/elenco.md"
+   ],
+   "imagens": [
+    "biblioteca-visual/personagens/mon-dashV.png",
+    "2-personagens/fichas/mon-dashV.png"
+   ]
+  },
+  {
+   "codigo": "PER-mon-falg",
+   "tipo": "personagem",
+   "nome": "Falguni",
+   "projeto": "mon",
+   "descricao": "papel: esposa (sári laranja; desenho original) · cor: #F28C28 · esc: #C86A18 · exp: feliz · pose: parado · hair: coque · peito: cachecol",
+   "docs": [
+    "2-personagens/elenco.md"
+   ],
+   "imagens": [
+    "biblioteca-visual/personagens/mon-falg.png",
+    "2-personagens/fichas/mon-falg.png"
+   ]
+  },
+  {
+   "codigo": "PER-mon-viz1",
+   "tipo": "personagem",
+   "nome": "Vizinho 1",
+   "projeto": "mon",
+   "descricao": "papel: coro do vilarejo · cor: #C8A040 · esc: #A07A20 · exp: deboche · pose: parado · hair: topete",
+   "docs": [
+    "2-personagens/elenco.md"
+   ],
+   "imagens": [
+    "biblioteca-visual/personagens/mon-viz1.png",
+    "2-personagens/fichas/mon-viz1.png"
+   ]
+  },
+  {
+   "codigo": "PER-mon-viz2",
+   "tipo": "personagem",
+   "nome": "Vizinha 2",
+   "projeto": "mon",
+   "descricao": "papel: coro do vilarejo · cor: #8A5AD0 · esc: #6A3AA0 · exp: deboche · pose: parado · hair: coque",
+   "docs": [
+    "2-personagens/elenco.md"
+   ],
+   "imagens": [
+    "biblioteca-visual/personagens/mon-viz2.png",
+    "2-personagens/fichas/mon-viz2.png"
+   ]
+  },
+  {
+   "codigo": "PER-mon-viz3",
+   "tipo": "personagem",
+   "nome": "Vizinho 3",
+   "projeto": "mon",
+   "descricao": "papel: coro do vilarejo · cor: #3EAA6E · esc: #2A7A4A · exp: deboche · pose: parado · hair: chapeu",
+   "docs": [
+    "2-personagens/elenco.md"
+   ],
+   "imagens": [
+    "biblioteca-visual/personagens/mon-viz3.png",
+    "2-personagens/fichas/mon-viz3.png"
    ]
   },
   {
@@ -2260,6 +2344,9 @@
    "imagens": [
     "5-referencias/quadros-chave/02-arvore-1guerra/s01_m_f0404.jpg",
     "4-cenarios/miniaturas/CEN-120_aviao-no-ceu.jpg",
+    "4-cenarios/miniaturas/CEN-121_vilarejo.jpg",
+    "4-cenarios/miniaturas/CEN-122_paredao.jpg",
+    "4-cenarios/miniaturas/CEN-123_caminho-aberto.jpg",
     "4-cenarios/miniaturas/CEN-124_carro-na-rua.jpg",
     "4-cenarios/miniaturas/CEN-125_para-brisa-em-corte.jpg",
     "4-cenarios/miniaturas/CEN-126_olho-em-corte.jpg",
@@ -3330,6 +3417,16 @@
    "tipo": "efeito",
    "nome": "Mudas que crescem e bichos que surgem",
    "descricao": "Mudas de bambu brotam em fileiras (V11), árvores sobem de escala até virar floresta (V05); animais de 4 patas recortados 2D aparecem com pop (V11) e sempre viram para a câmera · Natureza, plantar, passagem do tempo, animais",
+   "docs": [
+    "4-cenarios/06-objetos-e-elementos.md#Efeitos (VFX)"
+   ],
+   "imagens": []
+  },
+  {
+   "codigo": "FX35",
+   "tipo": "efeito",
+   "nome": "Martelada na pedra",
+   "descricao": "Martelo 2D na mão (objeto martelo) sobe (V03) e desce (V08) no ritmo, lascas de pedra voam, faíscas piscam no impacto, poeira; a última pedra desaba (V08) e mostra o outro lado · Trabalho braçal, persistência, construção",
    "docs": [
     "4-cenarios/06-objetos-e-elementos.md#Efeitos (VFX)"
    ],

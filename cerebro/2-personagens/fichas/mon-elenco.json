@@ -1,0 +1,65 @@
+[
+ {
+  "id": "dash",
+  "nome": "Dashrath",
+  "papel": "Dashrath jovem (roteiro 34; desenho original)",
+  "cor": "#F4F2EC",
+  "esc": "#C8C4BA",
+  "exp": "neutro",
+  "pose": "parado",
+  "hair": "lenco",
+  "bigode": "#1e1612"
+ },
+ {
+  "id": "dashV",
+  "nome": "Dashrath velho",
+  "papel": "Dashrath depois de 22 anos: barba branca, roupa gasta",
+  "cor": "#E4DED0",
+  "esc": "#B8B0A0",
+  "exp": "neutro",
+  "pose": "parado",
+  "hair": "lenco",
+  "bigode": "#F2F2F0"
+ },
+ {
+  "id": "falg",
+  "nome": "Falguni",
+  "papel": "esposa (sári laranja; desenho original)",
+  "cor": "#F28C28",
+  "esc": "#C86A18",
+  "exp": "feliz",
+  "pose": "parado",
+  "hair": "coque",
+  "peito": "cachecol"
+ },
+ {
+  "id": "viz1",
+  "nome": "Vizinho 1",
+  "papel": "coro do vilarejo",
+  "cor": "#C8A040",
+  "esc": "#A07A20",
+  "exp": "deboche",
+  "pose": "parado",
+  "hair": "topete"
+ },
+ {
+  "id": "viz2",
+  "nome": "Vizinha 2",
+  "papel": "coro do vilarejo",
+  "cor": "#8A5AD0",
+  "esc": "#6A3AA0",
+  "exp": "deboche",
+  "pose": "parado",
+  "hair": "coque"
+ },
+ {
+  "id": "viz3",
+  "nome": "Vizinho 3",
+  "papel": "coro do vilarejo",
+  "cor": "#3EAA6E",
+  "esc": "#2A7A4A",
+  "exp": "deboche",
+  "pose": "parado",
+  "hair": "chapeu"
+ }
+]

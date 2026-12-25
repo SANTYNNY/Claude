@@ -1,0 +1,1399 @@
+[
+{
+"env": "montanha",
+"luz": "dia",
+"fx": [
+"aberto"
+],
+"abre": 1,
+"cena": "CEN-123 · C20 drone descendo (V03) · a montanha cortada ao meio · V05",
+"cam": {
+"p": [
+14,
+34,
+18,
+6,
+18,
+8
+],
+"l": [
+0,
+0,
+-8
+],
+"fov": 50,
+"c": "V05"
+},
+"dur": 3.1,
+"t0": 0.0,
+"cap": [
+[
+0,
+"Esse homem"
+],
+[
+0.56,
+"abriu um"
+],
+[
+1.08,
+"caminho no"
+],
+[
+1.68,
+"meio de uma"
+],
+[
+2.3,
+"montanha,"
+]
+],
+"acoes": []
+},
+{
+"env": "montanha",
+"luz": "dia",
+"fx": [
+"aberto"
+],
+"abre": 1,
+"cena": "CEN-123 · C03 recuo (V03) · Dashrath velho sozinho no corredor · E01 · V03",
+"acoes": [
+{
+"p": "dashV",
+"vis": true,
+"x": 0,
+"z": -6,
+"exp": "neutro",
+"look": 1
+}
+],
+"cam": {
+"p": [
+0.2,
+1.6,
+-3.4,
+0.4,
+3.0,
+-0.5
+],
+"l": [
+0,
+1.2,
+-6
+],
+"fov": 52,
+"c": "V03"
+},
+"dur": 1.12,
+"t0": 3.1,
+"cap": [
+[
+0.04,
+"sozinho,"
+]
+]
+},
+{
+"env": "montanha",
+"luz": "dia",
+"fx": [
+"martelo"
+],
+"abre": 0.3,
+"cena": "CEN-122 paredão · C25 close · o martelo bate na talhadeira (V08), faíscas · V04",
+"cam": {
+"p": [
+1.0,
+1.45,
+-3.8,
+0.9,
+1.4,
+-4.05
+],
+"l": [
+0.15,
+1.2,
+-5.3999999999999995
+],
+"fov": 44,
+"c": "V04"
+},
+"dur": 1.42,
+"t0": 4.22,
+"cap": [
+[
+0.04,
+"com um"
+],
+[
+0.36,
+"martelo."
+]
+],
+"acoes": []
+},
+{
+"env": "montanha",
+"luz": "dia",
+"fx": [
+"limpa"
+],
+"cena": "CEN-121 vilarejo · C05 travelling (V17) · casas de barro, poeira dourada, a montanha atrás · V17",
+"trans": "flash",
+"cam": {
+"p": [
+-6,
+1.8,
+16,
+-2,
+1.8,
+16
+],
+"l": [
+-3,
+3,
+0,
+1,
+3,
+0
+],
+"fov": 54,
+"c": "V17"
+},
+"dur": 2.12,
+"t0": 5.64,
+"cap": [
+[
+0.04,
+"Índia,"
+],
+[
+0.78,
+"anos 60."
+]
+],
+"acoes": []
+},
+{
+"env": "montanha",
+"luz": "dia",
+"fx": [
+"limpa"
+],
+"cena": "CEN-121 · C07 · Dashrath e Falguni na frente de casa · E03 · V07",
+"acoes": [
+{
+"p": "dash",
+"vis": true,
+"x": -2.2,
+"z": 8.6,
+"exp": "feliz"
+},
+{
+"p": "falg",
+"vis": true,
+"x": -1.2,
+"z": 8.8,
+"exp": "feliz",
+"look": -1
+}
+],
+"cam": {
+"p": [
+-1.2,
+1.5,
+12,
+-1.4,
+1.45,
+11.4
+],
+"l": [
+-1.7,
+1.2,
+8.7
+],
+"fov": 50,
+"c": "V07"
+},
+"dur": 2.5,
+"t0": 7.76,
+"cap": [
+[
+0.04,
+"O Dashrath"
+],
+[
+0.58,
+"morava num"
+],
+[
+1.2,
+"vilarejo"
+],
+[
+1.72,
+"pobre,"
+]
+]
+},
+{
+"env": "montanha",
+"luz": "dia",
+"fx": [
+"limpa"
+],
+"cena": "CEN-121 · C03 recuo e grua (V03) · do vilarejo até a montanha enorme · V03",
+"cam": {
+"p": [
+0,
+1.6,
+13,
+0,
+9,
+24
+],
+"l": [
+0,
+2,
+6,
+0,
+5,
+-8
+],
+"fov": 54,
+"c": "V03"
+},
+"dur": 3.82,
+"t0": 10.26,
+"cap": [
+[
+0.04,
+"e entre o"
+],
+[
+0.54,
+"vilarejo e a"
+],
+[
+1.36,
+"cidade tinha"
+],
+[
+2.08,
+"uma montanha"
+],
+[
+2.68,
+"enorme."
+]
+],
+"acoes": []
+},
+{
+"env": "montanha",
+"luz": "dia",
+"fx": [
+"trilha"
+],
+"cena": "CEN-122 trilha · C05 travelling · Falguni atravessa pela encosta de pedras · E01 · V17",
+"acoes": [
+{
+"p": "falg",
+"vis": true,
+"x": -6.6,
+"y": 0,
+"z": -0.6,
+"exp": "neutro",
+"walk": true,
+"vx": 0.9
+}
+],
+"cam": {
+"p": [
+-7.5,
+1.4,
+2.0,
+-5.5,
+1.4,
+2.0
+],
+"l": [
+-6.5,
+1.0,
+-1.2,
+-4.6,
+1.0,
+-1.2
+],
+"fov": 52,
+"c": "V17"
+},
+"dur": 1.38,
+"t0": 14.08,
+"cap": [
+[
+0.04,
+"Um dia,"
+],
+[
+0.78,
+"a esposa dele"
+]
+]
+},
+{
+"env": "montanha",
+"luz": "dia",
+"fx": [
+"trilha"
+],
+"cena": "CEN-122 · C21 holandesa · ela cai nas pedras · E05 · V04",
+"tremor": [
+0.3,
+0.4
+],
+"acoes": [
+{
+"p": "falg",
+"vis": true,
+"x": -4.6,
+"y": -0.25,
+"z": -0.6,
+"exp": "choque",
+"pose": "encolhido"
+},
+{
+"p": "falg",
+"exp": "nervoso",
+"t": 0.2
+}
+],
+"cam": {
+"p": [
+-3.0,
+1.3,
+2.0,
+-3.2,
+1.25,
+1.6
+],
+"l": [
+-4.6,
+1.0,
+-0.6
+],
+"fov": 52,
+"roll": [
+0,
+-9
+],
+"c": "V04"
+},
+"dur": 2.26,
+"t0": 15.46,
+"cap": [
+[
+0.04,
+"se machucou"
+],
+[
+0.72,
+"tentando"
+],
+[
+1.1,
+"atravessar."
+]
+]
+},
+{
+"env": "montanha",
+"luz": "dia",
+"fx": [
+"limpa"
+],
+"cena": "CEN-121 → CEN-123 · C21 grua subindo (V04) · o hospital na cidade, do outro lado da montanha · V04",
+"cam": {
+"p": [
+0,
+4,
+12,
+0,
+22,
+8
+],
+"l": [
+0,
+3,
+-4,
+0,
+2,
+-32
+],
+"fov": 52,
+"c": "V04"
+},
+"dur": 2.2,
+"t0": 17.72,
+"cap": [
+[
+0.04,
+"O hospital"
+],
+[
+0.52,
+"ficava do"
+],
+[
+1.2,
+"outro lado,"
+]
+],
+"acoes": []
+},
+{
+"env": "montanha",
+"luz": "dia",
+"fx": [
+"limpa"
+],
+"cena": "CEN-121 · C02 push-in · longe demais: a montanha gigante e o vilarejo pequeno · V04",
+"cam": {
+"p": [
+10,
+3,
+22,
+9,
+3,
+19
+],
+"l": [
+0,
+4,
+-6
+],
+"fov": 50,
+"c": "V04"
+},
+"dur": 1.56,
+"t0": 19.92,
+"cap": [
+[
+0.04,
+"longe demais."
+]
+],
+"acoes": []
+},
+{
+"env": "montanha",
+"luz": "dia",
+"fx": [
+"limpa"
+],
+"cena": "CEN-121 · C02 push-in lento · Dashrath sozinho, triste · E05 · V04",
+"acoes": [
+{
+"p": "dash",
+"vis": true,
+"x": -2.0,
+"z": 8.6,
+"exp": "preocupado"
+}
+],
+"cam": {
+"p": [
+-1.4,
+1.6,
+11.6,
+-1.6,
+1.6,
+11.0
+],
+"l": [
+-2.0,
+1.4,
+8.6
+],
+"fov": 50,
+"c": "V04"
+},
+"dur": 1.44,
+"t0": 21.48,
+"cap": [
+[
+0.04,
+"Ela não"
+],
+[
+0.38,
+"resistiu."
+]
+]
+},
+{
+"env": "montanha",
+"luz": "dia",
+"fx": [
+"limpa"
+],
+"cena": "CEN-121 · C25 close · ele promete, olhos firmes · E15 · V04",
+"acoes": [
+{
+"p": "dash",
+"vis": true,
+"x": -2.0,
+"z": 8.6,
+"exp": "determinado"
+}
+],
+"cam": {
+"p": [
+-1.6,
+1.8,
+10.6,
+-1.65,
+1.78,
+10.3
+],
+"l": [
+-2.0,
+1.7,
+8.6
+],
+"fov": 44,
+"c": "V04"
+},
+"dur": 1.12,
+"t0": 22.92,
+"cap": [
+[
+0.04,
+"E ele"
+],
+[
+0.3,
+"prometeu,"
+]
+]
+},
+{
+"env": "montanha",
+"luz": "dia",
+"fx": [
+"limpa"
+],
+"cena": "CEN-121 · C24 por cima do ombro · ele encara a montanha · V07",
+"acoes": [
+{
+"p": "dash",
+"vis": true,
+"x": 0.2,
+"z": 3.4,
+"exp": "determinado",
+"look": -1
+}
+],
+"cam": {
+"p": [
+0.7,
+1.9,
+5.2,
+0.6,
+1.85,
+4.9
+],
+"l": [
+0,
+4,
+-6
+],
+"fov": 54,
+"c": "V07"
+},
+"dur": 1.92,
+"t0": 24.04,
+"cap": [
+[
+0.04,
+"ninguém mais"
+],
+[
+0.96,
+"ia passar por"
+],
+[
+1.68,
+"isso."
+]
+]
+},
+{
+"env": "montanha",
+"luz": "dia",
+"fx": [
+"ferramentas"
+],
+"abre": 0,
+"cena": "CEN-122 · C25 close · o martelo e a talhadeira (V11) · V04",
+"cam": {
+"p": [
+1.0,
+0.8,
+0.6000000000000001,
+0.9,
+0.75,
+0.3999999999999999
+],
+"l": [
+0.3,
+0.3,
+-0.8
+],
+"fov": 44,
+"c": "V04"
+},
+"dur": 2.74,
+"t0": 25.96,
+"cap": [
+[
+0.04,
+"Pegou um"
+],
+[
+1.0,
+"martelo,"
+],
+[
+1.8,
+"uma"
+],
+[
+1.9,
+"talhadeira,"
+]
+],
+"acoes": []
+},
+{
+"env": "montanha",
+"luz": "dia",
+"fx": [
+"martelo"
+],
+"abre": 0,
+"sf": 1,
+"cena": "CEN-122 · C11 · a primeira martelada na rocha (V08 → V09) · E15 · V04",
+"acoes": [
+{
+"p": "dash",
+"vis": true,
+"x": -0.55,
+"z": -1.1,
+"exp": "determinado",
+"pose": "segurando",
+"prop": "martelo",
+"look": 1
+}
+],
+"cam": {
+"p": [
+1.4,
+1.4,
+0.6000000000000001,
+1.1,
+1.35,
+0.20000000000000018
+],
+"l": [
+-0.45,
+1.3,
+-1.4
+],
+"fov": 52,
+"c": "V04"
+},
+"dur": 2.4,
+"t0": 28.7,
+"cap": [
+[
+0.04,
+"e começou a"
+],
+[
+0.84,
+"quebrar a"
+],
+[
+1.48,
+"montanha."
+]
+]
+},
+{
+"env": "montanha",
+"luz": "dia",
+"fx": [
+"limpa"
+],
+"cena": "CEN-121 · C05 travelling · os vizinhos riem e chamam ele de louco · E02 (M11) · V17",
+"acoes": [
+{
+"p": "viz1",
+"vis": true,
+"x": -2.2,
+"z": 5.0,
+"exp": "deboche",
+"pose": "apontando",
+"look": -1
+},
+{
+"p": "viz2",
+"vis": true,
+"x": -1.0,
+"z": 5.6,
+"exp": "deboche",
+"pose": "apontando",
+"look": -1
+},
+{
+"p": "viz3",
+"vis": true,
+"x": 0.3,
+"z": 5.2,
+"exp": "deboche",
+"pose": "apontando",
+"look": -1
+}
+],
+"cam": {
+"p": [
+-2.6,
+1.5,
+8.0,
+0.6,
+1.5,
+8.0
+],
+"l": [
+-2.2,
+1.2,
+5.2,
+0.5,
+1.2,
+5.2
+],
+"fov": 50,
+"c": "V17"
+},
+"dur": 2.9,
+"t0": 31.1,
+"cap": [
+[
+0.04,
+"O pessoal"
+],
+[
+0.44,
+"ria,"
+],
+[
+1.16,
+"chamava ele"
+],
+[
+1.74,
+"de louco."
+]
+]
+},
+{
+"env": "montanha",
+"luz": "dia",
+"fx": [
+"martelo"
+],
+"abre": 0.15,
+"sf": 1,
+"cena": "CEN-122 · C07 · ele continua, todo dia; o buraco cresce · E15 · V07",
+"acoes": [
+{
+"p": "dash",
+"vis": true,
+"x": -0.55,
+"z": -2.9,
+"exp": "determinado",
+"pose": "segurando",
+"prop": "martelo",
+"look": 1
+}
+],
+"cam": {
+"p": [
+-1.0,
+1.5,
+-0.3999999999999999,
+-0.9,
+1.45,
+-0.7999999999999998
+],
+"l": [
+-0.45,
+1.3,
+-3.1999999999999997
+],
+"fov": 52,
+"c": "V07"
+},
+"dur": 2.06,
+"t0": 34.0,
+"cap": [
+[
+0.04,
+"Ele"
+],
+[
+0.18,
+"continuou,"
+],
+[
+1.04,
+"todo dia,"
+]
+]
+},
+{
+"env": "montanha",
+"luz": "dia",
+"fx": [
+"sol"
+],
+"abre": 0.35,
+"sf": 1,
+"cena": "CEN-122 · C05 · com sol forte (V10) · V17",
+"acoes": [
+{
+"p": "dash",
+"vis": true,
+"x": -0.55,
+"z": -5.299999999999999,
+"exp": "esforco",
+"pose": "segurando",
+"prop": "martelo",
+"look": 1
+}
+],
+"cam": {
+"p": [
+0.9,
+1.6,
+-3.599999999999999,
+0.7,
+1.6,
+-3.599999999999999
+],
+"l": [
+-0.45,
+1.3,
+-5.6
+],
+"fov": 52,
+"c": "V17"
+},
+"dur": 0.88,
+"t0": 36.06,
+"cap": [
+[
+0.04,
+"com sol,"
+]
+]
+},
+{
+"env": "montanha",
+"luz": "dia",
+"fx": [
+"chuva"
+],
+"abre": 0.55,
+"sf": 1,
+"cena": "CEN-122 · C05 · com chuva (V10) · FX chuva · V17",
+"acoes": [
+{
+"p": "dash",
+"vis": true,
+"x": -0.55,
+"z": -7.700000000000001,
+"exp": "determinado",
+"pose": "segurando",
+"prop": "martelo",
+"look": 1
+}
+],
+"cam": {
+"p": [
+-0.8,
+1.5,
+-6.000000000000002,
+-0.6,
+1.5,
+-6.000000000000002
+],
+"l": [
+-0.45,
+1.3,
+-8.000000000000002
+],
+"fov": 52,
+"c": "V17"
+},
+"dur": 0.88,
+"t0": 36.94,
+"cap": [
+[
+0.04,
+"com chuva,"
+]
+]
+},
+{
+"env": "montanha",
+"luz": "noite",
+"fx": [
+"noite"
+],
+"abre": 0.8,
+"sf": 1,
+"cena": "CEN-122 · C07 · por 22 anos: noite, a barba fica branca (V10) · V07",
+"acoes": [
+{
+"p": "dashV",
+"vis": true,
+"x": -0.55,
+"z": -10.700000000000001,
+"exp": "determinado",
+"pose": "segurando",
+"prop": "martelo",
+"look": 1
+}
+],
+"cam": {
+"p": [
+0.9,
+1.5,
+-8.8,
+0.8,
+1.45,
+-9.100000000000001
+],
+"l": [
+-0.45,
+1.3,
+-11.000000000000002
+],
+"fov": 52,
+"c": "V07"
+},
+"dur": 1.86,
+"t0": 37.82,
+"cap": [
+[
+0.04,
+"por 22 anos."
+]
+]
+},
+{
+"env": "montanha",
+"luz": "dia",
+"fx": [
+"ultima"
+],
+"abre": 0.96,
+"ult": 1,
+"sf": 1,
+"caiT": 2.4,
+"cena": "CEN-122 · C02 push-in · a última pedra cai (V08), poeira e luz atravessando · V04",
+"tremor": [
+2.4,
+0.6
+],
+"acoes": [
+{
+"p": "dashV",
+"vis": true,
+"x": -0.55,
+"z": -12.62,
+"exp": "esforco",
+"pose": "segurando",
+"prop": "martelo",
+"look": 1
+},
+{
+"p": "dashV",
+"exp": "choque",
+"pose": "parado",
+"t": 2.42
+}
+],
+"cam": {
+"p": [
+1.2,
+1.5,
+-10.12,
+0.8,
+1.4,
+-10.92
+],
+"l": [
+-0.1,
+1.2,
+-14.02
+],
+"fov": 52,
+"c": "V04"
+},
+"dur": 3.16,
+"t0": 39.68,
+"cap": [
+[
+0.04,
+"Até que,"
+],
+[
+0.86,
+"um dia,"
+],
+[
+1.58,
+"a última"
+],
+[
+1.98,
+"pedra caiu,"
+]
+]
+},
+{
+"env": "montanha",
+"luz": "dia",
+"fx": [
+"aberto"
+],
+"abre": 1,
+"cena": "CEN-123 · C24 por cima do ombro · a cidade aparece no fim do corredor · E13 · V07",
+"acoes": [
+{
+"p": "dashV",
+"vis": true,
+"x": 0.3,
+"z": -12.5,
+"exp": "alivio",
+"look": -1
+}
+],
+"cam": {
+"p": [
+0.8,
+1.9,
+-10.8,
+0.7,
+1.85,
+-11.2
+],
+"l": [
+-0.3,
+1.4,
+-30
+],
+"fov": 54,
+"c": "V07"
+},
+"dur": 2.82,
+"t0": 42.84,
+"cap": [
+[
+0.04,
+"e do outro"
+],
+[
+0.62,
+"lado apareceu"
+],
+[
+1.74,
+"a cidade."
+]
+]
+},
+{
+"env": "montanha",
+"luz": "dia",
+"fx": [
+"aberto"
+],
+"abre": 1,
+"cena": "CEN-123 · C20 drone (V05) · 110 metros abertos na mão · V05",
+"cam": {
+"p": [
+-4,
+22,
+10,
+4,
+22,
+-2
+],
+"l": [
+0,
+0,
+-6,
+0,
+0,
+-10
+],
+"fov": 50,
+"c": "V05"
+},
+"dur": 3.58,
+"t0": 45.66,
+"cap": [
+[
+0.04,
+"Um caminho de"
+],
+[
+0.7,
+"110 metros"
+],
+[
+1.94,
+"aberto na"
+],
+[
+2.82,
+"mão."
+]
+],
+"acoes": []
+},
+{
+"env": "montanha",
+"luz": "dia",
+"fx": [
+"aberto"
+],
+"abre": 1,
+"cena": "CEN-123 · C17 primeiro plano desfocado · os vizinhos passam pelo caminho (M02) · V07",
+"acoes": [
+{
+"p": "viz1",
+"vis": true,
+"x": -0.3,
+"z": -3.0,
+"exp": "feliz",
+"walk": true,
+"vz": -1.0
+},
+{
+"p": "viz2",
+"vis": true,
+"x": 0.4,
+"z": -4.4,
+"exp": "feliz",
+"walk": true,
+"vz": -1.0
+},
+{
+"p": "falg",
+"vis": true,
+"x": -0.2,
+"z": -6.0,
+"s": 0.8,
+"exp": "feliz",
+"walk": true,
+"vz": -1.0
+}
+],
+"cam": {
+"p": [
+0.9,
+1.0,
+-0.6,
+0.8,
+1.0,
+-1.4
+],
+"l": [
+0,
+1.0,
+-6
+],
+"fov": 50,
+"foco": 4,
+"c": "V07"
+},
+"dur": 3.6,
+"t0": 49.24,
+"cap": [
+[
+0.04,
+"A viagem que"
+],
+[
+0.74,
+"levava o dia"
+],
+[
+1.42,
+"inteiro"
+],
+[
+1.82,
+"agora,"
+],
+[
+2.68,
+"levava uma"
+],
+[
+3.32,
+"hora."
+]
+]
+},
+{
+"env": "montanha",
+"luz": "dia",
+"fx": [
+"aberto"
+],
+"abre": 1,
+"cena": "CEN-121 · C19 grua em arco · os vizinhos aplaudem · E03 · V03",
+"acoes": [
+{
+"p": "dashV",
+"vis": true,
+"x": 0,
+"z": 3.0,
+"exp": "feliz"
+},
+{
+"p": "viz1",
+"vis": true,
+"x": -2.2,
+"z": 5.0,
+"pose": "comemora",
+"exp": "feliz",
+"look": 0
+},
+{
+"p": "viz2",
+"vis": true,
+"x": -1.0,
+"z": 5.6,
+"pose": "comemora",
+"exp": "feliz",
+"look": 0
+},
+{
+"p": "viz3",
+"vis": true,
+"x": 0.3,
+"z": 5.2,
+"pose": "comemora",
+"exp": "feliz",
+"look": 0
+}
+],
+"cam": {
+"p": [
+0,
+2.0,
+9.5,
+0,
+2.0,
+9.5
+],
+"l": [
+-0.6,
+1.2,
+4.2
+],
+"arc": [
+-20,
+15
+],
+"fov": 54,
+"c": "V03"
+},
+"dur": 2.02,
+"t0": 52.84,
+"cap": [
+[
+0.04,
+"E o vilarejo"
+],
+[
+1.26,
+"que ria dele"
+]
+]
+},
+{
+"env": "montanha",
+"luz": "dia",
+"fx": [
+"aberto"
+],
+"abre": 1,
+"cena": "CEN-121 · C07 · \"o Homem da Montanha\": ele sorri tímido · E03 · V07",
+"acoes": [
+{
+"p": "dashV",
+"vis": true,
+"x": 0,
+"z": 3.0,
+"exp": "feliz",
+"pose": "acenando"
+}
+],
+"cam": {
+"p": [
+0.4,
+1.7,
+5.2,
+0.35,
+1.65,
+4.8
+],
+"l": [
+0,
+1.45,
+3.0
+],
+"fov": 48,
+"c": "V07"
+},
+"dur": 3.11,
+"t0": 54.86,
+"cap": [
+[
+0.04,
+"passou a"
+],
+[
+0.62,
+"chamar ele de"
+],
+[
+1.42,
+"o Homem da"
+],
+[
+2.3,
+"Montanha."
+]
+]
+}
+]

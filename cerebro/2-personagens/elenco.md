@@ -192,3 +192,6 @@ Peças novas do motor: objetos 3D `jato()` (avião de passageiros genérico), `n
 
 ## Elenco de "O homem que plantou uma floresta" (roteiro 31)
 - **Jadav menino** (16 anos, camiseta branca, cabelo curto), **Jadav adulto** (camisa xadrez verde, lenço branco amarrado na testa, cabelo novo `lenco`, bigode) e o **fotógrafo** (colete bege, câmera, grisalho). Animais da floresta em recorte 2D de 4 patas (`bicho(tipo)`: elefante, rinoceronte, tigre, veado). Fichas: `fichas/flo-*.png`.
+
+## Elenco de "O homem que cortou uma montanha" (roteiro 34)
+- **Dashrath** (lenço laranja amarrado na testa, bigode, objeto novo `martelo` que bate no ritmo), **Dashrath velho** (barba e bigode brancos), **Falguni** (vestido laranja, coque, cachecol) e **vizinhos** (coro). Fichas: `fichas/mon-*.png`.
