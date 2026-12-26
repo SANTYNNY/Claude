@@ -13,3 +13,7 @@ fundoRealista({ceu:true, sol:true, grade:true,
   pinheiros:{envs:['trilhaD'], cor:'1e4a34'},
   montanhas:{trilhaD:-75}});
 ```
+
+## Prévia em vídeo
+- `previa-comparacao.mp4`: 8 s de Togo (planos 11–15) lado a lado em 3 colunas: o vídeo como está, a nova versão (fundo realista e corte no movimento com `u0`/`u1` nos planos 12–15) e a referência 11.
+- `previa-quadros.jpg`: 4 quadros da prévia, um embaixo do outro.
