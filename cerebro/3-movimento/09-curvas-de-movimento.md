@@ -75,9 +75,43 @@ Estudo dos 17 gráficos de velocidade em `curvas-velocidade-estudo.webp`. Cada g
 | Rodas girando, veículos em velocidade de cruzeiro, fundo que passa, rotação contínua | **V12** (o único uso permitido da curva constante) |
 | Fusão (crossfade) | **V06** |
 
+## Curvas medidas nos originais (referências 06–13)
+
+O gráfico de estudo (`curvas-velocidade-estudo.webp`, o mesmo que o usuário mandou em 26/12) já está todo implementado: V01–V17 em `7-motor/ferramentas/curvas.js`. Para saber **como os originais usam essas curvas na câmera**, cada plano dos vídeos 06 a 13 foi medido:
+1. movimento da câmera quadro a quadro (pontos ORB: x, y, zoom e giro);
+2. posição acumulada no eixo dominante, normalizada de 0 a 1;
+3. comparação com a curva de posição de cada V (menor erro médio).
+
+| Curva | Planos (de 196) | Duração mediana | Como aparece nos originais |
+|---|---|---|---|
+| V08 | 31 | 1,4 s | Push-in ou pan que **acelera até o corte** (o corte acontece no pico de velocidade) |
+| V12 | 30 | 0,8 s | **Janela do meio de um movimento longo**: o plano só mostra o trecho de velocidade constante. Não é câmera mecânica: o movimento inteiro é V02/V05, e o corte esconde as pontas |
+| V09 | 26 | 0,7 s | O plano **já começa embalado** e freia (continua o movimento do plano anterior) |
+| V10 | 26 | 1,5 s | Estalo: entra rápido e assenta (reação, revelação) |
+| V06 | 17 | 2,4 s | Vai e volta, balanço, flutuar (debaixo d'água, navio) |
+| V03 | 16 | 1,6 s | Arranca macio e sai rápido para o corte |
+| V11 | 9 | — | Estala e passa um pouco (zoom de impacto) |
+| V04 | 8 | — | Chega freando (revela) |
+| parada + balanço | 8 | — | Só balanço de mão |
+| V02 | 6 | 3,9 s | Push-in longo e lento, só nos planos de abertura e no final |
+| V05, V13, V07, V16, V01, V14, V15, V17 | 1 a 5 cada | — | — |
+
+**Resumo:** 74% dos planos dos originais **cortam no movimento**: começam embalados ou terminam acelerando. Só 17% fazem o movimento completo, do repouso ao repouso. Nos nossos vídeos (Togo e trégua, mesmo método) é o contrário: 35 de 57 planos vão do repouso ao repouso (V05, V07, V04, V02). É por isso que o ritmo deles parece mais rápido.
+
+### Corte no movimento: como fazer no motor
+Na câmera do plano, `p`/`l` descrevem o **movimento inteiro**. `u0` e `u1` dizem que pedaço da curva aparece no plano (0 = início, 1 = fim).
+- `cam=dict(..., c='V02', u0=.35, u1=1)`: o plano já começa embalado e freia. Tem o efeito de V09 e é a continuação natural do plano anterior.
+- `cam=dict(..., c='V03', u0=0, u1=.7)`: arranca e corta ainda acelerando. Tem o efeito de V08 e prepara o corte.
+- `cam=dict(..., c='V05', u0=.3, u1=.7)`: mostra só o meio de um movimento longo. Tem o efeito de V12 **sem usar V12**: a curva continua sendo V05, só o trecho mostrado é o do meio.
+
+Regra de ritmo (originais 06–13):
+- Em cerca de 70% dos planos, use corte no movimento: ~25% acelerando até o corte, ~25% começando embalado, ~20% janela do meio.
+- Guarde o movimento completo, do repouso ao repouso (V02/V05), para a abertura, o final e as revelações.
+- Dois planos seguidos com corte no movimento devem ir na **mesma direção** (o push-in de um continua no outro).
+
 ## Regras
 1. **Nenhum movimento sem curva.** Todo valor que muda na tela (posição, escala, rotação, câmera, opacidade) passa por uma destas curvas. A única exceção é a troca de expressão, que é seca de propósito (03-expressoes).
-2. **Nunca use a curva constante (V12) em personagens nem na câmera.** Ela só serve para coisas mecânicas.
+2. **Nunca use a curva constante (V12) em personagens nem na câmera.** Ela só serve para coisas mecânicas. O efeito de "V12" medido nos originais se faz com a janela do meio de V05 (`u0`/`u1`).
 3. **Pose a pose:** a troca de pose usa V10. O personagem chega quase todo na pose nos primeiros 2–3 quadros e assenta no resto.
 4. **Câmera nunca parada:** mesmo depois de terminar a curva principal, a câmera continua com o balanço de mão (duas senoides pequenas somadas).
 5. **Na decupagem, cite a curva** de cada movimento de câmera e de cada gesto importante, junto com os códigos E, M, C e CEN.

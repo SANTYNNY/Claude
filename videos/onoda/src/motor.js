@@ -12,7 +12,7 @@ let grupos={},gmove={};
 /* ================= CÂMERA: cada plano tem posição inicial/final e uma curva (04-movimentos C01–C15) ================= */
 const camLook=v3();let CAMS={p:[0,2,8,0,2,7],l:[0,1.5,0],c:'pico',rel:null};let tremor=null,leadS=0;
 const relPos=r=>{if(!r)return v3();if(r==='lead'){const p=PATH(leadS);return v3(p.x,0,p.z)}const c=CB(r);return c?c.mesh.position.clone().setY(0):v3()};
-function camUpdate(t,u){const C=CAMS,e=CV[C.c||'pico'].f(cl01(u)),o=relPos(C.rel);
+function camUpdate(t,u){const C=CAMS,e=CV[C.c||'pico'].f(C.u0!=null||C.u1!=null?(C.u0||0)+((C.u1??1)-(C.u0||0))*cl01(u):cl01(u))   /* u0/u1: janela da curva = corte no movimento (09-curvas) */,o=relPos(C.rel);
  const p=C.p.length>3?v3(lp(C.p[0],C.p[3],e),lp(C.p[1],C.p[4],e),lp(C.p[2],C.p[5],e)):v3(...C.p);
  const l=C.l.length>3?v3(lp(C.l[0],C.l[3],e),lp(C.l[1],C.l[4],e),lp(C.l[2],C.l[5],e)):v3(...C.l);
  p.add(o);l.add(o);

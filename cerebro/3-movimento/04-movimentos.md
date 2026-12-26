@@ -52,12 +52,16 @@ Medição automática em todos os quadros: a câmera fica praticamente parada em
 | C23 | **Vista de cima** | Câmera alta (50–70°) com giro lento; o personagem continua de frente (é recorte 2D: nunca 90°) | 1,5–3 s | Lixeira (10 · 11 s); quadro de avisos (10 · 46–51 s) |
 | C24 | **Por cima do ombro** | Um personagem bem perto, na beira do quadro, e o outro no foco | 1,5–3 s | Pescador de chapéu e caixa (10 · 6–9 s) |
 | C25 | **Close extremo de lente aberta** | O rosto enche o quadro com lente de 65–80°; o fundo se curva | 1–2 s | Chefe gritando (07 · 5–6 s); caixa (10 · 2–6 s) |
+| C26 | **Corte no movimento** | O plano é um pedaço de um movimento maior: começa embalado e freia (`u0`≈.35) ou corta acelerando (`u1`≈.7). Dois planos seguidos continuam o mesmo movimento | 0,7–1,5 s | 74% dos planos de 06–13 (09-curvas, "Curvas medidas") |
+| C27 | **Céu no fundo, de baixo** | Câmera a 0,5 m do chão, lente de 80–85°, olhando para cima: o personagem contra o céu pintado de nuvens | 1–2,5 s | Árvore falsa (11 · 0–6 s, 50–60 s) |
+| C28 | **Corte em seção** | O objeto (tubo, sino, navio, corpo) aparece cortado ao meio, com o interior iluminado e o personagem dentro | 2–4 s | Câmara e sino (12 · 6–10 s, 24–28 s) |
 
 ### Padrões de uso
 - **Abertura (0–1,5 s):** C01 ou C15 já com ação (machado, batida, pintura, freada) + a primeira palavra.
 - **Exposição de contexto:** C04 sobrevoo ou C02 recuo.
 - **Explicação de mecanismo:** C07 macro → C08 atravessar → C09 corte transversal.
 - **Clímax/reviravolta:** C08 ou C11 rápido + close de reação.
+- **Ritmo das referências 11–13:** cerca de 70% dos planos com corte no movimento (C26), 1 em cada 3 com lente aberta baixa (C16/C27).
 - **Ritmo das referências 06–10:** a cada 3 ou 4 planos, um plano com lente aberta (C16/C25) ou primeiro plano desfocado (C17). Use C20 para abrir um cenário novo e C21 ou C22 no susto ou na descoberta.
 - **Final:** C01 lento em close do protagonista com E02 (convencido), ou C05 com o veículo saindo de cena.
 

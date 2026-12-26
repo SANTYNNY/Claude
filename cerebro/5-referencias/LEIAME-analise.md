@@ -18,8 +18,11 @@ Esta é a análise original dos vídeos de referência. Nas próximas animaçõe
 | 08 | `08-arvore-venenosa` | a árvore venenosa da praia | 68,2 s | 720×1280 | 2.046 |
 | 09 | `09-sino-do-tumulo` | o sino no túmulo | 59,6 s | 720×1280 | 1.788 |
 | 10 | `10-bilhete-premiado` | o bilhete premiado | 57,8 s | 720×1280 | 1.735 |
+| 11 | `11-arvore-de-mentira` | a árvore falsa de observação (1ª Guerra) | 66,8 s | 720×1280 | 2.000 |
+| 12 | `12-camara-de-mergulho` | a câmara de mergulho de saturação | 63,6 s | 720×1280 | 1.904 |
+| 13 | `13-balas-de-canhao` | as balas de canhão em brasa dos piratas | 63,6 s | 720×1280 | 1.905 |
 
-Os vídeos de 06 a 10 foram enviados depois, para melhorar a câmera, a luz e a cor do fundo. A análise deles está em [decupagem/06-10-novas-referencias.md](decupagem/06-10-novas-referencias.md).
+Os vídeos de 06 a 10 foram enviados depois, para melhorar a câmera, a luz e a cor do fundo. A análise deles está em [decupagem/06-10-novas-referencias.md](decupagem/06-10-novas-referencias.md). Os vídeos 11 a 13 vieram para deixar o fundo mais realista e estudar a câmera quadro a quadro: [decupagem/11-13-novas-referencias.md](decupagem/11-13-novas-referencias.md).
 
 ## Como a análise foi feita
 

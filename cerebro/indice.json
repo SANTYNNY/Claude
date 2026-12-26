@@ -1,6 +1,6 @@
 {
  "gerado_por": "7-motor/ferramentas/gerar_biblioteca_visual.py",
- "total": 367,
+ "total": 373,
  "itens": [
   {
    "codigo": "PER-arr-nina",
@@ -2576,6 +2576,36 @@
    "imagens": []
   },
   {
+   "codigo": "C26",
+   "tipo": "câmera",
+   "nome": "Corte no movimento",
+   "descricao": "O plano é um pedaço de um movimento maior: começa embalado e freia (u0≈.35) ou corta acelerando (u1≈.7). Dois planos seguidos continuam o mesmo movimento · 0,7–1,5 s · 74% dos planos de 06–13 (09-curvas, \"Curvas medidas\")",
+   "docs": [
+    "3-movimento/04-movimentos.md#B. Movimento de câmera"
+   ],
+   "imagens": []
+  },
+  {
+   "codigo": "C27",
+   "tipo": "câmera",
+   "nome": "Céu no fundo, de baixo",
+   "descricao": "Câmera a 0,5 m do chão, lente de 80–85°, olhando para cima: o personagem contra o céu pintado de nuvens · 1–2,5 s · Árvore falsa (11 · 0–6 s, 50–60 s)",
+   "docs": [
+    "3-movimento/04-movimentos.md#B. Movimento de câmera"
+   ],
+   "imagens": []
+  },
+  {
+   "codigo": "C28",
+   "tipo": "câmera",
+   "nome": "Corte em seção",
+   "descricao": "O objeto (tubo, sino, navio, corpo) aparece cortado ao meio, com o interior iluminado e o personagem dentro · 2–4 s · Câmara e sino (12 · 6–10 s, 24–28 s)",
+   "docs": [
+    "3-movimento/04-movimentos.md#B. Movimento de câmera"
+   ],
+   "imagens": []
+  },
+  {
    "codigo": "V01",
    "tipo": "curva",
    "nome": "Pico agudo",
@@ -2593,7 +2623,8 @@
    "nome": "Pico",
    "descricao": "Sino estreito no meio, caudas suaves · 0,50 · 4,1 · 0,28 → 0,72 · Começa e termina calmo, com força no meio. É o movimento \"profissional\" padrão.",
    "docs": [
-    "3-movimento/09-curvas-de-movimento.md#Leitura de cada gráfico"
+    "3-movimento/09-curvas-de-movimento.md#Leitura de cada gráfico",
+    "3-movimento/09-curvas-de-movimento.md#Curvas medidas nos originais (referências 06–13)"
    ],
    "imagens": [
     "biblioteca-visual/curvas/V02.png"
@@ -2605,7 +2636,8 @@
    "nome": "Arranque tardio",
    "descricao": "Sobe devagar e despenca no fim · 0,86 · 4,7 · 0,47 → 0,90 · Demora a sair e chega rápido. Saídas e mergulhos.",
    "docs": [
-    "3-movimento/09-curvas-de-movimento.md#Leitura de cada gráfico"
+    "3-movimento/09-curvas-de-movimento.md#Leitura de cada gráfico",
+    "3-movimento/09-curvas-de-movimento.md#Curvas medidas nos originais (referências 06–13)"
    ],
    "imagens": [
     "biblioteca-visual/curvas/V03.png"
@@ -2617,7 +2649,8 @@
    "nome": "Freio longo",
    "descricao": "Dispara no começo e freia em cauda longa · 0,22 · 3,9 · 0,14 → 0,61 · Sai rápido e assenta devagar. Chegadas e reações.",
    "docs": [
-    "3-movimento/09-curvas-de-movimento.md#Leitura de cada gráfico"
+    "3-movimento/09-curvas-de-movimento.md#Leitura de cada gráfico",
+    "3-movimento/09-curvas-de-movimento.md#Curvas medidas nos originais (referências 06–13)"
    ],
    "imagens": [
     "biblioteca-visual/curvas/V04.png"
@@ -2641,7 +2674,8 @@
    "nome": "Seno",
    "descricao": "Arco simétrico · 0,50 · 1,6 · 0,15 → 0,86 · Ida e volta orgânica. Ciclos.",
    "docs": [
-    "3-movimento/09-curvas-de-movimento.md#Leitura de cada gráfico"
+    "3-movimento/09-curvas-de-movimento.md#Leitura de cada gráfico",
+    "3-movimento/09-curvas-de-movimento.md#Curvas medidas nos originais (referências 06–13)"
    ],
    "imagens": [
     "biblioteca-visual/curvas/V06.png"
@@ -2665,7 +2699,8 @@
    "nome": "Acelera até o impacto",
    "descricao": "Rampa que sobe e corta seco no fim · 1,00 · 2,0 · 0,23 → 0,98 · Cai ou bate: velocidade máxima no contato.",
    "docs": [
-    "3-movimento/09-curvas-de-movimento.md#Leitura de cada gráfico"
+    "3-movimento/09-curvas-de-movimento.md#Leitura de cada gráfico",
+    "3-movimento/09-curvas-de-movimento.md#Curvas medidas nos originais (referências 06–13)"
    ],
    "imagens": [
     "biblioteca-visual/curvas/V08.png"
@@ -2677,7 +2712,8 @@
    "nome": "Sai embalado",
    "descricao": "Começa no máximo e cai em arco · 0,00 · 1,5 · 0,04 → 0,81 · Já sai em movimento (rebote, empurrão) e para macio.",
    "docs": [
-    "3-movimento/09-curvas-de-movimento.md#Leitura de cada gráfico"
+    "3-movimento/09-curvas-de-movimento.md#Leitura de cada gráfico",
+    "3-movimento/09-curvas-de-movimento.md#Curvas medidas nos originais (referências 06–13)"
    ],
    "imagens": [
     "biblioteca-visual/curvas/V09.png"
@@ -2689,7 +2725,8 @@
    "nome": "Estalo",
    "descricao": "Começa no máximo e cai rápido (exponencial) · 0,00 · 6,0 · 0,01 → 0,49 · Chega quase todo nos primeiros quadros. Pose a pose.",
    "docs": [
-    "3-movimento/09-curvas-de-movimento.md#Leitura de cada gráfico"
+    "3-movimento/09-curvas-de-movimento.md#Leitura de cada gráfico",
+    "3-movimento/09-curvas-de-movimento.md#Curvas medidas nos originais (referências 06–13)"
    ],
    "imagens": [
     "biblioteca-visual/curvas/V10.png"
@@ -2701,7 +2738,8 @@
    "nome": "Estalo que passa e volta",
    "descricao": "Cai como o V10 e fica um pouco negativo no fim · 0,00 · 3,2 · 0,02 → 0,54 · Passa cerca de 4% do ponto e volta. Pop.",
    "docs": [
-    "3-movimento/09-curvas-de-movimento.md#Leitura de cada gráfico"
+    "3-movimento/09-curvas-de-movimento.md#Leitura de cada gráfico",
+    "3-movimento/09-curvas-de-movimento.md#Curvas medidas nos originais (referências 06–13)"
    ],
    "imagens": [
     "biblioteca-visual/curvas/V11.png"
@@ -2713,7 +2751,8 @@
    "nome": "Constante",
    "descricao": "Reta horizontal · — · 1,0 · 0,05 → 0,95 · Velocidade fixa. Só para o que é mecânico.",
    "docs": [
-    "3-movimento/09-curvas-de-movimento.md#Leitura de cada gráfico"
+    "3-movimento/09-curvas-de-movimento.md#Leitura de cada gráfico",
+    "3-movimento/09-curvas-de-movimento.md#Curvas medidas nos originais (referências 06–13)"
    ],
    "imagens": [
     "biblioteca-visual/curvas/V12.png"
@@ -4675,6 +4714,45 @@
    ],
    "imagens": [
     "5-referencias/folhas-de-contato/10-bilhete-premiado/sheet_00.jpg"
+   ]
+  },
+  {
+   "codigo": "REF-11",
+   "tipo": "referência",
+   "nome": "11-arvore-de-mentira",
+   "descricao": "5 folhas de contato (3 quadros/s) e quadros-chave.",
+   "docs": [
+    "5-referencias/decupagem/11-arvore-de-mentira.md"
+   ],
+   "imagens": [
+    "5-referencias/folhas-de-contato/11-arvore-de-mentira/s01.jpg",
+    "5-referencias/folhas-de-contato/11-arvore-de-mentira/s02.jpg"
+   ]
+  },
+  {
+   "codigo": "REF-12",
+   "tipo": "referência",
+   "nome": "12-camara-de-mergulho",
+   "descricao": "5 folhas de contato (3 quadros/s) e quadros-chave.",
+   "docs": [
+    "5-referencias/decupagem/12-camara-de-mergulho.md"
+   ],
+   "imagens": [
+    "5-referencias/folhas-de-contato/12-camara-de-mergulho/s01.jpg",
+    "5-referencias/folhas-de-contato/12-camara-de-mergulho/s02.jpg"
+   ]
+  },
+  {
+   "codigo": "REF-13",
+   "tipo": "referência",
+   "nome": "13-balas-de-canhao",
+   "descricao": "5 folhas de contato (3 quadros/s) e quadros-chave.",
+   "docs": [
+    "5-referencias/decupagem/13-balas-de-canhao.md"
+   ],
+   "imagens": [
+    "5-referencias/folhas-de-contato/13-balas-de-canhao/s01.jpg",
+    "5-referencias/folhas-de-contato/13-balas-de-canhao/s02.jpg"
    ]
   }
  ]

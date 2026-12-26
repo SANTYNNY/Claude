@@ -140,3 +140,30 @@ Luz das referências 06–10 para montar nos cenários novos:
 - **Luz por uma abertura:** feixe de luar pela janela (`feixe`) ou listras de persiana (spot com textura de listras).
 - **Contraluz:** câmera do lado oposto ao sol, sol baixo atrás do personagem.
 - **Cenário cheio:** prateleiras, cartazes, fios e plantas pequenas. Nenhuma parede vazia.
+
+## G. Fundo realista (referências 11–13)
+Medidas e quadros em `5-referencias/decupagem/11-13-novas-referencias.md`. O código fica em `7-motor/fundo-realista.js`: a função `fundoRealista({...})` é chamada no fim do arquivo da cena. O `novo_projeto.py` já copia o arquivo e o inclui no `montar.py`.
+
+O personagem não muda: continua 2D chapado, com contorno #231819. **Só o fundo fica mais realista.**
+
+| Elemento | O que os originais fazem | Opção | Valor |
+|---|---|---|---|
+| Céu | Nuvens grandes, de borda definida, cobrindo metade do céu; topo branco-quente, base cinza-azulada | `ceu:true` | `esc .5`, `cob .5`, `borda .1`, luz `#FFF6EA`, sombra `#6874AE` |
+| Sol | Baixo e quente (fim de tarde), sombras longas, lado escuro azulado | `sol:true` | altura × .38, cor `#ffe0b4`, força × 1,3, ambiente × .62, exposição × .74 |
+| Gradação do fundo | Mais cor e contraste quente/frio, bloom contido | `grade:true` | dia: sat 1,40, vib .48, cont 1,16, bloom .22 (lim .93) |
+| Chão | Relevo: lama, neve, areia, sulcos. Nunca uma placa lisa | `relevo:{env:{amp, trilhaZ}}` | neve/lama .3–.4; campo .1–.15 |
+| Vegetação | Copa irregular e facetada | `pinheiros:{envs, cor}` | — |
+| Distância | Montanhas ou ilhas em camadas, clareando na névoa | `montanhas:{env:z}` | z −45 a −80 |
+| Água no chão | Poças que refletem o céu | `pocas:{env:[[x,z,r,y]]}` | 4–6 poças perto da câmera |
+
+**Metas medidas nos originais 11–13** (média dos quadros):
+- brilho 0,47–0,48;
+- saturação 0,38–0,50;
+- contraste 0,18–0,26;
+- vermelho menos azul de 0 a +0,08 (puxado para o quente).
+
+Confira com `comparar_referencia.py`, que já inclui 11–13.
+
+**Ângulo:** 1 em cada 3 planos com lente aberta baixa (C16/C27, `fov` 80–85, câmera a 0,5 m) mostra o céu e o chão juntos. É o que mais vende o "realismo" do fundo.
+
+**Antes e depois:** `testes/fundo-realista/antes-depois.jpg` (Trégua e Togo).

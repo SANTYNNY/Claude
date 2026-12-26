@@ -18,7 +18,7 @@ function ceuPintado(w,h,cores,nv){return cvs(w,h,(g)=>{const im=g.createImageDat
  const luz=hex(nv.luz),som=hex(nv.sombra),E=nv.esc,FY=32*E*2.2;
  for(let y=0;y<h;y++){const v=y/h,band=smooth(nv.v0,nv.v0+.08,v)*(1-smooth(nv.v1-.06,nv.v1,v)),base=grad(v);
   for(let x=0;x<w;x++){const u=x/w,o=(y*w+x)*4;let r=base[0],gg=base[1],b=base[2];
-   if(band>0){const f=fbm(n,u*64*E,v*FY,5),a=smooth(nv.cob,nv.cob+.24,f)*band;
+   if(band>0){const f=fbm(n,u*64*E,v*FY,5),a=smooth(nv.cob,nv.cob+(nv.borda||.24),f)*band;
     if(a>0){const fu=fbm(n,u*64*E,(v-.018)*FY,5);let lit=cl01(.5+(f-fu)*7);if(nv.baixo)lit=1-lit;   /* topo (dia) ou base (alvorada) iluminados */
      r+=(som[0]+(luz[0]-som[0])*lit-r)*a*nv.op;gg+=(som[1]+(luz[1]-som[1])*lit-gg)*a*nv.op;b+=(som[2]+(luz[2]-som[2])*lit-b)*a*nv.op}}
    d[o]=r;d[o+1]=gg;d[o+2]=b;d[o+3]=255}}
