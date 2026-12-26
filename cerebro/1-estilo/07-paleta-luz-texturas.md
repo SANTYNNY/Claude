@@ -155,6 +155,7 @@ O personagem não muda: continua 2D chapado, com contorno #231819. **Só o fundo
 | Vegetação | Copa irregular e facetada | `pinheiros:{envs, cor}` | — |
 | Distância | Montanhas ou ilhas em camadas, clareando na névoa | `montanhas:{env:z}` | z −45 a −80 |
 | Água no chão | Poças que refletem o céu | `pocas:{env:[[x,z,r,y]]}` | 4–6 poças perto da câmera |
+| Material do chão | Textura pintada (ondas de vento, manchas, brilho), trilha batida com sulcos e pegadas, pedras e galhos saindo do chão | `chao:{env:{tipo:'neve'\|'lama', trilhaZ, largura, y, x, z}}` | lama: rugosidade .62, reflexo .35; neve: base `#e2e9f5` |
 
 **Metas medidas nos originais 11–13** (média dos quadros):
 - brilho 0,47–0,48;
