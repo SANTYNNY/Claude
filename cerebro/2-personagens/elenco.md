@@ -222,3 +222,6 @@ Peças novas do motor: objetos 3D `jato()` (avião de passageiros genérico), `n
 
 ## Elenco de "O cachorro que salvou uma cidade" (roteiro 46)
 - **Togo**: husky pequeno preto e cinza, peito e focinho brancos, arreio vermelho (`arreio:true`), 4 patas. **Balto**: husky maior, preto. Time de huskies (cinza, marrom, claro). **Estátua do Balto** em bronze. **Seppala** e **outro condutor**: parka com capuz de pelo (campo novo `capuz`). **A doutora**: casaco vermelho com botões, coque. Prop novo `caixote` (caixa de madeira do remédio, sem letras). Fichas: `fichas/tog-*.png`.
+
+## Elenco de "A onda de melaço" (roteiro 50)
+Dona Lia (vizinha, lenço vermelho, avental, balde), Nico (menino entregador, boné marrom, suspensórios, bochecha suja), Seu Otávio (gerente, terno cinza, colete, bigode, cartola, pincel), Bruno (operário, macacão azul), o juiz (toga preta com peitilho branco, peruca branca baixa `hair:'peruca'`, óculos), Nico adulto (casaco marrom, chapéu, bigodinho), morador (figurante) e Pipa, o cavalo de carroça (`cavalo-4-patas.js`). Fichas: `fichas/melaco-*.png`.

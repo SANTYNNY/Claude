@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Cria videos/<nome>/ a partir do motor do vídeo mais recente (O Soldado que Não Sabia, `onoda`), já com o realce de imagem na GPU, pronto para trocar
+"""Cria videos/<nome>/ a partir do motor do vídeo mais recente (Togo: brilho nos personagens e molde de 4 patas), já com o realce de imagem na GPU, pronto para trocar
 elenco, cenários e roteiro. Não copia narração, trilha, renders nem vídeos.
 
 Uso: python3 cerebro/7-motor/novo_projeto.py <nome-do-projeto> [projeto-base]
@@ -10,7 +10,7 @@ RAIZ = pathlib.Path(__file__).resolve().parents[2]
 if len(sys.argv) < 2:
     sys.exit(__doc__)
 nome = sys.argv[1]
-base = RAIZ / 'videos' / (sys.argv[2] if len(sys.argv) > 2 else 'onoda')
+base = RAIZ / 'videos' / (sys.argv[2] if len(sys.argv) > 2 else 'togo')
 dest = RAIZ / 'videos' / nome
 if dest.exists():
     sys.exit(f'já existe: {dest}')

@@ -83,6 +83,7 @@ Para usar, escreva `pose` (e `prop`) nas `acoes` do ROTEIRO, como as poses antig
 | M27 | **Correr** | `pose:'correndo'` (sem `walk`) | Passo 8 q (V06), joelho alto, inclinação de 7°, sobe e desce | Travelling lateral V17; poeira nos pés | ref 08 correr |
 | M28 | **Digitar ou escrever** | `pose:'digitando'` | Toques alternados a cada 3 q (V06) | Close na tela ou no papel | gesto de uso (regra 9) |
 | M29 | **Gags de corpo sem pose própria** | — | Pernas para fora do lixo chutando (ref 10), nadar com objeto (ref 12), entregar objeto deslizando a mão (`segurando`, V05), close de mão gigante (ref 10) | Pernas para cima e nadar precisam girar o cartão no 3D (ainda não estão no motor) | ref 10, ref 12, ref 06 |
+| M30 | **Pintar com pincel** | `pose:'pintando'` + `prop:'pincel'` | Braço estendido para o lado, sobe devagar e desce (ciclo de 0,9 s, V06), corpo acompanha; pode andar de lado (`vx`) junto da pincelada | Fachada, tanque, cerca | ciclo de esforço (regra 5) |
 
 ## C. Como usar no motor
 

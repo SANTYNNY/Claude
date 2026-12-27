@@ -9,7 +9,7 @@
      batendo (M19)          comendo (M20)        bebendo_caneca (M21)
      arremessando (M22)     binoculo (M23)       pendurado (M24)
      arrastando (M25)       atingido (M26)       correndo (M27)
-     digitando (M28)
+     digitando (M28)        pintando (M30, prop pincel)
    O objeto vem de `prop` (machado, marreta, martelo, pa, caixa, saco, balde,
    caneca, fruta, bola, chave_inglesa). Poses com final "1" ou de reação
    (golpe1, comendo, arremessando, atingido) rodam uma vez, contadas a partir
@@ -126,6 +126,10 @@ P.correndo=(c,t)=>{const f=fase(t+(c.ph||0),.5),m=Math.max(0,f),n=Math.max(0,-f)
  const legs=[[[236,592],[236+52*f,664-22*m],[226+44*f,744-30*m],[250+44*f,744-30*m]],[[276,592],[276-52*f,664-22*n],[266-44*f,744-30*n],[290-44*f,744-30*n]]];
  const Pk={R:[[336-32*f,506],[360-56*f,548-34*Math.abs(f)]],L:[[176+32*f,506],[166+56*f,548-34*Math.abs(f)]],fL:f>0,lean:.12,tilt:.04,drop:10*Math.abs(f),legs};
  return saida(mixP(Pk,Pk,0))};
+/* M30 pintar com pincel: braço estendido para o lado, sobe devagar e desce (V06), corpo acompanha */
+P.pintando=(c,t)=>{const f=fase(t+(c.ph||0),.9),y=470-60*f;
+ const Pk={R:[[392,y+10],[438,y-24]],L:[[214,480],[236,540]],lean:.04,tilt:.03*f,drop:4+4*Math.abs(f),legs:FIRME};
+ return saida(mixP(Pk,Pk,0),{k:c.prop||'pincel',x:Pk.R[1][0],y:Pk.R[1][1],ang:-1.05+.12*f})};
 P.digitando=(c,t)=>{const f=fase(t+(c.ph||0),.18);
  const Pk={R:[[352,500],[316,520-10*Math.max(0,f)]],L:[[176,500],[226,520-10*Math.max(0,-f)]],fR:1,fL:1,tilt:.06,lean:.03};return saida(mixP(Pk,Pk,0))};
 
@@ -138,7 +142,7 @@ pose=function(c,t){const f=P[c.pose];return f?f(c,t):poseBase(c,t)};
 if(typeof POSES!=='undefined')[['golpe','M13 Golpe (ciclo)'],['golpe1','M13 Golpe único'],['cavando','M14 Cavando'],['carregando','M15 Carregando no colo'],
  ['carregando_baixo','M16 Carregando a dois'],['empurrando','M17 Empurrando'],['girando','M18 Girando válvula'],['batendo','M19 Batendo/martelando'],
  ['comendo','M20 Comendo'],['bebendo_caneca','M21 Bebendo da caneca'],['arremessando','M22 Arremessando'],['binoculo','M23 Binóculo/luneta'],
- ['pendurado','M24 Pendurado'],['arrastando','M25 Arrastando'],['atingido','M26 Levando um golpe'],['correndo','M27 Correndo'],['digitando','M28 Digitando']].forEach(p=>{if(!POSES.some(q=>q[0]===p[0]))POSES.push(p)});
+ ['pendurado','M24 Pendurado'],['arrastando','M25 Arrastando'],['atingido','M26 Levando um golpe'],['correndo','M27 Correndo'],['digitando','M28 Digitando'],['pintando','M30 Pintando com pincel']].forEach(p=>{if(!POSES.some(q=>q[0]===p[0]))POSES.push(p)});
 
 /* ---------------- desenho dos objetos (coordenadas já no molde novo) ---------------- */
 const MA=(x,y)=>mA([x,y],1);
@@ -178,6 +182,8 @@ const PR={
   forma(g,[[p.x-8,p.y-8],[p.x+8,p.y-8],[p.x+8,p.y+8],[p.x-8,p.y+8]],'#2e2f33',4)},
  estrela(g,p){const k=p.k2||0,r=34+30*k;g.save();g.translate(p.x+20*k,p.y-16*k);g.rotate(k*.6);
   const pts=[];for(let i=0;i<16;i++){const a=i*Math.PI/8,rr=i%2?r*.45:r;pts.push([Math.cos(a)*rr,Math.sin(a)*rr])}forma(g,pts,'#fff3a8',5);g.restore()},
+ pincel(g,p){const a=p.ang??-1.2,tp=cabo(g,p.x,p.y,a,14,48,10,'#b07a44');g.translate(tp[0],tp[1]);g.rotate(a);
+  forma(g,[[0,-9],[10,-9],[10,9],[0,9]],'#9aa2aa',4);forma(g,[[10,-12],[34,-10],[40,0],[34,10],[10,12]],p.tinta||'#6a3a1a',5);return tp},
  nada(g,p){return[p.x,p.y]}};
 function maos(g,p){(p.maos||[]).forEach(m=>{const q=MA(m[0],m[1]);g.fillStyle=OL;g.beginPath();g.arc(q[0],q[1],HAND,0,7);g.fill()})}
 /* rastro do golpe: setor branco opaco entre o ângulo de antes e o de agora */

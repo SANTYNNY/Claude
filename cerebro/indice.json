@@ -1,6 +1,6 @@
 {
  "gerado_por": "7-motor/ferramentas/gerar_biblioteca_visual.py",
- "total": 407,
+ "total": 459,
  "itens": [
   {
    "codigo": "PER-arr-nina",
@@ -2787,6 +2787,17 @@
    ]
   },
   {
+   "codigo": "M30",
+   "tipo": "movimento",
+   "nome": "Pintar com pincel",
+   "descricao": "Pincelada sobe e desce (pose:'pintando', prop:'pincel') · Pintar o tanque (roteiro 50)",
+   "docs": [
+    "3-movimento/04-movimentos.md#A. Movimento dos personagens",
+    "3-movimento/10-acoes-do-corpo.md#B. Catálogo M13–M29"
+   ],
+   "imagens": []
+  },
+  {
    "codigo": "C01",
    "tipo": "câmera",
    "nome": "Empurrão lento (push-in)",
@@ -3438,14 +3449,46 @@
     "4-cenarios/05-cenarios.md#Guerra / Trincheiras (vídeo 02)"
    ],
    "imagens": [
-    "5-referencias/quadros-chave/02-arvore-1guerra/s10_m_f0964.jpg",
-    "4-cenarios/miniaturas/CEN-103N_cabine-noite.jpg",
-    "4-cenarios/miniaturas/CEN-103_cabine-do-aviao.jpg",
-    "4-cenarios/miniaturas/CEN-104_janela-em-corte.jpg",
-    "4-cenarios/miniaturas/CEN-109_banco-de-areia.jpg"
+    "5-referencias/quadros-chave/02-arvore-1guerra/s10_m_f0964.jpg"
    ],
    "referencia": "5-referencias/folhas-de-contato/02-arvore-1guerra/",
    "nota_imagem": "primeira imagem = quadro do vídeo ORIGINAL (referência principal); as outras = nossas peças do motor"
+  },
+  {
+   "codigo": "CEN-103",
+   "tipo": "cenário",
+   "nome": "Cabine do avião",
+   "descricao": "Casco curvo creme, janelinhas ovais com céu e nuvens lá fora, poltronas azuis com encosto branco, bagageiros, faixas de luz quente, luz de leitura, carpete azul com faixa dourada; a janela da passageira tem furinho, névoa e gelo (FX28) · Roteiro 28 (videos/aviao-janela)",
+   "docs": [
+    "4-cenarios/05-cenarios.md#Acrescentados para novos projetos (não vistos nas referências; seguem as mesmas regras)"
+   ],
+   "imagens": [
+    "4-cenarios/miniaturas/CEN-103_cabine-do-aviao.jpg"
+   ]
+  },
+  {
+   "codigo": "CEN-104",
+   "tipo": "cenário",
+   "nome": "Janela do avião em corte (explicação visual)",
+   "descricao": "Parede da fuselagem cortada (alumínio por fora, isolamento amarelo, forro creme), três camadas de acrílico com aros coloridos que se abrem em leque, furinho brilhando na do meio, setas vermelhas de pressão, bolinhas de ar, rachadura na camada de fora; céu com nuvens atrás · Roteiro 28",
+   "docs": [
+    "4-cenarios/05-cenarios.md#Acrescentados para novos projetos (não vistos nas referências; seguem as mesmas regras)"
+   ],
+   "imagens": [
+    "4-cenarios/miniaturas/CEN-104_janela-em-corte.jpg"
+   ]
+  },
+  {
+   "codigo": "CEN-109",
+   "tipo": "cenário",
+   "nome": "Banco de areia no rio",
+   "descricao": "Ilha de areia clara e vazia no meio do rio largo, sol forte, calor tremendo no ar, cobras secas na areia; depois mudas de bambu e árvores que crescem (V11) · Seca, deserto, recomeço, plantar · videos/floresta-jadav",
+   "docs": [
+    "4-cenarios/05-cenarios.md#Acrescentados para novos projetos (não vistos nas referências; seguem as mesmas regras)"
+   ],
+   "imagens": [
+    "4-cenarios/miniaturas/CEN-109_banco-de-areia.jpg"
+   ]
   },
   {
    "codigo": "CEN-11",
@@ -3457,16 +3500,82 @@
    ],
    "imagens": [
     "5-referencias/quadros-chave/02-arvore-1guerra/s05_m_f0787.jpg",
-    "4-cenarios/miniaturas/CEN-110_floresta-densa.jpg",
-    "4-cenarios/miniaturas/CEN-111_rio-de-barco.jpg",
-    "4-cenarios/miniaturas/CEN-112_tunel-da-mina.jpg",
-    "4-cenarios/miniaturas/CEN-113_abrigo-subterraneo.jpg",
-    "4-cenarios/miniaturas/CEN-114_deserto-torre-de-resgate.jpg",
-    "4-cenarios/miniaturas/CEN-119_corte-da-terra.jpg",
     "4-cenarios/miniaturas/CEN-11_trincheira.jpg"
    ],
    "referencia": "5-referencias/folhas-de-contato/02-arvore-1guerra/",
    "nota_imagem": "primeira imagem = quadro do vídeo ORIGINAL (referência principal); as outras = nossas peças do motor"
+  },
+  {
+   "codigo": "CEN-110",
+   "tipo": "cenário",
+   "nome": "Floresta densa (ilha no rio)",
+   "descricao": "Clareira dentro de copas instanciadas, bambuzais, árvores, raios de luz, moitas no primeiro plano; animais recortados 2D de 4 patas (elefante, rinoceronte, tigre, veado) que olham para a câmera · Natureza, selva, animais, ecologia · videos/floresta-jadav",
+   "docs": [
+    "4-cenarios/05-cenarios.md#Acrescentados para novos projetos (não vistos nas referências; seguem as mesmas regras)"
+   ],
+   "imagens": [
+    "4-cenarios/miniaturas/CEN-110_floresta-densa.jpg"
+   ]
+  },
+  {
+   "codigo": "CEN-111",
+   "tipo": "cenário",
+   "nome": "Rio de barco",
+   "descricao": "Barco de madeira com toldo laranja no rio, margem com mata e árvores, ilha de floresta ao fundo · Viagem de barco, rio, descoberta · videos/floresta-jadav",
+   "docs": [
+    "4-cenarios/05-cenarios.md#Acrescentados para novos projetos (não vistos nas referências; seguem as mesmas regras)"
+   ],
+   "imagens": [
+    "4-cenarios/miniaturas/CEN-111_rio-de-barco.jpg"
+   ]
+  },
+  {
+   "codigo": "CEN-112",
+   "tipo": "cenário",
+   "nome": "Túnel da mina",
+   "descricao": "Túnel de rocha com escoras de madeira a cada 2 m, trilhos e dormentes, vagonete enferrujado, lâmpadas quentes no teto, poeira em suspensão; desabamento com pedras caindo e entulho fechando o túnel (FX25) · Roteiro 32 (videos/mineiros)",
+   "docs": [
+    "4-cenarios/05-cenarios.md#Acrescentados para novos projetos (não vistos nas referências; seguem as mesmas regras)"
+   ],
+   "imagens": [
+    "4-cenarios/miniaturas/CEN-112_tunel-da-mina.jpg"
+   ]
+  },
+  {
+   "codigo": "CEN-113",
+   "tipo": "cenário",
+   "nome": "Abrigo subterrâneo",
+   "descricao": "Sala de rocha apertada, caixas de madeira, galões azuis, colchonetes coloridos, lanterna a pilha, latinha de atum com colher, copinho de leite e biscoito; a broca da sonda fura o teto com faíscas (FX26) · Roteiro 32",
+   "docs": [
+    "4-cenarios/05-cenarios.md#Acrescentados para novos projetos (não vistos nas referências; seguem as mesmas regras)"
+   ],
+   "imagens": [
+    "4-cenarios/miniaturas/CEN-113_abrigo-subterraneo.jpg"
+   ]
+  },
+  {
+   "codigo": "CEN-114",
+   "tipo": "cenário",
+   "nome": "Deserto com a torre de resgate (dia / noite)",
+   "descricao": "Areia com ondinhas, montanhas facetadas, torre de treliça amarela sobre o buraco, cápsula branca com faixas azuis, guincho, cerca, barracas e bandeiras coloridas genéricas, caminhão; à noite: céu azul-marinho estrelado, refletores, fogueiras e velinhas · Roteiro 32",
+   "docs": [
+    "4-cenarios/05-cenarios.md#Acrescentados para novos projetos (não vistos nas referências; seguem as mesmas regras)"
+   ],
+   "imagens": [
+    "4-cenarios/miniaturas/CEN-114_deserto-torre-de-resgate.jpg"
+   ]
+  },
+  {
+   "codigo": "CEN-119",
+   "tipo": "cenário",
+   "nome": "Corte da terra (explicação visual)",
+   "descricao": "Laje em corte com camadas de rocha, rampa em zigue-zague, o abrigo iluminado lá no fundo com 33 luzinhas, poço da sonda e poço do resgate com a cápsula subindo; superfície de areia e torre no alto · Roteiro 32",
+   "docs": [
+    "4-cenarios/05-cenarios.md#Acrescentados para novos projetos (não vistos nas referências; seguem as mesmas regras)"
+   ],
+   "imagens": [
+    "4-cenarios/miniaturas/CEN-119_corte-da-terra.jpg"
+   ]
   },
   {
    "codigo": "CEN-12",
@@ -3477,21 +3586,130 @@
     "4-cenarios/05-cenarios.md#Guerra / Trincheiras (vídeo 02)"
    ],
    "imagens": [
-    "5-referencias/quadros-chave/02-arvore-1guerra/s01_m_f0404.jpg",
-    "4-cenarios/miniaturas/CEN-120T_ceu-tempestade.jpg",
-    "4-cenarios/miniaturas/CEN-120_aviao-no-ceu.jpg",
-    "4-cenarios/miniaturas/CEN-121_vilarejo.jpg",
-    "4-cenarios/miniaturas/CEN-122_paredao.jpg",
-    "4-cenarios/miniaturas/CEN-123_caminho-aberto.jpg",
-    "4-cenarios/miniaturas/CEN-124_carro-na-rua.jpg",
-    "4-cenarios/miniaturas/CEN-125_para-brisa-em-corte.jpg",
-    "4-cenarios/miniaturas/CEN-126_olho-em-corte.jpg",
-    "4-cenarios/miniaturas/CEN-127_rua-com-bueiro.jpg",
-    "4-cenarios/miniaturas/CEN-128_bueiro-em-corte.jpg",
-    "4-cenarios/miniaturas/CEN-129_estacao-antiga.jpg"
+    "5-referencias/quadros-chave/02-arvore-1guerra/s01_m_f0404.jpg"
    ],
    "referencia": "5-referencias/folhas-de-contato/02-arvore-1guerra/",
    "nota_imagem": "primeira imagem = quadro do vídeo ORIGINAL (referência principal); as outras = nossas peças do motor"
+  },
+  {
+   "codigo": "CEN-120",
+   "tipo": "cenário",
+   "nome": "Avião no céu (dia / pôr do sol)",
+   "descricao": "Jato de passageiros genérico branco com faixa azul e cauda azul (sem logo), nuvens 3D fofas passando, mar lá embaixo, névoa de distância; versão de pôr do sol com céu rosa e luz laranja · Roteiro 28",
+   "docs": [
+    "4-cenarios/05-cenarios.md#Acrescentados para novos projetos (não vistos nas referências; seguem as mesmas regras)"
+   ],
+   "imagens": [
+    "4-cenarios/miniaturas/CEN-120_aviao-no-ceu.jpg"
+   ]
+  },
+  {
+   "codigo": "CEN-121",
+   "tipo": "cenário",
+   "nome": "Vilarejo ao pé da montanha",
+   "descricao": "Casinhas de barro com telhado de palha cônico, árvores redondas, chão de terra clara, a montanha de rocha enorme atrás · Vida no campo, vilarejo, Índia rural · videos/homem-montanha",
+   "docs": [
+    "4-cenarios/05-cenarios.md#Acrescentados para novos projetos (não vistos nas referências; seguem as mesmas regras)"
+   ],
+   "imagens": [
+    "4-cenarios/miniaturas/CEN-121_vilarejo.jpg"
+   ]
+  },
+  {
+   "codigo": "CEN-122",
+   "tipo": "cenário",
+   "nome": "Paredão de rocha (o corredor sendo aberto)",
+   "descricao": "Duas metades de rocha rachada com o corredor no meio e o tampão de pedra que recua a cada fase (abre(k)), lascas e faíscas a cada martelada, sol, chuva e noite · Esforço, persistência, trabalho braçal · videos/homem-montanha",
+   "docs": [
+    "4-cenarios/05-cenarios.md#Acrescentados para novos projetos (não vistos nas referências; seguem as mesmas regras)"
+   ],
+   "imagens": [
+    "4-cenarios/miniaturas/CEN-122_paredao.jpg"
+   ]
+  },
+  {
+   "codigo": "CEN-123",
+   "tipo": "cenário",
+   "nome": "Caminho aberto na montanha",
+   "descricao": "O corredor livre de ponta a ponta com a cidade de prédios claros do outro lado, poeira assentando, pessoas passando · Conquista, final feliz, ponte entre lugares · videos/homem-montanha",
+   "docs": [
+    "4-cenarios/05-cenarios.md#Acrescentados para novos projetos (não vistos nas referências; seguem as mesmas regras)"
+   ],
+   "imagens": [
+    "4-cenarios/miniaturas/CEN-123_caminho-aberto.jpg"
+   ]
+  },
+  {
+   "codigo": "CEN-124",
+   "tipo": "cenário",
+   "nome": "Carro na rua",
+   "descricao": "Carro compacto genérico azul (sem logo) com a borda do para-brisa pontilhada, rua com faixa amarela, casas baixas, árvores, sol forte com brilho · Carros, trânsito, dia a dia · videos/vidro-carro",
+   "docs": [
+    "4-cenarios/05-cenarios.md#Acrescentados para novos projetos (não vistos nas referências; seguem as mesmas regras)"
+   ],
+   "imagens": [
+    "4-cenarios/miniaturas/CEN-124_carro-na-rua.jpg"
+   ]
+  },
+  {
+   "codigo": "CEN-125",
+   "tipo": "cenário",
+   "nome": "Para-brisa em corte (explicação visual)",
+   "descricao": "Painel de vidro grande sobre fundo creme quente com luzes, cordão de cola amarelo na borda, faixa preta, bolinhas pretas que diminuem em degradê, raios de sol com setas, calor vermelho na borda · Carro, sol, materiais, \"por que tem isso\" · videos/vidro-carro",
+   "docs": [
+    "4-cenarios/05-cenarios.md#Acrescentados para novos projetos (não vistos nas referências; seguem as mesmas regras)"
+   ],
+   "imagens": [
+    "4-cenarios/miniaturas/CEN-125_para-brisa-em-corte.jpg"
+   ]
+  },
+  {
+   "codigo": "CEN-126",
+   "tipo": "cenário",
+   "nome": "Olho em corte (explicação visual)",
+   "descricao": "Globo ocular grande branco com veias, íris laranja com raios, pupila que dilata e encolhe (V04), brilho da córnea, céu azul de estrelas ao fundo, lâmpada que acende e apaga · Visão, adaptação ao escuro, corpo humano · videos/aviao-luzes",
+   "docs": [
+    "4-cenarios/05-cenarios.md#Acrescentados para novos projetos (não vistos nas referências; seguem as mesmas regras)"
+   ],
+   "imagens": [
+    "4-cenarios/miniaturas/CEN-126_olho-em-corte.jpg"
+   ]
+  },
+  {
+   "codigo": "CEN-127",
+   "tipo": "cenário",
+   "nome": "Rua com bueiro",
+   "descricao": "Asfalto com faixa amarela, calçada, cones laranja, prédios com janelas, árvores, poste; tampa redonda de ferro com desenho radial e o aro no chão; poça que reflete · Cidade, obras, trânsito, engenharia · videos/bueiro-redondo",
+   "docs": [
+    "4-cenarios/05-cenarios.md#Acrescentados para novos projetos (não vistos nas referências; seguem as mesmas regras)"
+   ],
+   "imagens": [
+    "4-cenarios/miniaturas/CEN-127_rua-com-bueiro.jpg"
+   ]
+  },
+  {
+   "codigo": "CEN-128",
+   "tipo": "cenário",
+   "nome": "Bueiro em corte",
+   "descricao": "O buraco visto de lado: paredes de tijolo e terra, escada de ferro, o trabalhador lá embaixo olhando para cima, a boca do bueiro no alto com a tampa · Obras, esgoto, poço, buraco · videos/bueiro-redondo",
+   "docs": [
+    "4-cenarios/05-cenarios.md#Acrescentados para novos projetos (não vistos nas referências; seguem as mesmas regras)"
+   ],
+   "imagens": [
+    "4-cenarios/miniaturas/CEN-128_bueiro-em-corte.jpg"
+   ]
+  },
+  {
+   "codigo": "CEN-129",
+   "tipo": "cenário",
+   "nome": "Estação de trem antiga",
+   "descricao": "Plataforma de tábuas com faixa amarela, trilhos, trem a vapor de época genérico (verde, sem nome) com fumaça, cobertura com colunas e lampiões, parede de tijolo com janelas, banco, relógio sem números; variações de sol, chuva e neve · Viagem, espera, época antiga, despedida · videos/hachiko",
+   "docs": [
+    "4-cenarios/05-cenarios.md#Acrescentados para novos projetos (não vistos nas referências; seguem as mesmas regras)"
+   ],
+   "imagens": [
+    "4-cenarios/miniaturas/CEN-129_estacao-antiga.jpg"
+   ]
   },
   {
    "codigo": "CEN-13",
@@ -3503,21 +3721,131 @@
    ],
    "imagens": [
     "5-referencias/quadros-chave/02-arvore-1guerra/s11_m_f1112.jpg",
-    "4-cenarios/miniaturas/CEN-130_praca-da-estacao.jpg",
-    "4-cenarios/miniaturas/CEN-131_floresta-amazonica.jpg",
-    "4-cenarios/miniaturas/CEN-132_rio-na-selva.jpg",
-    "4-cenarios/miniaturas/CEN-133_rua-japonesa-anos-40.jpg",
-    "4-cenarios/miniaturas/CEN-134_trem-por-dentro.jpg",
-    "4-cenarios/miniaturas/CEN-135_escritorio-fabrica.jpg",
-    "4-cenarios/miniaturas/CEN-136_jardim-em-paz.jpg",
-    "4-cenarios/miniaturas/CEN-137_sala-de-aula.jpg",
-    "4-cenarios/miniaturas/CEN-138_garganta-em-corte.jpg",
-    "4-cenarios/miniaturas/CEN-139_mar-tempestade.jpg",
     "4-cenarios/miniaturas/CEN-13_gabinete-dia.jpg",
     "4-cenarios/miniaturas/CEN-13_gabinete-noite.jpg"
    ],
    "referencia": "5-referencias/folhas-de-contato/02-arvore-1guerra/",
    "nota_imagem": "primeira imagem = quadro do vídeo ORIGINAL (referência principal); as outras = nossas peças do motor"
+  },
+  {
+   "codigo": "CEN-130",
+   "tipo": "cenário",
+   "nome": "Praça da estação",
+   "descricao": "Praça de pedra na frente da fachada de tijolo com relógio sem números, prédios, cerejeiras floridas, canteiros, postes; pedestal com a estátua de bronze do cachorro; luz dourada de fim de tarde · Homenagem, memória, final emocionante · videos/hachiko",
+   "docs": [
+    "4-cenarios/05-cenarios.md#Acrescentados para novos projetos (não vistos nas referências; seguem as mesmas regras)"
+   ],
+   "imagens": [
+    "4-cenarios/miniaturas/CEN-130_praca-da-estacao.jpg"
+   ]
+  },
+  {
+   "codigo": "CEN-131",
+   "tipo": "cenário",
+   "nome": "Floresta amazônica",
+   "descricao": "Árvores gigantes com sapopemas (raízes em tábua) e cipós, folhas enormes, bambus, copas altas, riacho que brilha, raios de luz verde, borboletas azuis · Selva, sobrevivência, natureza · videos/juliane-selva",
+   "docs": [
+    "4-cenarios/05-cenarios.md#Acrescentados para novos projetos (não vistos nas referências; seguem as mesmas regras)"
+   ],
+   "imagens": [
+    "4-cenarios/miniaturas/CEN-131_floresta-amazonica.jpg"
+   ]
+  },
+  {
+   "codigo": "CEN-132",
+   "tipo": "cenário",
+   "nome": "Rio na selva",
+   "descricao": "Rio marrom largo, margens de areia e mata dos dois lados, troncos caídos, barco de madeira e cabana de palafita na curva; ondinhas de quem nada; versão noite e alvorada · Viagem pela selva, resgate, rio · videos/juliane-selva",
+   "docs": [
+    "4-cenarios/05-cenarios.md#Acrescentados para novos projetos (não vistos nas referências; seguem as mesmas regras)"
+   ],
+   "imagens": [
+    "4-cenarios/miniaturas/CEN-132_rio-na-selva.jpg"
+   ]
+  },
+  {
+   "codigo": "CEN-133",
+   "tipo": "cenário",
+   "nome": "Rua de cidade japonesa dos anos 40",
+   "descricao": "Rua de terra com trilhos de bonde, casas de madeira com portas de papel (shoji) e telhado escuro, postes de madeira, bondinho genérico amarelo e verde, árvores, céu azul de verão; versão coberta de poeira · Época antiga, Japão, cidade histórica · videos/duas-bombas",
+   "docs": [
+    "4-cenarios/05-cenarios.md#Acrescentados para novos projetos (não vistos nas referências; seguem as mesmas regras)"
+   ],
+   "imagens": [
+    "4-cenarios/miniaturas/CEN-133_rua-japonesa-anos-40.jpg"
+   ]
+  },
+  {
+   "codigo": "CEN-134",
+   "tipo": "cenário",
+   "nome": "Trem de época por dentro",
+   "descricao": "Vagão com bancos de madeira, paredes verdes, janelas com a paisagem passando (campos e montanhas), luminárias quentes · Viagem, volta para casa, época antiga · videos/duas-bombas",
+   "docs": [
+    "4-cenarios/05-cenarios.md#Acrescentados para novos projetos (não vistos nas referências; seguem as mesmas regras)"
+   ],
+   "imagens": [
+    "4-cenarios/miniaturas/CEN-134_trem-por-dentro.jpg"
+   ]
+  },
+  {
+   "codigo": "CEN-135",
+   "tipo": "cenário",
+   "nome": "Escritório da fábrica",
+   "descricao": "Mesa de madeira com planta de navio azul e rolo de papel, estantes de livros, planta, janela grande para o porto que pode estourar em branco · Trabalho, escritório antigo, reunião · videos/duas-bombas",
+   "docs": [
+    "4-cenarios/05-cenarios.md#Acrescentados para novos projetos (não vistos nas referências; seguem as mesmas regras)"
+   ],
+   "imagens": [
+    "4-cenarios/miniaturas/CEN-135_escritorio-fabrica.jpg"
+   ]
+  },
+  {
+   "codigo": "CEN-136",
+   "tipo": "cenário",
+   "nome": "Jardim em paz",
+   "descricao": "Gramado com trilha de terra, cerejeiras floridas, sino de templo genérico, banco, pétalas caindo e pombas que voam, luz dourada · Paz, memória, final reflexivo · videos/duas-bombas",
+   "docs": [
+    "4-cenarios/05-cenarios.md#Acrescentados para novos projetos (não vistos nas referências; seguem as mesmas regras)"
+   ],
+   "imagens": [
+    "4-cenarios/miniaturas/CEN-136_jardim-em-paz.jpg"
+   ]
+  },
+  {
+   "codigo": "CEN-137",
+   "tipo": "cenário",
+   "nome": "Sala de aula",
+   "descricao": "Piso de taco, parede creme com barra verde, lousa verde com desenhos geométricos (sem letras), relógio sem números, janelas com sol recortado no chão, estante de livros coloridos, plantas, carteiras de madeira em fileiras, mochilas; caneta 3D (corpo transparente, carga azul, tampa com furinho) na carteira · Escola, crianças, objetos do dia a dia · videos/caneta-tampa",
+   "docs": [
+    "4-cenarios/05-cenarios.md#Acrescentados para novos projetos (não vistos nas referências; seguem as mesmas regras)"
+   ],
+   "imagens": [
+    "4-cenarios/miniaturas/CEN-137_sala-de-aula.jpg"
+   ]
+  },
+  {
+   "codigo": "CEN-138",
+   "tipo": "cenário",
+   "nome": "Garganta em corte (explicação visual)",
+   "descricao": "Meia-cana rosa com anéis claros (cartunesca, nada assustador), fundo azul com pontinhos de luz, tampa grande caindo, bolinhas brancas de ar que param ou passam pelo furo · Corpo humano, respiração, engasgo · videos/caneta-tampa",
+   "docs": [
+    "4-cenarios/05-cenarios.md#Acrescentados para novos projetos (não vistos nas referências; seguem as mesmas regras)"
+   ],
+   "imagens": [
+    "4-cenarios/miniaturas/CEN-138_garganta-em-corte.jpg"
+   ]
+  },
+  {
+   "codigo": "CEN-139",
+   "tipo": "cenário",
+   "nome": "Mar em tempestade à noite",
+   "descricao": "Ondas 3D enormes (malha animada, onda gigante que passa), chuva, raios com clarão, céu roxo escuro; rebocador genérico laranja e branco (sem nome) que balança e vira · Naufrágio, tempestade, pesca, navegação · videos/fundo-do-mar",
+   "docs": [
+    "4-cenarios/05-cenarios.md#Acrescentados para novos projetos (não vistos nas referências; seguem as mesmas regras)"
+   ],
+   "imagens": [
+    "4-cenarios/miniaturas/CEN-139_mar-tempestade.jpg"
+   ]
   },
   {
    "codigo": "CEN-14",
@@ -3527,19 +3855,128 @@
    "docs": [
     "4-cenarios/05-cenarios.md#Guerra / Trincheiras (vídeo 02)"
    ],
-   "imagens": [
-    "4-cenarios/miniaturas/CEN-140_cabine-afundada.jpg",
-    "4-cenarios/miniaturas/CEN-141_fundo-do-mar.jpg",
-    "4-cenarios/miniaturas/CEN-142_sala-de-alerta.jpg",
-    "4-cenarios/miniaturas/CEN-143_terra-do-espaco.jpg",
-    "4-cenarios/miniaturas/CEN-144_vitrine.jpg",
-    "4-cenarios/miniaturas/CEN-145_amanhecer-no-mar.jpg",
-    "4-cenarios/miniaturas/CEN-146_aviao-em-raio-x.jpg",
-    "4-cenarios/miniaturas/CEN-147_laboratorio-de-testes.jpg",
-    "4-cenarios/miniaturas/CEN-148_trincheira-no-inverno.jpg",
-    "4-cenarios/miniaturas/CEN-149_terra-de-ninguem-com-neve.jpg"
-   ],
+   "imagens": [],
    "referencia": "5-referencias/folhas-de-contato/02-arvore-1guerra/"
+  },
+  {
+   "codigo": "CEN-140",
+   "tipo": "cenário",
+   "nome": "Cabine afundada",
+   "descricao": "Cabine de barco de ponta-cabeça, água azul subindo até quase o teto (nível animado), bolha de ar prateada no canto, bolhas subindo, luz fraca e lanterna que se aproxima · Preso embaixo d'água, resgate, submarino · videos/fundo-do-mar",
+   "docs": [
+    "4-cenarios/05-cenarios.md#Acrescentados para novos projetos (não vistos nas referências; seguem as mesmas regras)"
+   ],
+   "imagens": [
+    "4-cenarios/miniaturas/CEN-140_cabine-afundada.jpg"
+   ]
+  },
+  {
+   "codigo": "CEN-141",
+   "tipo": "cenário",
+   "nome": "Fundo do mar",
+   "descricao": "Barco deitado na areia, cáusticas de luz no chão, raios de luz lá de cima, peixes, algas, névoa azul; o mergulhador com capacete amarelo e lanterna · Mar, mergulho, naufrágio, vida marinha · videos/fundo-do-mar",
+   "docs": [
+    "4-cenarios/05-cenarios.md#Acrescentados para novos projetos (não vistos nas referências; seguem as mesmas regras)"
+   ],
+   "imagens": [
+    "4-cenarios/miniaturas/CEN-141_fundo-do-mar.jpg"
+   ]
+  },
+  {
+   "codigo": "CEN-142",
+   "tipo": "cenário",
+   "nome": "Sala de alerta",
+   "descricao": "Telão com mapa do mundo sem fronteiras nem nomes (pontos e setas animados), mesas com painéis de botões que piscam, monitor de radar verde, telefone vermelho, relógio sem números, sirenes; luz azul calma que vira vermelha piscando · Guerra fria, emergência, controle, tensão · videos/petrov-alarme",
+   "docs": [
+    "4-cenarios/05-cenarios.md#Acrescentados para novos projetos (não vistos nas referências; seguem as mesmas regras)"
+   ],
+   "imagens": [
+    "4-cenarios/miniaturas/CEN-142_sala-de-alerta.jpg"
+   ]
+  },
+  {
+   "codigo": "CEN-143",
+   "tipo": "cenário",
+   "nome": "Terra vista do espaço",
+   "descricao": "Planeta com continentes genéricos e atmosfera azul, estrelas, sol forte, satélite genérico dourado com painéis azuis; raios de sol que batem nas nuvens e refletem no satélite · Espaço, satélites, explicação científica · videos/petrov-alarme",
+   "docs": [
+    "4-cenarios/05-cenarios.md#Acrescentados para novos projetos (não vistos nas referências; seguem as mesmas regras)"
+   ],
+   "imagens": [
+    "4-cenarios/miniaturas/CEN-143_terra-do-espaco.jpg"
+   ]
+  },
+  {
+   "codigo": "CEN-144",
+   "tipo": "cenário",
+   "nome": "Vitrine de objetos girando",
+   "descricao": "Pedestal branco, fundo azul escuro com luzes coloridas desfocadas, holofote; objetos (aqui tampas de todas as cores) girando e flutuando · Mostrar \"todos os modelos\", regra que vale para todos · videos/caneta-tampa",
+   "docs": [
+    "4-cenarios/05-cenarios.md#Acrescentados para novos projetos (não vistos nas referências; seguem as mesmas regras)"
+   ],
+   "imagens": [
+    "4-cenarios/miniaturas/CEN-144_vitrine.jpg"
+   ]
+  },
+  {
+   "codigo": "CEN-145",
+   "tipo": "cenário",
+   "nome": "Amanhecer no mar",
+   "descricao": "Mar calmo com sol nascendo no horizonte, céu rosa e laranja, reflexo dourado na água · Final feliz, resgate, recomeço · videos/fundo-do-mar",
+   "docs": [
+    "4-cenarios/05-cenarios.md#Acrescentados para novos projetos (não vistos nas referências; seguem as mesmas regras)"
+   ],
+   "imagens": [
+    "4-cenarios/miniaturas/CEN-145_amanhecer-no-mar.jpg"
+   ]
+  },
+  {
+   "codigo": "CEN-146",
+   "tipo": "cenário",
+   "nome": "Avião em raio-x",
+   "descricao": "Jato de passageiros genérico com a fuselagem transparente azulada, as duas caixas laranja brilhando na cauda, anéis de leitura e pulsos de dados saindo delas · Explicar o que tem dentro de uma máquina, onde fica uma peça · videos/caixa-preta",
+   "docs": [
+    "4-cenarios/05-cenarios.md#Acrescentados para novos projetos (não vistos nas referências; seguem as mesmas regras)"
+   ],
+   "imagens": [
+    "4-cenarios/miniaturas/CEN-146_aviao-em-raio-x.jpg"
+   ]
+  },
+  {
+   "codigo": "CEN-147",
+   "tipo": "cenário",
+   "nome": "Laboratório de testes",
+   "descricao": "Sala de azulejos azuis com faixas amarelas e pretas, pedestal branco giratório, canhão de ar com placa de aço, forno com chamas por trás de vidro, tanque de água, luz de estúdio · Testes de resistência, ciência, como algo é feito · videos/caixa-preta",
+   "docs": [
+    "4-cenarios/05-cenarios.md#Acrescentados para novos projetos (não vistos nas referências; seguem as mesmas regras)"
+   ],
+   "imagens": [
+    "4-cenarios/miniaturas/CEN-147_laboratorio-de-testes.jpg"
+   ]
+  },
+  {
+   "codigo": "CEN-148",
+   "tipo": "cenário",
+   "nome": "Trincheira no inverno (noite)",
+   "descricao": "Duas trincheiras frente a frente: chão de tábuas, parapeito de lama com duas fileiras de sacos de areia com neve, escoras de madeira, lanternas quentes, arame farpado e árvores peladas na terra de ninguém, neve caindo, céu estrelado; velinhas e arvorezinhas que acendem no parapeito do outro lado (sem bandeiras nem insígnias) · Guerra (sem violência), Natal, espera, frio · videos/tregua-natal",
+   "docs": [
+    "4-cenarios/05-cenarios.md#Acrescentados para novos projetos (não vistos nas referências; seguem as mesmas regras)"
+   ],
+   "imagens": [
+    "4-cenarios/miniaturas/CEN-148_trincheira-no-inverno.jpg"
+   ]
+  },
+  {
+   "codigo": "CEN-149",
+   "tipo": "cenário",
+   "nome": "Terra de ninguém com neve (dia)",
+   "descricao": "O mesmo lugar da CEN-148 de dia: neve branca no meio, as duas trincheiras ao fundo, arame farpado, árvores peladas, céu azul; bola de couro antiga · Encontro, trégua, futebol, paz · videos/tregua-natal",
+   "docs": [
+    "4-cenarios/05-cenarios.md#Acrescentados para novos projetos (não vistos nas referências; seguem as mesmas regras)"
+   ],
+   "imagens": [
+    "4-cenarios/miniaturas/CEN-149_terra-de-ninguem-com-neve.jpg"
+   ]
   },
   {
    "codigo": "CEN-15",
@@ -3550,16 +3987,94 @@
     "4-cenarios/05-cenarios.md#Guerra / Trincheiras (vídeo 02)"
    ],
    "imagens": [
-    "5-referencias/quadros-chave/02-arvore-1guerra/s29_m_f1729.jpg",
-    "4-cenarios/miniaturas/CEN-150_cidadezinha-gelada.jpg",
-    "4-cenarios/miniaturas/CEN-151_mar-congelado.jpg",
-    "4-cenarios/miniaturas/CEN-152_pele-em-corte.jpg",
-    "4-cenarios/miniaturas/CEN-153_rua-de-inverno.jpg",
-    "4-cenarios/miniaturas/CEN-154_sala-de-aula-com-mapa.jpg",
-    "4-cenarios/miniaturas/CEN-155_campo-de-destrocos.jpg"
+    "5-referencias/quadros-chave/02-arvore-1guerra/s29_m_f1729.jpg"
    ],
    "referencia": "5-referencias/folhas-de-contato/02-arvore-1guerra/",
    "nota_imagem": "primeira imagem = quadro do vídeo ORIGINAL (referência principal); as outras = nossas peças do motor"
+  },
+  {
+   "codigo": "CEN-150",
+   "tipo": "cenário",
+   "nome": "Cidadezinha gelada",
+   "descricao": "Casas de madeira com telhado de neve, janelas amarelas acesas, chaminés com fumaça, pinheiros com neve, nevasca à noite ou amanhecer rosado; avião antigo de duas asas coberto de gelo · Inverno extremo, cidade isolada, Alasca, chegada · videos/togo",
+   "docs": [
+    "4-cenarios/05-cenarios.md#Acrescentados para novos projetos (não vistos nas referências; seguem as mesmas regras)"
+   ],
+   "imagens": [
+    "4-cenarios/miniaturas/CEN-150_cidadezinha-gelada.jpg"
+   ]
+  },
+  {
+   "codigo": "CEN-151",
+   "tipo": "cenário",
+   "nome": "Mar congelado e trilha de neve",
+   "descricao": "Mar congelado azul-gelo com blocos de gelo, céu cinza-escuro, vento levantando neve, rachaduras que se abrem e água escura; e a trilha de neve entre pinheiros, de dia ou de noite com aurora verde e lilás · Viagem perigosa, trenó, corrida, coragem · videos/togo",
+   "docs": [
+    "4-cenarios/05-cenarios.md#Acrescentados para novos projetos (não vistos nas referências; seguem as mesmas regras)"
+   ],
+   "imagens": [
+    "4-cenarios/miniaturas/CEN-151_mar-congelado.jpg"
+   ]
+  },
+  {
+   "codigo": "CEN-152",
+   "tipo": "cenário",
+   "nome": "Pele em corte (arrepio)",
+   "descricao": "A pele vista por dentro, gigante: superfície bege com poros e pelinhos de madeira saindo, camada rosa com vasinhos e o músculo eretor de cada pelo (rampa rosa) que encolhe e levanta o pelo (V04); bolhas de ar quente ficam presas entre os pelos em pé · Corpo humano por dentro, explicação de reflexo, pele, cabelo · videos/arrepio",
+   "docs": [
+    "4-cenarios/05-cenarios.md#Acrescentados para novos projetos (não vistos nas referências; seguem as mesmas regras)"
+   ],
+   "imagens": [
+    "4-cenarios/miniaturas/CEN-152_pele-em-corte.jpg"
+   ]
+  },
+  {
+   "codigo": "CEN-153",
+   "tipo": "cenário",
+   "nome": "Rua de inverno",
+   "descricao": "Calçada com neve fina, casinhas claras ao fundo, árvore pelada, folhas secas voando com o vento e bafo saindo da boca (vento) · Frio, inverno, rua de bairro, passagem de tempo · videos/arrepio",
+   "docs": [
+    "4-cenarios/05-cenarios.md#Acrescentados para novos projetos (não vistos nas referências; seguem as mesmas regras)"
+   ],
+   "imagens": [
+    "4-cenarios/miniaturas/CEN-153_rua-de-inverno.jpg"
+   ]
+  },
+  {
+   "codigo": "CEN-154",
+   "tipo": "cenário",
+   "nome": "Sala de aula com mapa",
+   "descricao": "Lousa verde, mapa-múndi de pano sem nomes que pode esticar (rota reta vira curva), globo com calota de gelo, barbante vermelho esticado entre dois pontos, carteiras · Geografia, explicação de mapa, escola, rotas · videos/aviao-rota",
+   "docs": [
+    "4-cenarios/05-cenarios.md#Acrescentados para novos projetos (não vistos nas referências; seguem as mesmas regras)"
+   ],
+   "imagens": [
+    "4-cenarios/miniaturas/CEN-154_sala-de-aula-com-mapa.jpg"
+   ]
+  },
+  {
+   "codigo": "CEN-155",
+   "tipo": "cenário",
+   "nome": "Campo de destroços",
+   "descricao": "Chão escuro com pedaços de avião genéricos espalhados, fumaça subindo, céu de fim de tarde, lanterna de busca e o brilho laranja da caixa achada no meio · Busca, investigação, depois de um acidente (sem vítimas) · videos/caixa-preta",
+   "docs": [
+    "4-cenarios/05-cenarios.md#Acrescentados para novos projetos (não vistos nas referências; seguem as mesmas regras)"
+   ],
+   "imagens": [
+    "4-cenarios/miniaturas/CEN-155_campo-de-destrocos.jpg"
+   ]
+  },
+  {
+   "codigo": "CEN-159",
+   "tipo": "cenário",
+   "nome": "Bairro do porto em 1919",
+   "descricao": "Rua de paralelepípedo molhado que espelha, prédios de tijolo de 3 andares com toldos, trilho de trem elevado de ferro, postes a gás, barris, carroça, neve suja na beira da calçada, porto com veleiro ao fundo e o tanque gigante de aço rebitado (cinza, depois pintado de marrom) com escorridos brilhantes; sol baixo de inverno · História real em cidade antiga, porto, indústria, começo do século XX · v",
+   "docs": [
+    "4-cenarios/05-cenarios.md#Acrescentados para novos projetos (não vistos nas referências; seguem as mesmas regras)"
+   ],
+   "imagens": [
+    "4-cenarios/miniaturas/CEN-159_bairro-do-porto-1919.jpg"
+   ]
   },
   {
    "codigo": "CEN-16",
@@ -3574,6 +4089,30 @@
    ],
    "referencia": "5-referencias/folhas-de-contato/03-espinho-volante/",
    "nota_imagem": "primeira imagem = quadro do vídeo ORIGINAL (referência principal); as outras = nossas peças do motor"
+  },
+  {
+   "codigo": "CEN-160",
+   "tipo": "cenário",
+   "nome": "Rua coberta de melaço",
+   "descricao": "O mesmo bairro com a calda marrom-escura até a canela, montes brilhantes, tábuas e ferro torto saindo, chapas do tanque espalhadas, carroça virada, trilho caído e vapor do frio subindo · Depois do desastre, enchente, lama, silêncio · videos/melaco",
+   "docs": [
+    "4-cenarios/05-cenarios.md#Acrescentados para novos projetos (não vistos nas referências; seguem as mesmas regras)"
+   ],
+   "imagens": [
+    "4-cenarios/miniaturas/CEN-160_rua-coberta-de-melaco.jpg"
+   ]
+  },
+  {
+   "codigo": "CEN-161",
+   "tipo": "cenário",
+   "nome": "Tribunal antigo",
+   "descricao": "Madeira escura, mesa alta do juiz sobre estrado, grade de madeira, bancos do público, janelas altas com feixes de luz quente e poeira no ar, relógio redondo, lustres · Julgamento, culpa, decisão, sentença · videos/melaco",
+   "docs": [
+    "4-cenarios/05-cenarios.md#Acrescentados para novos projetos (não vistos nas referências; seguem as mesmas regras)"
+   ],
+   "imagens": [
+    "4-cenarios/miniaturas/CEN-161_tribunal-antigo.jpg"
+   ]
   },
   {
    "codigo": "CEN-17",
@@ -4673,6 +5212,36 @@
    "tipo": "efeito",
    "nome": "Gelo rachando e revezamento",
    "descricao": "Rachaduras escuras se abrem em sequência embaixo do time (V04, tremor) e a água escura cresce (V05); a caixa voa de um trenó para o outro em arco (V05) · Perigo, travessia, revezamento, entrega",
+   "docs": [
+    "4-cenarios/06-objetos-e-elementos.md#Efeitos (VFX)"
+   ],
+   "imagens": []
+  },
+  {
+   "codigo": "FX48",
+   "tipo": "efeito",
+   "nome": "Onda de melaço",
+   "descricao": "Parede marrom-escura muito brilhante (perfil que sobe e enrola na crista), espuma dourada na crista, gotas voando à frente e calda lisa atrás; avança pela rua (V05/V08, ou na curva da câmera no travelling) · Enchente, onda, desastre, algo viscoso que avança",
+   "docs": [
+    "4-cenarios/06-objetos-e-elementos.md#Efeitos (VFX)"
+   ],
+   "imagens": []
+  },
+  {
+   "codigo": "FX49",
+   "tipo": "efeito",
+   "nome": "Rebites estourando",
+   "descricao": "Clarões quentes em fila subindo a chapa do tanque (V08), lascas de ferro voando com gravidade e tremor de câmera · Estouro, pressão, estrutura que cede",
+   "docs": [
+    "4-cenarios/06-objetos-e-elementos.md#Efeitos (VFX)"
+   ],
+   "imagens": []
+  },
+  {
+   "codigo": "FX50",
+   "tipo": "efeito",
+   "nome": "Gota escorrendo",
+   "descricao": "Fio grosso e brilhante descendo pela chapa com a gota na ponta (V06 devagar); a colherada em câmera lenta usa o mesmo fio · Vazamento, líquido grosso, calda, mel",
    "docs": [
     "4-cenarios/06-objetos-e-elementos.md#Efeitos (VFX)"
    ],

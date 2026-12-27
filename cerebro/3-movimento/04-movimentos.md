@@ -35,6 +35,7 @@ Os bonecos são "recortes" (cut-out): o corpo inteiro é um cartão que **desliz
 | M27 | **Correr** | Passo de 8 quadros, joelho alto, inclinado (`pose:'correndo'`) | Correr para o mar (ref 08) |
 | M28 | **Digitar/escrever** | Toques alternados (`pose:'digitando'`) | Escritório |
 | M29 | **Gags de corpo** | Pernas para fora do lixo, nadar com objeto, close de mão gigante | Ref 10, 12 |
+| M30 | **Pintar com pincel** | Pincelada sobe e desce (`pose:'pintando'`, `prop:'pincel'`) | Pintar o tanque (roteiro 50) |
 
 Detalhes medidos quadro a quadro, tempos e uso no motor de M13–M29: `10-acoes-do-corpo.md` (código `7-motor/acoes-corpo.js`).
 

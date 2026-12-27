@@ -12,6 +12,9 @@ Todas vêm da Poly Haven (polyhaven.com), com licença **CC0**: domínio públic
 | neve | snow_02 | neve pisada |
 | pedra | rock_05 | pedras, rochas, muros de pedra |
 | asfalto | asphalt_02 | rua, pátio |
+| paralelepipedo | cobblestone_floor_04 | rua antiga de pedra, cais, praça |
+| tijolo | red_brick_03 | casas e armazéns de tijolo |
+| aco | rusty_metal_02 | tanque, chapa rebitada, ferro velho, trilho |
 
 **Regra:** a textura de foto vai só **sobre objetos 3D do cenário**. Nunca use uma foto como fundo chapado, e nunca coloque textura de foto nos personagens, que continuam 2D chapados.
 
