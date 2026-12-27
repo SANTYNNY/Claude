@@ -83,3 +83,7 @@ Todos os objetos são **3D** (não desenhados), com materiais simples e brilhant
 | FX48 | **Onda de melaço** | Parede marrom-escura muito brilhante (perfil que sobe e enrola na crista), espuma dourada na crista, gotas voando à frente e calda lisa atrás; avança pela rua (V05/V08, ou na curva da câmera no travelling) | Enchente, onda, desastre, algo viscoso que avança |
 | FX49 | **Rebites estourando** | Clarões quentes em fila subindo a chapa do tanque (V08), lascas de ferro voando com gravidade e tremor de câmera | Estouro, pressão, estrutura que cede |
 | FX50 | **Gota escorrendo** | Fio grosso e brilhante descendo pela chapa com a gota na ponta (V06 devagar); a colherada em câmera lenta usa o mesmo fio | Vazamento, líquido grosso, calda, mel |
+| FX51 | **Fogo** | `fogo()` em `7-motor/clima.js`: chamas em camadas com aditivo (núcleo amarelo-claro, laranja, borda vermelha) que sobem e encolhem, luz laranja que tremula e fumaça por cima | Incêndio, fogueira, lareira, vela, explosão |
+| FX52 | **Fumaça** | `fumaca()` em `7-motor/clima.js`: tufos que sobem, abrem e somem (V06), cor escolhida (preta no incêndio, branca no vapor) | Chaminé, motor, trem, depois do fogo |
+| FX53 | **Brasas** | Pontos laranja que sobem girando acima do fogo (junto do `fogo()`) | Incêndio, ferreiro, fogueira |
+| FX54 | **Chuva, respingos e neve** | `clima.js`: riscos inclinados presos à câmera, respingos no chão, flocos que balançam | Clima `chuva`, `tempestade`, `neve` |

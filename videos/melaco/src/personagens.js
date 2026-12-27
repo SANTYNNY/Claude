@@ -1,12 +1,12 @@
 /* ================= ELENCO "O cachorro que salvou uma cidade" (roteiro 46) | antes: "Duas bombas" (roteiro 40) | antes: "Hachiko, o cachorro que esperou" (roteiro 38) | antes: "O homem da montanha" (roteiro 34) | antes: "O homem que plantou uma floresta" (roteiro 31) | antes: "3 dias no fundo do mar" (roteiro 42) | antes: "As bolinhas pretas no vidro do carro" (roteiro 35) | antes: "A tampa do bueiro redonda" (roteiro 37) | antes: "Os 33 mineiros" (roteiro 32) | antes: "O cachorro que achou a taça da Copa" (roteiro 21; molde da biblioteca, Pickles no molde de 4 patas) ================= */
 const CAST=[
- {id:'lia',nome:'Dona Lia',papel:'vizinha esperta do bairro do porto (lenço vermelho, avental, balde de lata)',cor:'#6A4A8A',esc:'#4A3266',exp:'feliz',pose:'parado',hair:'lenco',lencoC:'#C8302C',peito:'avental'},
- {id:'nico',nome:'Nico',papel:'menino entregador (boné marrom, suspensórios, bochecha suja)',cor:'#E0A24A',esc:'#B07A2E',exp:'feliz',pose:'parado',hair:'bone',boneC:'#7A5232',peito:'suspensorio',suja:true,s:.86},
- {id:'otavio',nome:'Seu Otávio',papel:'gerente do tanque (terno cinza, colete, bigode fino, cartola baixa, pincel)',cor:'#6E747C',esc:'#4C5158',exp:'deboche',pose:'parado',hair:'cartola',peito:'colete',bigode:'#2a2220'},
- {id:'bruno',nome:'Bruno',papel:'operário do porto (macacão azul, boné, braços fortes)',cor:'#2F5E9E',esc:'#1F416E',exp:'neutro',pose:'parado',hair:'curto',peito:'macacao'},
+ {id:'lia',nome:'Dona Lia',papel:'vizinha esperta do bairro do porto (lenço vermelho, avental, balde de lata)',cor:'#7B4DB8',esc:'#55308A',exp:'feliz',pose:'parado',hair:'lenco',lencoC:'#C8302C',peito:'avental'},
+ {id:'nico',nome:'Nico',papel:'menino entregador (boné marrom, suspensórios, bochecha suja)',cor:'#F2A93A',esc:'#C07A1E',exp:'feliz',pose:'parado',hair:'bone',boneC:'#7A5232',peito:'suspensorio',suja:true,s:.86},
+ {id:'otavio',nome:'Seu Otávio',papel:'gerente do tanque (terno cinza, colete, bigode fino, cartola baixa, pincel)',cor:'#76808E',esc:'#525B68',exp:'deboche',pose:'parado',hair:'cartola',peito:'colete',bigode:'#2a2220'},
+ {id:'bruno',nome:'Bruno',papel:'operário do porto (macacão azul, boné, braços fortes)',cor:'#2F6FD0',esc:'#1F4C96',exp:'neutro',pose:'parado',hair:'curto',peito:'macacao'},
  {id:'juiz',nome:'O juiz',papel:'juiz do tribunal antigo (toga preta, peruca branca baixa, óculos redondos)',cor:'#26222A',esc:'#141216',exp:'determinado',pose:'parado',hair:'peruca',peito:'toga',oc:true},
- {id:'nicoV',nome:'Nico adulto',papel:'o Nico décadas depois (casaco marrom, chapéu, bigodinho)',cor:'#7A5232',esc:'#56381E',exp:'neutro',pose:'parado',hair:'chapeu',peito:'botoes',bigode:'#3a2a1a'},
- {id:'morador',nome:'Morador',papel:'vizinho que passa na rua (casaco cinza-azulado, boina)',cor:'#4E5E70',esc:'#36424E',exp:'neutro',pose:'parado',hair:'boina',peito:'botoes'},
+ {id:'nicoV',nome:'Nico adulto',papel:'o Nico décadas depois (casaco marrom, chapéu, bigodinho)',cor:'#8E5A30',esc:'#663C1C',exp:'neutro',pose:'parado',hair:'chapeu',peito:'botoes',bigode:'#3a2a1a'},
+ {id:'morador',nome:'Morador',papel:'vizinho que passa na rua (casaco cinza-azulado, boina)',cor:'#4F6A8E',esc:'#364A66',exp:'neutro',pose:'parado',hair:'boina',peito:'botoes'},
  {id:'pipa',nome:'Pipa',papel:'cavalo de carroça marrom (molde de 4 patas, de lado; nada de humano)',quad:true,cavalo:true,cor:'#8A5A32',esc:'#62401F',cab:'#8A5A32',cabS:'#62401F',crina:'#2a1e16',exp:'neutro',pose:'parado'}];
 /* cachorro (variação animal do molde): orelhas atrás da cabeça, focinho claro com nariz preto */
 function orelhas(g,c,hx,hy,hr){g.strokeStyle=OL;g.lineWidth=12;g.lineJoin='round';const t=c.orelhas;
@@ -323,12 +323,12 @@ function drawDog(g,c,t,dt){_tq=t;
 /* brilho do personagem (pedido do usuário: textura mais brilhosa). Continua 2D chapado: só um reflexo especular desenhado
    dentro do contorno do corpo (faixa clara na borda iluminada, mancha de brilho e pontinho), sem degradê de volume 3D. */
 function brilho(g,c,by){const B=BODY;if(!B)return;g.save();beanPath(g,B.cx,by,B.w,B.h);g.clip();
- g.fillStyle='rgba(255,255,255,.16)';g.beginPath();g.ellipse(B.cx-B.w*.2,by+B.h*.34,B.w*.42,B.h*.5,0,0,7);g.fill();
- g.fillStyle='rgba(255,255,255,.55)';g.beginPath();g.ellipse(B.cx-B.w*.34,by+B.h*.3,B.w*.07,B.h*.2,.18,0,7);g.fill();
- g.fillStyle='rgba(255,255,255,.8)';g.beginPath();g.ellipse(B.cx-B.w*.3,by+B.h*.08,B.w*.045,B.w*.035,0,0,7);g.fill();
- g.strokeStyle='rgba(255,255,255,.35)';g.lineWidth=B.w*.04;beanPath(g,B.cx-B.w*.05,by-B.h*.02,B.w,B.h);g.stroke();g.restore()}
+ g.fillStyle='rgba(255,255,255,.16)';g.beginPath();g.ellipse(B.cx+L2D.x*B.w*.2,by+B.h*.34,B.w*.42,B.h*.5,0,0,7);g.fill();
+ g.fillStyle='rgba(255,255,255,.55)';g.beginPath();g.ellipse(B.cx+L2D.x*B.w*.34,by+B.h*.3,B.w*.07,B.h*.2,-.18*L2D.x,0,7);g.fill();
+ g.fillStyle='rgba(255,255,255,.8)';g.beginPath();g.ellipse(B.cx+L2D.x*B.w*.3,by+B.h*.08,B.w*.045,B.w*.035,0,0,7);g.fill();
+ g.strokeStyle='rgba(255,255,255,.35)';g.lineWidth=B.w*.04;beanPath(g,B.cx+L2D.x*B.w*.05,by-B.h*.02,B.w,B.h);g.stroke();g.restore()}
 function brilhoCab(g,hx,hy,hr){g.save();headPath(g,hx,hy,hr);g.clip();
- g.fillStyle='rgba(255,255,255,1)';g.beginPath();g.ellipse(hx-hr*.5,hy-hr*.45,hr*.16,hr*.09,-.7,0,7);g.fill();g.restore()}
+ g.fillStyle='rgba(255,255,255,1)';g.beginPath();g.ellipse(hx+L2D.x*hr*.5,hy-hr*.45,hr*.16,hr*.09,.7*L2D.x,0,7);g.fill();g.restore()}
 /* ===== cavalo de 4 patas (molde de bicho de verdade, 02-personagens "Animais de 4 patas"; ficha melaco-pipa) =====
    de lado, corpo na horizontal, 4 patas compridas com casco, pescoço forte para a frente e para cima,
    cabeça comprida com focinho, crina e rabo escuros. Nada de humano: sem braços, não segura objetos.

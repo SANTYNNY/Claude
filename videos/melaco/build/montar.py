@@ -53,6 +53,32 @@ chars = troca(chars, "  case 'erguendo':",
   "  case 'contando':o.arms=[];o.front=[[L,[214,500],[246,452]],[Rr,[300,500],[268,452]]];o.prop={k:'notas',x:300,y:470};o.tilt=.06;break;\n"
   "  case 'erguendo':")
 
+# ---- acabamento do traço (referências 06–13; 02-personagens "Traço e toon shading") ----
+# tronco ~13% mais comprido: o quadril desce 28 px e as pernas encurtam para os pés ficarem no chão
+chars = troca(chars, 'HP1=[[236,492],[276,492]]', 'HP1=[[236,520],[276,520]]')
+chars = troca(chars, '(p[1]-HP0[i][1])*2.03]', '(p[1]-HP0[i][1])*1.842]')
+chars = troca(chars, 'const BODY={cx:256,y:286,w:176,h:216};', 'const BODY={cx:256,y:286,w:176,h:246};')
+chars = troca(chars, 'legs=[[[236,492],[226+s,798],[202+s,800]],[[276,492],[286-s,798],[310-s,800]]]', 'legs=[[[236,520],[226+s,798],[202+s,800]],[[276,520],[286-s,798],[310-s,800]]]')
+chars = troca(chars, 'legs=[[[236,492],[212+s,768],[188+s,784]],[[276,492],[262-s,780],[240-s,798]]]', 'legs=[[[236,520],[212+s,768],[188+s,784]],[[276,520],[262-s,780],[240-s,798]]]')
+# corpo: contorno de espessura variável + toon shading que segue a silhueta (luz do lado L2D.x)
+chars = troca(chars, 'g.fillStyle=c.esc;beanPath(g,B.cx,by,B.w,B.h);g.fill();', 'traco(g,()=>beanPath(g,B.cx,by,B.w,B.h),1);g.fillStyle=toonS(c);beanPath(g,B.cx,by,B.w,B.h);g.fill();')
+chars = troca(chars, 'g.beginPath();g.ellipse(B.cx-B.w*.16,by+B.h*.38,B.w*.58,B.h*.64,0,0,7);g.fill();g.restore();', 'beanPath(g,B.cx+L2D.x*B.w*.2,by-B.h*.07,B.w*.98,B.h);g.fill();g.restore();')
+chars = troca(chars, 'g.lineWidth=OLW;g.strokeStyle=OL;beanPath(g,B.cx,by,B.w,B.h);g.stroke();', 'g.lineWidth=OLW*.7;g.strokeStyle=OL;beanPath(g,B.cx,by,B.w,B.h);g.stroke();')
+# cabeça
+chars = troca(chars, 'if(c.orelhas)orelhas(g,c,hx,hy,hr);g.fillStyle=c.cabS||TOK.sombra;', 'if(c.orelhas)orelhas(g,c,hx,hy,hr);traco(g,()=>headPath(g,hx,hy,hr),1/HS);g.fillStyle=c.cabS||TOK.sombra;')
+chars = troca(chars, 'g.ellipse(hx-hr*.08,hy-hr*.14,hr*1.0,hr*.94,0,0,7)', 'g.ellipse(hx+L2D.x*hr*.2,hy-hr*.17,hr*1.02,hr*.98,0,0,7)')
+chars = troca(chars, 'g.lineWidth=OLW/HS;g.strokeStyle=OL;headPath(g,hx,hy,hr);g.stroke();', 'g.lineWidth=OLW*.7/HS;g.strokeStyle=OL;headPath(g,hx,hy,hr);g.stroke();')
+chars = troca(chars, 'function drawChar(g,c,t,dt=0){', """/* ===== acabamento do traço (referências 06–13) =====
+   L2D.x: de que lado vem a luz na tela (-1 esquerda, 1 direita); clima.js atualiza pelo sol de cada plano.
+   traco(): contorno de espessura variável. A silhueta é pintada de preto deslocada para o lado da sombra:
+   o traço fica fino do lado da luz e grosso (cerca de 2,5x) do lado oposto e embaixo, como pincel.
+   toonS(): cor da sombra do toon shading, puxada para o azul-violeta (não só escurecida). */
+const L2D={x:-1};
+function traco(g,f,k=1){const d=OLW*1.25*k;g.save();g.translate(-L2D.x*d,d*.9);g.fillStyle=OL;f();g.fill();g.restore()}
+function toonS(c){if(c._ts&&c._tc===c.cor)return c._ts;const h=c.cor.replace('#','');let r=parseInt(h.slice(0,2),16)/255,gg=parseInt(h.slice(2,4),16)/255,b=parseInt(h.slice(4,6),16)/255;
+ r=r*.66+.02;gg=gg*.66+.025;b=b*.72+.07;const x=v=>Math.round(Math.min(1,v)*255).toString(16).padStart(2,'0');c._tc=c.cor;return c._ts='#'+x(r)+x(gg)+x(b)}
+function drawChar(g,c,t,dt=0){""")
+
 src = lambda n: (PROJ / 'src' / n).read_text()
 pers = src('personagens.js')
 pers = troca(pers, "if(p.k==='papel'){", "if(p.k==='papel'){")
@@ -84,7 +110,7 @@ body{margin:0;background:#000;overflow:hidden}
 <script>
 {
 const mon=document.getElementById('mon'),capEl=document.getElementById('cap'),flashEl=document.getElementById('flash');
-''' + setup + (PROJ.parent.parent / 'cerebro' / '7-motor' / 'ferramentas' / 'curvas.js').read_text().replace("if(typeof module!=='undefined')module.exports=globalThis.VEL_CURVAS;",'') + '\naplicaCurvas(CV);\n' + ruido + chars + '\n' + pers + '\n' + src('cenarios.js') + '\n' + trans + '\n' + src('acabamento.js') + '\n' + src('motor.js').replace('R.render(S,cam);posFx();','realceRender();') + '\n' + src('realce.js') + '\n' + src('fundo-realista.js') + '\n' + src('texturas-reais.js') + '\n' + src('realismo-foto.js') + '\n' + src('acoes-corpo.js') + '\n' + src('melaco.js') + '''
+''' + setup + (PROJ.parent.parent / 'cerebro' / '7-motor' / 'ferramentas' / 'curvas.js').read_text().replace("if(typeof module!=='undefined')module.exports=globalThis.VEL_CURVAS;",'') + '\naplicaCurvas(CV);\n' + ruido + chars + '\n' + pers + '\n' + src('cenarios.js') + '\n' + trans + '\n' + src('acabamento.js') + '\n' + src('motor.js').replace('R.render(S,cam);posFx();','realceRender();') + '\n' + src('realce.js') + '\n' + src('fundo-realista.js') + '\n' + src('texturas-reais.js') + '\n' + src('realismo-foto.js') + '\n' + src('acoes-corpo.js') + '\n' + src('clima.js') + '\n' + src('melaco.js') + '''
 const ROTEIRO=''' + json.dumps(rot, ensure_ascii=False) + ''';
 window.__ROT=ROTEIRO;window.__kit=()=>({CAST,EXPS,POSES,drawChar,CW,CH});
 setEnv('rua','noite');CAMS={p:[0,2,8],l:[0,1.5,0],c:'pico'};loop();

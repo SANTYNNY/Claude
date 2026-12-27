@@ -24,7 +24,7 @@ Veja também: `../5-referencias/detalhes/closes-rostos-1.jpg`, `closes-rostos-2.
 |---|---|
 | Altura total | ≈ 3 cabeças |
 | Cabeça | ≈ 33–40% da altura total; largura ≈ altura (círculo), às vezes um pouco mais larga que alta |
-| Corpo (tronco) | largura ≈ 65–80% da largura da cabeça; altura ≈ 0,8–1,0 cabeça; formato de feijão ou cápsula, base arredondada |
+| Corpo (tronco) | largura ≈ 65–80% da largura da cabeça; altura ≈ 1,0–1,1 cabeça (pedido do usuário: tronco um pouco mais comprido; no motor `BODY.h` 246); formato de feijão ou cápsula, base arredondada |
 | Pernas | ≈ 1,1–1,4 cabeça de comprimento; um traço só (espessura ≈ o contorno ×1,5); ligeiramente curvas |
 | Braços | ≈ 0,8–1,0 cabeça; traço único; mão = círculo escuro de ≈ 8–10% da cabeça |
 | Olhos | pontos ovais pretos de ≈ 6–8% da cabeça, separados por ≈ 30% da largura, na altura de 45–50% da cabeça |
@@ -38,10 +38,19 @@ Veja também: `../5-referencias/detalhes/closes-rostos-1.jpg`, `closes-rostos-2.
 - Contorna cabeça, corpo, cabelo, chapéu e acessórios. **Braços e pernas são o próprio traço** (sem preenchimento).
 - Detalhes internos (bolsos, botões, gravata, crachás) usam linha mais fina (≈ 50–60% do contorno).
 
+### Traço de espessura variável e toon shading (motor, refino do vídeo do melaço)
+Nos originais o contorno **não é uniforme**: é fino do lado de onde vem a luz e engrossa (cerca de 2,5×) do lado da sombra e na parte de baixo, como uma pincelada. A sombra do corpo e da cabeça é um **toon** de borda dura que acompanha a silhueta.
+- **Contorno:** `traco()` em `build/montar.py` (bloco "acabamento do traço"). A silhueta é pintada em `#231819` deslocada para o lado oposto à luz, e por cima vai um traço fino (0,7 do antigo).
+- **Lado da luz:** `L2D.x` (-1 = luz da esquerda, 1 = da direita). O `clima.js` calcula a cada quadro pela posição do sol em relação à câmera, com folga para não trocar de lado no meio do plano. O brilho especular (`brilho`, `brilhoCab`) segue o mesmo lado.
+- **Toon do corpo:** a parte iluminada é o próprio feijão deslocado para a luz; o que sobra vira a sombra, que segue a forma. A cor da sombra é `toonS(c)`: a cor da roupa escurecida e **puxada para o azul-violeta** (não só mais escura, como nos originais).
+- **Toon da cabeça:** meia-lua lilás (`#D9D6E6`) do lado da sombra e embaixo.
+- **Cores:** roupas em tons limpos e saturados (o laranja, o vermelho e o azul fortes das referências). Evite cinza e marrom apagados: se o papel pede cinza, puxe para o azul (`#76808E`).
+- **Definição:** no realce, os personagens não passam pelo FXAA e recebem nitidez leve (`nitP` .45); levam 40% da gradação do fundo (`tomP`), para ficarem no mesmo tom do ambiente sem perder a cor chapada.
+
 ### Cor e sombreamento
 - **Pele/cabeça:** branco quase puro (`#FCFBFE` com luz neutra). Não há tom de pele: todos têm cabeça branca.
 - **Sombreamento:** cel shading de **2 tons**. A parte de baixo ou o lado oposto à luz tem uma sombra suave, lilás ou acinzentada (≈ `#D9D6E6`), às vezes com uma "faixa" de sombra curva marcando a parte de baixo da cabeça.
-- **Tingimento pelo ambiente:** o boneco recebe a cor da luz da cena:
+- **Tingimento pelo ambiente:** o boneco recebe a cor da luz da cena (no motor, automático pelo `clima.js`: tinta da luz × tinta do clima):
   - noite ou espaço → cabeça azulada/lavanda (`#B4B6D3`)
   - cela rosa → cabeça rosada (`#F3DCDF`)
   - pôr do sol → cabeça creme/dourada

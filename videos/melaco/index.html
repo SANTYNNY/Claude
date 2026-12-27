@@ -160,14 +160,23 @@ function mixL(a,b,k){const P=(X,Y)=>X.map((p,i)=>[lp(p[0],Y[i][0],k),lp(p[1],Y[i
 let gestCurve='estalo',gestDur=.24;
 /* o desenho das poses continua no sistema antigo; aqui ele é levado para o molde novo:
    ombros e quadris no corpo de feijão, braços ~0,85 cabeça, pernas ~1,25 cabeça (altura total ≈ 3 cabeças) */
-const SH0=[[184,432],[328,432]],SH1=[[186,352],[326,352]],HP0=[[232,592],[280,592]],HP1=[[236,492],[276,492]];
+const SH0=[[184,432],[328,432]],SH1=[[186,352],[326,352]],HP0=[[232,592],[280,592]],HP1=[[236,520],[276,520]];
 const mA=(p,i)=>[SH1[i][0]+(p[0]-SH0[i][0])*1.2,SH1[i][1]+(p[1]-SH0[i][1])*1.2];
-const mL=(p,i)=>[HP1[i][0]+(p[0]-HP0[i][0])*1.1,HP1[i][1]+(p[1]-HP0[i][1])*2.03];
-const BODY={cx:256,y:286,w:176,h:216};
+const mL=(p,i)=>[HP1[i][0]+(p[0]-HP0[i][0])*1.1,HP1[i][1]+(p[1]-HP0[i][1])*1.842];
+const BODY={cx:256,y:286,w:176,h:246};
 function beanPath(g,cx,y0,w,h){g.beginPath();g.moveTo(cx,y0);g.bezierCurveTo(cx+w*.42,y0,cx+w*.5,y0+h*.33,cx+w*.5,y0+h*.6);g.bezierCurveTo(cx+w*.5,y0+h*.93,cx+w*.3,y0+h,cx,y0+h);
  g.bezierCurveTo(cx-w*.3,y0+h,cx-w*.5,y0+h*.93,cx-w*.5,y0+h*.6);g.bezierCurveTo(cx-w*.5,y0+h*.33,cx-w*.42,y0,cx,y0);g.closePath()}
 /* cabeça: círculo levemente mais largo em cima */
 function headPath(g,hx,hy,r){g.beginPath();for(let i=0;i<=72;i++){const a=i/72*PI*2,k=1+.06*Math.max(0,-Math.sin(a))-.02*Math.max(0,Math.sin(a));const x=hx+Math.cos(a)*r*1.03*k,y=hy+Math.sin(a)*r*k;i?g.lineTo(x,y):g.moveTo(x,y)}g.closePath()}
+/* ===== acabamento do traço (referências 06–13) =====
+   L2D.x: de que lado vem a luz na tela (-1 esquerda, 1 direita); clima.js atualiza pelo sol de cada plano.
+   traco(): contorno de espessura variável. A silhueta é pintada de preto deslocada para o lado da sombra:
+   o traço fica fino do lado da luz e grosso (cerca de 2,5x) do lado oposto e embaixo, como pincel.
+   toonS(): cor da sombra do toon shading, puxada para o azul-violeta (não só escurecida). */
+const L2D={x:-1};
+function traco(g,f,k=1){const d=OLW*1.25*k;g.save();g.translate(-L2D.x*d,d*.9);g.fillStyle=OL;f();g.fill();g.restore()}
+function toonS(c){if(c._ts&&c._tc===c.cor)return c._ts;const h=c.cor.replace('#','');let r=parseInt(h.slice(0,2),16)/255,gg=parseInt(h.slice(2,4),16)/255,b=parseInt(h.slice(4,6),16)/255;
+ r=r*.66+.02;gg=gg*.66+.025;b=b*.72+.07;const x=v=>Math.round(Math.min(1,v)*255).toString(16).padStart(2,'0');c._tc=c.cor;return c._ts='#'+x(r)+x(gg)+x(b)}
 function drawChar(g,c,t,dt=0){
  g.clearRect(0,0,CW,CH);
  if(c.pose!==c.pp){c.from=c.last||null;c.tr=0;c.pp=c.pose}
@@ -180,8 +189,8 @@ function drawChar(g,c,t,dt=0){
  g.save();g.translate(256,GY);g.rotate(o.lean);g.translate(-256,-GY);g.translate(0,o.drop);
  /* pernas de palito longas (M02 caminhada, M05 flutuar) */
  let legs=o.Lg.map((l,i)=>l.map(p=>mL(p,i)));
- if(c.walk){const s=(pp(t,.4,CV.easy.f)*2-1)*50;legs=[[[236,492],[226+s,798],[202+s,800]],[[276,492],[286-s,798],[310-s,800]]];g.translate(0,-pp(t,.2,CV.suave.f)*12)}
- if(c.float){const s=(pp(t+c.ph,1.2,CV.easy.f)*2-1)*16;legs=[[[236,492],[212+s,768],[188+s,784]],[[276,492],[262-s,780],[240-s,798]]]}
+ if(c.walk){const s=(pp(t,.4,CV.easy.f)*2-1)*50;legs=[[[236,520],[226+s,798],[202+s,800]],[[276,520],[286-s,798],[310-s,800]]];g.translate(0,-pp(t,.2,CV.suave.f)*12)}
+ if(c.float){const s=(pp(t+c.ph,1.2,CV.easy.f)*2-1)*16;legs=[[[236,520],[212+s,768],[188+s,784]],[[276,520],[262-s,780],[240-s,798]]]}
  legs.forEach(l=>ln(g,l,LW));if(c.calca)legs.forEach(l=>{const a=l[0],b=[lp(l[0][0],l[1][0],.86),lp(l[0][1],l[1][1],.86)];ln(g,[a,b],30);g.strokeStyle=c.calca;g.lineWidth=16;g.beginPath();g.moveTo(a[0],a[1]);g.lineTo(b[0],b[1]);g.stroke()});
  const arms=o.A.map((a,i)=>a.map(p=>mA(p,i)));
  const fw=(a,i)=>c.float?a.map((p,j)=>j>1?[p[0],p[1]-(pp(t+i,1.3,CV.easy.f)*2-1)*14]:p):a;
@@ -189,9 +198,9 @@ function drawChar(g,c,t,dt=0){
  [0,1].forEach(i=>{if(!o.F[i])arm(i)});
  /* corpo de feijão, sem pescoço, cel shading de 2 tons */
  const B=BODY,by=B.y+br;
- g.fillStyle=c.esc;beanPath(g,B.cx,by,B.w,B.h);g.fill();
- g.save();beanPath(g,B.cx,by,B.w,B.h);g.clip();g.fillStyle=c.cor;g.beginPath();g.ellipse(B.cx-B.w*.16,by+B.h*.38,B.w*.58,B.h*.64,0,0,7);g.fill();g.restore();
- g.lineWidth=OLW;g.strokeStyle=OL;beanPath(g,B.cx,by,B.w,B.h);g.stroke();
+ traco(g,()=>beanPath(g,B.cx,by,B.w,B.h),1);g.fillStyle=toonS(c);beanPath(g,B.cx,by,B.w,B.h);g.fill();
+ g.save();beanPath(g,B.cx,by,B.w,B.h);g.clip();g.fillStyle=c.cor;beanPath(g,B.cx+L2D.x*B.w*.2,by-B.h*.07,B.w*.98,B.h);g.fill();g.restore();
+ g.lineWidth=OLW*.7;g.strokeStyle=OL;beanPath(g,B.cx,by,B.w,B.h);g.stroke();
  peito(g,c,by);brilho(g,c,by);
  [0,1].forEach(i=>{if(o.F[i])arm(i)});
  const mp=p=>{const q=mA([p.x,p.y],1);return Object.assign({},p,{x:q[0],y:q[1],straw:p.straw?[262,244+br*.6]:null})};
@@ -201,9 +210,9 @@ function drawChar(g,c,t,dt=0){
  const hx=256,hy=226,hr=148,HS=.81,NY=322+br*.6,HY=196+br*.6;
  g.save();g.translate(256,NY);g.rotate(o.tilt+(c.float?(pp(t+c.ph,1.6,CV.easy.f)*2-1)*.06:0));g.translate(-256,-NY);
  g.translate(256,HY);g.scale(HS,HS);g.translate(-hx,-hy);
- if(c.orelhas)orelhas(g,c,hx,hy,hr);g.fillStyle=c.cabS||TOK.sombra;headPath(g,hx,hy,hr);g.fill();
- g.save();headPath(g,hx,hy,hr);g.clip();g.fillStyle=c.cab||TOK.cabeca;g.beginPath();g.ellipse(hx-hr*.08,hy-hr*.14,hr*1.0,hr*.94,0,0,7);g.fill();g.restore();
- g.lineWidth=OLW/HS;g.strokeStyle=OL;headPath(g,hx,hy,hr);g.stroke();if(c.focinho)focinho(g,c,hx,hy);
+ if(c.orelhas)orelhas(g,c,hx,hy,hr);traco(g,()=>headPath(g,hx,hy,hr),1/HS);g.fillStyle=c.cabS||TOK.sombra;headPath(g,hx,hy,hr);g.fill();
+ g.save();headPath(g,hx,hy,hr);g.clip();g.fillStyle=c.cab||TOK.cabeca;g.beginPath();g.ellipse(hx+L2D.x*hr*.2,hy-hr*.17,hr*1.02,hr*.98,0,0,7);g.fill();g.restore();
+ g.lineWidth=OLW*.7/HS;g.strokeStyle=OL;headPath(g,hx,hy,hr);g.stroke();if(c.focinho)focinho(g,c,hx,hy);
  if(c.look!==c.lkT){c.lkF=c.lookV||0;c.lkT=c.look;c.lkt=0}c.lkt=(c.lkt||0)+dt;c.lookV=lp(c.lkF||0,c.look||0,CV.suave.f(cl01(c.lkt/.3)));
  hair(g,c,hx,hy,hr);g.save();g.translate(c.lookV*26,0);brilhoCab(g,hx,hy,hr);face(g,c,hx,hy,t);if(c.barba)barba(g,c,hx,hy);if(c.bigode)bigode(g,c,hx,hy);
  if(c.oculos)pince(g,hx,hy);
@@ -277,13 +286,13 @@ function face(g,c,hx,hy,t){
 
 /* ================= ELENCO "O cachorro que salvou uma cidade" (roteiro 46) | antes: "Duas bombas" (roteiro 40) | antes: "Hachiko, o cachorro que esperou" (roteiro 38) | antes: "O homem da montanha" (roteiro 34) | antes: "O homem que plantou uma floresta" (roteiro 31) | antes: "3 dias no fundo do mar" (roteiro 42) | antes: "As bolinhas pretas no vidro do carro" (roteiro 35) | antes: "A tampa do bueiro redonda" (roteiro 37) | antes: "Os 33 mineiros" (roteiro 32) | antes: "O cachorro que achou a taça da Copa" (roteiro 21; molde da biblioteca, Pickles no molde de 4 patas) ================= */
 const CAST=[
- {id:'lia',nome:'Dona Lia',papel:'vizinha esperta do bairro do porto (lenço vermelho, avental, balde de lata)',cor:'#6A4A8A',esc:'#4A3266',exp:'feliz',pose:'parado',hair:'lenco',lencoC:'#C8302C',peito:'avental'},
- {id:'nico',nome:'Nico',papel:'menino entregador (boné marrom, suspensórios, bochecha suja)',cor:'#E0A24A',esc:'#B07A2E',exp:'feliz',pose:'parado',hair:'bone',boneC:'#7A5232',peito:'suspensorio',suja:true,s:.86},
- {id:'otavio',nome:'Seu Otávio',papel:'gerente do tanque (terno cinza, colete, bigode fino, cartola baixa, pincel)',cor:'#6E747C',esc:'#4C5158',exp:'deboche',pose:'parado',hair:'cartola',peito:'colete',bigode:'#2a2220'},
- {id:'bruno',nome:'Bruno',papel:'operário do porto (macacão azul, boné, braços fortes)',cor:'#2F5E9E',esc:'#1F416E',exp:'neutro',pose:'parado',hair:'curto',peito:'macacao'},
+ {id:'lia',nome:'Dona Lia',papel:'vizinha esperta do bairro do porto (lenço vermelho, avental, balde de lata)',cor:'#7B4DB8',esc:'#55308A',exp:'feliz',pose:'parado',hair:'lenco',lencoC:'#C8302C',peito:'avental'},
+ {id:'nico',nome:'Nico',papel:'menino entregador (boné marrom, suspensórios, bochecha suja)',cor:'#F2A93A',esc:'#C07A1E',exp:'feliz',pose:'parado',hair:'bone',boneC:'#7A5232',peito:'suspensorio',suja:true,s:.86},
+ {id:'otavio',nome:'Seu Otávio',papel:'gerente do tanque (terno cinza, colete, bigode fino, cartola baixa, pincel)',cor:'#76808E',esc:'#525B68',exp:'deboche',pose:'parado',hair:'cartola',peito:'colete',bigode:'#2a2220'},
+ {id:'bruno',nome:'Bruno',papel:'operário do porto (macacão azul, boné, braços fortes)',cor:'#2F6FD0',esc:'#1F4C96',exp:'neutro',pose:'parado',hair:'curto',peito:'macacao'},
  {id:'juiz',nome:'O juiz',papel:'juiz do tribunal antigo (toga preta, peruca branca baixa, óculos redondos)',cor:'#26222A',esc:'#141216',exp:'determinado',pose:'parado',hair:'peruca',peito:'toga',oc:true},
- {id:'nicoV',nome:'Nico adulto',papel:'o Nico décadas depois (casaco marrom, chapéu, bigodinho)',cor:'#7A5232',esc:'#56381E',exp:'neutro',pose:'parado',hair:'chapeu',peito:'botoes',bigode:'#3a2a1a'},
- {id:'morador',nome:'Morador',papel:'vizinho que passa na rua (casaco cinza-azulado, boina)',cor:'#4E5E70',esc:'#36424E',exp:'neutro',pose:'parado',hair:'boina',peito:'botoes'},
+ {id:'nicoV',nome:'Nico adulto',papel:'o Nico décadas depois (casaco marrom, chapéu, bigodinho)',cor:'#8E5A30',esc:'#663C1C',exp:'neutro',pose:'parado',hair:'chapeu',peito:'botoes',bigode:'#3a2a1a'},
+ {id:'morador',nome:'Morador',papel:'vizinho que passa na rua (casaco cinza-azulado, boina)',cor:'#4F6A8E',esc:'#364A66',exp:'neutro',pose:'parado',hair:'boina',peito:'botoes'},
  {id:'pipa',nome:'Pipa',papel:'cavalo de carroça marrom (molde de 4 patas, de lado; nada de humano)',quad:true,cavalo:true,cor:'#8A5A32',esc:'#62401F',cab:'#8A5A32',cabS:'#62401F',crina:'#2a1e16',exp:'neutro',pose:'parado'}];
 /* cachorro (variação animal do molde): orelhas atrás da cabeça, focinho claro com nariz preto */
 function orelhas(g,c,hx,hy,hr){g.strokeStyle=OL;g.lineWidth=12;g.lineJoin='round';const t=c.orelhas;
@@ -601,12 +610,12 @@ function drawDog(g,c,t,dt){_tq=t;
 /* brilho do personagem (pedido do usuário: textura mais brilhosa). Continua 2D chapado: só um reflexo especular desenhado
    dentro do contorno do corpo (faixa clara na borda iluminada, mancha de brilho e pontinho), sem degradê de volume 3D. */
 function brilho(g,c,by){const B=BODY;if(!B)return;g.save();beanPath(g,B.cx,by,B.w,B.h);g.clip();
- g.fillStyle='rgba(255,255,255,.16)';g.beginPath();g.ellipse(B.cx-B.w*.2,by+B.h*.34,B.w*.42,B.h*.5,0,0,7);g.fill();
- g.fillStyle='rgba(255,255,255,.55)';g.beginPath();g.ellipse(B.cx-B.w*.34,by+B.h*.3,B.w*.07,B.h*.2,.18,0,7);g.fill();
- g.fillStyle='rgba(255,255,255,.8)';g.beginPath();g.ellipse(B.cx-B.w*.3,by+B.h*.08,B.w*.045,B.w*.035,0,0,7);g.fill();
- g.strokeStyle='rgba(255,255,255,.35)';g.lineWidth=B.w*.04;beanPath(g,B.cx-B.w*.05,by-B.h*.02,B.w,B.h);g.stroke();g.restore()}
+ g.fillStyle='rgba(255,255,255,.16)';g.beginPath();g.ellipse(B.cx+L2D.x*B.w*.2,by+B.h*.34,B.w*.42,B.h*.5,0,0,7);g.fill();
+ g.fillStyle='rgba(255,255,255,.55)';g.beginPath();g.ellipse(B.cx+L2D.x*B.w*.34,by+B.h*.3,B.w*.07,B.h*.2,-.18*L2D.x,0,7);g.fill();
+ g.fillStyle='rgba(255,255,255,.8)';g.beginPath();g.ellipse(B.cx+L2D.x*B.w*.3,by+B.h*.08,B.w*.045,B.w*.035,0,0,7);g.fill();
+ g.strokeStyle='rgba(255,255,255,.35)';g.lineWidth=B.w*.04;beanPath(g,B.cx+L2D.x*B.w*.05,by-B.h*.02,B.w,B.h);g.stroke();g.restore()}
 function brilhoCab(g,hx,hy,hr){g.save();headPath(g,hx,hy,hr);g.clip();
- g.fillStyle='rgba(255,255,255,1)';g.beginPath();g.ellipse(hx-hr*.5,hy-hr*.45,hr*.16,hr*.09,-.7,0,7);g.fill();g.restore()}
+ g.fillStyle='rgba(255,255,255,1)';g.beginPath();g.ellipse(hx+L2D.x*hr*.5,hy-hr*.45,hr*.16,hr*.09,.7*L2D.x,0,7);g.fill();g.restore()}
 /* ===== cavalo de 4 patas (molde de bicho de verdade, 02-personagens "Animais de 4 patas"; ficha melaco-pipa) =====
    de lado, corpo na horizontal, 4 patas compridas com casco, pescoço forte para a frente e para cima,
    cabeça comprida com focinho, crina e rabo escuros. Nada de humano: sem braços, não segura objetos.
@@ -1076,7 +1085,7 @@ function nextShot(){if(rtI>=0){const o=ROTEIRO[rtI];(o.fx||[]).forEach(k=>FX[k]&
  rtT=0;startTrn(s.trans||'corte',go,rtI%2?1:-1)}
 function placeGroups(dt){const used={};Object.keys(grupos).forEach(id=>used[id]=0);
  EXTRAS.forEach(m=>{const L=grupos[m.userData.id]||[];const k=used[m.userData.id]??0;const q=L[k];if(q){used[m.userData.id]=k+1;const mv=gmove[m.userData.id]||[0,0],S=ROTEIRO[rtI]||{dur:1},e=S.dur*CV[S.gc||'V05'].f(cl01((rtT-k*.08)/Math.max(.1,S.dur-k*.08)));m.position.set(q[0]+mv[0]*e,q[2]||0,q[1]+mv[1]*e);m.scale.setScalar(q[3]||1);m.visible=true;m.rotation.y=Math.atan2(cam.position.x-m.position.x,cam.position.z-m.position.z)}else m.visible=false})}
-window.__rt=k=>{rtOn=true;rtI=k-1;nextShot()};window.__st=()=>[rtI,rtT];
+window.__rt=(k,cl)=>{rtOn=true;if(cl)ROTEIRO[k].clima=cl;rtI=k-1;nextShot()};window.__st=()=>[rtI,rtT];
 
 /* ================= LOOP ================= */
 const clock=new T.Clock();
@@ -1143,7 +1152,7 @@ const mBlur=sh(`uniform sampler2D t;uniform vec2 d;
  void main(){vec3 s=texture2D(t,vU).rgb*.2270;s+=(texture2D(t,vU+d*1.3846).rgb+texture2D(t,vU-d*1.3846).rgb)*.3162;s+=(texture2D(t,vU+d*3.2308).rgb+texture2D(t,vU-d*3.2308).rgb)*.0703;gl_FragColor=vec4(s,1.);}`,{t:U(null),d:U(new T.Vector2())});
 const mRays=sh(`uniform sampler2D t;uniform vec2 sol;
  void main(){vec2 dd=(vU-sol)/32.;vec2 p=vU;vec3 s=vec3(0.);float w=1.;for(int i=0;i<32;i++){s+=texture2D(t,p).rgb*w;w*=.94;p-=dd;}gl_FragColor=vec4(s/18.,1.);}`,{t:U(null),sol:U(new T.Vector2(.5,.8))});
-const mFim=sh(`uniform sampler2D tS,tD,tB1,tB2,tBl,tR;uniform vec2 res,sol;uniform float nr,fr,foco,ab,dofF,dofB,bloom,solK,sat,vib,cont,vinh,aoK,aoR,piso,fov;uniform vec3 frio,quente;
+const mFim=sh(`uniform sampler2D tS,tD,tB1,tB2,tBl,tR;uniform vec2 res,sol;uniform float nr,fr,foco,ab,dofF,dofB,bloom,solK,sat,vib,cont,vinh,aoK,aoR,piso,fov,clar,gama,nitP,tomP;uniform vec3 frio,quente;
  vec3 tx(vec2 p){return texture2D(tS,p).rgb;}
  void main(){vec2 px=1./res;vec4 c0=texture2D(tS,vU);
   /* FXAA */
@@ -1154,10 +1163,15 @@ const mFim=sh(`uniform sampler2D tS,tD,tB1,tB2,tBl,tR;uniform vec2 res,sol;unifo
   vec3 A=.5*(tx(vU+dir*(-1./6.))+tx(vU+dir*(1./6.)));vec3 B=A*.5+.25*(tx(vU-dir*.5)+tx(vU+dir*.5));float lB=dot(B,L);
   vec3 col=(lB<lMin||lB>lMax)?A:B;
   float fundo=step(.5,c0.a);
+  /* personagens com definição: sem FXAA por dentro e com nitidez (unsharp de 4 vizinhos) */
+  if(fundo<.5){vec3 nb=(tx(vU+vec2(px.x,0.))+tx(vU-vec2(px.x,0.))+tx(vU+vec2(0.,px.y))+tx(vU-vec2(0.,px.y)))*.25;col=clamp(c0.rgb+(c0.rgb-nb)*nitP,0.,1.);}
   /* desfoque de profundidade */
   float d=texture2D(tD,vU).x;float z=(nr*fr)/((fr-nr)*d-fr);z=-z;
   float coc=z<foco?clamp((foco-z)/max(z,.05)*ab*dofF*.9,0.,1.):clamp((z-foco)/z*ab*dofB*1.2,0.,dofB);
-  col=mix(col,texture2D(tBl,vU).rgb,smoothstep(0.,1.,coc)*fundo);
+  vec3 blr=texture2D(tBl,vU).rgb;
+  /* clareza: realça o relevo das texturas do cenário (contraste local), menos onde já está desfocado */
+  col+=(dot(col,L)-dot(blr,L))*clar*fundo*(1.-smoothstep(0.,.6,coc));
+  col=mix(col,blr,smoothstep(0.,1.,coc)*fundo);
   /* oclusão de ambiente pela profundidade (cantos, pés dos personagens, base das paredes ficam mais escuros) */
   if(aoK>0.&&fundo>.5&&z<60.){float ao=0.;float rr=clamp(aoR/(max(z,.3)*fov),.002,.06);
    for(int i=0;i<12;i++){float a=float(i)*2.3998,k=(.35+.65*fract(float(i)*.618))*rr;vec2 o=vec2(cos(a),sin(a))*k*vec2(res.y/res.x,1.);
@@ -1172,11 +1186,11 @@ const mFim=sh(`uniform sampler2D tS,tD,tB1,tB2,tBl,tR;uniform vec2 res,sol;unifo
   col=1.-(1.-col)*(1.-clamp(b,0.,1.));
   /* gradação: forte no fundo, leve nos personagens */
   float l=dot(col,L);vec3 g=mix(vec3(l),col,sat);float sN=max(g.r,max(g.g,g.b))-min(g.r,min(g.g,g.b));g=mix(vec3(l),g,1.+vib*(1.-sN));
-  g=(g-.5)*cont+.5;g+=frio*(1.-l)*(1.-l)+quente*l*l;col=mix(col,g,mix(.25,1.,fundo));
+  g=(g-.5)*cont+.5;g+=frio*(1.-l)*(1.-l)+quente*l*l;g=pow(max(g,0.),vec3(1./gama));col=mix(col,g,mix(tomP,1.,fundo));
   /* vinheta */
   vec2 v=vU-.5;col*=1.-vinh*smoothstep(.32,.95,length(v*vec2(1.25,1.))*1.4);
   gl_FragColor=vec4(clamp(col,0.,1.),1.);}`,
- {tS:U(null),tD:U(null),tB1:U(null),tB2:U(null),tBl:U(null),tR:U(null),res:U(new T.Vector2()),sol:U(new T.Vector2(.5,1.4)),nr:U(.05),fr:U(700),foco:U(5),ab:U(1),dofF:U(1),dofB:U(.5),bloom:U(.5),solK:U(0),sat:U(1.2),vib:U(.3),cont:U(1.05),vinh:U(.3),aoK:U(0),aoR:U(.5),piso:U(0),fov:U(1),frio:U(new T.Vector3()),quente:U(new T.Vector3())});
+ {tS:U(null),tD:U(null),tB1:U(null),tB2:U(null),tBl:U(null),tR:U(null),res:U(new T.Vector2()),sol:U(new T.Vector2(.5,1.4)),nr:U(.05),fr:U(700),foco:U(5),ab:U(1),dofF:U(1),dofB:U(.5),bloom:U(.5),solK:U(0),sat:U(1.2),vib:U(.3),cont:U(1.05),vinh:U(.3),aoK:U(0),aoR:U(.5),piso:U(0),fov:U(1),clar:U(.3),gama:U(1.),nitP:U(.45),tomP:U(.4),frio:U(new T.Vector3()),quente:U(new T.Vector3())});
 const mPreto=sh('void main(){gl_FragColor=vec4(0.,0.,0.,1.);}',{});
 let RT=null;
 function rlcRT(W,H){const o={minFilter:T.LinearFilter,magFilter:T.LinearFilter,format:T.RGBAFormat,stencilBuffer:false};
@@ -1198,7 +1212,7 @@ function realceRender(){if(!RLC.on){R.setRenderTarget(null);R.render(S,cam);posF
  const [sp,sk]=rlcSol();if(sk>0)pass(mRays,{t:RT.b1.texture,sol:sp},RT.r);else pass(mPreto,{},RT.r);
  const foco=RLC.foco||cam.position.distanceTo(camLook);
  pass(mFim,{tS:RT.s.texture,tD:RT.s.depthTexture,tB1:RT.b1.texture,tB2:RT.c1.texture,tBl:RT.bl.texture,tR:RT.r.texture,res:new T.Vector2(W,H),sol:sp||new T.Vector2(.5,2),
-  nr:cam.near,fr:cam.far,foco,ab:RLC.ab,dofF:P.dofF,dofB:P.dofB,bloom:P.bloom,solK:sk,sat:P.sat,vib:P.vib,cont:P.cont,vinh:P.vinh,aoK:P.aoK||0,aoR:P.aoR||.5,piso:P.piso||0,fov:2*Math.tan(cam.fov*Math.PI/360),frio:new T.Vector3(...P.frio),quente:new T.Vector3(...P.quente)},null);
+  nr:cam.near,fr:cam.far,foco,ab:RLC.ab,dofF:P.dofF,dofB:P.dofB,bloom:P.bloom,solK:sk,sat:P.sat,vib:P.vib,cont:P.cont,vinh:P.vinh,aoK:P.aoK||0,aoR:P.aoR||.5,piso:P.piso||0,fov:2*Math.tan(cam.fov*Math.PI/360),clar:P.clar??.3,gama:P.gama??1.06,nitP:P.nitP??.45,tomP:P.tomP??.4,frio:new T.Vector3(...P.frio),quente:new T.Vector3(...P.quente)},null);
  rlcGrao()}
 /* granulado (o mesmo de acabamento.js, sem o brilho antigo feito na CPU) */
 bloomA.style.display=bloomB.style.display='none';
@@ -1645,6 +1659,111 @@ drawProp=function(g,p,t){const f=PR[p.k];if(!f)return dpBase(g,p,t);
  if(p.terra!==undefined)terra(g,q,p.terra)};
 })();
 
+/* ================= CLIMA, HORA DO DIA, FOGO E FUMAÇA (07-paleta seção I; 06-objetos FX51–FX53) =================
+   Entra depois de acoes-corpo.js e antes do arquivo da cena. Na cena:
+     clima({bairro:'sol', tribunal:'interior', rua2:'chuva'});   // clima padrão de cada cenário
+   e um plano pode trocar com clima:'nublado' (campo do plano em roteiro.py).
+   Tipos: sol, nublado, chuva, tempestade, neve, neblina, entardecer, noite, noiteChuva, interior.
+   Cada tipo mexe, de uma vez: hora (luz do motor), força e cor do sol, céu, névoa, exposição, gradação
+   (saturação, contraste, sombra fria/luz quente), raios de sol, tinta dos personagens (no mesmo tom do
+   ambiente) e partículas (chuva com respingos, neve).
+   Também calcula L2D.x (de que lado da tela vem a luz) para o traço grosso e o toon dos personagens.
+   fogo(par,x,y,z,esc) e fumaca(par,x,y,z,esc,cor) criam fogo e fumaça que se animam sozinhos (use quando a
+   história tiver incêndio, fogueira, lareira, vela, explosão, chaminé, motor, trem). */
+const CLIMAS={
+ sol:       {},
+ nublado:   {ceu:'nublado',sol:.38,solC:'#e6e8ee',hemi:1.25,fog:'#c4cad2',fogK:.7,exp:1.02,sat:.86,cont:.97,raios:0,tint:'#EEF0F4',frio:[0,.008,.03],quente:[.01,.006,0],sombraR:6},
+ chuva:     {ceu:'chuva',sol:.22,solC:'#c8d0dc',hemi:1.1,fog:'#7d8894',fogK:.45,exp:.9,sat:.8,cont:1.02,raios:0,tint:'#C9D1DC',frio:[0,.015,.06],quente:[0,0,0],sombraR:8,chuva:1,refl:.3},
+ tempestade:{ceu:'chuva',sol:.12,solC:'#a8b4c8',hemi:.9,fog:'#4e5866',fogK:.35,exp:.78,sat:.72,cont:1.06,raios:0,tint:'#AEB8C8',frio:[0,.02,.08],quente:[0,0,0],sombraR:8,chuva:1.6,refl:.35,relampago:true},
+ neve:      {ceu:'nublado',sol:.5,solC:'#eef2fa',hemi:1.3,fog:'#dfe5ee',fogK:.55,exp:1.05,sat:.85,cont:.98,raios:0,tint:'#F2F4FA',frio:[0,.01,.05],quente:[0,0,0],sombraR:5,neve:1},
+ neblina:   {ceu:'nublado',sol:.3,solC:'#dde2ea',hemi:1.2,fog:'#cfd5dc',fogK:.22,exp:1.0,sat:.78,cont:.94,raios:0,tint:'#E8EBF0',frio:[0,.01,.04],quente:[0,0,0],sombraR:7},
+ entardecer:{hora:'alvorada',ceu:'entardecer',sol:1.0,solC:'#ffc088',exp:1.0,sat:.9,cont:1.04,tint:'#FFE6D0',fog:'#d8b8a4',quente:[.05,.02,-.03],frio:[0,.005,.04]},
+ noite:     {hora:'noite',ceu:'noite',tint:'#A9B2DC',sat:.8,exp:1.05,fog:'#141a30'},
+ noiteChuva:{hora:'noite',ceu:'chuvaNoite',sol:.4,fogK:.5,tint:'#9CA6CC',chuva:1.2,refl:.4,sat:.9},
+ interior:  {tint:'#FFEBD6'}};
+const CLI={padrao:{},tipo:'sol',L2D:-1,parts:[],relT:-9};
+function clima(o){Object.assign(CLI.padrao,o||{});if(!CLI.on){CLI.on=true;climaInstala()}}   /* chame no FIM da cena, depois de fundoRealista e luzCinema */
+/* céus de clima fechado (nuvens grandes e baixas, sem azul) */
+{const ceuF=(cA,cB,cC,nuv,esc)=>cvs(2048,1024,(g,w,h)=>{const gr=g.createLinearGradient(0,0,0,h);gr.addColorStop(0,cA);gr.addColorStop(.42,cB);gr.addColorStop(.52,cC);gr.addColorStop(1,cB);g.fillStyle=gr;g.fillRect(0,0,w,h);
+  const r0=gs.v;gs.v=77;for(let i=0;i<220;i++){const x=gr0()*w,y=h*(.08+gr0()*.42),r=60+gr0()*170,cl=gr0()<.5?nuv:esc;const q=g.createRadialGradient(x,y-r*.2,0,x,y,r);q.addColorStop(0,cl+'d0');q.addColorStop(.6,cl+'60');q.addColorStop(1,cl+'00');g.fillStyle=q;g.beginPath();g.ellipse(x,y,r*1.9,r*.62,0,0,7);g.fill()}gs.v=r0});
+ const gr0=()=>gr();
+ CEUS.nublado=ceuF('#8d96a3','#b9c0ca','#d3d7dc','#e4e7eb','#9aa2ad');CEUS.chuva=ceuF('#4a525d','#6f7883','#8a929c','#8f97a1','#3f4650');
+ /* entardecer dourado (sem o magenta) e noite azul-marinho com estrelas, mais perto das referências 06–10 */
+ const ceuG=(par,nuv,est)=>cvs(2048,1024,(g,w,h)=>{const gr2=g.createLinearGradient(0,0,0,h);par.forEach(([o,c])=>gr2.addColorStop(o,c));g.fillStyle=gr2;g.fillRect(0,0,w,h);const r0=gs.v;gs.v=91;
+  if(est)for(let i=0;i<900;i++){const y=gr0()*h*.48;g.globalAlpha=(.25+gr0()*.75)*(1-y/h/.5);g.fillStyle='#fff';g.beginPath();g.arc(gr0()*w,y,gr0()*1.6+.4,0,7);g.fill()}g.globalAlpha=1;
+  if(nuv)for(let i=0;i<70;i++){const x=gr0()*w,y=h*(.2+gr0()*.27),r=40+gr0()*110;const q=g.createRadialGradient(x,y-r*.3,0,x,y,r);q.addColorStop(0,nuv[0]);q.addColorStop(.55,nuv[1]);q.addColorStop(1,'rgba(0,0,0,0)');g.fillStyle=q;g.beginPath();g.ellipse(x,y,r*2.2,r*.45,0,0,7);g.fill()}gs.v=r0});
+ CEUS.entardecer=ceuG([[0,'#3d5c96'],[.25,'#7e8fb4'],[.38,'#e0a888'],[.46,'#f6c27e'],[.5,'#ffd796'],[.53,'#c99a7c'],[1,'#5a4a4a']],['rgba(255,196,150,.85)','rgba(214,140,120,.35)']);
+ CEUS.noite=ceuG([[0,'#03050f'],[.3,'#08102a'],[.45,'#14224a'],[.5,'#23325e'],[.53,'#101a36'],[1,'#05070f']],['rgba(70,84,130,.5)','rgba(30,40,70,.25)'],true);
+ CEUS.chuvaNoite=ceuF('#0a0e18','#1a2232','#2a3446','#2c3546','#0e131c');
+ [CEUS.nublado,CEUS.chuva,CEUS.entardecer,CEUS.noite,CEUS.chuvaNoite].forEach(t=>{t.encoding=T.sRGBEncoding;t.wrapS=T.RepeatWrapping})}
+/* partículas presas à câmera: chuva (riscos inclinados), respingos no chão e neve */
+const CLG=new T.Group();CLG.renderOrder=5;S.add(CLG);
+const CH_N=2600,CH_B=[24,16,24];
+const chGeo=new T.BufferGeometry();chGeo.setAttribute('position',new T.BufferAttribute(new Float32Array(CH_N*6),3));
+const chuvaL=new T.LineSegments(chGeo,new T.LineBasicMaterial({color:'#eef3f8',transparent:true,opacity:.6,depthWrite:false,fog:false}));chuvaL.frustumCulled=false;CLG.add(chuvaL);
+const CH_S=[];for(let i=0;i<CH_N;i++)CH_S.push([sr(),sr(),sr(),.8+sr()*.5]);
+const rpGeo=new T.BufferGeometry();rpGeo.setAttribute('position',new T.BufferAttribute(new Float32Array(700*3),3));
+const rpTex=cvs(64,64,(g)=>{g.clearRect(0,0,64,64);g.strokeStyle='rgba(235,242,250,.9)';g.lineWidth=5;g.beginPath();g.ellipse(32,40,22,9,0,0,7);g.stroke();g.fillStyle='rgba(240,246,252,.9)';[[22,22],[42,18],[32,12]].forEach(([x,y])=>{g.beginPath();g.arc(x,y,3,0,7);g.fill()})});
+const respingo=new T.Points(rpGeo,new T.PointsMaterial({map:rpTex,size:.16,transparent:true,opacity:.7,depthWrite:false,fog:false}));respingo.frustumCulled=false;S.add(respingo);
+const nvGeo=new T.BufferGeometry();nvGeo.setAttribute('position',new T.BufferAttribute(new Float32Array(1800*3),3));
+const nvTex=cvs(64,64,(g)=>{g.clearRect(0,0,64,64);const q=g.createRadialGradient(32,32,0,32,32,30);q.addColorStop(0,'rgba(255,255,255,1)');q.addColorStop(.5,'rgba(255,255,255,.7)');q.addColorStop(1,'rgba(255,255,255,0)');g.fillStyle=q;g.fillRect(0,0,64,64)});
+const neveP=new T.Points(nvGeo,new T.PointsMaterial({map:nvTex,size:.09,transparent:true,opacity:.95,depthWrite:false,fog:false}));neveP.frustumCulled=false;CLG.add(neveP);
+const NV_S=[];for(let i=0;i<1800;i++)NV_S.push([sr(),sr(),sr(),sr()]);
+chuvaL.visible=respingo.visible=neveP.visible=false;
+function climaParticulas(t){const C=CLIMAS[CLI.tipo]||{};const cp=cam.position;CLG.position.set(0,0,0);
+ if(C.chuva){chuvaL.visible=respingo.visible=true;chuvaL.material.opacity=.5+.15*C.chuva;const a=chGeo.attributes.position.array,[bx,by,bz]=CH_B,vel=15*C.chuva,inc=.12;
+  const n=Math.min(CH_N,Math.round(CH_N*Math.min(1,C.chuva)));for(let i=0;i<CH_N;i++){const s=CH_S[i],o=i*6;if(i>=n){a.fill(0,o,o+6);continue}
+   const y=by-((s[1]*by+t*vel*s[3])%by),x=cp.x+(s[0]-.5)*bx+y*inc,z=cp.z+(s[2]-.5)*bz,L=.6*s[3];a[o]=x;a[o+1]=y+cp.y-by*.35;a[o+2]=z;a[o+3]=x-L*inc;a[o+4]=y+cp.y-by*.35+L;a[o+5]=z}
+  chGeo.attributes.position.needsUpdate=true;
+  const r=rpGeo.attributes.position.array;for(let i=0;i<700;i++){const k=Math.floor(t*9+i*.37),h=Math.sin(k*12.9898+i*78.233)*43758.5453,f=h-Math.floor(h),g2=Math.sin(k*4.1+i*9.7)*9871.1,f2=g2-Math.floor(g2);
+   r[i*3]=cp.x+(f-.5)*16;r[i*3+1]=(CLI.chaoY||0)+.03;r[i*3+2]=cp.z-1-f2*14}rpGeo.attributes.position.needsUpdate=true}
+ else chuvaL.visible=respingo.visible=false;
+ if(C.neve){neveP.visible=true;const a=nvGeo.attributes.position.array;for(let i=0;i<1800;i++){const s=NV_S[i],y=12-((s[1]*12+t*(.6+s[3]*.5))%12);
+   a[i*3]=cp.x+(s[0]-.5)*18+Math.sin(t*.8+s[3]*9)*.35;a[i*3+1]=y+cp.y-4;a[i*3+2]=cp.z+(s[2]-.5)*18}nvGeo.attributes.position.needsUpdate=true}
+ else neveP.visible=false;
+ /* relâmpago na tempestade: clarão curto a cada ~4 s */
+ if(C.relampago){const k=(t%4.3);const f=k<.08?1:k>.16&&k<.22?.6:0;R.toneMappingExposure=CLI.exp0*(1+f*1.4)}}
+/* aplica o clima depois que o motor troca de cenário */
+function climaInstala(){const _setEnvCl=setEnv;
+setEnv=function(k,lz){const sh=(typeof ROTEIRO!=='undefined'&&rtI>=0&&ROTEIRO[rtI])||{};const tipo=sh.clima||CLI.padrao[k]||(/interior/.test(lz||luzK)?'interior':'sol');const C=CLIMAS[tipo]||{};
+ _setEnvCl(k,C.hora||lz);CLI.tipo=tipo;const E=ENVS[k]||{};
+ if(C.sol!=null&&E.sol){E.sol.intensity*=C.sol;E.sol.color.set(C.solC||'#ffffff')}if(C.solC&&C.sol==null&&E.sol)E.sol.color.set(C.solC);
+ if(C.hemi&&E.hemi)E.hemi.intensity*=C.hemi;
+ if(E.sol&&E.sol.shadow&&C.sombraR)E.sol.shadow.radius=C.sombraR;
+ if(C.ceu&&ceu.visible){ceu.material.map=CEUS[C.ceu];ceu.material.needsUpdate=true;if(E._solAuto)E._solAuto.visible=false;if(E.sun)E.sun.visible=false}
+ if(S.fog&&(C.fog||C.fogK)){if(C.fog)S.fog.color.set(C.fog);if(C.fogK){S.fog.near*=C.fogK;S.fog.far*=C.fogK}}
+ if(C.exp)R.toneMappingExposure*=C.exp;CLI.exp0=R.toneMappingExposure;
+ const P=RLC.p;if(C.sat)P.sat=1+(P.sat-1)*C.sat-(1-C.sat)*.1;if(C.cont)P.cont*=C.cont;if(C.raios===0)P.sol=0;if(C.frio)P.frio=C.frio;if(C.quente)P.quente=C.quente;if(C.refl&&RLC.on)rlcMats.forEach(m=>m.envMapIntensity=Math.max(m.envMapIntensity,C.refl));
+ /* personagens no mesmo tom do ambiente: tinta da luz da cena x tinta do clima */
+ const tc=new T.Color((LUZ[luzK]||{}).tint||'#ffffff').multiply(new T.Color(C.tint||'#FFF8F0'));if(E.tintP)tc.multiply(new T.Color(E.tintP));
+ CAST.forEach(c=>c.mesh.material.color.copy(tc));EXTRAS.forEach(x=>x.material.color.copy(tc));
+ CLI.chaoY=E.chaoY||0}}
+/* lado da luz na tela (com folga, para não trocar de lado à toa no meio do plano) */
+const _clv=v3(),_clr=v3();
+function climaLado(){const E=ENVS[envKey];if(!E||!E.sol)return;_clv.copy(E.sol.position).sub(E.sol.target.position).normalize();_clr.set(1,0,0).applyQuaternion(cam.quaternion);
+ const d=_clv.dot(_clr);if(d>.12)L2D.x=1;else if(d<-.12)L2D.x=-1}
+/* ---------- fogo e fumaça (FX51 fogo, FX52 fumaça, FX53 brasas) ---------- */
+const ATM=[];
+const chamaTex=cvs(128,256,(g,w,h)=>{g.clearRect(0,0,w,h);const camada=(sx,cor0,cor1)=>{const q=g.createRadialGradient(w/2,h*.74,4,w/2,h*.66,w*.5*sx);q.addColorStop(0,cor0);q.addColorStop(1,cor1);g.fillStyle=q;
+  g.beginPath();g.moveTo(w/2,h*(1-.98*sx));g.bezierCurveTo(w/2+w*.42*sx,h*.5,w/2+w*.5*sx,h*.86,w/2,h*.96);g.bezierCurveTo(w/2-w*.5*sx,h*.86,w/2-w*.42*sx,h*.5,w/2,h*(1-.98*sx));g.fill()};
+ camada(1,'rgba(255,120,30,.95)','rgba(200,40,10,0)');camada(.72,'rgba(255,190,60,1)','rgba(255,110,20,.2)');camada(.42,'rgba(255,248,200,1)','rgba(255,200,80,.3)')});
+const fumTexC=cvs(128,128,(g)=>{g.clearRect(0,0,128,128);const r0=gs.v;gs.v=31;for(let i=0;i<16;i++){const x=34+gr()*60,y=34+gr()*60,r=16+gr()*28,q=g.createRadialGradient(x,y,0,x,y,r);q.addColorStop(0,'rgba(255,255,255,.6)');q.addColorStop(1,'rgba(255,255,255,0)');g.fillStyle=q;g.fillRect(0,0,128,128)}gs.v=r0});
+function fogo(par,x,y,z,esc=1,o={}){const G=new T.Group();G.position.set(x,y,z);par.add(G);const ch=[];
+ for(let i=0;i<(o.n||9);i++){const m=new T.SpriteMaterial({map:chamaTex,transparent:true,depthWrite:false,blending:T.AdditiveBlending,fog:false});const s=new T.Sprite(m);G.add(s);ch.push({s,dx:(sr()-.5)*.6*esc,ph:sr(),v:.8+sr()*.6})}
+ const L=new T.PointLight(o.cor||'#ff8a3a',0,8*esc,1.6);L.position.set(0,.5*esc,0);G.add(L);
+ const bg=new T.BufferGeometry();bg.setAttribute('position',new T.BufferAttribute(new Float32Array(60*3),3));const br=new T.Points(bg,new T.PointsMaterial({color:'#ffb050',size:.05*esc,transparent:true,blending:T.AdditiveBlending,depthWrite:false,fog:false}));br.frustumCulled=false;G.add(br);
+ const fum=o.fumaca===false?null:fumaca(G,0,.9*esc,0,esc*.9,o.fumC||'#3a3634',7);
+ const A={G,k:1,u(t){const k=A.k;ch.forEach(c=>{const q=(t*c.v*1.3+c.ph)%1;c.s.position.set(c.dx*(1-q*.6)+Math.sin(t*7+c.ph*9)*.04*esc,(q*.9)*esc,0);const sc=(1.05-q*.7)*esc*k;c.s.scale.set(sc*.62,sc*1.15,1);c.s.material.opacity=Math.sin(Math.min(1,q*1.6)*PI)*.95*k});
+   L.intensity=k*esc*(2.4+.7*Math.sin(t*17)+.4*Math.sin(t*29));
+   const a=bg.attributes.position.array;for(let i=0;i<60;i++){const q=(t*.5+i*.137)%1;a[i*3]=Math.sin(i*3.1+t*1.3)*.5*esc*q;a[i*3+1]=q*2.4*esc;a[i*3+2]=Math.cos(i*2.3)*.3*esc*q}bg.attributes.position.needsUpdate=true;br.material.opacity=.9*k}};
+ ATM.push(A);return A}
+function fumaca(par,x,y,z,esc=1,cor='#55524f',n=8){const G=new T.Group();G.position.set(x,y,z);par.add(G);const P=[];
+ for(let i=0;i<n;i++){const s=new T.Sprite(new T.SpriteMaterial({map:fumTexC,color:cor,transparent:true,depthWrite:false,opacity:0}));G.add(s);P.push({s,ph:i/n,dx:(sr()-.5)*.4})}
+ const A={G,k:1,u(t){P.forEach(p=>{const q=(t*.18+p.ph)%1;p.s.position.set(p.dx*esc+q*.8*esc,q*3.2*esc,0);p.s.scale.setScalar((.6+q*2.4)*esc);p.s.material.opacity=A.k*.7*Math.sin(Math.min(1,q*1.3)*PI)*(1-q*.4);p.s.material.rotation=p.ph*6+q*.8})}};
+ ATM.push(A);return A}
+/* um passo por quadro: partículas do clima, lado da luz, fogo e fumaça */
+const _rrCl=realceRender;realceRender=function(){const t=clock.elapsedTime;climaParticulas(t);climaLado();ATM.forEach(a=>{let v=a.G.visible,o=a.G.parent;while(v&&o){v=o.visible;o=o.parent}if(v)a.u(t)});_rrCl()};
+
 /* gradação: feita no realce.js (07-paleta F) */
 const GRADE='';R.domElement.style.filter=GRADE;
 /* ================= CENÁRIOS 3D: A onda de melaço (roteiro 50; biblioteca: CEN-159 bairro do porto em 1919,
@@ -1909,6 +2028,7 @@ espelho({esc:.5,niveis:[{y:.01},{y:.45,z:[-6,6]}]});
 ['calmo','anos'].forEach(k=>molhar(CT.MOD[k].chM,{y:.01,k:k==='anos'?.35:.8,lim:.5,esc:.12,umido:.25,escurece:.55}));
 molhar(CT.MOD.coberto.chM,{y:.01,k:.3,lim:.6,esc:.12});
 luzCinema({preench:'#a8a49c',envs:['bairro','coberto','anos','tribunal'],ao:.6,aoR:.6,piso:.3,desfoque:.55,contraste:1.18,sombra:{tam:26,res:4096,raio:3},nevoa:{y:0,z:-24,op:.25,cor:'#d0d6e0'},poeira:true});
+clima({bairro:'sol',coberto:'nublado',anos:'sol',tribunal:'interior'});
 /* sem escritas na tela: só a legenda (pedido do usuário) */
 const titEl=document.getElementById('tit');function titSet(){}if(titEl)titEl.style.display='none';
 

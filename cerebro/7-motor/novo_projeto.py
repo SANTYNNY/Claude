@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Cria videos/<nome>/ a partir do motor do vídeo mais recente (Togo: brilho nos personagens e molde de 4 patas), já com o realce de imagem na GPU, pronto para trocar
+"""Cria videos/<nome>/ a partir do motor do vídeo mais recente (melaço: traço de espessura variável, toon shading, tronco mais comprido, clima, molde de 4 patas e cavalo), já com o realce de imagem na GPU, pronto para trocar
 elenco, cenários e roteiro. Não copia narração, trilha, renders nem vídeos.
 
 Uso: python3 cerebro/7-motor/novo_projeto.py <nome-do-projeto> [projeto-base]
@@ -10,7 +10,7 @@ RAIZ = pathlib.Path(__file__).resolve().parents[2]
 if len(sys.argv) < 2:
     sys.exit(__doc__)
 nome = sys.argv[1]
-base = RAIZ / 'videos' / (sys.argv[2] if len(sys.argv) > 2 else 'togo')
+base = RAIZ / 'videos' / (sys.argv[2] if len(sys.argv) > 2 else 'melaco')
 dest = RAIZ / 'videos' / nome
 if dest.exists():
     sys.exit(f'já existe: {dest}')
@@ -33,6 +33,8 @@ for f in ('montar.py', 'roteiro.py', 'render.js', 'audio.py'):
                 print('ATENÇÃO: inclua realce.js no montar.py à mão (veja cerebro/7-motor/LEIAME.md)')
         if f == 'montar.py' and 'fundo-realista.js' not in s and "src('realce.js') + '\\n'" in s:
             s = s.replace("src('realce.js') + '\\n'", "src('realce.js') + '\\n' + src('fundo-realista.js') + '\\n' + src('texturas-reais.js') + '\\n' + src('realismo-foto.js') + '\\n'", 1)
+        if f == 'montar.py' and 'clima.js' not in s and "src('acoes-corpo.js') + '\\n'" in s:
+            s = s.replace("src('acoes-corpo.js') + '\\n'", "src('acoes-corpo.js') + '\\n' + src('clima.js') + '\\n'", 1)
         if f == 'montar.py' and 'acoes-corpo.js' not in s and "src('realismo-foto.js') + '\\n'" in s:
             # ações do corpo (10-acoes-do-corpo.md, M13–M28): poses novas no mesmo bloco do motor
             s = s.replace("src('realismo-foto.js') + '\\n'", "src('realismo-foto.js') + '\\n' + src('acoes-corpo.js') + '\\n'", 1)
@@ -45,6 +47,8 @@ shutil.copy(RAIZ / 'cerebro' / '7-motor' / 'fundo-realista.js', dest / 'src' / '
 shutil.copy(RAIZ / 'cerebro' / '7-motor' / 'realismo-foto.js', dest / 'src' / 'realismo-foto.js')
 # ações do corpo medidas nos originais (3-movimento/10-acoes-do-corpo.md): golpe, cavar, carregar, empurrar, comer...
 shutil.copy(RAIZ / 'cerebro' / '7-motor' / 'acoes-corpo.js', dest / 'src' / 'acoes-corpo.js')
+# clima, hora do dia, fogo e fumaça (07-paleta I): sempre a versão do cérebro
+shutil.copy(RAIZ / 'cerebro' / '7-motor' / 'clima.js', dest / 'src' / 'clima.js')
 cena = dest / 'src' / (nome + '.js')
 if cena.exists():
     import re

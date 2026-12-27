@@ -71,7 +71,7 @@ function nextShot(){if(rtI>=0){const o=ROTEIRO[rtI];(o.fx||[]).forEach(k=>FX[k]&
  rtT=0;startTrn(s.trans||'corte',go,rtI%2?1:-1)}
 function placeGroups(dt){const used={};Object.keys(grupos).forEach(id=>used[id]=0);
  EXTRAS.forEach(m=>{const L=grupos[m.userData.id]||[];const k=used[m.userData.id]??0;const q=L[k];if(q){used[m.userData.id]=k+1;const mv=gmove[m.userData.id]||[0,0],S=ROTEIRO[rtI]||{dur:1},e=S.dur*CV[S.gc||'V05'].f(cl01((rtT-k*.08)/Math.max(.1,S.dur-k*.08)));m.position.set(q[0]+mv[0]*e,q[2]||0,q[1]+mv[1]*e);m.scale.setScalar(q[3]||1);m.visible=true;m.rotation.y=Math.atan2(cam.position.x-m.position.x,cam.position.z-m.position.z)}else m.visible=false})}
-window.__rt=k=>{rtOn=true;rtI=k-1;nextShot()};window.__st=()=>[rtI,rtT];
+window.__rt=(k,cl)=>{rtOn=true;if(cl)ROTEIRO[k].clima=cl;rtI=k-1;nextShot()};window.__st=()=>[rtI,rtT];
 
 /* ================= LOOP ================= */
 const clock=new T.Clock();

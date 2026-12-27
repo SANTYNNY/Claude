@@ -262,5 +262,6 @@ espelho({esc:.5,niveis:[{y:.01},{y:.45,z:[-6,6]}]});
 ['calmo','anos'].forEach(k=>molhar(CT.MOD[k].chM,{y:.01,k:k==='anos'?.35:.8,lim:.5,esc:.12,umido:.25,escurece:.55}));
 molhar(CT.MOD.coberto.chM,{y:.01,k:.3,lim:.6,esc:.12});
 luzCinema({preench:'#a8a49c',envs:['bairro','coberto','anos','tribunal'],ao:.6,aoR:.6,piso:.3,desfoque:.55,contraste:1.18,sombra:{tam:26,res:4096,raio:3},nevoa:{y:0,z:-24,op:.25,cor:'#d0d6e0'},poeira:true});
+clima({bairro:'sol',coberto:'nublado',anos:'sol',tribunal:'interior'});
 /* sem escritas na tela: só a legenda (pedido do usuário) */
 const titEl=document.getElementById('tit');function titSet(){}if(titEl)titEl.style.display='none';

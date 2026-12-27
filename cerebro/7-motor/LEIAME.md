@@ -41,6 +41,11 @@ Os parâmetros por clima ficam em `RLC_LUZ` (07-paleta F).
 
 **Custo:** o render fica cerca de 2,5× mais lento no SwiftShader (sem placa de vídeo). Em 1080×1920 conte com cerca de 10 s por quadro com 4 trechos em paralelo. Para testes, use 720×1280.
 
+## Clima, traço e toon (`clima.js` e `montar.py`, refino do melaço)
+- O projeto-base padrão agora é `melaco`. O `montar.py` dele já traz o bloco "acabamento do traço": contorno de espessura variável (`traco`), toon shading (`toonS`), lado da luz (`L2D`) e tronco mais comprido (`BODY.h` 246, quadril em 520).
+- `clima.js` (cópia de `cerebro/7-motor/clima.js`) entra depois de `acoes-corpo.js`. No fim da cena: `clima({cenario:'sol'|'nublado'|'chuva'|'tempestade'|'neve'|'neblina'|'entardecer'|'noite'|'noiteChuva'|'interior'})`; por plano, `clima:'...'`. Também traz `fogo()` e `fumaca()`.
+- Para testar um clima num plano sem mexer no roteiro: `window.__rt(plano,'chuva')`.
+
 ## Linha de produção
 
 ```bash

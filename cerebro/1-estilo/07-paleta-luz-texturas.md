@@ -206,3 +206,29 @@ Pedido do usuário: melhorar a iluminação, as sombras, o contraste, as partes 
 | Noite de tempestade | Céu cinza-azulado com lua e nuvens, névoa `#2e3646`. Não usar roxo nas cenas sérias | referência 11 · 12–22 s |
 
 Correção: a janela de curva `u0`/`u1` (corte no movimento) agora também vale na câmera do `realce.js`, que substitui a do motor. Antes ela era ignorada nos projetos com realce.
+
+## I. Clima e hora do dia: `clima.js` (todo projeto)
+**Regra:** escolha a hora e o tempo pela história, plano a plano: dia de sol, entardecer, noite, nublado, chuva, tempestade, neve ou neblina. Um fato triste pede nublado ou chuva; um mistério pede noite ou neblina; o fecho feliz pede sol. Os personagens ficam no mesmo tom do ambiente.
+- **Uso:** no fim da cena, depois de `fundoRealista` e `luzCinema`: `clima({bairro:'sol', coberto:'nublado', tribunal:'interior'})`. Um plano troca com o campo `clima:'chuva'` em `roteiro.py`.
+- **O que cada tipo muda de uma vez:** hora (luz do motor), força e cor do sol, céu, névoa, exposição, gradação (saturação, contraste, sombra fria e luz quente), raios de sol, maciez da sombra, tinta dos personagens e partículas.
+
+| Tipo | Céu | Luz | Gradação | Extras |
+|---|---|---|---|---|
+| `sol` | o do cenário (azul vivo com nuvens) | sol forte e quente, sombra dura | a do cenário | raios e reflexo de lente |
+| `nublado` | nuvens grandes cinza-claro | sol a 38%, luz do céu mais forte, sombra macia | menos saturada, contraste baixo | sem raios |
+| `chuva` | cinza-chumbo baixo | sol a 22%, frio | dessaturada, sombras azuladas | chuva em riscos inclinados presa à câmera, respingos no chão, reflexo forte no chão |
+| `tempestade` | cinza-escuro | quase sem sol | mais contraste | chuva forte e relâmpagos |
+| `neve` | nublado claro | difusa e fria | clara e pouco saturada | flocos que caem balançando |
+| `neblina` | nublado | difusa | baixa saturação | névoa a 22% da distância |
+| `entardecer` | dourado (azul em cima, pêssego e ouro no horizonte) | sol baixo laranja | luz quente | personagens creme-dourados |
+| `noite` | azul-marinho com estrelas | lua fria; o cenário precisa de pontos de luz quente (janelas, lampiões) | saturação contida | personagens lavanda |
+| `noiteChuva` | chumbo escuro | lua fraca | fria | chuva e reflexos das luzes no chão |
+| `interior` | — | a do cenário | — | personagens creme |
+
+- **Cuidado:** chão espelhado reflete o céu. No entardecer, uma calda escura e lisa fica laranja como lava; prefira `nublado` nesses planos (vídeo do melaço).
+- **Fogo e fumaça** (FX51–FX53): `fogo(par,x,y,z,esc)` faz chamas em camadas (núcleo amarelo-claro, laranja, borda vermelha) com luz que tremula, brasas que sobem e fumaça escura por cima; `fumaca(par,x,y,z,esc,cor)` faz fumaça que sobe, abre e some. **Toda história com incêndio, fogueira, lareira, vela, explosão, chaminé, motor ou trem leva esses efeitos.**
+
+### Filtro do cenário (realce.js, refino do melaço)
+- **Clareza** (`clar` .3): contraste local que realça o relevo das texturas do fundo, menos onde já está desfocado.
+- **Gama** (`gama` 1,06): clareia os meios-tons do fundo, na direção do brilho médio dos originais (0,455).
+- Personagens: sem FXAA, com nitidez (`nitP`) e 40% da gradação (`tomP`).

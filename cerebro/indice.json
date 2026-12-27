@@ -1,6 +1,6 @@
 {
  "gerado_por": "7-motor/ferramentas/gerar_biblioteca_visual.py",
- "total": 459,
+ "total": 463,
  "itens": [
   {
    "codigo": "PER-arr-nina",
@@ -5242,6 +5242,46 @@
    "tipo": "efeito",
    "nome": "Gota escorrendo",
    "descricao": "Fio grosso e brilhante descendo pela chapa com a gota na ponta (V06 devagar); a colherada em câmera lenta usa o mesmo fio · Vazamento, líquido grosso, calda, mel",
+   "docs": [
+    "4-cenarios/06-objetos-e-elementos.md#Efeitos (VFX)"
+   ],
+   "imagens": []
+  },
+  {
+   "codigo": "FX51",
+   "tipo": "efeito",
+   "nome": "Fogo",
+   "descricao": "fogo() em 7-motor/clima.js: chamas em camadas com aditivo (núcleo amarelo-claro, laranja, borda vermelha) que sobem e encolhem, luz laranja que tremula e fumaça por cima · Incêndio, fogueira, lareira, vela, explosão",
+   "docs": [
+    "4-cenarios/06-objetos-e-elementos.md#Efeitos (VFX)"
+   ],
+   "imagens": []
+  },
+  {
+   "codigo": "FX52",
+   "tipo": "efeito",
+   "nome": "Fumaça",
+   "descricao": "fumaca() em 7-motor/clima.js: tufos que sobem, abrem e somem (V06), cor escolhida (preta no incêndio, branca no vapor) · Chaminé, motor, trem, depois do fogo",
+   "docs": [
+    "4-cenarios/06-objetos-e-elementos.md#Efeitos (VFX)"
+   ],
+   "imagens": []
+  },
+  {
+   "codigo": "FX53",
+   "tipo": "efeito",
+   "nome": "Brasas",
+   "descricao": "Pontos laranja que sobem girando acima do fogo (junto do fogo()) · Incêndio, ferreiro, fogueira",
+   "docs": [
+    "4-cenarios/06-objetos-e-elementos.md#Efeitos (VFX)"
+   ],
+   "imagens": []
+  },
+  {
+   "codigo": "FX54",
+   "tipo": "efeito",
+   "nome": "Chuva, respingos e neve",
+   "descricao": "clima.js: riscos inclinados presos à câmera, respingos no chão, flocos que balançam · Clima chuva, tempestade, neve",
    "docs": [
     "4-cenarios/06-objetos-e-elementos.md#Efeitos (VFX)"
    ],

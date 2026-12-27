@@ -32,7 +32,8 @@ Tudo para recriar o estilo com **qualquer tema** (futebol, agricultura, Bíblia,
 3. Na decupagem, cite os códigos da biblioteca (E.., M.., C.., CEN-.., FX.., V..) em cada plano.
 
 ## Estilo (inegociável)
-- **Personagens 2D chapados**, com contorno preto de desenho (`#231819`, quase preto, cerca de 3% da largura da cabeça), cel shading de 2 tons e tingidos pela luz da cena.
+- **Personagens 2D chapados**, com contorno preto de desenho (`#231819`, quase preto, cerca de 3% da largura da cabeça) **de espessura variável** (fino do lado da luz, grosso do lado da sombra e embaixo), **toon shading** de borda dura que segue a silhueta (sombra puxada para o azul-violeta), tronco um pouco mais comprido, cores limpas e saturadas, e tingidos pela luz da cena (`02-personagens.md`, "Traço de espessura variável e toon shading").
+- **Clima e hora pela história** (`07-paleta` seção I, `clima.js`): dia, entardecer, noite, nublado, chuva, tempestade, neve ou neblina, plano a plano. História com fogo, fumaça, vapor ou explosão sempre mostra esses efeitos (FX51–FX53).
 - **Nunca transforme os personagens em 3D.** Eles são sempre recortes 2D (billboard) inseridos no mundo 3D e projetam sombra nele.
 - **O fundo é sempre 3D**, renderizado com luz, sombra e texturas, no padrão dos vídeos de referência. Nunca use fundo 2D, foto ou cor chapada no lugar do cenário.
 - **Fundo vivo e realista** (referências 06–10): todo projeto usa `realce.js` (brilho, sol, desfoque de profundidade, gradação só no fundo, céus vivos). Ele é ligado sozinho pelo `novo_projeto.py`. Os cenários ficam cheios de objetos, com pontos de luz quente e chão que reflete (`07-paleta` seção F).
