@@ -1,6 +1,6 @@
 {
  "gerado_por": "7-motor/ferramentas/gerar_biblioteca_visual.py",
- "total": 469,
+ "total": 488,
  "itens": [
   {
    "codigo": "PER-arr-nina",
@@ -1979,6 +1979,39 @@
    "motor": "exp:'desconfiado'"
   },
   {
+   "codigo": "E19",
+   "tipo": "expressão",
+   "nome": "triste",
+   "descricao": "olhos baixos com pálpebra caída inclinada, sobrancelha com a ponta de dentro para cima, boca em arco para baixo",
+   "docs": [
+    "2-personagens/03-expressoes.md#E19–E21: tristeza e desespero (vida.js)",
+    "3-movimento/11-corpo-fisica-luz.md#Expressões novas"
+   ],
+   "imagens": []
+  },
+  {
+   "codigo": "E20",
+   "tipo": "expressão",
+   "nome": "chorando",
+   "descricao": "olhos apertados em arco, riachos de lágrima azul e gotas caindo, boca aberta tremendo para baixo",
+   "docs": [
+    "2-personagens/03-expressoes.md#E19–E21: tristeza e desespero (vida.js)",
+    "3-movimento/11-corpo-fisica-luz.md#Expressões novas"
+   ],
+   "imagens": []
+  },
+  {
+   "codigo": "E21",
+   "tipo": "expressão",
+   "nome": "desesperado",
+   "descricao": "olhos arregalados com pupila tremendo, sobrancelhas bem inclinadas, boca de grito para baixo com dentes, suor saltando",
+   "docs": [
+    "2-personagens/03-expressoes.md#E19–E21: tristeza e desespero (vida.js)",
+    "3-movimento/11-corpo-fisica-luz.md#Expressões novas"
+   ],
+   "imagens": []
+  },
+  {
    "codigo": "EX-malicia",
    "tipo": "expressão",
    "nome": "malicia",
@@ -2794,6 +2827,106 @@
    "docs": [
     "3-movimento/04-movimentos.md#A. Movimento dos personagens",
     "3-movimento/10-acoes-do-corpo.md#B. Catálogo M13–M29"
+   ],
+   "imagens": []
+  },
+  {
+   "codigo": "M31",
+   "tipo": "movimento",
+   "nome": "sentando",
+   "descricao": "Inclina e dobra os joelhos (0,22 s), desce até o assento (0,6 s), assenta com um leve rebote. A cadeira aparece atrás (assento:'cadeira', 'banco' ou false). · V07 → V05 → V09",
+   "docs": [
+    "3-movimento/11-corpo-fisica-luz.md#Poses novas (campo `pose`)"
+   ],
+   "imagens": []
+  },
+  {
+   "codigo": "M32",
+   "tipo": "movimento",
+   "nome": "sentado",
+   "descricao": "Joelhos à frente, mãos nos joelhos, corpo 105 px mais baixo. · —",
+   "docs": [
+    "3-movimento/11-corpo-fisica-luz.md#Poses novas (campo `pose`)"
+   ],
+   "imagens": []
+  },
+  {
+   "codigo": "M33",
+   "tipo": "movimento",
+   "nome": "levantando",
+   "descricao": "Mãos nos joelhos, empurra, fica em pé. · V07 → V05 → V09",
+   "docs": [
+    "3-movimento/11-corpo-fisica-luz.md#Poses novas (campo `pose`)"
+   ],
+   "imagens": []
+  },
+  {
+   "codigo": "M34",
+   "tipo": "movimento",
+   "nome": "deitando / deitado",
+   "descricao": "Agacha e deita: o cartão gira no próprio plano até a horizontal (deitaLado:-1 deita para o outro lado), a 0,22 m do chão. · V07 → V05 → V04",
+   "docs": [
+    "3-movimento/11-corpo-fisica-luz.md#Poses novas (campo `pose`)"
+   ],
+   "imagens": []
+  },
+  {
+   "codigo": "M35",
+   "tipo": "movimento",
+   "nome": "pulando / pulando_ciclo",
+   "descricao": "Agacha 0,2 s com os braços para trás, impulso com os braços para cima, parábola real de 0,55 m (g = 9,8), joelhos encolhidos no ar, aterrissa agachando e volta. · V07, V08, V09",
+   "docs": [
+    "3-movimento/11-corpo-fisica-luz.md#Poses novas (campo `pose`)"
+   ],
+   "imagens": []
+  },
+  {
+   "codigo": "M36",
+   "tipo": "movimento",
+   "nome": "puxando_corda",
+   "descricao": "Pés firmes, corpo inclinado contra a corda, mão sobre mão (ciclo de 1 s). A corda sai reta para fora do quadro. corda:-1 puxa para o outro lado. · V06",
+   "docs": [
+    "3-movimento/11-corpo-fisica-luz.md#Poses novas (campo `pose`)"
+   ],
+   "imagens": []
+  },
+  {
+   "codigo": "M37",
+   "tipo": "movimento",
+   "nome": "agachado",
+   "descricao": "Joelhos dobrados, mãos nos joelhos. · —",
+   "docs": [
+    "3-movimento/11-corpo-fisica-luz.md#Poses novas (campo `pose`)"
+   ],
+   "imagens": []
+  },
+  {
+   "codigo": "M38",
+   "tipo": "movimento",
+   "nome": "triste",
+   "descricao": "Ombros e braços caídos, cabeça levemente torta, corpo mais baixo. · —",
+   "docs": [
+    "3-movimento/11-corpo-fisica-luz.md#Poses novas (campo `pose`)"
+   ],
+   "imagens": []
+  },
+  {
+   "codigo": "M39",
+   "tipo": "movimento",
+   "nome": "desesperado",
+   "descricao": "Mãos na cabeça, corpo tremendo. · —",
+   "docs": [
+    "3-movimento/11-corpo-fisica-luz.md#Poses novas (campo `pose`)"
+   ],
+   "imagens": []
+  },
+  {
+   "codigo": "M40",
+   "tipo": "movimento",
+   "nome": "Lógica do corpo",
+   "descricao": "Ver a seção seguinte. · —",
+   "docs": [
+    "3-movimento/11-corpo-fisica-luz.md#Poses novas (campo `pose`)"
    ],
    "imagens": []
   },
@@ -5334,6 +5467,72 @@
    "descricao": "clima.js: riscos inclinados presos à câmera, respingos no chão, flocos que balançam · Clima chuva, tempestade, neve",
    "docs": [
     "4-cenarios/06-objetos-e-elementos.md#Efeitos (VFX)"
+   ],
+   "imagens": []
+  },
+  {
+   "codigo": "FX55",
+   "tipo": "efeito",
+   "nome": "Clarão",
+   "descricao": "vida:{clarao:{t:1.2, forca:2.5, cor:'#ffd6a0', dur:1.4}}. A exposição e uma luz ambiente sobem em 0,06 s (V08) e caem devagar (V04); os personagens clareiam junto.",
+   "docs": [
+    "3-movimento/11-corpo-fisica-luz.md#Física e luz (campo `vida` do plano)",
+    "4-cenarios/06-objetos-e-elementos.md#FX55–FX60: física e luz que contam a história (vida.js)"
+   ],
+   "imagens": []
+  },
+  {
+   "codigo": "FX56",
+   "tipo": "efeito",
+   "nome": "Meteoro",
+   "descricao": "vida:{meteoro:{de:[x,y,z], para:[x,y,z], t, dur, impacto:true, luz:10}}. Núcleo branco, halo laranja, rastro de 22 brilhos e uma luz que se move e ilumina a rua e os personagens. Com impacto, o clarão vem no fim. Use em cena escura (clima:'noite').",
+   "docs": [
+    "3-movimento/11-corpo-fisica-luz.md#Física e luz (campo `vida` do plano)",
+    "4-cenarios/06-objetos-e-elementos.md#FX55–FX60: física e luz que contam a história (vida.js)"
+   ],
+   "imagens": []
+  },
+  {
+   "codigo": "FX57",
+   "tipo": "efeito",
+   "nome": "Algo chegando: a sombra cresce",
+   "descricao": "vida:{queda:{x, z, de:16, t, tam}} (caixa que cai com gravidade, achata e quica). Para qualquer objeto: sombraChegando(obj, {raio}). Longe, a sombra é grande e clara; perto, pequena e escura. Fica logo embaixo (convenção dos originais); sol:1 faz cair na direção do sol.",
+   "docs": [
+    "3-movimento/11-corpo-fisica-luz.md#Física e luz (campo `vida` do plano)",
+    "4-cenarios/06-objetos-e-elementos.md#FX55–FX60: física e luz que contam a história (vida.js)"
+   ],
+   "imagens": []
+  },
+  {
+   "codigo": "FX58",
+   "tipo": "efeito",
+   "nome": "Líquido que corre",
+   "descricao": "rio(par, [[x,z],...], {largura, cor, vel, y}): faixa que segue o caminho, com listras de corrente deslizando, ondulação no vértice e brilho. Para uma superfície existente (poça, suco, melaço): liquidoVivo(mesh, {vel:[vx,vy]}).",
+   "docs": [
+    "3-movimento/11-corpo-fisica-luz.md#Física e luz (campo `vida` do plano)",
+    "4-cenarios/06-objetos-e-elementos.md#FX55–FX60: física e luz que contam a história (vida.js)"
+   ],
+   "imagens": []
+  },
+  {
+   "codigo": "FX59",
+   "tipo": "efeito",
+   "nome": "Boate",
+   "descricao": "luzesBoate(par, x, y, z) + clima:'boate'. Cinco canhões coloridos varrendo o chão com feixe visível, globo espelhado girando com reflexos flutuando, névoa roxa. Cada personagem fica da cor do canhão que passa por ele.",
+   "docs": [
+    "3-movimento/11-corpo-fisica-luz.md#Física e luz (campo `vida` do plano)",
+    "4-cenarios/06-objetos-e-elementos.md#FX55–FX60: física e luz que contam a história (vida.js)"
+   ],
+   "imagens": []
+  },
+  {
+   "codigo": "FX60",
+   "tipo": "efeito",
+   "nome": "Luminária com cone de luz",
+   "descricao": "luzCone(par, x, y, z, {alvo, forca}): cúpula verde-oliva, lâmpada com halo, luz em cone com sombra mole, feixe translúcido e poeira flutuando dentro da luz. Feita para o ambiente quente.",
+   "docs": [
+    "3-movimento/11-corpo-fisica-luz.md#Física e luz (campo `vida` do plano)",
+    "4-cenarios/06-objetos-e-elementos.md#FX55–FX60: física e luz que contam a história (vida.js)"
    ],
    "imagens": []
   },

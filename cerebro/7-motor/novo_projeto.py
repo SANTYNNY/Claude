@@ -49,6 +49,7 @@ shutil.copy(RAIZ / 'cerebro' / '7-motor' / 'realismo-foto.js', dest / 'src' / 'r
 shutil.copy(RAIZ / 'cerebro' / '7-motor' / 'acoes-corpo.js', dest / 'src' / 'acoes-corpo.js')
 # clima, hora do dia, fogo e fumaça (07-paleta I): sempre a versão do cérebro
 shutil.copy(RAIZ / 'cerebro' / '7-motor' / 'clima.js', dest / 'src' / 'clima.js')
+shutil.copy(RAIZ / 'cerebro' / '7-motor' / 'vida.js', dest / 'src' / 'vida.js')   # corpo, física e luz (11-corpo-fisica-luz.md)
 cena = dest / 'src' / (nome + '.js')
 if cena.exists():
     import re
@@ -72,6 +73,7 @@ Criado a partir de `{base.name}` com `cerebro/7-motor/novo_projeto.py`. Siga `ce
 - [ ] Render 1080×1920 em passos de 33/33/34 ms, mux, folha de contato comparada com a referência
 """, encoding='utf-8')
 import subprocess
-subprocess.run([sys.executable, str(RAIZ / 'cerebro' / '7-motor' / 'ferramentas' / 'embutir_texturas.py'), str(dest / 'src' / 'texturas-reais.js'), 'lama', 'tabuas', 'pedra', 'casca'], check=False)
+if not (base / 'src' / 'texturas-reais.js').exists():   # o projeto-base já traz as texturas que a cena dele usa
+    subprocess.run([sys.executable, str(RAIZ / 'cerebro' / '7-motor' / 'ferramentas' / 'embutir_texturas.py'), str(dest / 'src' / 'texturas-reais.js'), 'lama', 'tabuas', 'pedra', 'casca'], check=False)
 print('ok', dest)
 print('Próximo passo: troque CAST em src/personagens.js, ENVS em src/cenarios.js e os planos em build/roteiro.py.')

@@ -1,0 +1,662 @@
+[
+{
+"env": "tribunal",
+"luz": "tribunal",
+"clima": "quente",
+"fx": [
+"tribunal"
+],
+"cena": "CEN-161 · clima quente · C02 push-in com holandesa (V04) · Seu Otávio sentado sob a luminária (M32) · Bruno triste ao lado (M38, E19) · FX60",
+"acoes": [
+{
+"p": "otavio",
+"vis": true,
+"pose": "sentado",
+"x": 0.4,
+"z": -0.4,
+"exp": "tedio",
+"look": 0,
+"t": 0
+},
+{
+"p": "bruno",
+"vis": true,
+"pose": "triste",
+"x": 1.9,
+"z": -0.8,
+"exp": "triste",
+"look": -1,
+"t": 0
+}
+],
+"cam": {
+"recuo": 1.0,
+"p": [
+1.4,
+1.65,
+4.8,
+1.2,
+1.6,
+4.1
+],
+"l": [
+0.8,
+1.15,
+-0.5
+],
+"fov": 50,
+"roll": 4,
+"c": "V04"
+},
+"dur": 4.0,
+"cap": [
+[
+0.15,
+"ambiente quente"
+]
+],
+"t0": 0.0
+},
+{
+"env": "tribunal",
+"luz": "tribunal",
+"clima": "quente",
+"fx": [
+"tribunal"
+],
+"cena": "CEN-161 · C07 (V07) · Bruno senta na cadeira (M31: inclina, desce, assenta com V05 → V09) · Lia olha · E01",
+"acoes": [
+{
+"p": "bruno",
+"vis": true,
+"pose": "parado",
+"x": -0.3,
+"z": -0.2,
+"exp": "neutro",
+"look": 0,
+"t": 0
+},
+{
+"p": "bruno",
+"t": 0.7,
+"pose": "sentando",
+"exp": "alivio"
+},
+{
+"p": "lia",
+"vis": true,
+"pose": "parado",
+"x": 1.3,
+"z": -0.6,
+"exp": "neutro",
+"look": -1,
+"t": 0
+}
+],
+"cam": {
+"recuo": 1.0,
+"p": [
+0.6,
+1.5,
+4.8,
+0.55,
+1.45,
+4.3
+],
+"l": [
+0.5,
+1.15,
+-0.4
+],
+"fov": 50,
+"c": "V07"
+},
+"dur": 3.0,
+"cap": [
+[
+0.15,
+"sentando"
+]
+],
+"t0": 4.0
+},
+{
+"env": "tribunal",
+"luz": "tribunal",
+"clima": "quente",
+"fx": [
+"tribunal"
+],
+"cena": "CEN-161 · C06 (V07) · expressões ligadas à cena: E19 triste, E20 chorando, E21 desesperado (M39 mãos na cabeça)",
+"acoes": [
+{
+"p": "lia",
+"vis": true,
+"pose": "triste",
+"x": -1.05,
+"z": -0.4,
+"exp": "triste",
+"t": 0
+},
+{
+"p": "nico",
+"vis": true,
+"pose": "triste",
+"x": 0,
+"z": -0.2,
+"exp": "chorando",
+"s": 0.86,
+"t": 0
+},
+{
+"p": "bruno",
+"vis": true,
+"pose": "desesperado",
+"x": 1.05,
+"z": -0.4,
+"exp": "desesperado",
+"t": 0
+}
+],
+"cam": {
+"recuo": 1.0,
+"p": [
+0,
+1.6,
+6.4,
+0,
+1.55,
+5.8
+],
+"l": [
+0,
+1.2,
+-0.3
+],
+"fov": 46,
+"c": "V07"
+},
+"dur": 3.5,
+"cap": [
+[
+0.15,
+"triste · chorando · desesperado"
+]
+],
+"t0": 7.0
+},
+{
+"env": "bairro",
+"luz": "inverno",
+"clima": "sol",
+"fx": [
+"limpa"
+],
+"cena": "CEN-159 · C05 travelling (V17) · Nico corre (M27) e Lia anda sozinha (M40: passo pela distância, sem walk)",
+"acoes": [
+{
+"p": "nico",
+"vis": true,
+"pose": "correndo",
+"x": 1.5,
+"z": -0.9,
+"exp": "determinado",
+"vx": -1.6,
+"look": -1,
+"s": 0.86,
+"cv": "V05",
+"t": 0
+},
+{
+"p": "lia",
+"vis": true,
+"pose": "parado",
+"x": 1.4,
+"z": 0.4,
+"exp": "neutro",
+"vx": -1.0,
+"look": -1,
+"cv": "V05",
+"t": 0
+}
+],
+"cam": {
+"recuo": 1.0,
+"p": [
+1.4,
+1.5,
+5.4,
+-2.3,
+1.5,
+5.4
+],
+"l": [
+1.2,
+1.1,
+-0.4,
+-2.5,
+1.1,
+-0.4
+],
+"fov": 48,
+"c": "V17"
+},
+"dur": 3.5,
+"cap": [
+[
+0.15,
+"correr e andar sem escorregar"
+]
+],
+"t0": 10.5
+},
+{
+"env": "bairro",
+"luz": "inverno",
+"clima": "sol",
+"fx": [
+"limpa"
+],
+"cena": "CEN-159 · C16 lente baixa (V02) · Bruno pula (M35: agacha 0,2 s, impulso V08, parábola g = 9,8, amortece V09) · E15",
+"acoes": [
+{
+"p": "bruno",
+"vis": true,
+"pose": "parado",
+"x": 2.5,
+"z": -0.8,
+"exp": "determinado",
+"look": 0,
+"t": 0
+},
+{
+"p": "bruno",
+"t": 0.4,
+"pose": "pulando",
+"exp": "feliz"
+}
+],
+"cam": {
+"recuo": 1.0,
+"p": [
+3.6,
+0.55,
+3.6,
+3.5,
+0.55,
+3.2
+],
+"l": [
+2.5,
+1.7,
+-0.8
+],
+"fov": 56,
+"c": "V02"
+},
+"dur": 2.6,
+"cap": [
+[
+0.15,
+"pulo com gravidade"
+]
+],
+"t0": 14.0
+},
+{
+"env": "bairro",
+"luz": "inverno",
+"clima": "sol",
+"fx": [
+"limpa"
+],
+"cena": "CEN-159 · C07 (V07) · Bruno puxa a corda mão sobre mão (M36), corpo contra a corda · E08",
+"acoes": [
+{
+"p": "bruno",
+"vis": true,
+"pose": "puxando_corda",
+"x": 2.2,
+"z": -0.8,
+"exp": "esforco",
+"look": 1,
+"t": 0
+}
+],
+"cam": {
+"recuo": 1.0,
+"p": [
+3.0,
+1.5,
+4.4,
+2.95,
+1.48,
+4.0
+],
+"l": [
+2.8,
+1.2,
+-0.8
+],
+"fov": 48,
+"c": "V07"
+},
+"dur": 2.6,
+"cap": [
+[
+0.15,
+"puxando a corda"
+]
+],
+"t0": 16.6
+},
+{
+"env": "bairro",
+"luz": "inverno",
+"clima": "sol",
+"fx": [
+"limpa"
+],
+"cena": "CEN-159 · C02 (V04) · Nico se agacha e deita (M34) · E17",
+"acoes": [
+{
+"p": "nico",
+"vis": true,
+"pose": "parado",
+"x": 2.8,
+"z": -0.6,
+"exp": "tedio",
+"s": 0.86,
+"t": 0
+},
+{
+"p": "nico",
+"t": 0.5,
+"pose": "deitando"
+},
+{
+"p": "nico",
+"t": 1.7,
+"exp": "sono"
+}
+],
+"cam": {
+"recuo": 1.0,
+"p": [
+2.6,
+1.4,
+4.2,
+2.5,
+1.3,
+3.8
+],
+"l": [
+2.0,
+0.75,
+-0.6
+],
+"fov": 46,
+"c": "V04"
+},
+"dur": 2.8,
+"cap": [
+[
+0.15,
+"deitando"
+]
+],
+"t0": 19.2
+},
+{
+"env": "bairro",
+"luz": "inverno",
+"clima": "sol",
+"fx": [
+"limpa"
+],
+"cena": "CEN-159 · C23 de cima (V02) · caixa cai com gravidade; a sombra no chão cresce e escurece ao se aproximar (FX57); o morador olha para cima E01 → E04",
+"acoes": [
+{
+"p": "morador",
+"vis": true,
+"pose": "parado",
+"x": 2.6,
+"z": -0.6,
+"exp": "neutro",
+"look": 1,
+"t": 0
+},
+{
+"p": "morador",
+"t": 1.0,
+"exp": "choque",
+"pose": "encolhido"
+}
+],
+"vida": {
+"queda": {
+"x": 3.9,
+"z": -0.7,
+"de": 16,
+"t": 0.2,
+"tam": 1.0
+}
+},
+"cam": {
+"recuo": 1.0,
+"p": [
+5.6,
+3.8,
+3.6,
+5.4,
+3.6,
+3.3
+],
+"l": [
+3.2,
+0.4,
+-0.7
+],
+"fov": 50,
+"c": "V02"
+},
+"dur": 3.2,
+"cap": [
+[
+0.15,
+"algo chegando: a sombra cresce"
+]
+],
+"t0": 22.0
+},
+{
+"env": "bairro",
+"luz": "inverno",
+"clima": "sol",
+"fx": [
+"limpa",
+"rio"
+],
+"cena": "CEN-159 · C16 lente baixa rente ao líquido (V02) · rio de melaço corre pela rua (FX58: corrente, ondulação, reflexo)",
+"acoes": [
+{
+"p": "lia",
+"vis": true,
+"pose": "parado",
+"x": 2.2,
+"z": -0.1,
+"exp": "espanto",
+"look": -1,
+"t": 0
+}
+],
+"cam": {
+"recuo": 1.0,
+"p": [
+4.2,
+1.9,
+2.4,
+3.8,
+1.7,
+2.1
+],
+"l": [
+0.6,
+0.2,
+-1.9
+],
+"fov": 56,
+"c": "V02"
+},
+"dur": 3.0,
+"cap": [
+[
+0.15,
+"líquido correndo"
+]
+],
+"t0": 25.2
+},
+{
+"env": "bairro",
+"luz": "inverno",
+"clima": "noite",
+"fx": [
+"limpa"
+],
+"cena": "CEN-159 noite · C22 (V02) · meteoro risca o céu e ilumina a rua e os personagens (FX56); clarão no impacto (FX55) · E16",
+"acoes": [
+{
+"p": "lia",
+"vis": true,
+"pose": "parado",
+"x": 3.0,
+"z": -1.2,
+"exp": "espanto",
+"look": -1,
+"t": 0
+},
+{
+"p": "nico",
+"vis": true,
+"pose": "parado",
+"x": 3.4,
+"z": 0.2,
+"exp": "choque",
+"s": 0.86,
+"look": -1,
+"t": 0
+}
+],
+"vida": {
+"meteoro": {
+"de": [
+-40,
+34,
+-38
+],
+"para": [
+-34,
+5,
+22
+],
+"t": 0.4,
+"dur": 2.6,
+"impacto": true,
+"luz": 12
+}
+},
+"cam": {
+"recuo": 1.0,
+"p": [
+8.5,
+1.1,
+-0.4,
+8.8,
+0.9,
+-0.4
+],
+"l": [
+-6.0,
+5.5,
+-0.4
+],
+"fov": 64,
+"c": "V02"
+},
+"dur": 4.2,
+"cap": [
+[
+0.15,
+"meteoro: a noite se acende"
+]
+],
+"t0": 28.2
+},
+{
+"env": "tribunal",
+"luz": "tribunal",
+"clima": "boate",
+"fx": [
+"tribunal"
+],
+"cena": "CEN-161 como boate · C21 holandesa (V04) · canhões coloridos varrendo, globo, névoa; personagens tingidos pela cor que passa (FX59) · E03",
+"acoes": [
+{
+"p": "lia",
+"vis": true,
+"pose": "comemora",
+"x": -1.2,
+"z": 0.2,
+"exp": "feliz",
+"t": 0
+},
+{
+"p": "bruno",
+"vis": true,
+"pose": "pulando_ciclo",
+"x": 0.4,
+"z": -0.2,
+"exp": "feliz",
+"t": 0
+},
+{
+"p": "nico",
+"vis": true,
+"pose": "acenando",
+"x": 1.7,
+"z": 0.4,
+"exp": "feliz",
+"s": 0.86,
+"t": 0
+}
+],
+"cam": {
+"recuo": 1.0,
+"p": [
+0.2,
+1.7,
+6.2,
+0.1,
+1.65,
+5.6
+],
+"l": [
+0.2,
+1.6,
+0.2
+],
+"fov": 52,
+"roll": -5,
+"c": "V04"
+},
+"dur": 4.0,
+"cap": [
+[
+0.15,
+"boate"
+]
+],
+"t0": 32.4
+}
+]

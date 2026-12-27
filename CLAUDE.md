@@ -42,6 +42,12 @@ Tudo para recriar o estilo com **qualquer tema** (futebol, agricultura, Bíblia,
 - **Animal de 4 patas (cachorro, gato, cavalo…) é desenhado como bicho de verdade:** de lado, corpo na horizontal, 4 patas, focinho para a frente e rabo atrás (`2-personagens/02-personagens.md`, "Animais de 4 patas", código `7-motor/cachorro-4-patas.js`). Nunca em pé como gente, com braço de palito ou segurando objeto.
 - O design dos personagens segue o molde dos vídeos de referência (cabeça branca redonda, corpo de feijão sem pescoço, membros de palito com mão redonda, olhos de ponto oval), com **elenco original**: nunca copiar a identidade de um personagem de outro criador (nome, crachá, figurino idêntico).
 
+## Corpo, física e luz (vida.js, `cerebro/3-movimento/11-corpo-fisica-luz.md`)
+- **Luz pela história, plano a plano:** dia, noite, quente, boate… Se algo brilha (meteoro, explosão, raio), a cena fica escura o bastante e o brilho ilumina cenário e personagens (FX55, FX56).
+- **Sem contorno dourado do lado da luz:** fica só a iluminação no degradê.
+- **Física visível:** queda com gravidade, pulo em parábola, sombra que cresce quando algo se aproxima (FX57), líquido que corre (FX58).
+- **Corpo sem bug (M40):** o passo segue a distância, quem se move anda sozinho, e sentar, deitar, pular e puxar usam M31–M36. As expressões seguem a cena (E19 triste, E20 chorando, E21 desesperado).
+
 ## Movimento (inegociável)
 - **Todo movimento de personagem e de câmera usa uma das curvas de velocidade V01–V17** (`cerebro/3-movimento/09-curvas-de-movimento.md`, código em `cerebro/7-motor/ferramentas/curvas.js`), escolhida pela tabela "Onde usar". Nada se move em velocidade constante.
 - **A curva constante (V12) é proibida em personagens e na câmera.** Ela só serve para rodas, veículos em cruzeiro, fundo que passa e rotação contínua.

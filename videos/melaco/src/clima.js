@@ -111,7 +111,7 @@ const _rrCl=realceRender;realceRender=function(){const t=clock.elapsedTime;clima
    - personagens: sombra suave em degradê (sem corte duro), lado da luz quente, lado oposto frio; brancos em
      lavanda longe da luz e creme-dourado perto dela; rim light e traço dourados do lado da luz;
    - sem granulação; vinheta forte; bloom só na fonte de luz. */
-const CINE={look:false,on:false,suave:false,rim:0,LP:[],amb:'#9d9ad8',quente:'#ffe3b8'};
+const CINE={rimTraco:false,palF:{q:'255,214,150',qc:'255,226,170',f:'36,22,104',fc:'92,82,180',v:'30,20,90',k:1},palQ:{q:'255,222,170',qc:'255,232,190',f:'120,64,96',fc:'214,158,196',v:'110,60,80',k:.62},look:false,on:false,suave:false,rim:0,LP:[],amb:'#9d9ad8',quente:'#ffe3b8'};
 CLIMAS.cinema={hora:'noite',ceu:'noite',sol:.3,solC:'#7f8cff',hemi:.32,fog:'#100b24',fogK:.45,exp:.9,sat:1.1,cont:1.1,raios:0,tint:'#FFFFFF',frio:[.015,-.02,.12],quente:[.09,.045,-.05],cinema:true,hemiC:'#6a60e0',hemiG:'#3a1c52'};
 const lpTex=cvs(256,256,(g,w,h)=>{g.clearRect(0,0,w,h);const q=g.createRadialGradient(w/2,h/2,0,w/2,h/2,w/2);q.addColorStop(0,'rgba(255,255,250,1)');q.addColorStop(.08,'rgba(255,246,214,1)');q.addColorStop(.22,'rgba(255,204,110,.75)');q.addColorStop(.5,'rgba(255,170,70,.22)');q.addColorStop(1,'rgba(255,150,60,0)');g.fillStyle=q;g.fillRect(0,0,w,h)});
 const lpChao=cvs(256,256,(g,w,h)=>{g.clearRect(0,0,w,h);const q=g.createRadialGradient(w/2,h/2,0,w/2,h/2,w/2);q.addColorStop(0,'rgba(255,214,140,.3)');q.addColorStop(.45,'rgba(255,180,90,.1)');q.addColorStop(1,'rgba(255,160,70,0)');g.fillStyle=q;g.fillRect(0,0,w,h)});
@@ -125,11 +125,11 @@ function luzPratica(par,x,y,z,o={}){const G=new T.Group();G.position.set(x,y,z);
 const cineMag=new T.DirectionalLight('#c04cff',0);S.add(cineMag);S.add(cineMag.target);
 /* sombra suave e rim dourado nos personagens */
 function sombraSuave(g,c,f,cx,y0,w,h){if(!CINE.suave)return;g.save();f();g.clip();g.fillStyle=c.cor||'#fff';f();g.fill();
- const L=L2D.x,gr=g.createLinearGradient(cx+L*w*.55,y0,cx-L*w*.55,y0+h*.35);gr.addColorStop(0,'rgba(255,214,150,.32)');gr.addColorStop(.42,'rgba(255,214,150,0)');gr.addColorStop(.58,'rgba(40,26,110,0)');gr.addColorStop(1,'rgba(36,22,104,.52)');
- g.fillStyle=gr;g.fillRect(cx-w,y0-h*.2,w*2,h*1.4);const gv=g.createLinearGradient(0,y0,0,y0+h);gv.addColorStop(.55,'rgba(30,20,90,0)');gv.addColorStop(1,'rgba(30,20,90,.28)');g.fillStyle=gv;g.fillRect(cx-w,y0,w*2,h*1.05);g.restore()}
+ const L=L2D.x,gr=g.createLinearGradient(cx+L*w*.55,y0,cx-L*w*.55,y0+h*.35);const Pl=CINE.pal||CINE.palF;gr.addColorStop(0,`rgba(${Pl.q},.32)`);gr.addColorStop(.42,`rgba(${Pl.q},0)`);gr.addColorStop(.58,`rgba(${Pl.f},0)`);gr.addColorStop(1,`rgba(${Pl.f},${.52*Pl.k})`);
+ g.fillStyle=gr;g.fillRect(cx-w,y0-h*.2,w*2,h*1.4);const gv=g.createLinearGradient(0,y0,0,y0+h);gv.addColorStop(.55,`rgba(${Pl.v},0)`);gv.addColorStop(1,`rgba(${Pl.v},${.28*Pl.k})`);g.fillStyle=gv;g.fillRect(cx-w,y0,w*2,h*1.05);g.restore()}
 function sombraSuaveCab(g,c,hx,hy,hr){if(!CINE.suave)return;g.save();headPath(g,hx,hy,hr);g.clip();g.fillStyle=c.cab||TOK.cabeca;headPath(g,hx,hy,hr);g.fill();
- const L=L2D.x,gr=g.createLinearGradient(hx+L*hr,hy-hr*.6,hx-L*hr,hy+hr*.7);gr.addColorStop(0,'rgba(255,226,170,.30)');gr.addColorStop(.45,'rgba(255,226,170,0)');gr.addColorStop(.6,'rgba(120,110,200,0)');gr.addColorStop(1,'rgba(92,82,180,.5)');g.fillStyle=gr;g.fillRect(hx-hr*1.2,hy-hr*1.2,hr*2.4,hr*2.4);g.restore()}
-function rimLuz(g,f,lw,box){lw*=1.5;if(!CINE.rim)return;g.save();g.beginPath();const [x0,y0,w,h]=box;g.rect(L2D.x>0?x0+w*.45:x0-w*.1,y0-h*.1,w*.65,h*1.2);g.clip();g.globalAlpha=CINE.rim;g.strokeStyle='#ffc766';g.lineWidth=lw;f();g.stroke();
+ const L=L2D.x,gr=g.createLinearGradient(hx+L*hr,hy-hr*.6,hx-L*hr,hy+hr*.7);const Pl=CINE.pal||CINE.palF;gr.addColorStop(0,`rgba(${Pl.qc},.30)`);gr.addColorStop(.45,`rgba(${Pl.qc},0)`);gr.addColorStop(.6,`rgba(${Pl.fc},0)`);gr.addColorStop(1,`rgba(${Pl.fc},${.5*Pl.k})`);g.fillStyle=gr;g.fillRect(hx-hr*1.2,hy-hr*1.2,hr*2.4,hr*2.4);g.restore()}
+function rimLuz(g,f,lw,box){lw*=1.5;if(!CINE.rim||!CINE.rimTraco)return;   /* pedido do usuário: do lado da luz fica só a iluminação, sem contorno dourado */g.save();g.beginPath();const [x0,y0,w,h]=box;g.rect(L2D.x>0?x0+w*.45:x0-w*.1,y0-h*.1,w*.65,h*1.2);g.clip();g.globalAlpha=CINE.rim;g.strokeStyle='#ffc766';g.lineWidth=lw;f();g.stroke();
  g.globalAlpha=CINE.rim*.55;g.strokeStyle='#fff0c8';g.lineWidth=lw*.4;f();g.stroke();g.restore()}
 /* por personagem: quanto ele está perto da luz prática e de que lado ela está na tela */
 const _cv=v3(),_lv=v3();

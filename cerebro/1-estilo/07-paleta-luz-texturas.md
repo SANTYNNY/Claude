@@ -242,3 +242,15 @@ Cartoon 2D com luz cinematográfica: **ambiente frio (índigo e roxo), foco quen
 - **Personagens:** sombra própria suave em degradê (sem corte duro), lado da luz quente, oposto frio; brancos lavanda longe da luz e creme-dourado perto dela; **rim light e traço dourados** do lado da luz (`sombraSuave`, `sombraSuaveCab`, `rimLuz`). O lado da luz é calculado por personagem, pela luz prática mais próxima.
 - **Gradação:** pretos azulados, sombras índigo, luz quente, vinheta forte (.68), bloom só na fonte de luz (limiar .88), piso da frente escurecido; **sem granulação**.
 - Style frame: `videos/melaco/style-frame.jpg`.
+
+## K. Ambiente claro e quente (direção de arte do usuário, aguardando aprovação no style frame)
+Para interiores acolhedores (casa, oficina, escritório, loja): `clima:'quente'` no plano e uma `luzCone(...)` sobre o personagem (`vida.js`, FX60).
+- **Luz:** vem de cima, quente, de uma fonte visível (luminária). O cone translúcido cai sobre o personagem e escurece aos poucos nas bordas, com poeira fina flutuando dentro dele. A exposição é média e tudo fica legível.
+- **Sombra:** sombra própria suave e de baixo contraste, nas bordas de baixo e dos lados. Os brancos sombreiam em rosa-lavanda bem claro (`CINE.palQ`). A sombra projetada quase some: só uma mancha suave no ponto de contato (`sombraMole`).
+- **Gradação:**
+  - paleta quente e levemente retrô (verde-oliva, madeira, creme, marrom);
+  - cor forte só no personagem;
+  - vinheta suave;
+  - brilho só nas fontes de luz, sem bloom no quadro todo.
+- **Composição:** três planos (objeto na frente, personagem no meio, parede decorada no fundo, desfocada). Use leve holandesa (`roll` de 3 a 5°) e aproximação lenta da câmera (C02, V04).
+- **Traço:** sem contorno dourado do lado da luz (vale para todos os climas).

@@ -71,3 +71,11 @@ Referência visual: `../5-referencias/detalhes/folha-expressoes.jpg` (16 rostos 
 
 Variações extras do motor: `revira` (revirar os olhos, "rolls his eyes"), `malicia` (E02 com olhar de lado e dentes), `piscada`.
 No roteiro, `kw` faz a troca cair na palavra-chave da narração (regra 1), sem animação de "pop" na cabeça.
+
+## E19–E21: tristeza e desespero (vida.js)
+| Código | `exp` | Desenho |
+|---|---|---|
+| E19 | `triste` | olhos baixos com pálpebra caída inclinada, sobrancelha com a ponta de dentro para cima, boca em arco para baixo |
+| E20 | `chorando` | olhos apertados em arco, riachos de lágrima azul e gotas caindo, boca aberta tremendo para baixo |
+| E21 | `desesperado` | olhos arregalados com pupila tremendo, sobrancelhas bem inclinadas, boca de grito para baixo com dentes, suor saltando |
+Combine com as poses M38 `triste` e M39 `desesperado` (3-movimento/11-corpo-fisica-luz.md). Escada: E05 → E19 → E20; no susto: E04 → E21.

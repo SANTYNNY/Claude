@@ -116,7 +116,7 @@ body{margin:0;background:#000;overflow:hidden}
 <script>
 {
 const mon=document.getElementById('mon'),capEl=document.getElementById('cap'),flashEl=document.getElementById('flash');
-''' + setup + (PROJ.parent.parent / 'cerebro' / '7-motor' / 'ferramentas' / 'curvas.js').read_text().replace("if(typeof module!=='undefined')module.exports=globalThis.VEL_CURVAS;",'') + '\naplicaCurvas(CV);\n' + ruido + chars + '\n' + pers + '\n' + src('cenarios.js') + '\n' + trans + '\n' + src('acabamento.js') + '\n' + src('motor.js').replace('R.render(S,cam);posFx();','realceRender();') + '\n' + src('realce.js') + '\n' + src('fundo-realista.js') + '\n' + src('texturas-reais.js') + '\n' + src('realismo-foto.js') + '\n' + src('acoes-corpo.js') + '\n' + src('clima.js') + '\n' + src('melaco.js') + '''
+''' + setup + (PROJ.parent.parent / 'cerebro' / '7-motor' / 'ferramentas' / 'curvas.js').read_text().replace("if(typeof module!=='undefined')module.exports=globalThis.VEL_CURVAS;",'') + '\naplicaCurvas(CV);\n' + ruido + chars + '\n' + pers + '\n' + src('cenarios.js') + '\n' + trans + '\n' + src('acabamento.js') + '\n' + src('motor.js').replace('R.render(S,cam);posFx();','realceRender();') + '\n' + src('realce.js') + '\n' + src('fundo-realista.js') + '\n' + src('texturas-reais.js') + '\n' + src('realismo-foto.js') + '\n' + src('acoes-corpo.js') + '\n' + src('clima.js') + '\n' + src('vida.js') + '\n' + src('melaco.js') + '''
 const ROTEIRO=''' + json.dumps(rot, ensure_ascii=False) + ''';
 window.__ROT=ROTEIRO;window.__kit=()=>({CAST,EXPS,POSES,drawChar,CW,CH});
 setEnv('rua','noite');CAMS={p:[0,2,8],l:[0,1.5,0],c:'pico'};loop();

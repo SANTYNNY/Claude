@@ -152,3 +152,6 @@ Ferramenta: `7-motor/ferramentas/medir_camera.py <video.mp4>` (cortes e tipo de 
 - **Tomadas longas:** a referência 14 tem trechos de 8 a 12 s sem corte em que a câmera viaja (média de 4,3 s por plano, contra 1,5–3 s nos outros originais). O corte cai na troca de lugar ou dentro de um movimento rápido.
 - **Movimentos medidos:** push-in é o mais comum (8 de 14 trechos), depois recuo saindo de dentro (3) e travelling lateral com paralaxe (1). A câmera quase nunca fica parada.
 - **Por vídeo:** planeje pelo menos 2 tomadas contínuas (C29–C33): uma na abertura (do alto até o personagem) e uma de entrar ou sair (carro, janela, porta). O resto segue a regra normal de cortes.
+
+## M31–M40: sentar, deitar, pular, puxar e a lógica do corpo
+Veja `11-corpo-fisica-luz.md`: M31 `sentando`, M32 `sentado`, M33 `levantando`, M34 `deitando`/`deitado`, M35 `pulando` (parábola com g = 9,8), M36 `puxando_corda`, M37 `agachado`, M38 `triste`, M39 `desesperado`. M40 é a lógica do corpo: o passo segue a distância (sem pé escorregando), quem se move anda sozinho, e a troca de pose grande leva 0,42 s com V05.

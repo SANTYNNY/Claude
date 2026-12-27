@@ -93,3 +93,9 @@ cd videos/meu-video/build
 |---|---|
 | `videos/teste-astronautas` | Base dos blocos genéricos: setup, texturas, personagens 2D, transições, telas (`drawScreen`) e mergulho na tela |
 | `videos/taxis-do-marne` | O motor mais completo. Tem céu pintado, campo com relevo e crateras d'água, janela com rua 3D lá fora, interiores de veículo hospedados no exterior, comboio, mapa com seta, carimbos (V08/V09), bloom quente e granulação |
+
+## Corpo, física e luz (`vida.js`)
+- Entra depois de `clima.js` (o `novo_projeto.py` copia e liga). Documentação: `cerebro/3-movimento/11-corpo-fisica-luz.md`.
+- Poses M31–M39 no campo `pose`, expressões E19–E21 no campo `exp`, efeitos no campo `vida` do plano (`clarao`, `meteoro`, `queda`). Na cena: `rio()`, `liquidoVivo()`, `sombraChegando()`, `luzesBoate()`, `luzCone()`. Climas `quente` e `boate`.
+- Roda quadro a quadro dentro do `ATM` do `clima.js` (depois do tingimento do cinema): mede a velocidade de cada personagem (passo pela distância, anda sozinho), soma as luzes que tingem (meteoro, boate, clarão), gira o cartão de quem deita e levanta quem pula.
+- Mancha no chão sem textura (discos concêntricos): textura preta com alfa sobe vazia no WebGL do render; não troque por textura.

@@ -87,3 +87,13 @@ Todos os objetos são **3D** (não desenhados), com materiais simples e brilhant
 | FX52 | **Fumaça** | `fumaca()` em `7-motor/clima.js`: tufos que sobem, abrem e somem (V06), cor escolhida (preta no incêndio, branca no vapor) | Chaminé, motor, trem, depois do fogo |
 | FX53 | **Brasas** | Pontos laranja que sobem girando acima do fogo (junto do `fogo()`) | Incêndio, ferreiro, fogueira |
 | FX54 | **Chuva, respingos e neve** | `clima.js`: riscos inclinados presos à câmera, respingos no chão, flocos que balançam | Clima `chuva`, `tempestade`, `neve` |
+
+## FX55–FX60: física e luz que contam a história (vida.js)
+| Código | Efeito | Uso |
+|---|---|---|
+| FX55 | **Clarão** | `vida:{clarao:{t,forca,cor,dur}}`: a cena acende (V08) e apaga devagar (V04) |
+| FX56 | **Meteoro** | `vida:{meteoro:{de,para,t,dur,impacto:true}}`: bola de fogo com rastro que ilumina a cena escura e os personagens |
+| FX57 | **Sombra de aproximação** | `vida:{queda:{x,z,de,t}}` ou `sombraChegando(obj)`: a sombra cresce e escurece quando algo chega perto do chão |
+| FX58 | **Líquido que corre** | `rio(par,pontos,{largura,cor,vel})`, `liquidoVivo(mesh)`: corrente, ondulação, brilho |
+| FX59 | **Boate** | `luzesBoate(par,x,y,z)` + `clima:'boate'`: canhões coloridos, globo, névoa; personagens tingidos pela cor que passa |
+| FX60 | **Luminária com cone** | `luzCone(par,x,y,z,{alvo})`: cone translúcido, poeira na luz, sombra mole |
