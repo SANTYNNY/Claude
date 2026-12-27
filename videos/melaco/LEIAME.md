@@ -14,3 +14,12 @@ História real: Boston, 15 de janeiro de 1919 (fontes no roteiro `roteiros/50-on
 - Câmera 32% mais longe (enquadramento medido nos originais); planos 0, 8 e 24 sem recuo (a câmera entrava na parede), planos 9 e 14 com recuo maior.
 - Abertura em voo contínuo (C29, referência 14): o plano da rua continua sem corte, sobe por trás dos vizinhos e revela o bairro e o tanque (`cam.caminho`).
 - comparar_referencia: brilho .360, saturação .328, contraste .187, nitidez .047, 22 cortes/min, sem avisos.
+
+## v4: corpo, física e luz (vida.js, aprovado no estudo-vida)
+- Nico leva as mãos à cabeça ao ver a onda (E21, M39) e depois corre desesperado na frente da calda (M27, passo pela distância M40).
+- Bruno sentado num banco na manhã fria (M32); desesperado quando os rebites estouram (E21, M39) e quando a bota fica presa.
+- Uma caixa arremessada pela onda cai com gravidade e a sombra cresce no chão (FX57).
+- O melaço corre (FX58): a onda e a calda com corrente e ondulação; com o frio, a calda quase para.
+- "21 pessoas morreram": Dona Lia chorando sentada num banco (E20) enquanto o drone se afasta.
+- O tribunal passa para o ambiente quente aprovado: luminária com cone de luz sobre o juiz e sobre Seu Otávio, triste (E19, M38, FX60).
+- Sem contorno dourado do lado da luz.

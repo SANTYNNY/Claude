@@ -187,7 +187,7 @@
 ],
 "ox0": -36,
 "ox1": -15,
-"cena": "CEN-159 · C11 reação (V04) · Nico vira e congela: a onda marrom enche o fundo · E01 → E04 · FX48 · V04",
+"cena": "CEN-159 · C11 reação (V04) · Nico vira e congela: a onda marrom enche o fundo; no \"melaço\" leva as mãos à cabeça · E01 → E04 → E21 · M39 · FX48 · V04",
 "acoes": [
 {
 "p": "nico",
@@ -203,6 +203,12 @@
 "exp": "choque",
 "pose": "encolhido",
 "t": 0.4
+},
+{
+"p": "nico",
+"exp": "desesperado",
+"pose": "desesperado",
+"t": 1.48
 }
 ],
 "cam": {
@@ -874,7 +880,7 @@
 ],
 "marrom": true,
 "trans": "flash",
-"cena": "CEN-159 · C03 órbita (V03, u0 .3 u1 .8) · manhã fria de janeiro: Bruno encolhido de frio, sol baixo, poças · E01 · V03",
+"cena": "CEN-159 · C03 órbita (V03, u0 .3 u1 .8) · manhã fria de janeiro: Bruno sentado num banco, encolhido de frio, sol baixo, poças · E01 · M32 · V03",
 "acoes": [
 {
 "p": "bruno",
@@ -882,7 +888,8 @@
 "x": -12.4,
 "z": -3.0,
 "exp": "neutro",
-"pose": "encolhido",
+"pose": "sentado",
+"assento": "banco",
 "look": -1
 }
 ],
@@ -936,7 +943,7 @@
 0.12,
 0.9
 ],
-"cena": "CEN-159 · C21 holandesa + C14 tremor (V08) · os rebites estouram em fila subindo o tanque · E04 · FX49 · V04",
+"cena": "CEN-159 · C21 holandesa + C14 tremor (V08) · os rebites estouram em fila subindo o tanque; Bruno leva as mãos à cabeça · E04 → E21 · M39 · FX49 · V04",
 "acoes": [
 {
 "p": "bruno",
@@ -945,6 +952,12 @@
 "z": -3.6,
 "exp": "choque",
 "look": -1
+},
+{
+"p": "bruno",
+"exp": "desesperado",
+"pose": "desesperado",
+"t": 0.37
 }
 ],
 "cam": {
@@ -1049,7 +1062,21 @@
 ],
 "ox0": -9,
 "ox1": 1,
-"cena": "CEN-159 · C05 travelling junto da onda, fugindo na frente dela (V17), as casas passando · FX48 · V17",
+"cena": "CEN-159 · C05 travelling junto da onda, fugindo na frente dela (V17), as casas passando; Nico corre desesperado na frente da calda (M27, passo pela distância M40) · E21 · FX48 · FX58 · V17",
+"acoes": [
+{
+"p": "nico",
+"vis": true,
+"x": 1.2,
+"z": 1.0,
+"s": 0.86,
+"exp": "desesperado",
+"pose": "correndo",
+"look": 1,
+"vx": 4.4,
+"cv": "V05"
+}
+],
 "cam": {
 "p": [
 2,
@@ -1085,8 +1112,7 @@
 1.36,
 "de"
 ]
-],
-"acoes": []
+]
 },
 {
 "env": "bairro",
@@ -1149,7 +1175,15 @@
 0.55,
 0.5
 ],
-"cena": "CEN-159 · C04 descendo (V05) · a carroça vira; Pipa, o cavalo, foge de lado (4 patas, M27) · E04 · V05",
+"cena": "CEN-159 · C04 descendo (V05) · a carroça vira; Pipa, o cavalo, foge de lado (4 patas, M27); uma caixa arremessada cai e a sombra cresce no chão · E04 · FX57 · V05",
+"vida": {
+"queda": {
+"x": 10.2,
+"z": 3.6,
+"de": 6,
+"t": 0.25
+}
+},
 "acoes": [
 {
 "p": "pipa",
@@ -1293,7 +1327,7 @@
 "fx": [
 "limpa"
 ],
-"cena": "CEN-160 · C25 close (V04) · a bota de Bruno presa na calda: ele puxa e não sai · E08 · M (puxando) · V04",
+"cena": "CEN-160 · C25 close (V04) · a bota de Bruno presa na calda: ele puxa e não sai, o esforço vira desespero · E08 → E21 · M (puxando) · V04",
 "acoes": [
 {
 "p": "bruno",
@@ -1303,6 +1337,11 @@
 "exp": "esforco",
 "pose": "puxando",
 "look": -1
+},
+{
+"p": "bruno",
+"exp": "desesperado",
+"t": 1.4
 }
 ],
 "cam": {
@@ -1345,7 +1384,20 @@
 "fx": [
 "limpa"
 ],
-"cena": "CEN-160 · C04 drone sobe e se afasta devagar (V02) · a rua coberta e silenciosa, sem ninguém · V05",
+"cena": "CEN-160 · C04 drone sobe e se afasta devagar (V02) · a rua coberta e silenciosa; Dona Lia sentada num banco, chorando, fica pequena · E20 · M32 · V05",
+"acoes": [
+{
+"p": "lia",
+"vis": true,
+"x": -0.4,
+"y": 0.45,
+"z": -0.4,
+"exp": "chorando",
+"pose": "sentado",
+"assento": "banco",
+"look": -1
+}
+],
 "cam": {
 "recuo": 1.0,
 "p": [
@@ -1375,8 +1427,7 @@
 0.98,
 "morreram."
 ]
-],
-"acoes": []
+]
 },
 {
 "env": "tribunal",
@@ -1445,7 +1496,7 @@
 "fx": [
 "tribunal"
 ],
-"cena": "CEN-161 · C02 push-in (V04) · Seu Otávio se encolhe diante da mesa · E05 · V04",
+"cena": "CEN-161 · C02 push-in (V04) · Seu Otávio, triste, de ombros caídos diante da mesa, sob o cone de luz · E05 → E19 · M38 · FX60 · V04",
 "acoes": [
 {
 "p": "otavio",
@@ -1453,8 +1504,13 @@
 "x": 0.4,
 "z": -3.6,
 "exp": "preocupado",
-"pose": "encolhido",
+"pose": "triste",
 "look": 0
+},
+{
+"p": "otavio",
+"exp": "triste",
+"t": 0.12
 }
 ],
 "cam": {

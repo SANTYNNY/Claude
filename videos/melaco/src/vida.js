@@ -261,3 +261,5 @@ function vidaFrame(t){const dt=Math.min(.1,Math.max(0,t-(VIDA.tl??t)));VIDA.tl=t
   const mole=!!C.sombraMole;m.castShadow=!mole;
   if(mole||b){const B=_blob(c);B.visible=mole;if(mole){const h=c._ly||0,s=c.s||1,dz=Math.abs(c._rz||0)>.8?2.4:1;B.position.set(m.position.x,(CLI.chaoY||0)+.05,m.position.z);B.scale.set(.95*s*dz*(1+h*.6),1,.55*s*(1+h*.6));B.material.opacity=.5/(1+h*2.5)}}})}
 ATM.push({G:S,u:vidaFrame});
+/* campos extras das ações (assento, deitaLado, corda, madeira) passam para o personagem */
+if(typeof applyA==='function'){const _vA=applyA;applyA=function(a){_vA(a);const c=CB(a.p);if(c)['assento','deitaLado','corda','madeira'].forEach(k=>{if(a[k]!==undefined)c[k]=a[k]})}}

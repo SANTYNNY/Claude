@@ -262,7 +262,13 @@ espelho({esc:.5,niveis:[{y:.01},{y:.45,z:[-6,6]}]});
 ['calmo','anos'].forEach(k=>molhar(CT.MOD[k].chM,{y:.01,k:k==='anos'?.35:.8,lim:.5,esc:.12,umido:.25,escurece:.55}));
 molhar(CT.MOD.coberto.chM,{y:.01,k:.3,lim:.6,esc:.12});
 luzCinema({preench:'#a8a49c',envs:['bairro','coberto','anos','tribunal'],ao:.6,aoR:.6,piso:.3,desfoque:.55,contraste:1.18,sombra:{tam:26,res:4096,raio:3},nevoa:{y:0,z:-24,op:.25,cor:'#d0d6e0'},poeira:true});
-clima({bairro:'sol',coberto:'nublado',anos:'sol',tribunal:'interior'});
+clima({bairro:'sol',coberto:'nublado',anos:'sol',tribunal:'quente'});
+/* vida.js: o melaço corre (FX58), a calda fria quase para; o tribunal no ambiente quente aprovado (FX60) */
+liquidoVivo({material:CT.M.melaco},{vel:[.6,.15],esc:2.5,forca:.6,onda:.05,rug:.06,metal:.2});
+liquidoVivo({material:CT.M.melacoR},{vel:[.35,.1],esc:4,forca:.45,onda:.02,rug:.12,metal:0});
+liquidoVivo({material:CT.M.melacoF},{vel:[.04,.01],esc:4,forca:.3,onda:.004,rug:.4,metal:0});
+luzCone(ENVS.tribunal.gp,.4,4.2,-3.4,{alvo:[.4,0,-3.6],forca:2.6});
+luzCone(ENVS.tribunal.gp,0,5.4,-6.2,{alvo:[0,.95,-6.7],forca:1.6});
 estiloCinema({recuo:1.32});   /* acabamento aprovado no style frame; a história é de dia */
 /* luzes práticas nos lampiões (só acendem no clima 'cinema', 07-paleta J) */
 ['bairro','coberto','anos'].forEach(k=>[[-16.5,-4.6],[1.5,-4.6],[-12,5.2],[6,5.2]].forEach(([x,z])=>luzPratica(ENVS[k].gp,x,3.75,z,{forca:1.4,alcance:11,halo:2.0})));
