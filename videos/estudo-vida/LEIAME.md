@@ -1,4 +1,4 @@
-# Estudo: corpo, física e luz (para aprovação)
+# Estudo: corpo, física e luz (aprovado)
 Teste de 36 s, sem narração, das peças novas de `vida.js` (`cerebro/3-movimento/11-corpo-fisica-luz.md`). Não é vídeo para postar.
 
 | Plano | O que mostra | Códigos |

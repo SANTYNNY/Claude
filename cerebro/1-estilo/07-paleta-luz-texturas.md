@@ -243,7 +243,7 @@ Cartoon 2D com luz cinematográfica: **ambiente frio (índigo e roxo), foco quen
 - **Gradação:** pretos azulados, sombras índigo, luz quente, vinheta forte (.68), bloom só na fonte de luz (limiar .88), piso da frente escurecido; **sem granulação**.
 - Style frame: `videos/melaco/style-frame.jpg`.
 
-## K. Ambiente claro e quente (direção de arte do usuário, aguardando aprovação no style frame)
+## K. Ambiente claro e quente (direção de arte do usuário, aprovada no style frame `videos/estudo-vida/style-frame-quente.jpg`)
 Para interiores acolhedores (casa, oficina, escritório, loja): `clima:'quente'` no plano e uma `luzCone(...)` sobre o personagem (`vida.js`, FX60).
 - **Luz:** vem de cima, quente, de uma fonte visível (luminária). O cone translúcido cai sobre o personagem e escurece aos poucos nas bordas, com poeira fina flutuando dentro dele. A exposição é média e tudo fica legível.
 - **Sombra:** sombra própria suave e de baixo contraste, nas bordas de baixo e dos lados. Os brancos sombreiam em rosa-lavanda bem claro (`CINE.palQ`). A sombra projetada quase some: só uma mancha suave no ponto de contato (`sombraMole`).
