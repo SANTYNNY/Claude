@@ -190,3 +190,19 @@ Pedido do usuário depois da prévia da referência 11: o cenário com cara de v
 - **Custo:** o reflexo planar renderiza a cena duas vezes. Conte cerca de 1,5× o tempo de render.
 
 **Prévia:** `testes/edicao-ref11/comparacao-realista.mp4`.
+
+### Luz de cinema: `luzCinema({...})` em `realismo-foto.js`
+Pedido do usuário: melhorar a iluminação, as sombras, o contraste, as partes mais escuras, o foco e o desfoque.
+
+| Elemento | O que faz | Valor da prévia |
+|---|---|---|
+| Oclusão de ambiente (no `realce.js`, pela profundidade) | Cantos, base das paredes, pés dos personagens e frestas ficam mais escuros (sombra de contato). Some com a distância, então o céu não pega | `ao` .65, `aoR` .6 m |
+| Chão da frente escuro | Escurece a base do quadro, como nas referências | `piso` .32 |
+| Sombras do sol | Mapa de 4096, enquadrado em ±12 m (nítidas perto), borda suave `raio` 3, sol × 1,2 | `sombra:{tam:12,res:4096,raio:3}` |
+| Luz ambiente | Céu e chão × .7: mais contraste entre luz e sombra | — |
+| Preenchimento frio | Luz azulada fraca, do lado oposto ao sol: as sombras ficam azuladas, nunca pretas | `#6f86c8`, .28 de dia e .18 à noite |
+| Foco | Desfoque do fundo .6 (antes .25), contraste ≥ 1,2, vinheta ≥ .42. `foco` no plano quando o objeto está perto da lente | `desfoque` .6 |
+| Ambiente | Névoa baixa no horizonte e poeira no ar que pega a luz | `nevoa:{y,z,op:.28}`, `poeira:true` |
+| Noite de tempestade | Céu cinza-azulado com lua e nuvens, névoa `#2e3646`. Não usar roxo nas cenas sérias | referência 11 · 12–22 s |
+
+Correção: a janela de curva `u0`/`u1` (corte no movimento) agora também vale na câmera do `realce.js`, que substitui a do motor. Antes ela era ignorada nos projetos com realce.

@@ -53,3 +53,27 @@ function espelhoRender(){if(!ESP.on)return;const sz=R.getDrawingBufferSize(new T
  const old=R.getRenderTarget(),cp=R.clippingPlanes;R.clippingPlanes=[new T.Plane(new T.Vector3(0,1,0),-y+.002)];R.setRenderTarget(ESP.rt);R.clear();R.render(S,c);R.setRenderTarget(old);R.clippingPlanes=cp||[];
  esc.forEach(o=>o.visible=true);rots.forEach(([m,r])=>m.rotation.y=r)}
 function trocar(gp,regra){const L=[];gp.traverse(o=>{if(o.isMesh&&o.material)L.push(o)});L.forEach(o=>{const n=regra(o);if(n){o.material=n;o.receiveShadow=true}})}
+/* ---------- luz de cinema (07-paleta H): contraste, sombras nítidas e suaves, luz de preenchimento fria,
+   oclusão de ambiente, chão da frente escuro, foco raso, névoa baixa e poeira no ar ----------
+   luzCinema({envs:['terraD'], ao:.6, aoR:.6, piso:.3, desfoque:.55, contraste:1.18, sombra:{tam:12, res:4096, raio:3},
+              preench:'#6f86c8', nevoa:{y:1.6, cor:'#c8d0e0', op:.35}, poeira:true}) */
+function luzCinema(o){o=Object.assign({ao:.6,aoR:.6,piso:.3,desfoque:.55,contraste:1.18,sombra:{},preench:'#6f86c8',poeira:true},o||{});
+ R.shadowMap.type=T.PCFShadowMap;
+ Object.keys(RLC_LUZ).forEach(k=>Object.assign(RLC_LUZ[k],{aoK:o.ao,aoR:o.aoR,piso:o.piso,dofB:o.desfoque,cont:Math.max(RLC_LUZ[k].cont,o.contraste),vinh:Math.max(RLC_LUZ[k].vinh,.42)}));
+ const pt=cvs(64,64,(g,w,h)=>{const gr=g.createRadialGradient(32,32,0,32,32,32);gr.addColorStop(0,'rgba(255,255,255,1)');gr.addColorStop(1,'rgba(255,255,255,0)');g.fillStyle=gr;g.fillRect(0,0,w,h)});
+ (o.envs||Object.keys(ENVS)).forEach(k=>{const E=ENVS[k];if(!E)return;if(E.realce){delete E.realce.dofB}
+  const noite=E.ceu==='noite',L=E.sol,S2=o.sombra||{};
+  if(L&&L.shadow){const tam=S2.tam||12;L.shadow.mapSize.set(S2.res||4096,S2.res||4096);const c=L.shadow.camera;c.left=c.bottom=-tam;c.right=c.top=tam;c.updateProjectionMatrix();
+   L.shadow.radius=S2.raio||3;L.shadow.bias=-.0004;L.shadow.normalBias=.03;if(L.shadow.map){L.shadow.map.dispose();L.shadow.map=null}L.intensity*=noite?1.1:1.2}
+  if(E.hemi)E.hemi.intensity*=noite?.8:.7;
+  /* luz de preenchimento fria, do lado oposto ao sol: as sombras ficam azuladas, não pretas */
+  if(L&&o.preench){const f=new T.DirectionalLight(o.preench,noite?.18:.28);const d=L.position.clone().sub(L.target.position);f.position.copy(L.target.position).add(v3(-d.x,Math.abs(d.y)*.6,-d.z));f.target=L.target;E.gp.add(f)}
+  /* névoa baixa no horizonte: faixas macias que flutuam (ambiente) */
+  if(o.nevoa){const N=o.nevoa,m=new T.MeshBasicMaterial({map:pt,color:noite?(N.corNoite||'#5a6488'):(N.cor||'#d6dce8'),transparent:true,opacity:N.op??.3,depthWrite:false,fog:true});
+   E._nev=[];for(let i=0;i<14;i++){const p=new T.Mesh(new T.PlaneGeometry(18,2.2),m);p.position.set((i%7-3)*7+(i>6?3:0),(N.y||0)+.6+(i>6?.5:0),(N.z||-12)-(i>6?8:0)-Math.random()*4);E.gp.add(p);E._nev.push(p)}}
+  /* poeira no ar: pontinhos que pegam a luz perto da câmera */
+  if(o.poeira){const n=500,g=new T.BufferGeometry(),P=new Float32Array(n*3);for(let i=0;i<n;i++){P[i*3]=(Math.random()-.5)*14;P[i*3+1]=Math.random()*5;P[i*3+2]=(Math.random()-.5)*14}
+   g.setAttribute('position',new T.BufferAttribute(P,3));const m=new T.PointsMaterial({map:pt,color:noite?'#ffd9a0':'#fff4dc',size:.035,transparent:true,opacity:noite?.55:.45,depthWrite:false,blending:T.AdditiveBlending});
+   E._po=new T.Points(g,m);E.gp.add(E._po)}
+  const u0=E.upd;E.upd=(t,dt)=>{u0&&u0(t,dt);if(E._nev)E._nev.forEach((p,i)=>{p.position.x+=Math.sin(t*.2+i)*.004;p.quaternion.copy(cam.quaternion)});
+   if(E._po){E._po.position.set(Math.round(cam.position.x/14)*14*0+cam.position.x*.0,0,0);const a=E._po.geometry.attributes.position;for(let i=0;i<a.count;i++){a.setY(i,(a.getY(i)+.002+Math.sin(t+i)*.001+5)%5)}a.needsUpdate=true;E._po.position.set(cam.position.x,cam.position.y-2.5,cam.position.z)}}})}

@@ -35,3 +35,13 @@ Montagem: `testes/edicao-ref11/montar_previa.py` gera `videos/tregua-natal/index
   - piso de tábuas úmido refletindo o lampião e o clarão do canhão;
   - sombra suave.
 - O código está em `cerebro/7-motor/realismo-foto.js` e as regras em `07-paleta` seção H. Para gerar: `REAL=1 OUT=index_real11.html python3 montar_previa.py`. Os caminhos dentro do script apontam para a pasta temporária da sessão: ajuste-os antes de usar.
+
+## Nova luz (luz de cinema)
+- `comparacao-cinema.mp4`: 3 colunas, com a referência 11, a versão realista anterior e a nova luz.
+- `previa-cinema.mp4`: só a nova versão.
+- `quadros-cinema.jpg`: 6 quadros das 3 colunas.
+- O que mudou:
+  - oclusão de ambiente (cantos, base das paredes e pés mais escuros) e chão da frente escuro;
+  - sombras nítidas e suaves, mais contraste, preenchimento frio;
+  - desfoque de fundo mais forte, névoa baixa e poeira no ar;
+  - noite de tempestade cinza-azulada no lugar da roxa.

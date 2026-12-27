@@ -19,3 +19,11 @@ espelho({esc:.5,niveis:[{y:1.5,z:[-18,-1.1]},{y:.01,z:[-1,3.4]},{y:1.5}]});
 R.shadowMap.type=T.PCFSoftShadowMap;
 
 ['terraD','trinchN'].forEach(k=>{const E=ENVS[k];E.expo=(E.expo||1)*(k==='terraD'?1.45:1.3);if(E.hemi)E.hemi.intensity*=1.35});
+/* noite de tempestade cinza-azulada (como a referência 11 · 12–22 s), não roxa */
+{const t=cvs(1024,512,(g,w,h)=>{const gr=g.createLinearGradient(0,0,0,h);[[0,'#141a26'],[.25,'#242c3c'],[.42,'#3d4860'],[.5,'#5e6a84'],[.53,'#4a5468'],[1,'#20242e']].forEach(([a,c])=>gr.addColorStop(a,c));g.fillStyle=gr;g.fillRect(0,0,w,h);
+  let s=5;const r=()=>{s=(s*16807)%2147483647;return s/2147483647};for(let i=0;i<160;i++){const x=r()*w,y=h*(.08+r()*.42),R=20+r()*70,gg=g.createRadialGradient(x,y,0,x,y,R);const c=r()<.5?'90,100,124':'40,46,60';gg.addColorStop(0,`rgba(${c},.55)`);gg.addColorStop(1,`rgba(${c},0)`);g.fillStyle=gg;g.fillRect(x-R,y-R,2*R,2*R)}
+  const m=g.createRadialGradient(w*.62,h*.2,0,w*.62,h*.2,60);m.addColorStop(0,'rgba(240,244,255,1)');m.addColorStop(.15,'rgba(220,230,255,.9)');m.addColorStop(1,'rgba(160,180,220,0)');g.fillStyle=m;g.fillRect(0,0,w,h)});
+ t.encoding=T.sRGBEncoding;CEUS.noite=t;LUZ.noite.fog='#2e3646';
+ Object.assign(RLC_LUZ.noite,{frio:[.0,.01,.04],quente:[.06,.03,-.02],sat:1.1,vib:.25});
+ const E=ENVS.trinchN;E.fog=['#2e3646',10,55];if(E.hemi){E.hemi.color.set('#8090b0');E.hemi.groundColor.set('#2a2a30')}if(E.sol)E.sol.color.set('#b8c8f0')}
+luzCinema({envs:['terraD','trinchN'],ao:.65,aoR:.6,piso:.32,desfoque:.6,contraste:1.2,sombra:{tam:12,res:4096,raio:3},nevoa:{y:1.5,z:-14,op:.28},poeira:true});

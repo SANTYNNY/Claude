@@ -1079,7 +1079,7 @@ const mBlur=sh(`uniform sampler2D t;uniform vec2 d;
  void main(){vec3 s=texture2D(t,vU).rgb*.2270;s+=(texture2D(t,vU+d*1.3846).rgb+texture2D(t,vU-d*1.3846).rgb)*.3162;s+=(texture2D(t,vU+d*3.2308).rgb+texture2D(t,vU-d*3.2308).rgb)*.0703;gl_FragColor=vec4(s,1.);}`,{t:U(null),d:U(new T.Vector2())});
 const mRays=sh(`uniform sampler2D t;uniform vec2 sol;
  void main(){vec2 dd=(vU-sol)/32.;vec2 p=vU;vec3 s=vec3(0.);float w=1.;for(int i=0;i<32;i++){s+=texture2D(t,p).rgb*w;w*=.94;p-=dd;}gl_FragColor=vec4(s/18.,1.);}`,{t:U(null),sol:U(new T.Vector2(.5,.8))});
-const mFim=sh(`uniform sampler2D tS,tD,tB1,tB2,tBl,tR;uniform vec2 res,sol;uniform float nr,fr,foco,ab,dofF,dofB,bloom,solK,sat,vib,cont,vinh;uniform vec3 frio,quente;
+const mFim=sh(`uniform sampler2D tS,tD,tB1,tB2,tBl,tR;uniform vec2 res,sol;uniform float nr,fr,foco,ab,dofF,dofB,bloom,solK,sat,vib,cont,vinh,aoK,aoR,piso,fov;uniform vec3 frio,quente;
  vec3 tx(vec2 p){return texture2D(tS,p).rgb;}
  void main(){vec2 px=1./res;vec4 c0=texture2D(tS,vU);
   /* FXAA */
@@ -1094,6 +1094,13 @@ const mFim=sh(`uniform sampler2D tS,tD,tB1,tB2,tBl,tR;uniform vec2 res,sol;unifo
   float d=texture2D(tD,vU).x;float z=(nr*fr)/((fr-nr)*d-fr);z=-z;
   float coc=z<foco?clamp((foco-z)/max(z,.05)*ab*dofF*.9,0.,1.):clamp((z-foco)/z*ab*dofB*1.2,0.,dofB);
   col=mix(col,texture2D(tBl,vU).rgb,smoothstep(0.,1.,coc)*fundo);
+  /* oclusão de ambiente pela profundidade (cantos, pés dos personagens, base das paredes ficam mais escuros) */
+  if(aoK>0.&&fundo>.5&&z<60.){float ao=0.;float rr=clamp(aoR/(max(z,.3)*fov),.002,.06);
+   for(int i=0;i<12;i++){float a=float(i)*2.3998,k=(.35+.65*fract(float(i)*.618))*rr;vec2 o=vec2(cos(a),sin(a))*k*vec2(res.y/res.x,1.);
+    float dd=texture2D(tD,vU+o).x;float zz=-(nr*fr)/((fr-nr)*dd-fr);float df=z-zz;ao+=smoothstep(.03+z*.004,.25+z*.01,df)*(1.-smoothstep(aoR*1.5,aoR*4.,df));}
+   col*=1.-aoK*ao/12.*(1.-smoothstep(25.,60.,z));}
+  /* chão da frente mais escuro (as referências escurecem a base do quadro) */
+  col*=1.-piso*fundo*smoothstep(.42,0.,vU.y);
   /* brilho e sol (tela) */
   vec3 b=(texture2D(tB1,vU).rgb*.7+texture2D(tB2,vU).rgb*1.1)*bloom+texture2D(tR,vU).rgb*solK;
   vec2 q=vU-sol;q.x*=res.x/res.y;float halo=exp(-dot(q,q)*60.)*.45*solK;b+=vec3(1.,.85,.6)*halo;
@@ -1105,7 +1112,7 @@ const mFim=sh(`uniform sampler2D tS,tD,tB1,tB2,tBl,tR;uniform vec2 res,sol;unifo
   /* vinheta */
   vec2 v=vU-.5;col*=1.-vinh*smoothstep(.32,.95,length(v*vec2(1.25,1.))*1.4);
   gl_FragColor=vec4(clamp(col,0.,1.),1.);}`,
- {tS:U(null),tD:U(null),tB1:U(null),tB2:U(null),tBl:U(null),tR:U(null),res:U(new T.Vector2()),sol:U(new T.Vector2(.5,1.4)),nr:U(.05),fr:U(700),foco:U(5),ab:U(1),dofF:U(1),dofB:U(.5),bloom:U(.5),solK:U(0),sat:U(1.2),vib:U(.3),cont:U(1.05),vinh:U(.3),frio:U(new T.Vector3()),quente:U(new T.Vector3())});
+ {tS:U(null),tD:U(null),tB1:U(null),tB2:U(null),tBl:U(null),tR:U(null),res:U(new T.Vector2()),sol:U(new T.Vector2(.5,1.4)),nr:U(.05),fr:U(700),foco:U(5),ab:U(1),dofF:U(1),dofB:U(.5),bloom:U(.5),solK:U(0),sat:U(1.2),vib:U(.3),cont:U(1.05),vinh:U(.3),aoK:U(0),aoR:U(.5),piso:U(0),fov:U(1),frio:U(new T.Vector3()),quente:U(new T.Vector3())});
 const mPreto=sh('void main(){gl_FragColor=vec4(0.,0.,0.,1.);}',{});
 let RT=null;
 function rlcRT(W,H){const o={minFilter:T.LinearFilter,magFilter:T.LinearFilter,format:T.RGBAFormat,stencilBuffer:false};
@@ -1127,7 +1134,7 @@ function realceRender(){if(!RLC.on){R.setRenderTarget(null);R.render(S,cam);posF
  const [sp,sk]=rlcSol();if(sk>0)pass(mRays,{t:RT.b1.texture,sol:sp},RT.r);else pass(mPreto,{},RT.r);
  const foco=RLC.foco||cam.position.distanceTo(camLook);
  pass(mFim,{tS:RT.s.texture,tD:RT.s.depthTexture,tB1:RT.b1.texture,tB2:RT.c1.texture,tBl:RT.bl.texture,tR:RT.r.texture,res:new T.Vector2(W,H),sol:sp||new T.Vector2(.5,2),
-  nr:cam.near,fr:cam.far,foco,ab:RLC.ab,dofF:P.dofF,dofB:P.dofB,bloom:P.bloom,solK:sk,sat:P.sat,vib:P.vib,cont:P.cont,vinh:P.vinh,frio:new T.Vector3(...P.frio),quente:new T.Vector3(...P.quente)},null);
+  nr:cam.near,fr:cam.far,foco,ab:RLC.ab,dofF:P.dofF,dofB:P.dofB,bloom:P.bloom,solK:sk,sat:P.sat,vib:P.vib,cont:P.cont,vinh:P.vinh,aoK:P.aoK||0,aoR:P.aoR||.5,piso:P.piso||0,fov:2*Math.tan(cam.fov*Math.PI/360),frio:new T.Vector3(...P.frio),quente:new T.Vector3(...P.quente)},null);
  rlcGrao()}
 /* granulado (o mesmo de acabamento.js, sem o brilho antigo feito na CPU) */
 bloomA.style.display=bloomB.style.display='none';
@@ -1155,7 +1162,7 @@ const PP=new T.Group();PP.visible=false;S.add(PP);
 FX.ppFolhas={s(){PP.visible=true},e(){PP.visible=false}};
 const _rr=realceRender;realceRender=function(){if(PP.visible){PP.position.copy(cam.position);PP.quaternion.copy(cam.quaternion)}_rr()};
 /* ---------- câmera com os campos novos (04-movimentos C16–C25): substitui camUpdate do motor ---------- */
-camUpdate=function(t,u){const C=CAMS,e=CV[C.c||'pico'].f(cl01(u)),o=relPos(C.rel);
+camUpdate=function(t,u){const C=CAMS,e=CV[C.c||'pico'].f(C.u0!=null||C.u1!=null?(C.u0||0)+((C.u1??1)-(C.u0||0))*cl01(u):cl01(u)),o=relPos(C.rel);   /* u0/u1: corte no movimento (09-curvas) */
  const p=C.p.length>3?v3(lp(C.p[0],C.p[3],e),lp(C.p[1],C.p[4],e),lp(C.p[2],C.p[5],e)):v3(...C.p);
  const l=C.l.length>3?v3(lp(C.l[0],C.l[3],e),lp(C.l[1],C.l[4],e),lp(C.l[2],C.l[5],e)):v3(...C.l);
  /* C19 grua em arco: passa por um ponto do meio (curva de Bézier) */
