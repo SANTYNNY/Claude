@@ -232,3 +232,11 @@ Correção: a janela de curva `u0`/`u1` (corte no movimento) agora também vale 
 - **Clareza** (`clar` .3): contraste local que realça o relevo das texturas do fundo, menos onde já está desfocado.
 - **Gama** (`gama` 1,06): clareia os meios-tons do fundo, na direção do brilho médio dos originais (0,455).
 - Personagens: sem FXAA, com nitidez (`nitP`) e 40% da gradação (`tomP`).
+
+## J. Estilo "cinema noturno" (direção de arte do usuário, aguardando aprovação)
+Cartoon 2D com luz cinematográfica: **ambiente frio (índigo e roxo), foco quente (amarelo-dourado)**. Ligado com `clima({cenario:'cinema'})` ou `clima:'cinema'` no plano (`clima.js`).
+- **Luz prática visível no centro da ação:** `luzPratica(par,x,y,z,{forca,alcance,halo})` (núcleo quase branco, halo dourado, falloff suave, mancha de luz no piso, leve oscilação) e `lampiaoCine(par,x,z)` (poste fino com lanterna, só aparece nesse clima).
+- **Luz secundária magenta/roxa** pela lateral (segue a câmera). Luz do céu índigo, chão roxo-escuro.
+- **Personagens:** sombra própria suave em degradê (sem corte duro), lado da luz quente, oposto frio; brancos lavanda longe da luz e creme-dourado perto dela; **rim light e traço dourados** do lado da luz (`sombraSuave`, `sombraSuaveCab`, `rimLuz`). O lado da luz é calculado por personagem, pela luz prática mais próxima.
+- **Gradação:** pretos azulados, sombras índigo, luz quente, vinheta forte (.68), bloom só na fonte de luz (limiar .88), piso da frente escurecido; **sem granulação**.
+- Style frame: `videos/melaco/style-frame.jpg`.

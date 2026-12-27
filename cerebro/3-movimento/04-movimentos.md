@@ -122,3 +122,21 @@ Poses acrescentadas para "Os Táxis do Marne". Elas seguem o molde: braços de p
 | M09 Sentar/dirigir | `dirigindo` | As duas mãos à frente do peito, na altura do volante, com balanço leve |
 | M02 com objeto | `mala` | Braço direito para baixo segurando uma mala de couro que balança |
 | M10 variação | `contando` | As duas mãos à frente segurando um leque de notas de 100 F |
+
+## Enquadramento medido nos originais (13 vídeos, 1 quadro a cada 0,5 s)
+Ferramenta: `7-motor/ferramentas/medir_enquadramento.py <video.mp4> --folha f.jpg` (mede a altura da cabeça na tela, a posição dela e quantas cabeças aparecem). Dados em `5-referencias/dados/enquadramento_originais.json`.
+
+| Escala (altura da cabeça / altura do quadro) | Tempo nos originais |
+|---|---|
+| CLOSE (≥ 0,30) | 10% |
+| MÉDIO-CLOSE (0,17–0,30) | 21% |
+| MÉDIO (0,10–0,17) | 27% |
+| INTEIRO, corpo todo (0,05–0,10) | 18% |
+| GERAL ou sem personagem (< 0,05) | 24% |
+
+- **Tamanho típico da cabeça:** mediana 0,14 da altura do quadro (metade dos planos entre 0,09 e 0,22). O personagem fica de corpo inteiro ou do joelho para cima, com chão e cenário em volta.
+- **Altura da cabeça no quadro:** centro entre 0,40 e 0,58 da altura (perto do meio). Nunca colada na borda de baixo.
+- **Personagem inteiro dentro do quadro:** nos originais quase nunca é cortado pela borda (só no por cima do ombro, C24). Cabeça cortada embaixo ou meio corpo saindo pelo lado é erro.
+- **Profundidade:** a câmera fica longe da parede de trás; atrás do personagem aparece espaço (rua, sala, horizonte). Parede chapada enchendo o quadro só em close de objeto.
+- **Ângulos:** a maioria na altura do peito ou dos olhos, em 3/4, com leve contra-plongée nos planos de corpo inteiro; plongée e drone para abrir cenário; close de reação rápido (menos de 1,5 s).
+- **No motor:** `window.CAM_RECUO` (padrão 1) afasta todas as câmeras do ponto olhado; `recuo` no `cam` do plano faz o mesmo num plano só. No melaço, 1,3–1,35 deixou a escala na faixa dos originais. Ao recuar, confira cada plano: a câmera pode entrar numa parede (o plano 0 do melaço bateu).

@@ -79,6 +79,12 @@ function toonS(c){if(c._ts&&c._tc===c.cor)return c._ts;const h=c.cor.replace('#'
  r=r*.66+.02;gg=gg*.66+.025;b=b*.72+.07;const x=v=>Math.round(Math.min(1,v)*255).toString(16).padStart(2,'0');c._tc=c.cor;return c._ts='#'+x(r)+x(gg)+x(b)}
 function drawChar(g,c,t,dt=0){""")
 
+# ---- estilo "cinema noturno" (clima.js, CINE): sombra suave em degradê e rim dourado; desligado fora do clima 'cinema' ----
+chars = troca(chars, 'beanPath(g,B.cx+L2D.x*B.w*.2,by-B.h*.07,B.w*.98,B.h);g.fill();g.restore();', 'beanPath(g,B.cx+L2D.x*B.w*.2,by-B.h*.07,B.w*.98,B.h);g.fill();g.restore();if(typeof sombraSuave!=="undefined")sombraSuave(g,c,()=>beanPath(g,B.cx,by,B.w,B.h),B.cx,by,B.w,B.h);')
+chars = troca(chars, 'g.lineWidth=OLW*.7;g.strokeStyle=OL;beanPath(g,B.cx,by,B.w,B.h);g.stroke();', 'g.lineWidth=OLW*.7;g.strokeStyle=OL;beanPath(g,B.cx,by,B.w,B.h);g.stroke();if(typeof rimLuz!=="undefined")rimLuz(g,()=>beanPath(g,B.cx,by,B.w,B.h),OLW*.8,[B.cx-B.w/2,by,B.w,B.h]);')
+chars = troca(chars, 'g.ellipse(hx+L2D.x*hr*.2,hy-hr*.17,hr*1.02,hr*.98,0,0,7);g.fill();g.restore();', 'g.ellipse(hx+L2D.x*hr*.2,hy-hr*.17,hr*1.02,hr*.98,0,0,7);g.fill();g.restore();if(typeof sombraSuaveCab!=="undefined")sombraSuaveCab(g,c,hx,hy,hr);')
+chars = troca(chars, 'g.lineWidth=OLW*.7/HS;g.strokeStyle=OL;headPath(g,hx,hy,hr);g.stroke();', 'g.lineWidth=OLW*.7/HS;g.strokeStyle=OL;headPath(g,hx,hy,hr);g.stroke();if(typeof rimLuz!=="undefined")rimLuz(g,()=>headPath(g,hx,hy,hr),OLW*.8/HS,[hx-hr,hy-hr,hr*2,hr*2]);')
+
 src = lambda n: (PROJ / 'src' / n).read_text()
 pers = src('personagens.js')
 pers = troca(pers, "if(p.k==='papel'){", "if(p.k==='papel'){")

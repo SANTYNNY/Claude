@@ -132,6 +132,8 @@ const _rr=realceRender;realceRender=function(){if(PP.visible){PP.position.copy(c
 camUpdate=function(t,u){const C=CAMS,e=CV[C.c||'pico'].f(C.u0!=null||C.u1!=null?(C.u0||0)+((C.u1??1)-(C.u0||0))*cl01(u):cl01(u)),o=relPos(C.rel);   /* u0/u1: corte no movimento (09-curvas) */
  const p=C.p.length>3?v3(lp(C.p[0],C.p[3],e),lp(C.p[1],C.p[4],e),lp(C.p[2],C.p[5],e)):v3(...C.p);
  const l=C.l.length>3?v3(lp(C.l[0],C.l[3],e),lp(C.l[1],C.l[4],e),lp(C.l[2],C.l[5],e)):v3(...C.l);
+ /* recuo (04-movimentos, "Enquadramento medido nos originais"): afasta a câmera do ponto olhado; window.CAM_RECUO global ou recuo no plano */
+ const RK=C.recuo??(window.CAM_RECUO||1);if(RK!==1){p.sub(l).multiplyScalar(RK).add(l)}
  /* C19 grua em arco: passa por um ponto do meio (curva de Bézier) */
  if(C.m&&C.p.length>3){const a=v3(C.p[0],C.p[1],C.p[2]),b=v3(C.p[3],C.p[4],C.p[5]),m=v3(...C.m),k=1-e;p.set(k*k*a.x+2*k*e*m.x+e*e*b.x,k*k*a.y+2*k*e*m.y+e*e*b.y,k*k*a.z+2*k*e*m.z+e*e*b.z)}
  /* C03/C16 órbita: gira a posição em volta do ponto olhado (graus) */

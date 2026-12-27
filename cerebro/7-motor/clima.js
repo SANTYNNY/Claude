@@ -68,6 +68,7 @@ setEnv=function(k,lz){const sh=(typeof ROTEIRO!=='undefined'&&rtI>=0&&ROTEIRO[rt
  _setEnvCl(k,C.hora||lz);CLI.tipo=tipo;const E=ENVS[k]||{};
  if(C.sol!=null&&E.sol){E.sol.intensity*=C.sol;E.sol.color.set(C.solC||'#ffffff')}if(C.solC&&C.sol==null&&E.sol)E.sol.color.set(C.solC);
  if(C.hemi&&E.hemi)E.hemi.intensity*=C.hemi;
+ if(E.hemi){const u=E.hemi.userData;if(!u.c0){u.c0=E.hemi.color.clone();u.g0=E.hemi.groundColor.clone()}E.hemi.color.copy(C.hemiC?new T.Color(C.hemiC):u.c0);E.hemi.groundColor.copy(C.hemiG?new T.Color(C.hemiG):u.g0)}
  if(E.sol&&E.sol.shadow&&C.sombraR)E.sol.shadow.radius=C.sombraR;
  if(C.ceu&&ceu.visible){ceu.material.map=CEUS[C.ceu];ceu.material.needsUpdate=true;if(E._solAuto)E._solAuto.visible=false;if(E.sun)E.sun.visible=false}
  if(S.fog&&(C.fog||C.fogK)){if(C.fog)S.fog.color.set(C.fog);if(C.fogK){S.fog.near*=C.fogK;S.fog.far*=C.fogK}}
@@ -76,7 +77,7 @@ setEnv=function(k,lz){const sh=(typeof ROTEIRO!=='undefined'&&rtI>=0&&ROTEIRO[rt
  /* personagens no mesmo tom do ambiente: tinta da luz da cena x tinta do clima */
  const tc=new T.Color((LUZ[luzK]||{}).tint||'#ffffff').multiply(new T.Color(C.tint||'#FFF8F0'));if(E.tintP)tc.multiply(new T.Color(E.tintP));
  CAST.forEach(c=>c.mesh.material.color.copy(tc));EXTRAS.forEach(x=>x.material.color.copy(tc));
- CLI.chaoY=E.chaoY||0}}
+ CLI.chaoY=E.chaoY||0;if(typeof cineAplica==='function')cineAplica()}}
 /* lado da luz na tela (com folga, para não trocar de lado à toa no meio do plano) */
 const _clv=v3(),_clr=v3();
 function climaLado(){const E=ENVS[envKey];if(!E||!E.sol)return;_clv.copy(E.sol.position).sub(E.sol.target.position).normalize();_clr.set(1,0,0).applyQuaternion(cam.quaternion);
@@ -102,3 +103,50 @@ function fumaca(par,x,y,z,esc=1,cor='#55524f',n=8){const G=new T.Group();G.posit
  ATM.push(A);return A}
 /* um passo por quadro: partículas do clima, lado da luz, fogo e fumaça */
 const _rrCl=realceRender;realceRender=function(){const t=clock.elapsedTime;climaParticulas(t);climaLado();ATM.forEach(a=>{let v=a.G.visible,o=a.G.parent;while(v&&o){v=o.visible;o=o.parent}if(v)a.u(t)});_rrCl()};
+/* ================= ESTILO "CINEMA NOTURNO" (07-paleta seção J; direção de arte do usuário) =================
+   Ambiente frio (índigo e roxo), foco quente (amarelo-dourado). Na cena:
+     clima({bairro:'cinema'});  luzPratica(ENVS.bairro.gp, x,y,z, {forca, alcance});   // fonte de luz visível no centro da ação
+   - luz prática: núcleo quase branco, halo dourado, falloff radial suave, mancha de luz no piso, leve oscilação;
+   - luz secundária magenta/roxa entrando pela lateral (CINE.magenta);
+   - personagens: sombra suave em degradê (sem corte duro), lado da luz quente, lado oposto frio; brancos em
+     lavanda longe da luz e creme-dourado perto dela; rim light e traço dourados do lado da luz;
+   - sem granulação; vinheta forte; bloom só na fonte de luz. */
+const CINE={on:false,suave:false,rim:0,LP:[],amb:'#9d9ad8',quente:'#ffe3b8'};
+CLIMAS.cinema={hora:'noite',ceu:'noite',sol:.3,solC:'#7f8cff',hemi:.32,fog:'#100b24',fogK:.45,exp:.9,sat:1.1,cont:1.1,raios:0,tint:'#FFFFFF',frio:[.015,-.02,.12],quente:[.09,.045,-.05],cinema:true,hemiC:'#6a60e0',hemiG:'#3a1c52'};
+const lpTex=cvs(256,256,(g,w,h)=>{g.clearRect(0,0,w,h);const q=g.createRadialGradient(w/2,h/2,0,w/2,h/2,w/2);q.addColorStop(0,'rgba(255,255,250,1)');q.addColorStop(.08,'rgba(255,246,214,1)');q.addColorStop(.22,'rgba(255,204,110,.75)');q.addColorStop(.5,'rgba(255,170,70,.22)');q.addColorStop(1,'rgba(255,150,60,0)');g.fillStyle=q;g.fillRect(0,0,w,h)});
+const lpChao=cvs(256,256,(g,w,h)=>{g.clearRect(0,0,w,h);const q=g.createRadialGradient(w/2,h/2,0,w/2,h/2,w/2);q.addColorStop(0,'rgba(255,214,140,.3)');q.addColorStop(.45,'rgba(255,180,90,.1)');q.addColorStop(1,'rgba(255,160,70,0)');g.fillStyle=q;g.fillRect(0,0,w,h)});
+function luzPratica(par,x,y,z,o={}){const G=new T.Group();G.position.set(x,y,z);par.add(G);
+ const L=new T.PointLight('#ffc472',o.forca||3.2,o.alcance||13,1.6);G.add(L);
+ const nuc=new T.Sprite(new T.SpriteMaterial({map:lpTex,transparent:true,depthWrite:false,blending:T.AdditiveBlending,fog:false}));nuc.scale.setScalar(o.halo||2.4);G.add(nuc);
+ const ch=new T.Mesh(new T.PlaneGeometry(1,1),new T.MeshBasicMaterial({map:lpChao,transparent:true,depthWrite:false,blending:T.AdditiveBlending,fog:false}));ch.rotation.x=-PI/2;ch.position.y=-y+.025;const r=(o.alcance||13)*.55;ch.scale.set(r,r,1);G.add(ch);
+ const A={G,L,nuc,f0:o.forca||3.2,ph:sr()*9,u(t){const k=1+.05*Math.sin(t*2.1+A.ph)+.025*Math.sin(t*7.3+A.ph);L.intensity=A.f0*k*(CINE.on?1:0);nuc.visible=ch.visible=CINE.on;nuc.material.opacity=.9*k}};
+ ATM.push(A);CINE.LP.push(A);return A}
+/* luz magenta lateral (uma por cena, segue a câmera para entrar sempre pelo lado) */
+const cineMag=new T.DirectionalLight('#c04cff',0);S.add(cineMag);S.add(cineMag.target);
+/* sombra suave e rim dourado nos personagens */
+function sombraSuave(g,c,f,cx,y0,w,h){if(!CINE.suave)return;g.save();f();g.clip();g.fillStyle=c.cor||'#fff';f();g.fill();
+ const L=L2D.x,gr=g.createLinearGradient(cx+L*w*.55,y0,cx-L*w*.55,y0+h*.35);gr.addColorStop(0,'rgba(255,214,150,.32)');gr.addColorStop(.42,'rgba(255,214,150,0)');gr.addColorStop(.58,'rgba(40,26,110,0)');gr.addColorStop(1,'rgba(36,22,104,.52)');
+ g.fillStyle=gr;g.fillRect(cx-w,y0-h*.2,w*2,h*1.4);const gv=g.createLinearGradient(0,y0,0,y0+h);gv.addColorStop(.55,'rgba(30,20,90,0)');gv.addColorStop(1,'rgba(30,20,90,.28)');g.fillStyle=gv;g.fillRect(cx-w,y0,w*2,h*1.05);g.restore()}
+function sombraSuaveCab(g,c,hx,hy,hr){if(!CINE.suave)return;g.save();headPath(g,hx,hy,hr);g.clip();g.fillStyle=c.cab||TOK.cabeca;headPath(g,hx,hy,hr);g.fill();
+ const L=L2D.x,gr=g.createLinearGradient(hx+L*hr,hy-hr*.6,hx-L*hr,hy+hr*.7);gr.addColorStop(0,'rgba(255,226,170,.30)');gr.addColorStop(.45,'rgba(255,226,170,0)');gr.addColorStop(.6,'rgba(120,110,200,0)');gr.addColorStop(1,'rgba(92,82,180,.5)');g.fillStyle=gr;g.fillRect(hx-hr*1.2,hy-hr*1.2,hr*2.4,hr*2.4);g.restore()}
+function rimLuz(g,f,lw,box){lw*=1.5;if(!CINE.rim)return;g.save();g.beginPath();const [x0,y0,w,h]=box;g.rect(L2D.x>0?x0+w*.45:x0-w*.1,y0-h*.1,w*.65,h*1.2);g.clip();g.globalAlpha=CINE.rim;g.strokeStyle='#ffc766';g.lineWidth=lw;f();g.stroke();
+ g.globalAlpha=CINE.rim*.55;g.strokeStyle='#fff0c8';g.lineWidth=lw*.4;f();g.stroke();g.restore()}
+/* por personagem: quanto ele está perto da luz prática e de que lado ela está na tela */
+const _cv=v3(),_lv=v3();
+function cinePersonagens(){if(!CINE.on)return;const amb=new T.Color(CINE.amb),qt=new T.Color(CINE.quente);
+ CAST.forEach(c=>{if(!c.vis)return;const p=c.mesh.position;let w=0,best=null,bd=1e9;CINE.LP.forEach(A=>{let v=A.G.visible,o=A.G.parent;while(v&&o){v=o.visible;o=o.parent}if(!v)return;A.G.getWorldPosition(_lv);const d=_lv.distanceTo(_cv.set(p.x,p.y+1.2,p.z));const k=Math.max(0,1-d/(A.L.distance*.8));if(k>w)w=k;if(d<bd){bd=d;best=_lv.clone()}});
+  c.mesh.material.color.copy(amb).lerp(qt,Math.min(1,w*1.4));c.rimK=.25+.75*Math.min(1,w*1.6);
+  if(best){const a=best.clone().project(cam),b=_cv.set(p.x,p.y+1.2,p.z).clone().project(cam);c.lx=a.x>b.x?1:-1}else c.lx=null})}
+const _drawCharC=drawChar;drawChar=function(g,c,t,dt){if(CINE.on){if(c.lx!=null)L2D.x=c.lx;CINE.rim=Math.min(1,(c.rimK||.3)*1.25)}_drawCharC(g,c,t,dt)};
+const _setEnvCine=setEnv;
+function cineAplica(){const C=CLIMAS[CLI.tipo]||{};CINE.on=CINE.suave=!!C.cinema;(CINE.lamp||[]).forEach(g=>g.visible=CINE.on);CINE.rim=CINE.on?.5:0;
+ if(typeof grao!=='undefined')grao.style.display=CINE.on?'none':'';
+ if(CINE.on){const P=RLC.p;P.vinh=.68;P.bloom=.75;P.lim=.88;P.clar=.22;P.piso=.45;cineMag.intensity=.55}else cineMag.intensity=0}
+const _rrCine=realceRender;realceRender=function(){if(CINE.on){const r=v3(1,0,0).applyQuaternion(cam.quaternion);cineMag.position.copy(cam.position).add(r.multiplyScalar(-L2D.x*20)).add(v3(0,4,0));cineMag.target.position.copy(camLook);cinePersonagens()}_rrCine()};
+/* lampião visível (fonte de luz prática dentro do quadro): poste fino, braço e lanterna de vidro; só aparece no clima 'cinema' */
+CINE.lamp=[];
+function lampiaoCine(par,x,z,h=2.7,o={}){const G=new T.Group();G.position.set(x,0,z);par.add(G);const fe=new T.MeshStandardMaterial({color:'#1b1820',roughness:.5,metalness:.4});
+ const pe=new T.Mesh(new T.CylinderGeometry(.035,.05,h,8),fe);pe.position.y=h/2;pe.castShadow=true;G.add(pe);
+ const ca=new T.Mesh(new T.ConeGeometry(.17,.14,4),fe);ca.position.y=h+.2;ca.rotation.y=PI/4;G.add(ca);
+ const vi=new T.Mesh(new T.BoxGeometry(.2,.26,.2),new T.MeshBasicMaterial({color:'#fff2cf'}));vi.position.y=h+.02;G.add(vi);
+ luzPratica(G,0,h+.02,0,Object.assign({forca:1.8,alcance:9,halo:1.5},o));G.visible=false;CINE.lamp.push(G);return G}
