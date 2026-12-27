@@ -24,3 +24,14 @@ Os primeiros 22 s da referência 11 (a árvore falsa) refeitos com o nosso elenc
 | 12 | 21,23–22,00 | chicote até a casca em macro | V10 |
 
 Montagem: `testes/edicao-ref11/montar_previa.py` gera `videos/tregua-natal/index_ed11.html` com esses planos e `testes/edicao-ref11/cena_previa.js`.
+
+## Versão realista (texturas de foto e chão espelhado)
+- `comparacao-realista.mp4`: 3 colunas, com a referência 11, a prévia anterior e a versão realista.
+- `previa-realista.mp4`: só a versão realista, em 1080×1920.
+- `quadros-realista.jpg`: 6 quadros das 3 colunas.
+- O que mudou:
+  - texturas fotografadas CC0: lama, barranco, tábuas, casca, estopa e pedra;
+  - lama molhada, com poças que espelham o céu, os personagens e as luzes (reflexo planar de verdade);
+  - piso de tábuas úmido refletindo o lampião e o clarão do canhão;
+  - sombra suave.
+- O código está em `cerebro/7-motor/realismo-foto.js` e as regras em `07-paleta` seção H. Para gerar: `REAL=1 OUT=index_real11.html python3 montar_previa.py`. Os caminhos dentro do script apontam para a pasta temporária da sessão: ajuste-os antes de usar.

@@ -1,7 +1,7 @@
 /* ===== prévia: edição da referência 11 com o nosso elenco ===== */
 ['terraD','trinchN'].forEach(k=>ENVS[k].gp.traverse(o=>{if(o.isPoints)o.visible=false}));
 fundoRealista({ceu:true,sol:true,grade:true,relevo:{terraD:{amp:.08},trinchN:{amp:.08}},
- chao:{terraD:{tipo:'lama',y:1.5,x:[-7,8],z:[-2.2,-17]},trinchN:{tipo:'lama',y:1.5,x:[-7,8],z:[-2.2,-17]}},
+ chao:{terraD:{tipo:'lama',y:1.5,x:[-7,8],z:[-2.2,-17],manchas:false,pedras:28},trinchN:{tipo:'lama',y:1.5,x:[-7,8],z:[-2.2,-17],manchas:false,pedras:28}},
  pocas:{terraD:[[-1.5,-5.5,1.0,1.53],[3.2,-6.8,1.3,1.53],[-.2,-12.5,1.6,1.53],[4.5,-11.5,.9,1.53],[-3.4,-9.5,1.2,1.53]],trinchN:[[-1.5,-5.5,1.0,1.53],[3.2,-6.8,1.3,1.53],[-.2,-12.5,1.6,1.53],[.6,1.6,.7,.03],[-1.6,2.6,.8,.03]]}});
 const ED={},ESC=[];
 {const casca=cvs(512,1024,(g,w,h)=>{g.fillStyle='#6e5038';g.fillRect(0,0,w,h);for(let i=0;i<260;i++){const x=Math.random()*w;g.strokeStyle=Math.random()<.5?'#3e2a1c':'#9a7656';g.globalAlpha=.35+Math.random()*.5;g.lineWidth=2+Math.random()*7;g.beginPath();g.moveTo(x,0);for(let y=0;y<=h;y+=40)g.lineTo(x+Math.sin(y*.01+i)*8,y);g.stroke()}

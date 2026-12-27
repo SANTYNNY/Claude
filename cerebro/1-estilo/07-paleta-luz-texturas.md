@@ -168,3 +168,25 @@ Confira com `comparar_referencia.py`, que já inclui 11–13.
 **Ângulo:** 1 em cada 3 planos com lente aberta baixa (C16/C27, `fov` 80–85, câmera a 0,5 m) mostra o céu e o chão juntos. É o que mais vende o "realismo" do fundo.
 
 **Antes e depois:** `testes/fundo-realista/antes-depois.jpg` (Trégua e Togo).
+
+## H. Realismo de foto no fundo: texturas reais e chão espelhado
+Pedido do usuário depois da prévia da referência 11: o cenário com cara de vida real, com textura de verdade, brilho, sombra e chão espelhado. O personagem **não muda**: continua 2D chapado, com contorno #231819. Textura de foto só vai nos objetos 3D do cenário.
+
+- **Texturas fotografadas CC0** (Poly Haven, domínio público):
+  - ficam em `7-motor/texturas-reais/` (lama, barranco, tábuas, casca, estopa, neve, pedra e asfalto);
+  - cada uma tem cor, normal e rugosidade, então a luz do sol "pega" no relevo da textura;
+  - `ferramentas/embutir_texturas.py` embute só as escolhidas no projeto (`src/texturas-reais.js`).
+- **`7-motor/realismo-foto.js`:**
+  - `texReal(nome, repX, repY, {relevo, cor, reflexo})`: material PBR com a textura real. Use cerca de 1 repetição a cada 2–5 m.
+  - `espelho({niveis:[{y, z:[..]}]})`: reflexo planar de verdade. Uma câmera espelhada renderiza a cena a cada quadro, em meia resolução, e o chão molhado mostra o céu, os personagens e as luzes refletidos. O nível que reflete é o que a câmera está olhando, ou `cam.esp` no plano.
+  - `molhar(material, {y, k, lim, esc, umido, escurece})`: poças espelhadas espalhadas por uma máscara no mundo. O resto do chão fica úmido, mais escuro e com brilho fraco. A água tem rugosidade .04 e normal lisa.
+  - `trocar(grupo, regra)`: troca os materiais de um cenário pronto.
+- **Valores que funcionaram** (prévia da referência 11):
+  - lama: `relevo` 1,4, k .75 de dia e .85 à noite, `lim` .6, `esc` .07, `umido` .2;
+  - piso de tábuas: k .5–.7, `lim` .55;
+  - exposição × 1,3–1,45, porque as texturas de foto são mais escuras que as pintadas;
+  - sombra PCF suave.
+- **À noite** o chão molhado reflete lampiões e clarões: é o que mais vende o "real".
+- **Custo:** o reflexo planar renderiza a cena duas vezes. Conte cerca de 1,5× o tempo de render.
+
+**Prévia:** `testes/edicao-ref11/comparacao-realista.mp4`.

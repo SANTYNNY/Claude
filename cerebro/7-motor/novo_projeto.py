@@ -28,16 +28,18 @@ for f in ('montar.py', 'roteiro.py', 'render.js', 'audio.py'):
         if f == 'montar.py' and 'realce.js' not in s:
             a = f"src('motor.js') + '\\n' + src('{nome}.js')"
             if a in s:
-                s = s.replace(a, f"src('motor.js').replace('R.render(S,cam);posFx();','realceRender();') + '\\n' + src('realce.js') + '\\n' + src('fundo-realista.js') + '\\n' + src('{nome}.js')")
+                s = s.replace(a, f"src('motor.js').replace('R.render(S,cam);posFx();','realceRender();') + '\\n' + src('realce.js') + '\\n' + src('fundo-realista.js') + '\\n' + src('texturas-reais.js') + '\\n' + src('realismo-foto.js') + '\\n' + src('{nome}.js')")
             else:
                 print('ATENÇÃO: inclua realce.js no montar.py à mão (veja cerebro/7-motor/LEIAME.md)')
         if f == 'montar.py' and 'fundo-realista.js' not in s and "src('realce.js') + '\\n'" in s:
-            s = s.replace("src('realce.js') + '\\n'", "src('realce.js') + '\\n' + src('fundo-realista.js') + '\\n'", 1)
+            s = s.replace("src('realce.js') + '\\n'", "src('realce.js') + '\\n' + src('fundo-realista.js') + '\\n' + src('texturas-reais.js') + '\\n' + src('realismo-foto.js') + '\\n'", 1)
         (dest / 'build' / f).write_text(s, encoding='utf-8')
 # realce de imagem na GPU (07-paleta F): sempre a versão canônica do cérebro
 shutil.copy(RAIZ / 'cerebro' / '7-motor' / 'realce.js', dest / 'src' / 'realce.js')
 # fundo realista (07-paleta G, referências 11–13): função fundoRealista({...}) chamada no fim do arquivo da cena
 shutil.copy(RAIZ / 'cerebro' / '7-motor' / 'fundo-realista.js', dest / 'src' / 'fundo-realista.js')
+# realismo de foto (07-paleta H): texturas reais + chão espelhado; embuta as texturas com ferramentas/embutir_texturas.py
+shutil.copy(RAIZ / 'cerebro' / '7-motor' / 'realismo-foto.js', dest / 'src' / 'realismo-foto.js')
 cena = dest / 'src' / (nome + '.js')
 if cena.exists():
     import re
@@ -53,10 +55,13 @@ Criado a partir de `{base.name}` com `cerebro/7-motor/novo_projeto.py`. Siga `ce
 - [ ] `src/personagens.js`: CAST e hair() do elenco novo, com fichas geradas e conferidas
 - [ ] `src/cenarios.js`: ENVS do tema (fundo 3D, texturas 1024 com relevo, luz por clima)
 - [ ] `fundoRealista({...})` no fim do arquivo da cena (céu, sol baixo, relevo, montanhas, poças: 07-paleta G)
+- [ ] `python3 cerebro/7-motor/ferramentas/embutir_texturas.py src/texturas-reais.js lama tabuas ...` + `texReal`/`espelho`/`molhar` no fim da cena (07-paleta H)
 - [ ] ~70% dos planos com corte no movimento (`u0`/`u1` na câmera: 09-curvas)
 - [ ] `audio/narracao.mp3` + `build/palavras.json` (tempos por palavra)
 - [ ] `build/roteiro.py`: planos com códigos CEN · C · V · E · M · FX
 - [ ] Render 1080×1920 em passos de 33/33/34 ms, mux, folha de contato comparada com a referência
 """, encoding='utf-8')
+import subprocess
+subprocess.run([sys.executable, str(RAIZ / 'cerebro' / '7-motor' / 'ferramentas' / 'embutir_texturas.py'), str(dest / 'src' / 'texturas-reais.js'), 'lama', 'tabuas', 'pedra', 'casca'], check=False)
 print('ok', dest)
 print('Próximo passo: troque CAST em src/personagens.js, ENVS em src/cenarios.js e os planos em build/roteiro.py.')

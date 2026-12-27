@@ -1,3 +1,4 @@
+S='/tmp/claude-0/s/832606172790/scratchpad/'
 import json,re
 V='/home/user/Claude/videos/tregua-natal/'
 s=open(V+'index.html').read()
@@ -23,6 +24,11 @@ for k,p in enumerate(P):
     for a in p['acoes']: a.setdefault('vis',True)
 i=s.index('const ROTEIRO=');j=s.index('\n',i)
 mod=open('/home/user/Claude/cerebro/7-motor/fundo-realista.js').read()
-js=open('/home/user/Claude/testes/edicao-ref11/cena_previa.js').read()
+js=open('/tmp/claude-0/s/832606172790/scratchpad/ed11_cena.js').read()
+import os
+if os.environ.get('REAL'):
+    mod=open(S+'txr.js').read()+'\n'+mod+'\n'+open('/home/user/Claude/cerebro/7-motor/realismo-foto.js').read()
+    js=js+'\n'+open(S+'ed11_real.js').read()
+out=os.environ.get('OUT','index_ed11.html')
 s=s[:i]+'const ROTEIRO='+json.dumps(P,ensure_ascii=False)+';\n'+mod+'\n'+js+s[j:]
-open(V+'index_ed11.html','w').write(s);print('ok',F[-1])
+open(V+out,'w').write(s);print('ok',F[-1])

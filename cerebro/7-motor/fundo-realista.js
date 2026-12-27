@@ -76,7 +76,7 @@ function fundoRealista(o){o=o||{};
    m.material=new T.MeshStandardMaterial({map,bumpMap:bm,bumpScale:.06,roughness:P.rug,color:c.cor||'#ffffff',envMapIntensity:(c.tipo==='lama'?.35:1)});m.receiveShadow=true});
   /* manchas grandes (quebra a repetição, dá "sujeira" de chão pisado) */
   const manch=cvs(256,256,(g,w,h)=>{const gr=g.createRadialGradient(128,128,0,128,128,128);gr.addColorStop(0,'rgba(255,255,255,.55)');gr.addColorStop(1,'rgba(255,255,255,0)');g.fillStyle=gr;g.fillRect(0,0,w,h)});
-  for(let i=0;i<26;i++){const x=rx()*1.5,z=rz();if(c.trilhaZ!=null&&Math.abs(z-c.trilhaZ)<2.5)continue;const m=new T.Mesh(new T.PlaneGeometry(1,1),new T.MeshStandardMaterial({color:r()<.5?P.mancha:P.sujo,map:manch,transparent:true,opacity:.35,depthWrite:false,roughness:1}));
+  for(let i=0;i<(c.manchas===false?0:26);i++){const x=rx()*1.5,z=rz();if(c.trilhaZ!=null&&Math.abs(z-c.trilhaZ)<2.5)continue;const m=new T.Mesh(new T.PlaneGeometry(1,1),new T.MeshStandardMaterial({color:r()<.5?P.mancha:P.sujo,map:manch,transparent:true,opacity:.35,depthWrite:false,roughness:1}));
    m.rotation.x=-Math.PI/2;m.rotation.z=r()*6;m.scale.set(2+r()*6,1+r()*3,1);m.position.set(x,Y0+hAt(k,x,z)+.03,z);m.renderOrder=1;E.gp.add(m)}
   /* trilha batida: sulcos dos patins, pegadas, sujeira; bordas suaves */
   if(c.trilhaZ!=null){const L=c.largura||1;
