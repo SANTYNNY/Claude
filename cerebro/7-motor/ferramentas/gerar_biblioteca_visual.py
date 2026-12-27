@@ -84,6 +84,22 @@ if ref.exists():
                               'descricao': 'Pose de corpo do motor. Troca com curva V10 (6–8 quadros).',
                               'docs': ['3-movimento/04-movimentos.md#Poses no motor (campo `pose`)'], 'imagens': [rel(out)]}
 
+# ---------- 2b. ações do corpo M13–M29 (folhas do motor + quadros dos originais) ----------
+for pasta in (CER / '3-movimento' / 'acoes', CER / '5-referencias' / 'acoes-do-corpo'):
+    for f in sorted(pasta.glob('M*')):
+        for cod in re.findall(r'M\d{2}', f.stem.split('-ref')[0]):
+            if cod in itens and rel(f) not in itens[cod]['imagens']:
+                itens[cod]['imagens'].append(rel(f))
+POSE_ACAO = {'golpe': 'M13', 'golpe1': 'M13', 'cavando': 'M14', 'carregando': 'M15', 'carregando_baixo': 'M16', 'empurrando': 'M17',
+             'girando': 'M18', 'batendo': 'M19', 'comendo': 'M20', 'bebendo_caneca': 'M21', 'arremessando': 'M22', 'binoculo': 'M23',
+             'pendurado': 'M24', 'arrastando': 'M25', 'atingido': 'M26', 'correndo': 'M27', 'digitando': 'M28'}
+for p, cod in POSE_ACAO.items():
+    if cod in itens:
+        itens[cod]['motor'] = (itens[cod].get('motor', '') + ' ' if itens[cod].get('motor') else '') + f"pose:'{p}'"
+        itens[f'POSE-{p}'] = {'codigo': f'POSE-{p}', 'tipo': 'pose', 'nome': itens[cod]['nome'], 'motor': f"pose:'{p}'",
+                              'descricao': f'Ação do corpo {cod} (7-motor/acoes-corpo.js).', 'docs': ['3-movimento/10-acoes-do-corpo.md'],
+                              'imagens': [i for i in itens[cod]['imagens'] if '/acoes/' in i][:1]}
+
 # ---------- 3. curvas V01–V17 (recortes da folha de curvas) ----------
 cv = CER / '3-movimento' / 'curvas-implementadas.png'
 if cv.exists():

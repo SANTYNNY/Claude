@@ -57,3 +57,6 @@ Limitação honesta: a descrição visual escrita é por cena e por mudança de 
 2. Escolha o cenário em `05-cenarios.md` e a paleta correspondente em `07-paleta-luz-texturas.md`.
 3. Monte o roteiro visual com o padrão de `08-edicao-legendas-ritmo.md` (gancho em 1 s, troca de plano a cada ~2 s).
 4. Use as expressões de `03-expressoes.md` pelo código (E01–E18) na decupagem.
+
+## Ações do corpo (M13–M29)
+`acoes-do-corpo/`: 21 tiras quadro a quadro (15 qps) das ações dos originais: golpe de machado, cavar, carregar, empurrar, girar válvula, comer, beber, pendurar, arrastar, levar golpe, correr. O nome começa pelo código M. Análise em `3-movimento/10-acoes-do-corpo.md`.

@@ -1,6 +1,6 @@
 {
  "gerado_por": "7-motor/ferramentas/gerar_biblioteca_visual.py",
- "total": 373,
+ "total": 407,
  "itens": [
   {
    "codigo": "PER-arr-nina",
@@ -2044,6 +2044,58 @@
    ]
   },
   {
+   "codigo": "POSE-arrastando",
+   "tipo": "pose",
+   "nome": "Arrastar alguém",
+   "motor": "pose:'arrastando'",
+   "descricao": "Ação do corpo M25 (7-motor/acoes-corpo.js).",
+   "docs": [
+    "3-movimento/10-acoes-do-corpo.md"
+   ],
+   "imagens": [
+    "3-movimento/acoes/M25-arrastando.png"
+   ]
+  },
+  {
+   "codigo": "POSE-arremessando",
+   "tipo": "pose",
+   "nome": "Arremessar",
+   "motor": "pose:'arremessando'",
+   "descricao": "Ação do corpo M22 (7-motor/acoes-corpo.js).",
+   "docs": [
+    "3-movimento/10-acoes-do-corpo.md"
+   ],
+   "imagens": [
+    "3-movimento/acoes/M22-arremessando.png"
+   ]
+  },
+  {
+   "codigo": "POSE-atingido",
+   "tipo": "pose",
+   "nome": "Levar um golpe",
+   "motor": "pose:'atingido'",
+   "descricao": "Ação do corpo M26 (7-motor/acoes-corpo.js).",
+   "docs": [
+    "3-movimento/10-acoes-do-corpo.md"
+   ],
+   "imagens": [
+    "3-movimento/acoes/M26-atingido.png"
+   ]
+  },
+  {
+   "codigo": "POSE-batendo",
+   "tipo": "pose",
+   "nome": "Bater/martelar",
+   "motor": "pose:'batendo'",
+   "descricao": "Ação do corpo M19 (7-motor/acoes-corpo.js).",
+   "docs": [
+    "3-movimento/10-acoes-do-corpo.md"
+   ],
+   "imagens": [
+    "3-movimento/acoes/M19-batendo.png"
+   ]
+  },
+  {
    "codigo": "POSE-bebendo",
    "tipo": "pose",
    "nome": "Bebendo (canudo)",
@@ -2057,6 +2109,32 @@
    ]
   },
   {
+   "codigo": "POSE-bebendo_caneca",
+   "tipo": "pose",
+   "nome": "Beber da caneca",
+   "motor": "pose:'bebendo_caneca'",
+   "descricao": "Ação do corpo M21 (7-motor/acoes-corpo.js).",
+   "docs": [
+    "3-movimento/10-acoes-do-corpo.md"
+   ],
+   "imagens": [
+    "3-movimento/acoes/M21-bebendo-caneca.png"
+   ]
+  },
+  {
+   "codigo": "POSE-binoculo",
+   "tipo": "pose",
+   "nome": "Binóculo/luneta",
+   "motor": "pose:'binoculo'",
+   "descricao": "Ação do corpo M23 (7-motor/acoes-corpo.js).",
+   "docs": [
+    "3-movimento/10-acoes-do-corpo.md"
+   ],
+   "imagens": [
+    "3-movimento/acoes/M23-binoculo.png"
+   ]
+  },
+  {
    "codigo": "POSE-botao",
    "tipo": "pose",
    "nome": "Aperta o botão",
@@ -2067,6 +2145,45 @@
    ],
    "imagens": [
     "biblioteca-visual/poses/botao.png"
+   ]
+  },
+  {
+   "codigo": "POSE-carregando",
+   "tipo": "pose",
+   "nome": "Carregar andando",
+   "motor": "pose:'carregando'",
+   "descricao": "Ação do corpo M15 (7-motor/acoes-corpo.js).",
+   "docs": [
+    "3-movimento/10-acoes-do-corpo.md"
+   ],
+   "imagens": [
+    "3-movimento/acoes/M15-carregando.png"
+   ]
+  },
+  {
+   "codigo": "POSE-carregando_baixo",
+   "tipo": "pose",
+   "nome": "Carregar a dois",
+   "motor": "pose:'carregando_baixo'",
+   "descricao": "Ação do corpo M16 (7-motor/acoes-corpo.js).",
+   "docs": [
+    "3-movimento/10-acoes-do-corpo.md"
+   ],
+   "imagens": [
+    "3-movimento/acoes/M16-carregando-baixo.png"
+   ]
+  },
+  {
+   "codigo": "POSE-cavando",
+   "tipo": "pose",
+   "nome": "Cavar com pá",
+   "motor": "pose:'cavando'",
+   "descricao": "Ação do corpo M14 (7-motor/acoes-corpo.js).",
+   "docs": [
+    "3-movimento/10-acoes-do-corpo.md"
+   ],
+   "imagens": [
+    "3-movimento/acoes/M14-cavando.png"
    ]
   },
   {
@@ -2096,6 +2213,32 @@
    ]
   },
   {
+   "codigo": "POSE-comendo",
+   "tipo": "pose",
+   "nome": "Comer",
+   "motor": "pose:'comendo'",
+   "descricao": "Ação do corpo M20 (7-motor/acoes-corpo.js).",
+   "docs": [
+    "3-movimento/10-acoes-do-corpo.md"
+   ],
+   "imagens": [
+    "3-movimento/acoes/M20-comendo.png"
+   ]
+  },
+  {
+   "codigo": "POSE-correndo",
+   "tipo": "pose",
+   "nome": "Correr",
+   "motor": "pose:'correndo'",
+   "descricao": "Ação do corpo M27 (7-motor/acoes-corpo.js).",
+   "docs": [
+    "3-movimento/10-acoes-do-corpo.md"
+   ],
+   "imagens": [
+    "3-movimento/acoes/M27-correndo.png"
+   ]
+  },
+  {
    "codigo": "POSE-cruzados",
    "tipo": "pose",
    "nome": "Braços cruzados",
@@ -2106,6 +2249,32 @@
    ],
    "imagens": [
     "biblioteca-visual/poses/cruzados.png"
+   ]
+  },
+  {
+   "codigo": "POSE-digitando",
+   "tipo": "pose",
+   "nome": "Digitar/escrever",
+   "motor": "pose:'digitando'",
+   "descricao": "Ação do corpo M28 (7-motor/acoes-corpo.js).",
+   "docs": [
+    "3-movimento/10-acoes-do-corpo.md"
+   ],
+   "imagens": [
+    "3-movimento/acoes/M28-digitando.png"
+   ]
+  },
+  {
+   "codigo": "POSE-empurrando",
+   "tipo": "pose",
+   "nome": "Empurrar",
+   "motor": "pose:'empurrando'",
+   "descricao": "Ação do corpo M17 (7-motor/acoes-corpo.js).",
+   "docs": [
+    "3-movimento/10-acoes-do-corpo.md"
+   ],
+   "imagens": [
+    "3-movimento/acoes/M17-empurrando.png"
    ]
   },
   {
@@ -2135,6 +2304,45 @@
    ]
   },
   {
+   "codigo": "POSE-girando",
+   "tipo": "pose",
+   "nome": "Girar válvula/botão",
+   "motor": "pose:'girando'",
+   "descricao": "Ação do corpo M18 (7-motor/acoes-corpo.js).",
+   "docs": [
+    "3-movimento/10-acoes-do-corpo.md"
+   ],
+   "imagens": [
+    "3-movimento/acoes/M18-girando.png"
+   ]
+  },
+  {
+   "codigo": "POSE-golpe",
+   "tipo": "pose",
+   "nome": "Golpe com ferramenta",
+   "motor": "pose:'golpe'",
+   "descricao": "Ação do corpo M13 (7-motor/acoes-corpo.js).",
+   "docs": [
+    "3-movimento/10-acoes-do-corpo.md"
+   ],
+   "imagens": [
+    "3-movimento/acoes/M13-golpe.png"
+   ]
+  },
+  {
+   "codigo": "POSE-golpe1",
+   "tipo": "pose",
+   "nome": "Golpe com ferramenta",
+   "motor": "pose:'golpe1'",
+   "descricao": "Ação do corpo M13 (7-motor/acoes-corpo.js).",
+   "docs": [
+    "3-movimento/10-acoes-do-corpo.md"
+   ],
+   "imagens": [
+    "3-movimento/acoes/M13-golpe.png"
+   ]
+  },
+  {
    "codigo": "POSE-parado",
    "tipo": "pose",
    "nome": "Parado",
@@ -2145,6 +2353,19 @@
    ],
    "imagens": [
     "biblioteca-visual/poses/parado.png"
+   ]
+  },
+  {
+   "codigo": "POSE-pendurado",
+   "tipo": "pose",
+   "nome": "Pendurado",
+   "motor": "pose:'pendurado'",
+   "descricao": "Ação do corpo M24 (7-motor/acoes-corpo.js).",
+   "docs": [
+    "3-movimento/10-acoes-do-corpo.md"
+   ],
+   "imagens": [
+    "3-movimento/acoes/M24-pendurado.png"
    ]
   },
   {
@@ -2305,6 +2526,265 @@
     "3-movimento/04-movimentos.md#A. Movimento dos personagens"
    ],
    "imagens": []
+  },
+  {
+   "codigo": "M13",
+   "tipo": "movimento",
+   "nome": "Golpe com ferramenta",
+   "descricao": "Alto → golpe em 2 quadros com rastro → contato segurado com lascas (pose:'golpe'/'golpe1') · Machado, marreta (ref 11)",
+   "docs": [
+    "3-movimento/04-movimentos.md#A. Movimento dos personagens",
+    "3-movimento/10-acoes-do-corpo.md#B. Catálogo M13–M29"
+   ],
+   "imagens": [
+    "3-movimento/acoes/M13-golpe.png",
+    "5-referencias/acoes-do-corpo/M13-ref11-golpe-com-objeto.jpg",
+    "5-referencias/acoes-do-corpo/M13-ref11-machado.jpg"
+   ],
+   "motor": "pose:'golpe' pose:'golpe1'"
+  },
+  {
+   "codigo": "M14",
+   "tipo": "movimento",
+   "nome": "Cavar com pá",
+   "descricao": "Enfia, ergue com terra, joga (pose:'cavando') · Cavar a cova (ref 09)",
+   "docs": [
+    "3-movimento/04-movimentos.md#A. Movimento dos personagens",
+    "3-movimento/10-acoes-do-corpo.md#B. Catálogo M13–M29"
+   ],
+   "imagens": [
+    "3-movimento/acoes/M14-cavando.png",
+    "5-referencias/acoes-do-corpo/M14-ref09-cavar-com-pa.jpg"
+   ],
+   "motor": "pose:'cavando'"
+  },
+  {
+   "codigo": "M15",
+   "tipo": "movimento",
+   "nome": "Carregar andando",
+   "descricao": "Objeto na barriga + caminhada (pose:'carregando' + walk) · Caixas, baldes (ref 07, 06)",
+   "docs": [
+    "3-movimento/04-movimentos.md#A. Movimento dos personagens",
+    "3-movimento/10-acoes-do-corpo.md#B. Catálogo M13–M29"
+   ],
+   "imagens": [
+    "3-movimento/acoes/M15-carregando.png",
+    "5-referencias/acoes-do-corpo/M15-ref06-carregar-baldes.jpg",
+    "5-referencias/acoes-do-corpo/M15-ref07-carregar-caixa.jpg",
+    "5-referencias/acoes-do-corpo/M15-ref13-andar-com-pinca.jpg"
+   ],
+   "motor": "pose:'carregando'"
+  },
+  {
+   "codigo": "M16",
+   "tipo": "movimento",
+   "nome": "Carregar a dois",
+   "descricao": "Braços baixos, objeto 3D comprido (pose:'carregando_baixo') · Escada (ref 11)",
+   "docs": [
+    "3-movimento/04-movimentos.md#A. Movimento dos personagens",
+    "3-movimento/10-acoes-do-corpo.md#B. Catálogo M13–M29"
+   ],
+   "imagens": [
+    "3-movimento/acoes/M16-carregando-baixo.png",
+    "5-referencias/acoes-do-corpo/M16-M17-ref11-escada-e-canhao.jpg",
+    "5-referencias/acoes-do-corpo/M16-ref13-pinca-a-dois.jpg"
+   ],
+   "motor": "pose:'carregando_baixo'"
+  },
+  {
+   "codigo": "M17",
+   "tipo": "movimento",
+   "nome": "Empurrar",
+   "descricao": "Cartão inclinado 8° para a frente, pés firmes (pose:'empurrando') · Canhão (ref 11)",
+   "docs": [
+    "3-movimento/04-movimentos.md#A. Movimento dos personagens",
+    "3-movimento/10-acoes-do-corpo.md#B. Catálogo M13–M29"
+   ],
+   "imagens": [
+    "3-movimento/acoes/M17-empurrando.png",
+    "5-referencias/acoes-do-corpo/M16-M17-ref11-escada-e-canhao.jpg"
+   ],
+   "motor": "pose:'empurrando'"
+  },
+  {
+   "codigo": "M18",
+   "tipo": "movimento",
+   "nome": "Girar válvula/botão",
+   "descricao": "Um quarto de volta por vez (pose:'girando') · Câmara (ref 12)",
+   "docs": [
+    "3-movimento/04-movimentos.md#A. Movimento dos personagens",
+    "3-movimento/10-acoes-do-corpo.md#B. Catálogo M13–M29"
+   ],
+   "imagens": [
+    "3-movimento/acoes/M18-girando.png",
+    "5-referencias/acoes-do-corpo/M18-ref07-girar-botao.jpg",
+    "5-referencias/acoes-do-corpo/M18-ref12-valvula-e-batida.jpg"
+   ],
+   "motor": "pose:'girando'"
+  },
+  {
+   "codigo": "M19",
+   "tipo": "movimento",
+   "nome": "Bater/martelar",
+   "descricao": "Sobe devagar, desce em 2 quadros (pose:'batendo') · Porta, prego",
+   "docs": [
+    "3-movimento/04-movimentos.md#A. Movimento dos personagens",
+    "3-movimento/10-acoes-do-corpo.md#B. Catálogo M13–M29"
+   ],
+   "imagens": [
+    "3-movimento/acoes/M19-batendo.png"
+   ],
+   "motor": "pose:'batendo'"
+  },
+  {
+   "codigo": "M20",
+   "tipo": "movimento",
+   "nome": "Comer",
+   "descricao": "À boca em 2 quadros, mordida de uma vez, mastiga (pose:'comendo') · Fruta (ref 08)",
+   "docs": [
+    "3-movimento/04-movimentos.md#A. Movimento dos personagens",
+    "3-movimento/10-acoes-do-corpo.md#B. Catálogo M13–M29"
+   ],
+   "imagens": [
+    "3-movimento/acoes/M20-comendo.png",
+    "5-referencias/acoes-do-corpo/M20-ref08-comer.jpg"
+   ],
+   "motor": "pose:'comendo'"
+  },
+  {
+   "codigo": "M21",
+   "tipo": "movimento",
+   "nome": "Beber da caneca",
+   "descricao": "Cabeça para trás (pose:'bebendo_caneca') · Pirata (ref 13)",
+   "docs": [
+    "3-movimento/04-movimentos.md#A. Movimento dos personagens",
+    "3-movimento/10-acoes-do-corpo.md#B. Catálogo M13–M29"
+   ],
+   "imagens": [
+    "3-movimento/acoes/M21-bebendo-caneca.png",
+    "5-referencias/acoes-do-corpo/M21-M26-ref13-caneca-atingida.jpg"
+   ],
+   "motor": "pose:'bebendo_caneca'"
+  },
+  {
+   "codigo": "M22",
+   "tipo": "movimento",
+   "nome": "Arremessar",
+   "descricao": "Prepara, solta em 2 quadros, acompanha (pose:'arremessando') · Bola, pedra",
+   "docs": [
+    "3-movimento/04-movimentos.md#A. Movimento dos personagens",
+    "3-movimento/10-acoes-do-corpo.md#B. Catálogo M13–M29"
+   ],
+   "imagens": [
+    "3-movimento/acoes/M22-arremessando.png"
+   ],
+   "motor": "pose:'arremessando'"
+  },
+  {
+   "codigo": "M23",
+   "tipo": "movimento",
+   "nome": "Binóculo/luneta",
+   "descricao": "Duas mãos no rosto (pose:'binoculo') · Vigia (ref 11)",
+   "docs": [
+    "3-movimento/04-movimentos.md#A. Movimento dos personagens",
+    "3-movimento/10-acoes-do-corpo.md#B. Catálogo M13–M29"
+   ],
+   "imagens": [
+    "3-movimento/acoes/M23-binoculo.png",
+    "5-referencias/acoes-do-corpo/M23-ref11-binoculo.jpg"
+   ],
+   "motor": "pose:'binoculo'"
+  },
+  {
+   "codigo": "M24",
+   "tipo": "movimento",
+   "nome": "Pendurado",
+   "descricao": "Pernas em pêndulo (pose:'pendurado') · Corda e contrapeso (ref 13)",
+   "docs": [
+    "3-movimento/04-movimentos.md#A. Movimento dos personagens",
+    "3-movimento/10-acoes-do-corpo.md#B. Catálogo M13–M29"
+   ],
+   "imagens": [
+    "3-movimento/acoes/M24-pendurado.png",
+    "5-referencias/acoes-do-corpo/M24-ref13-pendurado-na-corda.jpg"
+   ],
+   "motor": "pose:'pendurado'"
+  },
+  {
+   "codigo": "M25",
+   "tipo": "movimento",
+   "nome": "Arrastar alguém",
+   "descricao": "Inclinado para trás, o outro deitado (pose:'arrastando') · Médico arrastado (ref 09)",
+   "docs": [
+    "3-movimento/04-movimentos.md#A. Movimento dos personagens",
+    "3-movimento/10-acoes-do-corpo.md#B. Catálogo M13–M29"
+   ],
+   "imagens": [
+    "3-movimento/acoes/M25-arrastando.png",
+    "5-referencias/acoes-do-corpo/M25-ref09-arrastar.jpg"
+   ],
+   "motor": "pose:'arrastando'"
+  },
+  {
+   "codigo": "M26",
+   "tipo": "movimento",
+   "nome": "Levar um golpe",
+   "descricao": "Amasso para trás e rebote V11, estrela (pose:'atingido') · Ovo, caneca (ref 07, 13)",
+   "docs": [
+    "3-movimento/04-movimentos.md#A. Movimento dos personagens",
+    "3-movimento/10-acoes-do-corpo.md#B. Catálogo M13–M29"
+   ],
+   "imagens": [
+    "3-movimento/acoes/M26-atingido.png",
+    "5-referencias/acoes-do-corpo/M21-M26-ref13-caneca-atingida.jpg",
+    "5-referencias/acoes-do-corpo/M26-ref07-reacao-ao-impacto.jpg"
+   ],
+   "motor": "pose:'atingido'"
+  },
+  {
+   "codigo": "M27",
+   "tipo": "movimento",
+   "nome": "Correr",
+   "descricao": "Passo de 8 quadros, joelho alto, inclinado (pose:'correndo') · Correr para o mar (ref 08)",
+   "docs": [
+    "3-movimento/04-movimentos.md#A. Movimento dos personagens",
+    "3-movimento/10-acoes-do-corpo.md#B. Catálogo M13–M29"
+   ],
+   "imagens": [
+    "3-movimento/acoes/M27-correndo.png",
+    "5-referencias/acoes-do-corpo/M27-ref08-correr.jpg"
+   ],
+   "motor": "pose:'correndo'"
+  },
+  {
+   "codigo": "M28",
+   "tipo": "movimento",
+   "nome": "Digitar/escrever",
+   "descricao": "Toques alternados (pose:'digitando') · Escritório",
+   "docs": [
+    "3-movimento/04-movimentos.md#A. Movimento dos personagens",
+    "3-movimento/10-acoes-do-corpo.md#B. Catálogo M13–M29"
+   ],
+   "imagens": [
+    "3-movimento/acoes/M28-digitando.png"
+   ],
+   "motor": "pose:'digitando'"
+  },
+  {
+   "codigo": "M29",
+   "tipo": "movimento",
+   "nome": "Gags de corpo",
+   "descricao": "Pernas para fora do lixo, nadar com objeto, close de mão gigante · Ref 10, 12",
+   "docs": [
+    "3-movimento/04-movimentos.md#A. Movimento dos personagens",
+    "3-movimento/10-acoes-do-corpo.md#B. Catálogo M13–M29"
+   ],
+   "imagens": [
+    "5-referencias/acoes-do-corpo/M29-ref06-entregar-objeto.jpg",
+    "5-referencias/acoes-do-corpo/M29-ref10-close-de-mao.jpg",
+    "5-referencias/acoes-do-corpo/M29-ref10-pernas-pra-cima.jpg",
+    "5-referencias/acoes-do-corpo/M29-ref12-nadar-com-objeto.jpg"
+   ]
   },
   {
    "codigo": "C01",

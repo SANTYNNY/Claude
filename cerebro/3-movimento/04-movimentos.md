@@ -18,6 +18,25 @@ Os bonecos são "recortes" (cut-out): o corpo inteiro é um cartão que **desliz
 | M10 | **Comemoração** | Braços para cima, pulinhos | Golpista no dinheiro, multidão |
 | M11 | **Sincronia de coro** | Grupo com o mesmo movimento ou levemente defasado | Soldados alemães carregando escada |
 | M12 | **Aparecer por dissolução** | O personagem surge em fusão (crossfade) junto com a mudança de tempo | Noite → dia |
+| M13 | **Golpe com ferramenta** | Alto → golpe em 2 quadros com rastro → contato segurado com lascas (`pose:'golpe'`/`'golpe1'`) | Machado, marreta (ref 11) |
+| M14 | **Cavar com pá** | Enfia, ergue com terra, joga (`pose:'cavando'`) | Cavar a cova (ref 09) |
+| M15 | **Carregar andando** | Objeto na barriga + caminhada (`pose:'carregando'` + `walk`) | Caixas, baldes (ref 07, 06) |
+| M16 | **Carregar a dois** | Braços baixos, objeto 3D comprido (`pose:'carregando_baixo'`) | Escada (ref 11) |
+| M17 | **Empurrar** | Cartão inclinado 8° para a frente, pés firmes (`pose:'empurrando'`) | Canhão (ref 11) |
+| M18 | **Girar válvula/botão** | Um quarto de volta por vez (`pose:'girando'`) | Câmara (ref 12) |
+| M19 | **Bater/martelar** | Sobe devagar, desce em 2 quadros (`pose:'batendo'`) | Porta, prego |
+| M20 | **Comer** | À boca em 2 quadros, mordida de uma vez, mastiga (`pose:'comendo'`) | Fruta (ref 08) |
+| M21 | **Beber da caneca** | Cabeça para trás (`pose:'bebendo_caneca'`) | Pirata (ref 13) |
+| M22 | **Arremessar** | Prepara, solta em 2 quadros, acompanha (`pose:'arremessando'`) | Bola, pedra |
+| M23 | **Binóculo/luneta** | Duas mãos no rosto (`pose:'binoculo'`) | Vigia (ref 11) |
+| M24 | **Pendurado** | Pernas em pêndulo (`pose:'pendurado'`) | Corda e contrapeso (ref 13) |
+| M25 | **Arrastar alguém** | Inclinado para trás, o outro deitado (`pose:'arrastando'`) | Médico arrastado (ref 09) |
+| M26 | **Levar um golpe** | Amasso para trás e rebote V11, estrela (`pose:'atingido'`) | Ovo, caneca (ref 07, 13) |
+| M27 | **Correr** | Passo de 8 quadros, joelho alto, inclinado (`pose:'correndo'`) | Correr para o mar (ref 08) |
+| M28 | **Digitar/escrever** | Toques alternados (`pose:'digitando'`) | Escritório |
+| M29 | **Gags de corpo** | Pernas para fora do lixo, nadar com objeto, close de mão gigante | Ref 10, 12 |
+
+Detalhes medidos quadro a quadro, tempos e uso no motor de M13–M29: `10-acoes-do-corpo.md` (código `7-motor/acoes-corpo.js`).
 
 Observação: personagens **projetam sombra no chão 3D** e são encobertos por objetos 3D (bancadas, sacos de areia, portas, janelas de carro). Isso vende a integração.
 

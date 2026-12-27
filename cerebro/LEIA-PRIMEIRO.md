@@ -31,7 +31,7 @@ cerebro/
 ├─ 2-personagens/            molde, expressões e elenco
 │    02-personagens.md · 03-expressoes.md · elenco.md · fichas/ (todas as expressões e poses de cada um)
 ├─ 3-movimento/              movimentos M, câmera C e curvas V
-│    04-movimentos.md · 09-curvas-de-movimento.md · curvas-velocidade-estudo.webp · curvas-implementadas.png
+│    04-movimentos.md · 09-curvas-de-movimento.md · 10-acoes-do-corpo.md · acoes/ · curvas-velocidade-estudo.webp · curvas-implementadas.png
 ├─ 4-cenarios/               cenários CEN e objetos/efeitos FX
 │    05-cenarios.md · 06-objetos-e-elementos.md · miniaturas/ (render de cada cenário já construído)
 ├─ 5-referencias/            análise dos 5 vídeos de referência
@@ -49,7 +49,7 @@ cerebro/
 | Prefixo | O quê | Onde |
 |---|---|---|
 | `E01–E18` | Expressões | 2-personagens/03-expressoes.md |
-| `M01–M12` | Movimentos de personagem | 3-movimento/04-movimentos.md |
+| `M01–M29` | Movimentos de personagem (M13–M29: ações do corpo, com pose no motor) | 3-movimento/04-movimentos.md · 10-acoes-do-corpo.md |
 | `C01–C15` | Movimentos de câmera | 3-movimento/04-movimentos.md |
 | `V01–V17` | Curvas de velocidade | 3-movimento/09-curvas-de-movimento.md |
 | `CEN-01…` | Cenários | 4-cenarios/05-cenarios.md |

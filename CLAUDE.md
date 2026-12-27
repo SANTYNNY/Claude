@@ -19,7 +19,8 @@ Tudo para recriar o estilo com **qualquer tema** (futebol, agricultura, Bíblia,
    - `2-personagens/02-personagens.md`: anatomia, proporções, contorno, cores
    - `2-personagens/elenco.md` e `fichas/`: elenco original, peças do motor, como criar personagens novos
    - `2-personagens/03-expressoes.md`: expressões E01–E18 e como elas mudam
-   - `3-movimento/04-movimentos.md`: movimentos M01–M12, câmera C01–C15 e poses
+   - `3-movimento/04-movimentos.md`: movimentos M01–M29, câmera C01–C28 e poses
+   - `3-movimento/10-acoes-do-corpo.md`: ações do corpo medidas nos originais (golpe, cavar, carregar, empurrar, comer…) e as poses do motor (`7-motor/acoes-corpo.js`)
    - `3-movimento/09-curvas-de-movimento.md`: curvas de velocidade V01–V17 e onde usar cada uma
    - `4-cenarios/05-cenarios.md`: cenários CEN-01–CEN-36 (miniaturas em `4-cenarios/miniaturas/`)
    - `4-cenarios/06-objetos-e-elementos.md`: objetos e efeitos FX

@@ -69,6 +69,7 @@ O mapa de arquivos está em `cerebro/7-motor/LEIAME.md`.
 - `realce.js` ligado (o `novo_projeto.py` já faz isso). Ele cuida do brilho nas luzes, do sol com raios e reflexo de lente, do desfoque de profundidade, da gradação só no fundo, da vinheta e dos céus vivos. Os personagens ficam fora pela máscara.
 - `fundoRealista({...})` no fim do arquivo da cena (referências 11–13, `07-paleta` seção G): céu pintado de nuvens grandes, sol baixo e quente, chão com relevo, montanhas na névoa, poças. 1 em cada 3 planos com lente aberta baixa (C16/C27).
 - `realismo-foto.js` (07-paleta seção H): texturas reais CC0 nos objetos 3D (`texReal`), chão molhado espelhado (`espelho` + `molhar`). Nunca nos personagens.
+- `acoes-corpo.js` (3-movimento/10-acoes-do-corpo.md, M13–M28): ações do corpo medidas nos originais. Golpe com ferramenta em 4 tempos (antecipação 3–5 q, golpe 2 q com rastro, contato 5–8 q com lascas, volta 6 q), cavar, carregar andando, empurrar, girar válvula, comer, arremessar, levar um golpe, correr. Use `pose:'golpe1'` + `prop:'machado'` etc. e ponha o contato no tempo da palavra. Todo contato tem resposta física (lasca, estrela, terra).
 - **Corte no movimento (C26):** cerca de 70% dos planos mostram só um pedaço de um movimento maior. Na câmera, use `u0`/`u1` (`09-curvas`, "Curvas medidas nos originais"). O movimento completo, do repouso ao repouso, fica para a abertura, o final e as revelações.
 - cenário cheio, no padrão das referências 06–10:
   - noite fria com janelas e lampiões quentes;
