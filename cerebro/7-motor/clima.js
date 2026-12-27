@@ -77,7 +77,7 @@ setEnv=function(k,lz){const sh=(typeof ROTEIRO!=='undefined'&&rtI>=0&&ROTEIRO[rt
  /* personagens no mesmo tom do ambiente: tinta da luz da cena x tinta do clima */
  const tc=new T.Color((LUZ[luzK]||{}).tint||'#ffffff').multiply(new T.Color(C.tint||'#FFF8F0'));if(E.tintP)tc.multiply(new T.Color(E.tintP));
  CAST.forEach(c=>c.mesh.material.color.copy(tc));EXTRAS.forEach(x=>x.material.color.copy(tc));
- CLI.chaoY=E.chaoY||0;if(typeof cineAplica==='function')cineAplica()}}
+ CLI.chaoY=E.chaoY||0;cineAplica()}}
 /* lado da luz na tela (com folga, para não trocar de lado à toa no meio do plano) */
 const _clv=v3(),_clr=v3();
 function climaLado(){const E=ENVS[envKey];if(!E||!E.sol)return;_clv.copy(E.sol.position).sub(E.sol.target.position).normalize();_clr.set(1,0,0).applyQuaternion(cam.quaternion);
@@ -111,7 +111,7 @@ const _rrCl=realceRender;realceRender=function(){const t=clock.elapsedTime;clima
    - personagens: sombra suave em degradê (sem corte duro), lado da luz quente, lado oposto frio; brancos em
      lavanda longe da luz e creme-dourado perto dela; rim light e traço dourados do lado da luz;
    - sem granulação; vinheta forte; bloom só na fonte de luz. */
-const CINE={on:false,suave:false,rim:0,LP:[],amb:'#9d9ad8',quente:'#ffe3b8'};
+const CINE={look:false,on:false,suave:false,rim:0,LP:[],amb:'#9d9ad8',quente:'#ffe3b8'};
 CLIMAS.cinema={hora:'noite',ceu:'noite',sol:.3,solC:'#7f8cff',hemi:.32,fog:'#100b24',fogK:.45,exp:.9,sat:1.1,cont:1.1,raios:0,tint:'#FFFFFF',frio:[.015,-.02,.12],quente:[.09,.045,-.05],cinema:true,hemiC:'#6a60e0',hemiG:'#3a1c52'};
 const lpTex=cvs(256,256,(g,w,h)=>{g.clearRect(0,0,w,h);const q=g.createRadialGradient(w/2,h/2,0,w/2,h/2,w/2);q.addColorStop(0,'rgba(255,255,250,1)');q.addColorStop(.08,'rgba(255,246,214,1)');q.addColorStop(.22,'rgba(255,204,110,.75)');q.addColorStop(.5,'rgba(255,170,70,.22)');q.addColorStop(1,'rgba(255,150,60,0)');g.fillStyle=q;g.fillRect(0,0,w,h)});
 const lpChao=cvs(256,256,(g,w,h)=>{g.clearRect(0,0,w,h);const q=g.createRadialGradient(w/2,h/2,0,w/2,h/2,w/2);q.addColorStop(0,'rgba(255,214,140,.3)');q.addColorStop(.45,'rgba(255,180,90,.1)');q.addColorStop(1,'rgba(255,160,70,0)');g.fillStyle=q;g.fillRect(0,0,w,h)});
@@ -137,10 +137,13 @@ function cinePersonagens(){if(!CINE.on)return;const amb=new T.Color(CINE.amb),qt
  CAST.forEach(c=>{if(!c.vis)return;const p=c.mesh.position;let w=0,best=null,bd=1e9;CINE.LP.forEach(A=>{let v=A.G.visible,o=A.G.parent;while(v&&o){v=o.visible;o=o.parent}if(!v)return;A.G.getWorldPosition(_lv);const d=_lv.distanceTo(_cv.set(p.x,p.y+1.2,p.z));const k=Math.max(0,1-d/(A.L.distance*.8));if(k>w)w=k;if(d<bd){bd=d;best=_lv.clone()}});
   c.mesh.material.color.copy(amb).lerp(qt,Math.min(1,w*1.4));c.rimK=.25+.75*Math.min(1,w*1.6);
   if(best){const a=best.clone().project(cam),b=_cv.set(p.x,p.y+1.2,p.z).clone().project(cam);c.lx=a.x>b.x?1:-1}else c.lx=null})}
-const _drawCharC=drawChar;drawChar=function(g,c,t,dt){if(CINE.on){if(c.lx!=null)L2D.x=c.lx;CINE.rim=Math.min(1,(c.rimK||.3)*1.25)}_drawCharC(g,c,t,dt)};
+const _drawCharC=drawChar;drawChar=function(g,c,t,dt){if(CINE.on){if(c.lx!=null)L2D.x=c.lx;CINE.rim=Math.min(1,(c.rimK||.3)*1.25)}else if(CINE.look)CINE.rim=CLI.tipo==='sol'||CLI.tipo==='entardecer'?.7:.4;_drawCharC(g,c,t,dt)};
+/* acabamento cinema em qualquer hora (padrão dos vídeos novos): estiloCinema() no fim da cena, depois de clima() */
+function estiloCinema(o={}){CINE.look=true;if(o.recuo)window.CAM_RECUO=o.recuo}
 const _setEnvCine=setEnv;
-function cineAplica(){const C=CLIMAS[CLI.tipo]||{};CINE.on=CINE.suave=!!C.cinema;(CINE.lamp||[]).forEach(g=>g.visible=CINE.on);CINE.rim=CINE.on?.5:0;
- if(typeof grao!=='undefined')grao.style.display=CINE.on?'none':'';
+function cineAplica(){const C=CLIMAS[CLI.tipo]||{};CINE.on=!!C.cinema;CINE.suave=CINE.on||CINE.look;(CINE.lamp||[]).forEach(g=>g.visible=CINE.on);CINE.rim=CINE.on?.5:0;
+ if(typeof grao!=='undefined')grao.style.display=CINE.suave?'none':'';
+ if(CINE.look&&!CINE.on){const P=RLC.p;P.vinh=Math.max(P.vinh||0,.46);P.lim=Math.max(P.lim||0,.84)}
  if(CINE.on){const P=RLC.p;P.vinh=.68;P.bloom=.75;P.lim=.88;P.clar=.22;P.piso=.45;cineMag.intensity=.55}else cineMag.intensity=0}
 const _rrCine=realceRender;realceRender=function(){if(CINE.on){const r=v3(1,0,0).applyQuaternion(cam.quaternion);cineMag.position.copy(cam.position).add(r.multiplyScalar(-L2D.x*20)).add(v3(0,4,0));cineMag.target.position.copy(camLook);cinePersonagens()}_rrCine()};
 /* lampião visível (fonte de luz prática dentro do quadro): poste fino, braço e lanterna de vidro; só aparece no clima 'cinema' */

@@ -233,7 +233,9 @@ Correção: a janela de curva `u0`/`u1` (corte no movimento) agora também vale 
 - **Gama** (`gama` 1,06): clareia os meios-tons do fundo, na direção do brilho médio dos originais (0,455).
 - Personagens: sem FXAA, com nitidez (`nitP`) e 40% da gradação (`tomP`).
 
-## J. Estilo "cinema noturno" (direção de arte do usuário, aguardando aprovação)
+## J. Estilo cinema (direção de arte do usuário, APROVADO no style frame)
+**Regra aprovada:** o acabamento cinema (sombra suave em degradê, rim e traço dourados do lado da luz, brancos no tom do ambiente, vinheta, bloom só nas fontes de luz, sem granulação, câmera mais longe) é o **padrão de todo vídeo**: `estiloCinema({recuo:1.3})` no fim da cena, depois de `clima()`. **A hora e o tempo continuam vindo da história** (dia, entardecer, noite, nublado, chuva…, seção I). O clima `cinema` (noite índigo com luz prática dourada) é a versão noturna: use quando a história se passa à noite ou pede mistério.
+
 Cartoon 2D com luz cinematográfica: **ambiente frio (índigo e roxo), foco quente (amarelo-dourado)**. Ligado com `clima({cenario:'cinema'})` ou `clima:'cinema'` no plano (`clima.js`).
 - **Luz prática visível no centro da ação:** `luzPratica(par,x,y,z,{forca,alcance,halo})` (núcleo quase branco, halo dourado, falloff suave, mancha de luz no piso, leve oscilação) e `lampiaoCine(par,x,z)` (poste fino com lanterna, só aparece nesse clima).
 - **Luz secundária magenta/roxa** pela lateral (segue a câmera). Luz do céu índigo, chão roxo-escuro.

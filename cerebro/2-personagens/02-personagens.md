@@ -39,6 +39,8 @@ Veja também: `../5-referencias/detalhes/closes-rostos-1.jpg`, `closes-rostos-2.
 - Detalhes internos (bolsos, botões, gravata, crachás) usam linha mais fina (≈ 50–60% do contorno).
 
 ### Traço de espessura variável e toon shading (motor, refino do vídeo do melaço)
+> **Atualização aprovada (style frame):** com o acabamento cinema (`estiloCinema()`, padrão), a sombra do corpo e da cabeça vira **degradê suave** (lado da luz quente, oposto frio/azul-violeta), com **rim e traço dourados** do lado da luz (`sombraSuave`, `sombraSuaveCab`, `rimLuz` em `clima.js`). O toon de borda dura abaixo continua como base quando o acabamento cinema está desligado.
+
 Nos originais o contorno **não é uniforme**: é fino do lado de onde vem a luz e engrossa (cerca de 2,5×) do lado da sombra e na parte de baixo, como uma pincelada. A sombra do corpo e da cabeça é um **toon** de borda dura que acompanha a silhueta.
 - **Contorno:** `traco()` em `build/montar.py` (bloco "acabamento do traço"). A silhueta é pintada em `#231819` deslocada para o lado oposto à luz, e por cima vai um traço fino (0,7 do antigo).
 - **Lado da luz:** `L2D.x` (-1 = luz da esquerda, 1 = da direita). O `clima.js` calcula a cada quadro pela posição do sol em relação à câmera, com folga para não trocar de lado no meio do plano. O brilho especular (`brilho`, `brilhoCab`) segue o mesmo lado.

@@ -263,6 +263,7 @@ espelho({esc:.5,niveis:[{y:.01},{y:.45,z:[-6,6]}]});
 molhar(CT.MOD.coberto.chM,{y:.01,k:.3,lim:.6,esc:.12});
 luzCinema({preench:'#a8a49c',envs:['bairro','coberto','anos','tribunal'],ao:.6,aoR:.6,piso:.3,desfoque:.55,contraste:1.18,sombra:{tam:26,res:4096,raio:3},nevoa:{y:0,z:-24,op:.25,cor:'#d0d6e0'},poeira:true});
 clima({bairro:'sol',coberto:'nublado',anos:'sol',tribunal:'interior'});
+estiloCinema({recuo:1.32});   /* acabamento aprovado no style frame; a história é de dia */
 /* luzes práticas nos lampiões (só acendem no clima 'cinema', 07-paleta J) */
 ['bairro','coberto','anos'].forEach(k=>[[-16.5,-4.6],[1.5,-4.6],[-12,5.2],[6,5.2]].forEach(([x,z])=>luzPratica(ENVS[k].gp,x,3.75,z,{forca:1.4,alcance:11,halo:2.0})));
 /* lampiões perto da ação, para a fonte de luz aparecer no quadro (estilo cinema) */

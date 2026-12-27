@@ -1,6 +1,6 @@
 {
  "gerado_por": "7-motor/ferramentas/gerar_biblioteca_visual.py",
- "total": 463,
+ "total": 469,
  "itens": [
   {
    "codigo": "PER-arr-nina",
@@ -3097,6 +3097,56 @@
    "imagens": []
   },
   {
+   "codigo": "C29",
+   "tipo": "câmera",
+   "nome": "Voo contínuo pelo cenário",
+   "descricao": "Uma tomada só, de 6 a 12 s, cobrindo várias frases: do alto da cidade desce até a rua, passa por objetos e termina no personagem (ou o caminho inverso). cam:{caminho:[[x,y,z],...], olhar:[...], c:'V03'} · Abertura, apresentar o mundo, ligar dois lugares sem corte (ref. 14, 0–10 s)",
+   "docs": [
+    "3-movimento/04-movimentos.md#B. Movimento de câmera"
+   ],
+   "imagens": []
+  },
+  {
+   "codigo": "C30",
+   "tipo": "câmera",
+   "nome": "Entrar e sair do carro (ou janela, porta)",
+   "descricao": "A câmera atravessa a janela do carro até o close do motorista, ou sai do interior pelo para-brisa até o plano geral. Exige o interior modelado no mesmo lugar do exterior · Passar de fora para dentro, intimidade, revelar quem está dentro (ref. 14, 0,5–2 s e 55–60 s)",
+   "docs": [
+    "3-movimento/04-movimentos.md#B. Movimento de câmera"
+   ],
+   "imagens": []
+  },
+  {
+   "codigo": "C31",
+   "tipo": "câmera",
+   "nome": "Mergulho no objeto",
+   "descricao": "Push-in contínuo até o detalhe (volante, painel, mecanismo), terminando em macro · Explicar como algo funciona (ref. 14, 27–32 s)",
+   "docs": [
+    "3-movimento/04-movimentos.md#B. Movimento de câmera"
+   ],
+   "imagens": []
+  },
+  {
+   "codigo": "C32",
+   "tipo": "câmera",
+   "nome": "Travessia por primeiro plano",
+   "descricao": "A câmera desliza rente a objetos do cenário (placas, carros, postes) que passam na frente e revelam o personagem atrás, com paralaxe · Chegar ao personagem no meio do mundo (ref. 14, 8–9,5 s)",
+   "docs": [
+    "3-movimento/04-movimentos.md#B. Movimento de câmera"
+   ],
+   "imagens": []
+  },
+  {
+   "codigo": "C33",
+   "tipo": "câmera",
+   "nome": "Subida pela fachada",
+   "descricao": "Grua que sobe da multidão na calçada até a placa ou janela do prédio · Revelar um letreiro, um número ou quem está lá em cima (ref. 14, 38–44 s)",
+   "docs": [
+    "3-movimento/04-movimentos.md#B. Movimento de câmera"
+   ],
+   "imagens": []
+  },
+  {
    "codigo": "V01",
    "tipo": "curva",
    "nome": "Pico agudo",
@@ -5842,6 +5892,19 @@
    "imagens": [
     "5-referencias/folhas-de-contato/13-balas-de-canhao/s01.jpg",
     "5-referencias/folhas-de-contato/13-balas-de-canhao/s02.jpg"
+   ]
+  },
+  {
+   "codigo": "REF-14",
+   "tipo": "referência",
+   "nome": "14-movimento-pelo-cenario",
+   "descricao": "3 folhas de contato (3 quadros/s) e quadros-chave.",
+   "docs": [
+    "5-referencias/decupagem/14-movimento-pelo-cenario.md"
+   ],
+   "imagens": [
+    "5-referencias/folhas-de-contato/14-movimento-pelo-cenario/14a27s-3qps.jpg",
+    "5-referencias/folhas-de-contato/14-movimento-pelo-cenario/abertura-0a10s-4qps.jpg"
    ]
   }
  ]

@@ -23,10 +23,11 @@ LIA = (-17.65, -8.45)
 # ---------------- gancho ----------------
 plano(0, env='bairro', luz=INV, fx=['limpa'], cena='CEN-159 · C16 lente aberta baixa no paralelepípedo molhado, avança (V02) · rua calma, vizinhos passam (M02, V05)',
       g={'morador': [[-5, 1.2], [-9, 2.8], [-3, -2.2], [-12, 3.6]]}, gm={'morador': [1.6, 0]},
-      cam=dict(p=[1.5, .32, 4.2, -.5, .36, 3.0], l=[-10, 2.2, -2.5], fov=72, u1=.8))
-plano(2, env='bairro', luz=INV, fx=['limpa'], cena='CEN-159 · C20 drone sobe e revela o bairro, o trilho elevado e o tanque (V05)',
-      g={'morador': [[-4, 1.0], [-8, 2.8], [2, -2.0]]}, gm={'morador': [1.2, 0]},
-      cam=dict(p=[7, 13, 9, 5, 19, 12], l=[-10, 3, -10, -13, 4, -13], fov=52, u0=.2))
+      cam=dict(recuo=1.0, p=[1.5, .32, 4.2, -.5, .36, 3.0], l=[-10, 2.2, -2.5], fov=72, u1=.8))
+plano(2, env='bairro', luz=INV, fx=['limpa'], cena='CEN-159 · C29 voo contínuo (sem corte visível): continua o plano 0 da rua, sobe por trás dos vizinhos e revela o bairro, o trilho elevado e o tanque (V05)',
+      g={'morador': [[-2, 1.2], [-6, 2.8], [0, -2.2], [-9, 3.6]]}, gm={'morador': [1.6, 0]},
+      cam=dict(p=[-.46, .359, 3.024], l=[-10, 2.2, -2.5], caminho=[[-.46, .359, 3.024], [.6, 1.4, 4.6], [3, 5, 8], [6, 11, 10.5], [5, 18, 12]],
+               olhar=[[-10, 2.2, -2.5], [-10, 2.6, -5], [-11, 3, -9], [-13, 4, -13]], fovs=[72, 62, 52], c='V05'))
 plano(7, env='bairro', luz=INV, fx=['ondaFundo'], ox0=-36, ox1=-15, cena='CEN-159 · C11 reação (V04) · Nico vira e congela: a onda marrom enche o fundo · E01 → E04 · FX48',
       acoes=[H('nico', x=8.6, z=1.2, s=.86, exp='neutro', look=-1), dict(p='nico', kw=9, exp='choque', pose='encolhido')],
       cam=dict(p=[13.2, 1.45, 3.4, 12.5, 1.5, 3.0], l=[3, 2.6, -.6], fov=50))
@@ -44,11 +45,11 @@ plano(35, env='bairro', luz=INV, fx=['escorre'], cena='CEN-159 · C22 vertigem (
       cam=dict(p=[-11.6, 1.3, -1.0, -13.4, 1.35, -5.2], l=[-14.4, 3.4, -9.0], fov=[28, 56]))
 plano(39, env='bairro', luz=INV, fx=['escorre'], cena='CEN-159 · C05 travelling lateral (V17) · a escala: carroças, Pipa, vizinhos e o tanque atrás',
       acoes=[H('pipa', x=8.6, z=2.6, s=1.5, exp='neutro')], g={'morador': [[-2, 1.0], [3, 3.4], [5, -2.4]]}, gm={'morador': [1.2, 0]},
-      cam=dict(p=[-3, 2.4, 5.0, 5, 2.4, 5.0], l=[-9, 4.6, -10, -1, 4.6, -10], fov=56))
+      cam=dict(recuo=1.0, p=[-3, 2.4, 5.0, 5, 2.4, 5.0], l=[-9, 4.6, -10, -1, 4.6, -10], fov=56))
 # ---------------- o problema ----------------
 plano(43, env='bairro', luz=INV, fx=['escorre'], cena='CEN-159 · C25 close (V04) · Dona Lia olha para cima, desconfiada · E18',
       acoes=[H('lia', x=LIA[0], z=LIA[1], exp='desconfiado', look=1)],
-      cam=dict(p=[-17.1, 1.72, -6.3, -17.2, 1.72, -6.6], l=[-17.65, 1.62, -8.45], fov=44))
+      cam=dict(recuo=1.8, p=[-17.1, 1.72, -6.3, -17.2, 1.72, -6.6], l=[-17.65, 1.62, -8.45], fov=44))
 plano(45, env='bairro', luz=INV, fx=['escorre'], cena='CEN-159 · C07 inserto, push-in (V07) · fios brilhantes escorrendo entre os rebites · FX50',
       cam=dict(p=[-15.0, 7.6, -5.0, -15.6, 7.8, -5.9], l=[-18, 7.6, -9], fov=40))
 plano(52, env='bairro', luz=INV, fx=['balde'], cena='CEN-159 · C17 primeiro plano desfocado (V07) · Lia enche o balde na goteira, Nico lambe o dedo · E03 · M20 (comendo)',
@@ -62,7 +63,7 @@ plano(65, env='bairro', luz=INV, fx=['pinta'], p0=.15, pd=.12, cena='CEN-159 · 
       cam=dict(p=[-17.6, 1.6, -5.0, -15.8, 1.6, -5.0], l=[-17.2, 1.4, -9.2, -15.4, 1.4, -9.2], fov=54))
 plano(70, env='bairro', luz=INV, fx=['pintado'], cena='CEN-159 · C25 close de lente aberta (V04) · "pra ninguém ver": Otávio pisca para a câmera · E02',
       acoes=[H('otavio', x=-14.9, z=-8.8, exp='deboche', pose='segurando', prop='pincel', look=0)],
-      cam=dict(p=[-14.75, 1.72, -7.55, -14.8, 1.71, -7.75], l=[-14.9, 1.66, -8.8], fov=62))
+      cam=dict(recuo=1.5, p=[-14.75, 1.72, -7.55, -14.8, 1.71, -7.75], l=[-14.9, 1.66, -8.8], fov=62))
 # ---------------- o estouro ----------------
 plano(73, env='bairro', luz=INV, fx=['limpa'], marrom=True, trans='flash', cena='CEN-159 · C03 órbita (V03, u0 .3 u1 .8) · manhã fria de janeiro: Bruno encolhido de frio, sol baixo, poças · E01',
       acoes=[H('bruno', x=-12.4, z=-3.0, exp='neutro', pose='encolhido', look=-1)],

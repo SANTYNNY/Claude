@@ -133,7 +133,12 @@ camUpdate=function(t,u){const C=CAMS,e=CV[C.c||'pico'].f(C.u0!=null||C.u1!=null?
  const p=C.p.length>3?v3(lp(C.p[0],C.p[3],e),lp(C.p[1],C.p[4],e),lp(C.p[2],C.p[5],e)):v3(...C.p);
  const l=C.l.length>3?v3(lp(C.l[0],C.l[3],e),lp(C.l[1],C.l[4],e),lp(C.l[2],C.l[5],e)):v3(...C.l);
  /* recuo (04-movimentos, "Enquadramento medido nos originais"): afasta a câmera do ponto olhado; window.CAM_RECUO global ou recuo no plano */
- const RK=C.recuo??(window.CAM_RECUO||1);if(RK!==1){p.sub(l).multiplyScalar(RK).add(l)}
+ /* C29–C33 caminho contínuo pelo cenário (referência 14): a câmera passa por vários pontos numa tomada só
+    (céu → rua → janela do carro → rosto). caminho:[[x,y,z],...] e olhar:[[x,y,z],...] (mesmo número de pontos ou 1),
+    percorridos por arco (velocidade dada só pela curva c do plano, ex. V03); fovs:[...] muda a lente no caminho */
+ if(C.caminho){const cp=C._cp||(C._cp=new T.CatmullRomCurve3(C.caminho.map(a=>v3(...a)),false,'centripetal'));p.copy(cp.getPointAt(e));
+  if(C.olhar){if(C.olhar.length>1){const cl=C._cl||(C._cl=new T.CatmullRomCurve3(C.olhar.map(a=>v3(...a)),false,'centripetal'));l.copy(cl.getPointAt(e))}else l.set(...C.olhar[0])}}
+ const RK=C.caminho?1:C.recuo??(window.CAM_RECUO||1);if(RK!==1){p.sub(l).multiplyScalar(RK).add(l)}
  /* C19 grua em arco: passa por um ponto do meio (curva de Bézier) */
  if(C.m&&C.p.length>3){const a=v3(C.p[0],C.p[1],C.p[2]),b=v3(C.p[3],C.p[4],C.p[5]),m=v3(...C.m),k=1-e;p.set(k*k*a.x+2*k*e*m.x+e*e*b.x,k*k*a.y+2*k*e*m.y+e*e*b.y,k*k*a.z+2*k*e*m.z+e*e*b.z)}
  /* C03/C16 órbita: gira a posição em volta do ponto olhado (graus) */
@@ -146,7 +151,7 @@ camUpdate=function(t,u){const C=CAMS,e=CV[C.c||'pico'].f(C.u0!=null||C.u1!=null?
  /* C21 inclinação holandesa (graus) */
  if(C.roll)cam.rotateZ((Array.isArray(C.roll)?lp(C.roll[0],C.roll[1],e):C.roll)*PI/180);
  /* C22 zoom de vertigem: fov muda junto com a posição; lente aberta (C16/C25): fov 65–85 */
- const fv=Array.isArray(C.fov)?lp(C.fov[0],C.fov[1],e):(C.fov||40);if(Math.abs(cam.fov-fv)>1e-4){cam.fov=fv;cam.updateProjectionMatrix()}
+ let fv=Array.isArray(C.fov)?lp(C.fov[0],C.fov[1],e):(C.fov||40);if(C.fovs){const n=C.fovs.length-1,q=e*n,i=Math.min(n-1,Math.floor(q));fv=lp(C.fovs[i],C.fovs[i+1],q-i)}if(Math.abs(cam.fov-fv)>1e-4){cam.fov=fv;cam.updateProjectionMatrix()}
  /* C17/C18 foco: distância fixa ou troca de foco [perto, longe]; ab = abertura (mais alto, menos profundidade) */
  if(typeof RLC!=='undefined'){RLC.foco=C.foco==null?null:Array.isArray(C.foco)?lp(C.foco[0],C.foco[1],CV.V07.f(cl01(u*1.6-.3))):C.foco;RLC.ab=C.ab||1}}
 ;

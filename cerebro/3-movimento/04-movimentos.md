@@ -75,6 +75,11 @@ Medição automática em todos os quadros: a câmera fica praticamente parada em
 | C26 | **Corte no movimento** | O plano é um pedaço de um movimento maior: começa embalado e freia (`u0`≈.35) ou corta acelerando (`u1`≈.7). Dois planos seguidos continuam o mesmo movimento | 0,7–1,5 s | 74% dos planos de 06–13 (09-curvas, "Curvas medidas") |
 | C27 | **Céu no fundo, de baixo** | Câmera a 0,5 m do chão, lente de 80–85°, olhando para cima: o personagem contra o céu pintado de nuvens | 1–2,5 s | Árvore falsa (11 · 0–6 s, 50–60 s) |
 | C28 | **Corte em seção** | O objeto (tubo, sino, navio, corpo) aparece cortado ao meio, com o interior iluminado e o personagem dentro | 2–4 s | Câmara e sino (12 · 6–10 s, 24–28 s) |
+| C29 | **Voo contínuo pelo cenário** | Uma tomada só, de 6 a 12 s, cobrindo várias frases: do alto da cidade desce até a rua, passa por objetos e termina no personagem (ou o caminho inverso). `cam:{caminho:[[x,y,z],...], olhar:[...], c:'V03'}` | Abertura, apresentar o mundo, ligar dois lugares sem corte (ref. 14, 0–10 s) |
+| C30 | **Entrar e sair do carro (ou janela, porta)** | A câmera atravessa a janela do carro até o close do motorista, ou sai do interior pelo para-brisa até o plano geral. Exige o interior modelado no mesmo lugar do exterior | Passar de fora para dentro, intimidade, revelar quem está dentro (ref. 14, 0,5–2 s e 55–60 s) |
+| C31 | **Mergulho no objeto** | Push-in contínuo até o detalhe (volante, painel, mecanismo), terminando em macro | Explicar como algo funciona (ref. 14, 27–32 s) |
+| C32 | **Travessia por primeiro plano** | A câmera desliza rente a objetos do cenário (placas, carros, postes) que passam na frente e revelam o personagem atrás, com paralaxe | Chegar ao personagem no meio do mundo (ref. 14, 8–9,5 s) |
+| C33 | **Subida pela fachada** | Grua que sobe da multidão na calçada até a placa ou janela do prédio | Revelar um letreiro, um número ou quem está lá em cima (ref. 14, 38–44 s) |
 
 ### Padrões de uso
 - **Abertura (0–1,5 s):** C01 ou C15 já com ação (machado, batida, pintura, freada) + a primeira palavra.
@@ -140,3 +145,10 @@ Ferramenta: `7-motor/ferramentas/medir_enquadramento.py <video.mp4> --folha f.jp
 - **Profundidade:** a câmera fica longe da parede de trás; atrás do personagem aparece espaço (rua, sala, horizonte). Parede chapada enchendo o quadro só em close de objeto.
 - **Ângulos:** a maioria na altura do peito ou dos olhos, em 3/4, com leve contra-plongée nos planos de corpo inteiro; plongée e drone para abrir cenário; close de reação rápido (menos de 1,5 s).
 - **No motor:** `window.CAM_RECUO` (padrão 1) afasta todas as câmeras do ponto olhado; `recuo` no `cam` do plano faz o mesmo num plano só. No melaço, 1,3–1,35 deixou a escala na faixa dos originais. Ao recuar, confira cada plano: a câmera pode entrar numa parede (o plano 0 do melaço bateu).
+
+## Câmera que atravessa o cenário (referência 14)
+Ferramenta: `7-motor/ferramentas/medir_camera.py <video.mp4>` (cortes e tipo de movimento por plano, pelo fluxo óptico). Decupagem: `5-referencias/decupagem/14-movimento-pelo-cenario.md`.
+- **O cenário é o mundo inteiro onde a história se passa**, não um fundo atrás do personagem: ruas ligadas, prédios com fachada e interior, carros com interior, objetos de verdade nos lugares. Só assim a câmera pode ir de um lado para o outro, entrar e sair.
+- **Tomadas longas:** a referência 14 tem trechos de 8 a 12 s sem corte em que a câmera viaja (média de 4,3 s por plano, contra 1,5–3 s nos outros originais). O corte cai na troca de lugar ou dentro de um movimento rápido.
+- **Movimentos medidos:** push-in é o mais comum (8 de 14 trechos), depois recuo saindo de dentro (3) e travelling lateral com paralaxe (1). A câmera quase nunca fica parada.
+- **Por vídeo:** planeje pelo menos 2 tomadas contínuas (C29–C33): uma na abertura (do alto até o personagem) e uma de entrar ou sair (carro, janela, porta). O resto segue a regra normal de cortes.
