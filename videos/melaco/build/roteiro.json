@@ -1347,6 +1347,7 @@
 ],
 "cena": "CEN-160 · C04 drone sobe e se afasta devagar (V02) · a rua coberta e silenciosa, sem ninguém · V05",
 "cam": {
+"recuo": 1.0,
 "p": [
 5,
 3,

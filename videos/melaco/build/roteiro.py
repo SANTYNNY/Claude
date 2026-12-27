@@ -90,7 +90,7 @@ plano(112, env='coberto', luz=INV, fx=['limpa'], cena='CEN-160 · C25 close (V04
       acoes=[H('bruno', x=0, z=0, exp='esforco', pose='puxando', look=-1)],
       cam=dict(p=[.6, .95, 1.9, .5, .88, 1.5], l=[0, .8, 0], fov=60))
 plano(118, env='coberto', luz=INV, fx=['limpa'], cena='CEN-160 · C04 drone sobe e se afasta devagar (V02) · a rua coberta e silenciosa, sem ninguém',
-      cam=dict(p=[5, 3, 5.5, 7, 13, 6.5], l=[-6, .5, -4], fov=52))
+      cam=dict(recuo=1.0, p=[5, 3, 5.5, 7, 13, 6.5], l=[-6, .5, -4], fov=52))
 # ---------------- a culpa ----------------
 plano(121, env='tribunal', luz=TRI, fx=['tribunal'], trans='fusao', tremor=[.62, .35], cena='CEN-161 · C11 (V04) · o juiz bate o martelo no tempo de "culpou" (M13 golpe1, V08 → V09) · E15',
       acoes=[H('juiz', x=0, y=.95, z=-6.7, exp='determinado', pose='parado', look=0), dict(p='juiz', kw=123, off=-.317, pose='golpe1', prop='martelo', exp='bravo')],
