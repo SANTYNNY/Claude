@@ -95,7 +95,7 @@ t0 = W('a plataforma', 202); cena(t0, 'numero', icone=HU, rotulo='Husky', valor=
 t0 = W('primeiro pagamento', 208); cena(t0, 'numero', icone=HU, rotulo='Husky', valor='GRÁTIS', acima='o primeiro saque', abaixo='sai de graça', fx=[{'tipo':'dinheiro','t':1.0,'x':1300,'y':640,'n':10}])
 t0 = W('remessa online', 213); cena(t0, 'ladoalado', titulo='Câmbio da Remessa Online', a={'icone':RO,'rotulo':'Valores menores','valor':'1,64%'}, b={'icone':RO,'rotulo':'Valores maiores','valor':'0,7%','cor':'verde'}, em=rel(t0, t0+.2, W('ate 0',218)-.2))
 t0 = W('abaixo de', 226); cena(t0, 'ladoalado', titulo='Tarifa da Remessa Online', a={'rotulo':'Abaixo de R$ 1.200','valor':'R$ 39,90','cor':'acc'}, b={'rotulo':'Acima disso','valor':'R$ 0','cor':'verde','sub':'sem tarifa'}, meio='vs', em=rel(t0, t0+.15, W('acima disso',231)-.2))
-t0 = W('iof', 232); cena(t0, 'numero', icone='banco', rotulo='Imposto', valor='IOF 0,38%', acima='e ainda entra')
+t0 = W('iof', 232); cena(t0, 'numero', icone='banco', rotulo='Imposto', valor='0,38%', acima='e ainda entra o IOF')
 t0 = W('resumindo', 236); cena(t0, 'compara', a={'icone':HU,'rotulo':'Husky','texto':'1% e o 1º saque grátis','tag':'melhor começando'}, b={'icone':RO,'rotulo':'Remessa Online','texto':'até 1,64% + R$ 39,90','tag':'mais caro'}, meio='vs', meioSub='canal começando')
 t0 = W('valores grandes', 253); cena(t0, 'compara', a={'icone':HU,'rotulo':'Husky','texto':'1% de taxa'}, b={'icone':RO,'rotulo':'Remessa Online','texto':'até 0,7%','tag':'compensa mais'}, meio='vs', meioSub='quem já ganha muito')
 t0 = W('precisam', 265); cena(t0, 'palavra', texto='O MELHOR PRA VOCÊ', tam=140, sub='veja o que compensa')

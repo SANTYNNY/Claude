@@ -1,5 +1,5 @@
 """Compara um vídeo nosso com o vídeo de referência ORIGINAL do estilo "aula motion".
-uso: python3 comparar_aula.py [--edicao grid1|grid2] <video.mp4> <saida.jpg>
+uso: python3 comparar_aula.py [--edicao grid1|grid2|grid3] <video.mp4> <saida.jpg>
      python3 comparar_aula.py --medir-referencia <video_referencia.mp4> [--edicao grid2]   (só para regravar dados/metricas.json)
 Cada edição (ver ../edicoes.md) tem a própria referência original e as próprias faixas. Sem --edicao vale grid1.
 
@@ -11,7 +11,8 @@ import json, os, subprocess, sys
 import numpy as np, cv2
 
 AQUI = os.path.dirname(os.path.abspath(__file__))
-PASTAS = {'grid1': os.path.join(AQUI, '..', 'referencia'), 'grid2': os.path.join(AQUI, '..', 'grid2', 'referencia')}
+PASTAS = {'grid1': os.path.join(AQUI, '..', 'referencia'), 'grid2': os.path.join(AQUI, '..', 'grid2', 'referencia'),
+          'grid3': os.path.join(AQUI, '..', 'referencia')}  # grid3 = gramática do grid1 com visual sério (../grid3/LEIA-PRIMEIRO.md)
 REF = PASTAS['grid1']
 MET = os.path.join(REF, 'dados', 'metricas.json')
 
@@ -78,12 +79,15 @@ FAIXAS2 = {
     'matiz_graus': None, 'saturacao': None, 'brilho': None, 'lufs': (-16, -12),
 }
 TOL2 = {'matiz_graus': 45, 'saturacao': 55, 'brilho': 22}
-EDICOES = {'grid1': (FAIXAS, TOL), 'grid2': (FAIXAS2, TOL2)}
+# grid3: o ritmo é o do grid1 (mesma referência); a cor é quase só preto/branco com detalhes (saturação e brilho baixos, matiz pouco importa)
+TOL3 = {'matiz_graus': 90, 'saturacao': 40, 'brilho': 25}
+EDICOES = {'grid1': (FAIXAS, TOL), 'grid2': (FAIXAS2, TOL2), 'grid3': (FAIXAS, TOL3)}
 # COR = paleta do curso do usuário (amarelo-laranja, preto, branco; ../paleta-curso.md), pedida em 24/12/2026.
 # A gramática (ritmo, transições, movimento) continua medida contra a referência; a cor do grid1 deixou de ser o
 # azul da referência, então a matiz/saturação de centro vêm daqui (medidas nas prévias com a paleta nova).
 # O grid2 só trocou o acento lima pelo amarelo-laranja: o fundo escuro mantém as medidas da referência.
-PALETA = {'grid1': {'matiz_graus': 30.0, 'saturacao': 185.0, 'brilho': 55.0}, 'grid2': {}}
+PALETA = {'grid1': {'matiz_graus': 30.0, 'saturacao': 185.0, 'brilho': 55.0}, 'grid2': {},
+          'grid3': {'matiz_graus': 40.0, 'saturacao': 38.0, 'brilho': 38.0}}  # medidas nas prévias do grid3 (30/12/2026)
 EDICAO = ['grid1']
 
 

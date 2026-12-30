@@ -942,8 +942,8 @@ window.ROTEIRO={
 {
 "icone": "banco",
 "rotulo": "Imposto",
-"valor": "IOF 0,38%",
-"acima": "e ainda entra",
+"valor": "0,38%",
+"acima": "e ainda entra o IOF",
 "t": 233.54,
 "tipo": "numero",
 "ent": "feixe"
