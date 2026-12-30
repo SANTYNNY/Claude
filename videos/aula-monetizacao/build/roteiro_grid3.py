@@ -82,5 +82,64 @@ c = cena(97.92, 'ytcanal')
 c['chamadas'] = [{'t': .9, 'x': 520, 'y': 840, 'titulo': 'O vídeo que viralizou', 'texto': 'Um só vídeo pode fazer o canal bater as horas.'},
                  {'t': 2.0, 'x': 230, 'y': 962, 'titulo': 'As views sobem', 'texto': 'Cada visualização conta para os <span class="v">requisitos</span>.'}]
 
+# ---------- cenas no desenho do grid3 (prévia aprovada grid3/proposta/) ----------
+def frase_caso(t):
+    ws = t.split()
+    return ' '.join(w if (len(w) <= 4 and len(ws) == 1) else w.lower() for w in ws).capitalize() if len(ws) > 1 else (t if len(t) <= 4 else t.capitalize())
+def lado(o):
+    d = {'nome': o.get('rotulo', '')}
+    for q in ('valor', 'de', 'ate', 'pre', 'suf', 'dec', 'dur', 'sub', 'icone'):
+        if q in o: d[q] = o[q]
+    if o.get('cor') in ('verde', 'acc'): d['cor'] = o['cor']
+    return d
+BASE = ('t', 'ent', 'tr', 'som', 'fx', 'fxEm', 'chamadas', 'passo', 'marca')
+def converte(c):
+    tp, n = c['tipo'], {k: c[k] for k in BASE if k in c}
+    if tp == 'titulo':
+        n.update(tipo='g3secao', rotulo=c.get('rotulo', ''), titulo=c.get('titulo', ''), sub=c.get('sub', ''))
+    elif tp == 'palavra':
+        n.update(tipo='g3frase', texto=frase_caso(c['texto']), sub=c.get('sub', ''))
+    elif tp == 'numero':
+        n.update(tipo='g3dado', sobre=c.get('acima', ''), rotulo=c.get('rotulo', ''), abaixo=c.get('abaixo', ''), icone=c.get('icone') or c.get('img'))
+        for q in ('valor', 'de', 'ate', 'pre', 'suf', 'dec', 'dur'):
+            if q in c: n[q] = c[q]
+        if c.get('cor') in ('#22c55e', 'verde'): n['cor'] = 'verde'
+    elif tp in ('icones', 'numeros'):
+        its = [{q: o[q] for q in ('icone', 'rotulo', 'selo', 'emSelo', 'sub', 'valor') if q in o} for o in c['itens']]
+        n.update(tipo='g3lista', manchete=c.get('titulo', ''), itens=its)
+        if 'em' in c: n['em'] = c['em']
+    elif tp == 'fluxo':
+        n.update(tipo='g3linha', passos=[{'icone': o['icone'], 'titulo': o['rotulo']} for o in c['itens']])
+        if 'em' in c: n['em'] = c['em']
+    elif tp == 'ladoalado':
+        n.update(tipo='g3regras', manchete=c.get('titulo', ''), a=lado(c['a']), b=lado(c['b']), meio=c.get('meio', '→'))
+        if 'em' in c: n['em'] = c['em']
+    elif tp == 'compara':
+        a, b = c['a'], c['b']
+        n.update(tipo='g3regras', meio='vs', a={'nome': a['rotulo'], 'icone': a.get('icone'), 'linhas': [{'k': a.get('texto', '')}], 'nota': a.get('tag'), 'cor': 'cinza'},
+                 b={'nome': b['rotulo'], 'icone': b.get('icone'), 'linhas': [{'k': b.get('texto', '')}], 'nota': b.get('tag'), 'cor': 'acc'})
+        if 'em' in c: n['em'] = c['em']
+    else:
+        return c
+    return n
+R['cenas'] = [converte(c) for c in R['cenas']]
+
+# cenas feitas à mão (iguais às fotos da prévia)
+c = cena(5.5, 'g3secao'); c.clear(); c.update(t=5.5, tipo='g3abertura', ent='feixe', rotulo='Aula 03 — Monetização', titulo='Como ganhar\nno YouTube', sub='As 4 rendas de um canal e o caminho do dinheiro até a sua conta.',
+    itens=[{'titulo': 'Visualizações', 'sub': 'requisitos e quanto paga', 'icone': 'olho'}, {'titulo': 'Vender produtos', 'sub': 'o CTA no meio do vídeo'}, {'titulo': 'Seja membro', 'sub': 'renda fixa todo mês'}, {'titulo': 'Parcerias', 'sub': 'as empresas chegam até você'}], emAtivo=[1.2])
+c = cena(73.1, 'g3regras'); em = c.get('em'); c.update(sobre='O que muda em 1º de fevereiro de 2027', manchete='As horas assistidas dobram', meio='→',
+    a={'selo': 'Até janeiro/2027', 'nome': 'Regra atual', 'linhas': [{'k': 'Inscritos', 'v': '1.000'}, {'k': 'Horas assistidas', 'v': '4.000', 'risca': True}, {'k': 'Shorts (views)', 'v': '10 mi'}]},
+    b={'selo': 'A partir de fevereiro/2027', 'nome': 'Regra nova', 'linhas': [{'k': 'Inscritos', 'v': '1.000', 'igual': True}, {'k': 'Horas assistidas', 'v': '8.000', 'cor': 'verde', 'x2': True, 'destaque': True}, {'k': 'Shorts (views)', 'v': '20 mi', 'cor': 'verde', 'x2': True}]})
+c = cena(276.86, 'g3linha'); c.update(sobre='O caminho do dinheiro', manchete='Do vídeo até a sua conta', passos=[
+    {'icone': 'youtube', 'titulo': 'Você ganha', 'sub': 'views do mês inteiro', 'data': 'Mês 1'},
+    {'icone': 'calendario', 'titulo': 'Fechamento', 'sub': 'o Google fecha o mês anterior', 'data': 'Dia 7 a 12'},
+    {'icone': 'dinheiro', 'titulo': 'Saldo no AdSense', 'sub': 'esse é o valor que conta', 'data': 'Mês seguinte'}])
+c = cena(163.76, 'g3linha'); c.update(sobre='Para sacar', manchete='O dinheiro passa por 4 etapas', passos=[
+    {'icone': 'youtube', 'titulo': 'YouTube', 'sub': 'você ganha em dólar'}, {'icone': 'dinheiro', 'titulo': 'AdSense', 'sub': 'o saldo fica aqui'},
+    {'icone': 'img:logos/husky.png', 'titulo': 'Husky / Remessa', 'sub': 'converte para real'}, {'icone': 'real', 'titulo': 'Sua conta', 'sub': 'dinheiro no Brasil'}])
+c = cena(101.26, 'cartoes'); c.clear(); c.update(t=101.26, tipo='g3dados', ent='feixe', sobre='Somando vários vídeos', manchete='Cada vídeo soma horas', capa='capas/curiosidade/orkut-renascimento.jpg', nome='Orkut: o renascimento?',
+    stats=[{'k': 'Visualizações', 'de': 0, 'ate': 50, 'suf': ' mil', 'dur': 1.2}, {'k': 'Horas', 'de': 0, 'ate': 2500, 'suf': ' h', 'dur': 1.6}],
+    grafico={'titulo': 'Horas assistidas · últimos 30 dias', 'eixo': ['4.000 h', '2.700 h', '1.300 h'], 'marca': {'txt': 'um vídeo bateu 50 mil'}}, emGrafico=.5, durGrafico=2.4)
+
 open(os.path.join(AQUI, '..', 'roteiro-grid3.js'), 'w').write('// Gerado por build/roteiro_grid3.py — edite lá, não aqui.\nwindow.ROTEIRO=' + json.dumps(R, ensure_ascii=False, indent=0) + ';\n')
 print(len(LEG), 'legendas;', sum(1 for c in R['cenas'] if c.get('chamadas')), 'cenas com chamadas')

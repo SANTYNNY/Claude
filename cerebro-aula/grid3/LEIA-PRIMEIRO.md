@@ -20,3 +20,16 @@ No roteiro: `edicao:'grid3'`. Todos os tipos de cena do grid1 funcionam (motor e
 - Amarelo-laranja `#ffb21e` (curso) só no foco; verde `#22c55e` no que é bom/completo (requisitos, valor novo); vermelho só no risco do valor antigo.
 - Moldura fixa: cantos finos, topo em mono, legenda da fala. O conteúdo das cenas fica 8 % menor para caber a moldura.
 - Didático: cada tela mostra o caminho (onde clicar, o que aparece), comparação lado a lado, linha do tempo com datas, conta mostrada.
+
+## Cenas próprias do grid3 (30/12/2026, iguais às fotos da prévia aprovada)
+A primeira prévia no motor só escureceu as cenas do grid1 e o usuário achou pior que as fotos da proposta. Por isso o grid3 tem cenas próprias, e o `roteiro_grid3.py` converte as do grid1 sozinho:
+- `g3abertura` (título grande à esquerda + "Nesta aula" numerado): `rotulo, titulo, sub, itens:[{titulo,sub,icone}], emAtivo`
+- `g3secao` (abertura de parte, número vazado gigante): ← `titulo`
+- `g3frase` (frase de destaque à esquerda com barra): ← `palavra`
+- `g3dado` (cartão com ícone, rótulo e valor contando): ← `numero`
+- `g3lista` (cartões numerados com selo ✓/✗): ← `icones`, `numeros`
+- `g3linha` (linha do tempo com ícone, número, título, explicação e data; conta opcional): ← `fluxo`
+- `g3regras` (duas colunas, regra atual × regra nova, valor antigo riscado, novo verde com 2×): ← `ladoalado`, `compara`
+- `g3dados` (capa do vídeo + números + gráfico que se desenha com anotação + conta)
+- Todas aceitam `sobre` (rótulo mono amarelo) e `manchete` (título à esquerda), como na prévia.
+- Calendário fica escuro (como no grid2). As telas e os vídeos continuam os do grid1, com as chamadas numeradas.
