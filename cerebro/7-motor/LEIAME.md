@@ -99,3 +99,9 @@ cd videos/meu-video/build
 - Poses M31–M39 no campo `pose`, expressões E19–E21 no campo `exp`, efeitos no campo `vida` do plano (`clarao`, `meteoro`, `queda`). Na cena: `rio()`, `liquidoVivo()`, `sombraChegando()`, `luzesBoate()`, `luzCone()`. Climas `quente` e `boate`.
 - Roda quadro a quadro dentro do `ATM` do `clima.js` (depois do tingimento do cinema): mede a velocidade de cada personagem (passo pela distância, anda sozinho), soma as luzes que tingem (meteoro, boate, clarão), gira o cartão de quem deita e levanta quem pula.
 - Mancha no chão sem textura (discos concêntricos): textura preta com alfa sobe vazia no WebGL do render; não troque por textura.
+
+## As 25 técnicas de cenário (`cenario-tecnicas.js`, 07-paleta seção L)
+- Entra depois do arquivo da cena. Só mexe no que está em `ENVS[k].gp` e nos passes de pós do fundo; os personagens ficam como estão.
+- `window.TEC_OFF=[n]` desliga uma técnica para comparar. `ferramentas/medir_tecnicas.js` mede chamadas, triângulos, memória e tempo por quadro.
+- `realce.js` ganhou `RLC.preFx` (passe sobre a cena antes do pós: motion blur) e `RLC.pool` (sem objetos novos por quadro).
+- O `montar.py` chama `ferramentas/tree_shaking.py` no fim (`SEM_TREESHAKE=1` desliga).

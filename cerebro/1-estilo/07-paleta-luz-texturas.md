@@ -254,3 +254,47 @@ Para interiores acolhedores (casa, oficina, escritório, loja): `clima:'quente'`
   - brilho só nas fontes de luz, sem bloom no quadro todo.
 - **Composição:** três planos (objeto na frente, personagem no meio, parede decorada no fundo, desfocada). Use leve holandesa (`roll` de 3 a 5°) e aproximação lenta da câmera (C02, V04).
 - **Traço:** sem contorno dourado do lado da luz (vale para todos os climas).
+
+## L. As 25 técnicas de cenário (`7-motor/cenario-tecnicas.js`)
+Pedido do usuário: aplicar só no cenário, sem mexer nos personagens. O módulo entra no `montar.py` depois do arquivo da cena e liga tudo sozinho. O `novo_projeto.py` já copia e liga.
+
+Para comparar, ponha `window.TEC_OFF=[n,...]` antes de carregar a página. A comparação sem/com de cada técnica fica em `videos/melaco/tecnicas/`.
+
+**Técnicas que mudam a imagem (1–18)**
+
+| Nº | Técnica | Como está no motor |
+|---|---|---|
+| 1 | Ruído procedural | fBm 3D na posição do mundo: manchas e desgaste sem repetir; sujeira na base das paredes |
+| 2 | Normal maps | gerados da textura de cor (Sobel) nas superfícies com textura que não tinham relevo |
+| 3 | Bump mapping | ruído fino nas superfícies lisas e grandes (não em metal nem em peça pequena) |
+| 4 | Variação de rugosidade | ruído na rugosidade (partes gastas brilham) e mais brilho úmido perto do chão |
+| 5 | Céu HDRI | o reflexo vem de um cubo HDR capturado do próprio ambiente (sem personagens), não de um céu genérico |
+| 6 | Luzes práticas | lampiões a gás acesos: vidro que brilha e luz quente de verdade |
+| 7 | Sombras suaves | PCF com raio 5,5 e viés contra listras |
+| 8 | Oclusão de ambiente | manchas de contato sob os objetos (mistura multiplicativa), somadas ao AO de tela do `realce.js` |
+| 9 | Reflexo planar | o `espelho()` do `realismo-foto.js` (chão molhado, calda) |
+| 10 | Refração | nas poças, o chão aparece torto pelas ondinhas; o vidro da jarra tem transmissão de verdade |
+| 11 | Subsurface scattering | contraluz âmbar atravessando o melaço, os fios e a espuma |
+| 12 | Partículas | poeira dourada no sol e vapor frio sobre a calda |
+| 13 | Luz volumétrica | feixes de sol em 3D (mistura aditiva) entre o trilho elevado e pelas janelas do tribunal, além dos raios de tela |
+| 14 | Espalhamento por instâncias | mato nas juntas, pedrinhas, palha, papel; lascas e espuma sobre a calda (milhares de peças, uma chamada cada) |
+| 15 | Profundidade de campo | desfoque do `realce.js` |
+| 16 | Motion blur | reprojeção pela profundidade com a matriz do quadro anterior; zera no corte; os personagens ficam nítidos |
+| 17 | Bloom | brilho do `realce.js` |
+| 18 | Gradação de cor | gradação do `realce.js`, forte no fundo |
+
+**Otimizações (19–25): a imagem não muda, o render fica mais leve**
+
+| Nº | Técnica | Como está no motor |
+|---|---|---|
+| 19 | Frustum culling | esfera de contorno certa, com folga no que ondula |
+| 20 | Agrupamento de draw calls | peças paradas com o mesmo material viram uma malha só. O que o roteiro mexe (CT) fica fora, e o grupo se desfaz sozinho se alguma peça se mexer |
+| 21 | LOD | cilindros, esferas e cones trocam para menos lados quando estão longe |
+| 22 | Luz pré-calculada | os lampiões viram um mapa de luz no chão e nas paredes, e as luzes reais saem |
+| 23 | Reaproveitamento de objetos | os passes de pós não criam vetores novos por quadro |
+| 24 | Quantização de malha | normais em 8 bits e UVs em 16 bits |
+| 25 | Tree shaking | `ferramentas/tree_shaking.py`: tira as texturas e as partes do three.js que a cena não usa, e embute o three no arquivo |
+
+Os números de cada otimização estão em `videos/melaco/tecnicas/medidas.md`.
+
+**Cuidado:** textura com transparência feita em canvas sai vazia no render. Os efeitos novos usam mistura aditiva (feixes, partículas) ou multiplicativa (oclusão).

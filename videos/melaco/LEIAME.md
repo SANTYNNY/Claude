@@ -23,3 +23,6 @@ História real: Boston, 15 de janeiro de 1919 (fontes no roteiro `roteiros/50-on
 - "21 pessoas morreram": Dona Lia chorando sentada num banco (E20) enquanto o drone se afasta.
 - O tribunal passa para o ambiente quente aprovado: luminária com cone de luz sobre o juiz e sobre Seu Otávio, triste (E19, M38, FX60).
 - Sem contorno dourado do lado da luz.
+
+## Técnicas de cenário (em teste, sem vídeo novo)
+O `index.html` já traz as 25 técnicas de cenário (`src/cenario-tecnicas.js`, 07-paleta L). O `melaco.mp4` ainda é a v4. As comparações estão em `tecnicas/` e os números em `tecnicas/medidas.md`.

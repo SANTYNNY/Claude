@@ -50,6 +50,15 @@ shutil.copy(RAIZ / 'cerebro' / '7-motor' / 'acoes-corpo.js', dest / 'src' / 'aco
 # clima, hora do dia, fogo e fumaça (07-paleta I): sempre a versão do cérebro
 shutil.copy(RAIZ / 'cerebro' / '7-motor' / 'clima.js', dest / 'src' / 'clima.js')
 shutil.copy(RAIZ / 'cerebro' / '7-motor' / 'vida.js', dest / 'src' / 'vida.js')   # corpo, física e luz (11-corpo-fisica-luz.md)
+shutil.copy(RAIZ / 'cerebro' / '7-motor' / 'cenario-tecnicas.js', dest / 'src' / 'cenario-tecnicas.js')   # as 25 técnicas de cenário (07-paleta L)
+_m = dest / 'build' / 'montar.py'
+if _m.exists():
+    _t = _m.read_text(encoding='utf-8')
+    if 'cenario-tecnicas.js' not in _t and f"src('{nome}.js')" in _t:
+        _t = _t.replace(f"src('{nome}.js')", f"src('{nome}.js') + '\\n' + src('cenario-tecnicas.js')", 1)
+    if 'tree_shaking.py' not in _t:
+        _t += "\n# técnica 25 (tree shaking)\nimport os, subprocess as _sp\nif not os.environ.get('SEM_TREESHAKE'):\n    _sp.run(['python3', str(PROJ.parent.parent / 'cerebro' / '7-motor' / 'ferramentas' / 'tree_shaking.py'), str(PROJ / 'index.html')], check=True)\n"
+    _m.write_text(_t, encoding='utf-8')
 cena = dest / 'src' / (nome + '.js')
 if cena.exists():
     import re

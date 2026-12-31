@@ -86,21 +86,23 @@ function rlcRT(W,H){const o={minFilter:T.LinearFilter,magFilter:T.LinearFilter,f
  const s=new T.WebGLRenderTarget(W,H,o);s.texture.encoding=T.sRGBEncoding;s.depthTexture=new T.DepthTexture(W,H);s.depthTexture.type=T.UnsignedIntType;
  const q=(f)=>new T.WebGLRenderTarget(Math.max(2,Math.round(W/f)),Math.max(2,Math.round(H/f)),Object.assign({depthBuffer:false},o));
  return{W,H,s,bl:q(4),bl2:q(4),b1:q(4),b2:q(4),c1:q(8),c2:q(8),r:q(4)}}
-function pass(m,u,dst){Object.assign(m.uniforms,Object.fromEntries(Object.entries(u).map(([k,v])=>[k,{value:v}])));RQ.q.material=m;R.setRenderTarget(dst);R.render(RQ.sc,RQ.cam)}
-function blur2(a,b){const w=a.width,h=a.height;pass(mBlur,{t:a.texture,d:new T.Vector2(1/w,0)},b);pass(mBlur,{t:b.texture,d:new T.Vector2(0,1/h)},a)}
+function pass(m,u,dst){if(RLC.pool){for(const k in u){const x=m.uniforms[k];if(x)x.value=u[k];else m.uniforms[k]={value:u[k]}}}else Object.assign(m.uniforms,Object.fromEntries(Object.entries(u).map(([k,v])=>[k,{value:v}])));RQ.q.material=m;R.setRenderTarget(dst);R.render(RQ.sc,RQ.cam)}
+const _bv=[new T.Vector2(),new T.Vector2()];function blur2(a,b){const w=a.width,h=a.height;pass(mBlur,{t:a.texture,d:RLC.pool?_bv[0].set(1/w,0):new T.Vector2(1/w,0)},b);pass(mBlur,{t:b.texture,d:RLC.pool?_bv[1].set(0,1/h):new T.Vector2(0,1/h)},a)}
 const _sv=v3();
 function rlcSol(){const E=ENVS[envKey],P=RLC.p;if(!P.sol)return[null,0];const s=E&&(E.sun||E._solAuto);if(!s||!s.visible)return[null,0];
  s.getWorldPosition(_sv);_sv.project(cam);if(_sv.z>1)return[null,0];const x=_sv.x*.5+.5,y=_sv.y*.5+.5;const fora=Math.max(0,Math.max(Math.abs(x-.5),Math.abs(y-.5))-.5);
- return[new T.Vector2(x,y),P.sol*Math.max(0,1-fora*2.2)]}
+ return[RLC.pool?(RLC._sv||(RLC._sv=new T.Vector2())).set(x,y):new T.Vector2(x,y),P.sol*Math.max(0,1-fora*2.2)]}
 function realceRender(){if(!RLC.on){R.setRenderTarget(null);R.render(S,cam);posFx();return}
  const W=R.domElement.width,H=R.domElement.height;if(!W)return;if(!RT||RT.W!==W||RT.H!==H)RT=rlcRT(W,H);const P=RLC.p;
  R.setRenderTarget(RT.s);R.render(S,cam);
- pass(mDown,{t:RT.s.texture,px:new T.Vector2(1/W,1/H),modo:1},RT.bl);blur2(RT.bl,RT.bl2);blur2(RT.bl,RT.bl2);
- pass(mDown,{t:RT.s.texture,px:new T.Vector2(1/W,1/H),modo:0,lim:P.lim},RT.b1);blur2(RT.b1,RT.b2);
- pass(mDown,{t:RT.b1.texture,px:new T.Vector2(1/RT.b1.width,1/RT.b1.height),modo:1},RT.c1);blur2(RT.c1,RT.c2);blur2(RT.c1,RT.c2);
+ /* preFx: passe opcional sobre a cena (motion blur do cenário, cenario-tecnicas.js 16); pool: vetores reaproveitados (23) */
+ const tS0=(RLC.preFx&&RLC.preFx(RT))||RT.s.texture,V2=(i,x,y)=>RLC.pool?(RLC._v[i]||(RLC._v[i]=new T.Vector2())).set(x,y):new T.Vector2(x,y);RLC._v=RLC._v||[];
+ pass(mDown,{t:tS0,px:V2(0,1/W,1/H),modo:1},RT.bl);blur2(RT.bl,RT.bl2);blur2(RT.bl,RT.bl2);
+ pass(mDown,{t:tS0,px:V2(1,1/W,1/H),modo:0,lim:P.lim},RT.b1);blur2(RT.b1,RT.b2);
+ pass(mDown,{t:RT.b1.texture,px:V2(2,1/RT.b1.width,1/RT.b1.height),modo:1},RT.c1);blur2(RT.c1,RT.c2);blur2(RT.c1,RT.c2);
  const [sp,sk]=rlcSol();if(sk>0)pass(mRays,{t:RT.b1.texture,sol:sp},RT.r);else pass(mPreto,{},RT.r);
  const foco=RLC.foco||cam.position.distanceTo(camLook);
- pass(mFim,{tS:RT.s.texture,tD:RT.s.depthTexture,tB1:RT.b1.texture,tB2:RT.c1.texture,tBl:RT.bl.texture,tR:RT.r.texture,res:new T.Vector2(W,H),sol:sp||new T.Vector2(.5,2),
+ pass(mFim,{tS:tS0,tD:RT.s.depthTexture,tB1:RT.b1.texture,tB2:RT.c1.texture,tBl:RT.bl.texture,tR:RT.r.texture,res:V2(3,W,H),sol:sp||V2(4,.5,2),
   nr:cam.near,fr:cam.far,foco,ab:RLC.ab,dofF:P.dofF,dofB:P.dofB,bloom:P.bloom,solK:sk,sat:P.sat,vib:P.vib,cont:P.cont,vinh:P.vinh,aoK:P.aoK||0,aoR:P.aoR||.5,piso:P.piso||0,fov:2*Math.tan(cam.fov*Math.PI/360),clar:P.clar??.3,gama:P.gama??1.06,nitP:P.nitP??.45,tomP:P.tomP??.4,frio:new T.Vector3(...P.frio),quente:new T.Vector3(...P.quente)},null);
  rlcGrao()}
 /* granulado (o mesmo de acabamento.js, sem o brilho antigo feito na CPU) */
