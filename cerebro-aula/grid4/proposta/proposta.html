@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8">
+<title>Proposta grid4 — quadro claro (aula didática)</title>
+<style>
+:root{--papel:#f6f4ef;--linha:#e7e2d6;--tinta:#141414;--t2:#55534e;--t3:#8f8b82;--acc:#ffb21e;--acc2:#f27a0c;--verde:#16a34a;--verm:#e5484d;--f:'Inter',sans-serif;--fd:'Inter Display','Inter',sans-serif;--mono:'DejaVu Sans Mono',monospace}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#888;font-family:var(--f);color:var(--tinta)}
+.q{position:relative;width:1920px;height:1080px;overflow:hidden;margin-bottom:40px;background:
+ radial-gradient(ellipse 80% 75% at 50% 45%,transparent 60%,rgba(80,60,20,.10)),
+ linear-gradient(var(--linha) 1.5px,transparent 1.5px) 0 0/48px 48px,
+ linear-gradient(90deg,var(--linha) 1.5px,transparent 1.5px) 0 0/48px 48px,var(--papel)}
+/* abas de capítulo no topo */
+.abas{position:absolute;left:64px;top:34px;display:flex;gap:10px;z-index:5}
+.abas span{flex:none;white-space:nowrap;font-size:20px;font-weight:700;padding:10px 20px;border-radius:12px;background:#ebe7dd;color:var(--t3);display:flex;gap:10px;align-items:center}
+.abas span i{font-style:normal;width:28px;height:28px;border-radius:50%;background:#d9d4c7;color:#fff;display:inline-flex;align-items:center;justify-content:center;font-size:16px}
+.abas span.on{background:var(--tinta);color:#fff}.abas span.on i{background:var(--acc);color:var(--tinta)}
+.abas span.feito{color:var(--t2)}.abas span.feito i{background:var(--verde)}
+.passo{position:absolute;right:64px;top:34px;z-index:5;font-size:20px;font-weight:700;background:#fff;border:2px solid var(--tinta);border-radius:12px;padding:9px 18px;display:flex;gap:12px;align-items:center}
+.passo b{display:inline-flex;gap:6px}.passo b i{width:30px;height:8px;border-radius:4px;background:#ddd8cc;display:block}.passo b i.on{background:var(--acc)}
+/* legenda */
+.leg{position:absolute;left:50%;bottom:44px;transform:translateX(-50%);background:var(--tinta);color:#fff;border-radius:18px;padding:16px 30px;font-size:31px;font-weight:600;white-space:nowrap;z-index:9;box-shadow:0 14px 30px rgba(0,0,0,.25)}
+.leg em{font-style:normal;color:var(--tinta);background:var(--acc);border-radius:8px;padding:0 10px}
+/* peças */
+.mk{background:linear-gradient(176deg,transparent 52%,rgba(255,178,30,.75) 52%,rgba(255,178,30,.75) 90%,transparent 90%);padding:0 6px;margin:0 -6px}
+.card{position:absolute;background:#fff;border-radius:22px;box-shadow:0 2px 0 rgba(0,0,0,.04),0 22px 50px rgba(60,45,15,.16);border:1.5px solid #e6e1d5}
+.post{position:absolute;background:#ffd666;border-radius:6px 6px 22px 6px;padding:22px 24px 24px 72px;width:380px;box-shadow:0 18px 34px rgba(90,60,0,.22);z-index:8;font-size:21px;line-height:1.35;color:#3d3524}
+.post h4{font-size:27px;color:var(--tinta);margin-bottom:6px;line-height:1.15}
+.post .n{position:absolute;left:18px;top:20px;width:42px;height:42px;border-radius:50%;background:var(--tinta);color:var(--acc);font-weight:800;font-size:23px;display:flex;align-items:center;justify-content:center}
+.post.br{background:#fff;border:1.5px solid #e6e1d5}
+.post::before{content:'';position:absolute;left:50%;top:-14px;width:110px;height:30px;margin-left:-55px;background:rgba(255,255,255,.55);border:1px solid rgba(0,0,0,.05);transform:rotate(-3deg)}
+.n2{display:inline-flex;width:54px;height:54px;border-radius:50%;background:var(--tinta);color:var(--acc);font-weight:800;font-size:28px;align-items:center;justify-content:center;flex:none}
+svg.tr{position:absolute;inset:0;width:1920px;height:1080px;z-index:7;pointer-events:none;overflow:visible}
+svg.tr path{fill:none;stroke-linecap:round;stroke-linejoin:round}
+.janela{position:absolute;background:#0f0f0f;border-radius:20px;overflow:hidden;box-shadow:0 30px 70px rgba(40,30,10,.35);border:1.5px solid #1f1f1f}
+.barra{height:50px;background:#1b1b1e;display:flex;align-items:center;gap:10px;padding:0 20px}
+.barra i{width:13px;height:13px;border-radius:50%;display:block}
+.barra span{margin-left:18px;flex:0 0 520px;height:30px;border-radius:15px;background:#26262a;color:#8a8a93;font-size:16px;display:flex;align-items:center;padding:0 16px}
+.ok{display:inline-flex;width:30px;height:30px;border-radius:50%;background:#22c55e;align-items:center;justify-content:center}
+.tit{position:absolute;left:96px;top:130px;z-index:5}
+.tit .r{font-size:22px;font-weight:800;color:var(--acc2);letter-spacing:1px;margin-bottom:10px;text-transform:uppercase}
+.tit h2{font-family:var(--fd);font-size:66px;font-weight:800;letter-spacing:-2px;line-height:1.02}
+.cursor{position:absolute;z-index:10;width:46px;filter:drop-shadow(0 6px 8px rgba(0,0,0,.35))}
+.selo{position:absolute;z-index:8;width:130px;height:130px;border-radius:50%;border:6px solid var(--verde);color:var(--verde);font-family:var(--fd);font-weight:900;font-size:54px;display:flex;align-items:center;justify-content:center;transform:rotate(-12deg);background:rgba(255,255,255,.7)}
+</style></head><body>
+
+<!-- ============ 1. ABERTURA ============ -->
+<div class="q" id="q1">
+ <div class="abas"><span class="on"><i>1</i>Visualizações</span><span><i>2</i>Como sacar</span><span><i>3</i>Pagamento</span><span><i>4</i>Outras formas</span></div>
+ <div style="position:absolute;left:150px;top:250px;z-index:5;width:900px">
+  <div style="display:inline-block;background:var(--tinta);color:var(--acc);font-weight:800;font-size:22px;letter-spacing:2px;padding:8px 16px;border-radius:10px;margin-bottom:34px">AULA 03 · MONETIZAÇÃO</div>
+  <div style="font-family:var(--fd);font-size:138px;font-weight:800;line-height:.96;letter-spacing:-5px">Como ganhar<br>no <span class="mk">YouTube</span></div>
+  <div style="font-size:36px;color:var(--t2);max-width:760px;line-height:1.35;margin-top:46px">As 4 rendas de um canal e o caminho do dinheiro até a sua conta.</div>
+ </div>
+ <div class="card" style="left:1170px;top:200px;width:600px;height:640px;padding:44px 46px;transform:rotate(1.5deg);background:linear-gradient(#fff 0,#fff 96px,transparent 96px),repeating-linear-gradient(#fff 0 63px,#dfe6f3 63px 65px);">
+  <div style="position:absolute;left:96px;top:0;bottom:0;width:2px;background:#f3b4b4"></div>
+  <div style="font-size:26px;font-weight:800;margin-left:70px;margin-bottom:44px;color:var(--t2)">Nesta aula você vai ver</div>
+  <div style="margin-left:70px;display:flex;flex-direction:column;gap:20px;font-size:34px;font-weight:700">
+   <div style="display:flex;gap:18px;align-items:center;height:45px;position:relative"><span class="n2" style="width:44px;height:44px;font-size:22px">1</span>Visualizações</div>
+   <div style="display:flex;gap:18px;align-items:center;height:45px"><span class="n2" style="width:44px;height:44px;font-size:22px;background:#d9d4c7;color:#fff">2</span>Vender produtos</div>
+   <div style="display:flex;gap:18px;align-items:center;height:45px"><span class="n2" style="width:44px;height:44px;font-size:22px;background:#d9d4c7;color:#fff">3</span>Seja membro</div>
+   <div style="display:flex;gap:18px;align-items:center;height:45px"><span class="n2" style="width:44px;height:44px;font-size:22px;background:#d9d4c7;color:#fff">4</span>Parcerias</div>
+  </div>
+ </div>
+ <svg class="tr">
+  <path d="M1250 345 C 1330 318, 1560 312, 1610 340 C 1650 362, 1610 392, 1440 398 C 1300 402, 1225 385, 1240 352" stroke="#ffb21e" stroke-width="6"/>
+  <path d="M1020 600 C 1080 520, 1140 420, 1215 382" stroke="#141414" stroke-width="5"/><path d="M1185 372 L1218 380 L1205 410" stroke="#141414" stroke-width="5"/>
+  <text x="900" y="640" font-family="Inter" font-weight="800" font-size="28" fill="#141414" transform="rotate(-6 900 640)">comece aqui</text>
+ </svg>
+ <div class="leg">“nessa aula eu quero te mostrar que você <em>não vai ter só uma renda</em>”</div>
+</div>
+
+<!-- ============ 2. PASSO A PASSO NA TELA ============ -->
+<div class="q" id="q2">
+ <div class="abas"><span class="on"><i>1</i>Visualizações</span><span><i>2</i>Como sacar</span><span><i>3</i>Pagamento</span><span><i>4</i>Outras formas</span></div>
+ <div class="passo">Passo 1 de 3 <b><i class="on"></i><i></i><i></i></b></div>
+ <div class="janela" style="left:80px;top:130px;width:1230px;height:790px">
+  <div class="barra"><i style="background:#ff5f57"></i><i style="background:#febc2e"></i><i style="background:#28c840"></i><span>studio.youtube.com/channel/monetization</span></div>
+  <div style="display:flex;height:740px;color:#f5f5f4">
+   <div style="width:270px;border-right:1px solid #262629;padding:28px 0;font-size:21px;color:#c9c9cf">
+    <div style="width:84px;height:84px;border-radius:50%;margin:0 auto 10px;background:linear-gradient(135deg,#ffb21e,#f27a0c)"></div>
+    <div style="text-align:center;font-weight:700;margin-bottom:26px;color:#fff">Seu canal</div>
+    <div style="padding:14px 30px">▦ &nbsp;Painel</div><div style="padding:14px 30px">▶ &nbsp;Conteúdo</div><div style="padding:14px 30px">▥ &nbsp;Estatísticas</div>
+    <div style="padding:14px 30px;background:#2a2410;color:#fff;font-weight:700">$ &nbsp;Monetização</div>
+    <div style="padding:14px 30px">✎ &nbsp;Personalização</div>
+   </div>
+   <div style="flex:1;padding:34px 40px">
+    <div style="font-size:38px;font-weight:800;margin-bottom:8px">Monetização</div>
+    <div style="display:flex;gap:34px;font-size:19px;color:#8a8a93;border-bottom:1px solid #2a2a2e;padding-bottom:12px;margin-bottom:26px"><span style="color:#fff">Visão geral</span><span>Anúncios</span><span>Membros</span></div>
+    <div style="background:#1a1a1d;border:1px solid #2c2c31;border-radius:16px;padding:26px 30px">
+     <div style="font-size:26px;font-weight:700;margin-bottom:18px">Programa de Parcerias do YouTube</div>
+     <div style="display:flex;align-items:center;gap:22px;padding:18px 0;border-top:1px solid #2c2c31"><span class="ok"><svg width="18" height="18" viewBox="0 0 24 24"><path d="M5 12l5 5 9-10" stroke="#0a0a0b" stroke-width="3.4" fill="none" stroke-linecap="round"/></svg></span><div style="flex:1"><div style="font-size:23px;font-weight:600">Inscritos</div><div style="height:10px;border-radius:5px;background:#2c2c31;margin-top:12px"><div style="height:100%;width:100%;border-radius:5px;background:#22c55e"></div></div></div><div style="width:210px;text-align:right;font-size:32px;font-weight:800;color:#22c55e">1.000<span style="font-size:20px;color:#8a8a93;font-weight:500"> / 1.000</span></div></div>
+     <div style="display:flex;align-items:center;gap:22px;padding:18px 0;border-top:1px solid #2c2c31"><span class="ok" style="background:transparent;border:2px solid #4a4a52"></span><div style="flex:1"><div style="font-size:23px;font-weight:600">Horas assistidas (12 meses)</div><div style="height:10px;border-radius:5px;background:#2c2c31;margin-top:12px"><div style="height:100%;width:72%;border-radius:5px;background:#ffb21e"></div></div></div><div style="width:210px;text-align:right;font-size:32px;font-weight:800">2.880<span style="font-size:20px;color:#8a8a93;font-weight:500"> / 4.000</span></div></div>
+     <div style="margin-top:22px"><span style="padding:14px 40px;border-radius:12px;background:#2c2c31;color:#77777f;font-size:22px;font-weight:800">Aplicar</span></div>
+    </div>
+   </div>
+  </div>
+ </div>
+ <svg class="tr">
+  <path d="M95 538 C 150 505, 330 500, 352 530 C 372 560, 300 585, 180 583 C 100 580, 70 560, 92 535" stroke="#ffb21e" stroke-width="7"/>
+  <path d="M1050 500 C 1150 488, 1290 492, 1294 520 C 1298 552, 1180 566, 1080 560 C 1010 556, 990 520, 1040 504" stroke="#ffb21e" stroke-width="7"/>
+  <path d="M360 545 C 700 300, 1100 240, 1395 250" stroke="#141414" stroke-width="4" stroke-dasharray="2 12"/><path d="M1368 232 L1398 250 L1368 270" stroke="#141414" stroke-width="4"/>
+  <path d="M1296 530 C 1340 530, 1360 520, 1395 515" stroke="#141414" stroke-width="4" stroke-dasharray="2 12"/>
+ </svg>
+ <img class="cursor" style="left:300px;top:540px" src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'><path d='M4 2l15 11-6.5 1 3.8 7-2.6 1.3-3.8-7L5 20z' fill='white' stroke='black' stroke-width='1.3' stroke-linejoin='round'/></svg>">
+ <div class="post" style="left:1410px;top:180px;transform:rotate(-2deg)"><span class="n">1</span><h4>Clique em Monetização</h4>É no menu da esquerda do YouTube Studio.</div>
+ <div class="post" style="left:1410px;top:430px;transform:rotate(1.5deg)"><span class="n">2</span><h4>Confira os requisitos</h4><b>1.000 inscritos</b> e <b>4.000 horas</b> em 12 meses.</div>
+ <div class="post br" style="left:1410px;top:690px;transform:rotate(-1deg);opacity:.6"><span class="n">3</span><h4>Clique em Aplicar</h4>Ele acende quando tudo fica verde.</div>
+ <div class="leg">“para monetizar você precisa de <em>mil inscritos</em> e <em>4 mil horas</em>”</div>
+</div>
+
+<!-- ============ 3. COMPARAÇÃO ============ -->
+<div class="q" id="q3">
+ <div class="abas"><span class="on"><i>1</i>Visualizações</span><span><i>2</i>Como sacar</span><span><i>3</i>Pagamento</span><span><i>4</i>Outras formas</span></div>
+ <div class="tit"><div class="r">O que muda em 1º de fevereiro de 2027</div><h2>As horas assistidas <span class="mk">dobram</span></h2></div>
+ <div class="card" style="left:200px;top:380px;width:660px;height:430px;padding:44px 50px;transform:rotate(-1.8deg)">
+  <div style="position:absolute;left:50%;top:-16px;width:140px;height:34px;margin-left:-70px;background:rgba(255,214,102,.8);transform:rotate(2deg)"></div>
+  <div style="font-size:24px;font-weight:800;color:var(--t3);text-transform:uppercase;letter-spacing:1px">Até janeiro/2027</div>
+  <div style="font-size:46px;font-weight:800;margin:6px 0 30px">Regra antiga</div>
+  <div style="display:flex;justify-content:space-between;align-items:baseline;padding:22px 0;border-top:2px dashed #e3ded2"><span style="font-size:30px;color:var(--t2)">Inscritos</span><span style="font-size:62px;font-weight:800">1.000</span></div>
+  <div style="display:flex;justify-content:space-between;align-items:baseline;padding:22px 0;border-top:2px dashed #e3ded2;position:relative"><span style="font-size:30px;color:var(--t2)">Horas assistidas</span><span style="font-size:62px;font-weight:800;color:#9a968c">4.000</span>
+   <svg style="position:absolute;right:-12px;top:18px" width="230" height="70" viewBox="0 0 230 70"><path d="M6 40 C 50 20, 90 55, 130 30 S 200 45, 224 22" fill="none" stroke="#e5484d" stroke-width="7" stroke-linecap="round"/></svg></div>
+ </div>
+ <svg class="tr"><path d="M890 595 C 930 545, 990 545, 1030 590" stroke="#141414" stroke-width="7"/><path d="M1000 575 L1034 595 L1032 557" stroke="#141414" stroke-width="7"/></svg>
+ <div class="card" style="left:1060px;top:370px;width:660px;height:430px;padding:44px 50px;transform:rotate(1.4deg);border:3px solid var(--tinta)">
+  <div style="position:absolute;left:50%;top:-16px;width:140px;height:34px;margin-left:-70px;background:rgba(255,214,102,.8);transform:rotate(-2deg)"></div>
+  <div style="font-size:24px;font-weight:800;color:var(--acc2);text-transform:uppercase;letter-spacing:1px">A partir de fevereiro/2027</div>
+  <div style="font-size:46px;font-weight:800;margin:6px 0 30px">Regra nova</div>
+  <div style="display:flex;justify-content:space-between;align-items:baseline;padding:22px 0;border-top:2px dashed #e3ded2"><span style="font-size:30px;color:var(--t2)">Inscritos</span><span style="font-size:62px;font-weight:800">1.000 <span style="font-size:24px;color:var(--t3)">igual</span></span></div>
+  <div style="display:flex;justify-content:space-between;align-items:baseline;padding:22px 0;border-top:2px dashed #e3ded2"><span style="font-size:30px;font-weight:700">Horas assistidas</span><span style="font-size:62px;font-weight:800;color:var(--verde)"><span class="mk">8.000</span></span></div>
+ </div>
+ <div class="selo" style="left:1640px;top:710px">2×</div>
+ <div class="leg">“você vai ter que bater mil inscritos e <em>8 mil horas</em> assistidas”</div>
+</div>
+
+<!-- ============ 4. CAMINHO DO DINHEIRO ============ -->
+<div class="q" id="q4">
+ <div class="abas"><span class="feito"><i>✓</i>Visualizações</span><span class="feito"><i>✓</i>Como sacar</span><span class="on"><i>3</i>Pagamento</span><span><i>4</i>Outras formas</span></div>
+ <div class="passo">Etapa 3 de 4 <b><i class="on"></i><i class="on"></i><i class="on"></i><i></i></b></div>
+ <div class="tit"><div class="r">O caminho do dinheiro</div><h2>Do vídeo até a <span class="mk">sua conta</span></h2></div>
+ <svg class="tr" style="z-index:2"><path d="M250 560 C 520 470, 620 680, 900 590 S 1330 470, 1680 580" stroke="#141414" stroke-width="5" stroke-dasharray="3 16"/><path d="M250 560 C 520 470, 620 680, 900 590 S 1180 520, 1290 525" stroke="#ffb21e" stroke-width="9"/></svg>
+ <div class="card" style="left:120px;top:400px;width:300px;padding:26px;text-align:center;z-index:5"><div style="margin:0 auto 14px;width:90px;height:64px"><svg viewBox="0 0 28 20" width="90" height="64"><rect width="28" height="20" rx="5" fill="#ff1f1f"/><path d="M11 6l7 4-7 4z" fill="#fff"/></svg></div><div style="font-size:30px;font-weight:800">Você ganha</div><div style="font-size:21px;color:var(--t2);margin-top:4px">views do mês inteiro</div><div style="display:inline-block;margin-top:14px;background:var(--tinta);color:var(--acc);font-weight:800;font-size:19px;border-radius:8px;padding:5px 12px">DEZEMBRO</div><span class="n2" style="position:absolute;left:-18px;top:-18px">1</span></div>
+ <div class="card" style="left:560px;top:560px;width:300px;padding:26px;text-align:center;z-index:5"><svg width="74" height="74" viewBox="0 0 24 24" style="margin-bottom:10px"><rect x="3" y="5" width="18" height="16" rx="3" fill="none" stroke="#141414" stroke-width="1.8"/><path d="M3 10h18M8 3v4M16 3v4" stroke="#141414" stroke-width="1.8"/><rect x="7" y="13" width="4" height="4" rx="1" fill="#ffb21e"/></svg><div style="font-size:30px;font-weight:800">Fechamento</div><div style="font-size:21px;color:var(--t2);margin-top:4px">saldo entra no AdSense</div><div style="display:inline-block;margin-top:14px;background:var(--tinta);color:var(--acc);font-weight:800;font-size:19px;border-radius:8px;padding:5px 12px">7 A 12 DE JAN</div><span class="n2" style="position:absolute;left:-18px;top:-18px">2</span></div>
+ <div class="card" style="left:1060px;top:380px;width:320px;padding:26px;text-align:center;z-index:5;border:3px solid var(--tinta);transform:scale(1.06)"><img src="../../logos/husky.png" style="width:80px;height:80px;object-fit:contain;margin-bottom:6px"><div style="font-size:30px;font-weight:800">Conversão</div><div style="font-size:21px;color:var(--t2);margin-top:4px">dólar → real · taxa de 1%</div><div style="display:inline-block;margin-top:14px;background:var(--acc);color:var(--tinta);font-weight:800;font-size:19px;border-radius:8px;padding:5px 12px">21 A 26 DE JAN</div><span class="n2" style="position:absolute;left:-18px;top:-18px;background:var(--acc);color:var(--tinta)">3</span></div>
+ <div class="card" style="left:1510px;top:560px;width:300px;padding:26px;text-align:center;z-index:5;opacity:.5;border-style:dashed"><div style="font-size:64px;line-height:74px;margin-bottom:10px">🏦</div><div style="font-size:30px;font-weight:800">Na sua conta</div><div style="font-size:21px;color:var(--t2);margin-top:4px">dinheiro no Brasil</div><span class="n2" style="position:absolute;left:-18px;top:-18px;background:#d9d4c7;color:#fff">4</span></div>
+ <div class="post" style="left:700px;top:820px;width:560px;transform:rotate(-1.5deg);padding-left:28px;font-size:34px;font-weight:800;color:var(--tinta);display:flex;gap:20px;align-items:center;justify-content:center">US$ 300 <span style="color:var(--acc2)">→</span> <span style="color:var(--verde)">R$ 1.604,70</span></div>
+ <div class="leg" style="bottom:30px">“o pagamento sai por volta de <em>21 a 26 de janeiro</em>”</div>
+</div>
+
+<!-- ============ 5. FERRAMENTA EM USO ============ -->
+<div class="q" id="q5">
+ <div class="abas"><span class="on"><i>2</i>Escrever o roteiro</span><span><i>3</i>Gravar a voz</span><span><i>4</i>Editar</span></div>
+ <div class="passo">Passo 2 de 3 <b><i class="on"></i><i class="on"></i><i></i></b></div>
+ <div class="janela" style="left:80px;top:130px;width:1230px;height:800px;background:#1f1e1d">
+  <div class="barra" style="background:#262524"><i style="background:#ff5f57"></i><i style="background:#febc2e"></i><i style="background:#28c840"></i><span style="background:#33312f">claude.ai/new</span></div>
+  <div style="padding:40px 70px;position:relative;height:750px;color:#e9e6e1">
+   <div style="display:flex;justify-content:flex-end"><div style="max-width:720px;background:#33312f;border-radius:20px;padding:20px 26px;font-size:24px;line-height:1.4">Escreva o roteiro de um vídeo de 8 minutos sobre a volta do Orkut, com gancho forte nos primeiros 10 segundos.</div></div>
+   <div style="margin-top:34px;display:flex;gap:18px"><svg width="40" height="40" viewBox="0 0 24 24" style="flex:none"><g stroke="#d97757" stroke-width="2.4" stroke-linecap="round"><path d="M12 2v20M2 12h20M4.9 4.9l14.2 14.2M19.1 4.9L4.9 19.1"/></g></svg>
+    <div style="font-size:23px;line-height:1.5"><div style="font-weight:700;font-size:27px">Roteiro: A volta do Orkut</div><div><b style="color:#ffb21e">Gancho (0–10 s):</b> “Lembra da rede social que parou o Brasil?”</div><div><b>Parte 1:</b> como o Orkut nasceu em 2004…</div><div><b>Parte 2:</b> por que todo mundo saiu…</div></div></div>
+   <div style="position:absolute;left:70px;right:70px;bottom:40px;height:120px;background:#30302e;border:1px solid #45433f;border-radius:22px;padding:22px 26px;font-size:22px;color:#8f8a82">Responder ao Claude…<div style="position:absolute;right:20px;bottom:20px;width:52px;height:52px;border-radius:14px;background:#d97757;display:flex;align-items:center;justify-content:center"><svg width="26" height="26" viewBox="0 0 24 24"><path d="M12 19V5M5 12l7-7 7 7" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round"/></svg></div></div>
+  </div>
+ </div>
+ <svg class="tr">
+  <path d="M500 228 C 700 190, 1130 196, 1250 230 C 1300 260, 1250 320, 1000 326 C 760 330, 520 318, 492 280 C 480 255, 520 232, 600 224" stroke="#ffb21e" stroke-width="7"/>
+  <path d="M1170 860 C 1210 830, 1290 832, 1296 868 C 1300 905, 1230 918, 1190 905 C 1158 894, 1150 870, 1175 858" stroke="#ffb21e" stroke-width="7"/>
+  <path d="M1300 880 C 1340 870, 1370 850, 1400 830" stroke="#141414" stroke-width="4" stroke-dasharray="2 12"/>
+  <path d="M1255 240 C 1310 238, 1360 230, 1400 225" stroke="#141414" stroke-width="4" stroke-dasharray="2 12"/>
+ </svg>
+ <div class="post br" style="left:1410px;top:160px;transform:rotate(-1.5deg);opacity:.7"><span class="n" style="background:var(--verde);color:#fff">✓</span><h4>Escreva o pedido</h4>Diga o tema, a duração e o que quer no começo.</div>
+ <div class="post" style="left:1410px;top:720px;transform:rotate(1.5deg)"><span class="n">2</span><h4>Clique em enviar</h4>Ou aperte <b>Enter</b>. O roteiro vem pronto, dividido em partes.</div>
+ <div class="leg">“você <em>escreve o que precisa</em> e ele faz”</div>
+</div>
+
+<!-- ============ 6. VIEWS VIRAM DINHEIRO ============ -->
+<div class="q" id="q6">
+ <div class="abas"><span class="on"><i>1</i>Visualizações</span><span><i>2</i>Como sacar</span><span><i>3</i>Pagamento</span><span><i>4</i>Outras formas</span></div>
+ <div class="tit"><div class="r">Exemplo real</div><h2>Um vídeo viral <span class="mk">vira dinheiro</span></h2></div>
+ <div class="card" style="left:130px;top:320px;width:620px;padding:20px 20px 30px;transform:rotate(-2deg)">
+  <div style="position:relative;border-radius:14px;overflow:hidden"><img src="../../capas/curiosidade/orkut-renascimento.jpg" style="display:block;width:100%;aspect-ratio:16/9;object-fit:cover"><span style="position:absolute;right:12px;bottom:12px;background:rgba(0,0,0,.8);color:#fff;font-size:18px;font-weight:700;border-radius:6px;padding:3px 8px">12:04</span></div>
+  <div style="font-size:28px;font-weight:800;margin-top:18px">Orkut: o renascimento?</div>
+  <div style="display:flex;gap:46px;margin-top:16px"><div><div style="font-size:19px;font-weight:800;color:var(--t3)">VIEWS</div><div style="font-size:66px;font-weight:800;letter-spacing:-2px"><span class="mk">1,2 mi</span></div></div><div><div style="font-size:19px;font-weight:800;color:var(--t3)">RPM</div><div style="font-size:66px;font-weight:800;letter-spacing:-2px">US$ 1,10</div></div></div>
+ </div>
+ <div class="card" style="left:840px;top:300px;width:960px;height:560px;padding:34px 40px">
+  <div style="font-size:26px;font-weight:800">Visualizações por dia</div>
+  <svg width="880" height="420" viewBox="0 0 880 420" style="margin-top:10px;overflow:visible">
+   <g stroke="#ece7dc" stroke-width="2"><path d="M0 100H880M0 200H880M0 300H880M0 400H880"/></g>
+   <path d="M0 392 L90 390 L180 386 L270 378 L360 366 L430 330 L500 255 L560 170 L620 120 L700 98 L780 90 L880 86" fill="none" stroke="#ffb21e" stroke-width="12" stroke-linejoin="round" stroke-linecap="round" opacity=".55"/>
+   <path d="M0 392 L90 390 L180 386 L270 378 L360 366 L430 330 L500 255 L560 170 L620 120 L700 98 L780 90 L880 86" fill="none" stroke="#141414" stroke-width="4" stroke-linejoin="round"/>
+   <path d="M470 222 C 500 200, 545 210, 540 250 C 535 290, 480 295, 462 268 C 450 248, 462 230, 485 220" fill="none" stroke="#e5484d" stroke-width="5" stroke-linecap="round"/>
+   <path d="M545 240 C 600 250, 620 300, 640 330" fill="none" stroke="#141414" stroke-width="4" stroke-linecap="round"/>
+   <text x="560" y="365" font-family="Inter" font-weight="800" font-size="28" fill="#141414">dia 14: explodiu!</text>
+  </svg>
+ </div>
+ <div class="post" style="left:1330px;top:780px;width:470px;transform:rotate(2deg);padding-left:28px"><div style="font-size:22px;color:#5a4d2c;font-weight:700">1.200 mil × US$ 1,10 =</div><div style="font-size:56px;font-weight:900;color:var(--verde);letter-spacing:-1px">US$ 1.320</div></div>
+ <div class="leg">“se o seu vídeo bate <em>um milhão</em>…”</div>
+</div>
+</body></html>
