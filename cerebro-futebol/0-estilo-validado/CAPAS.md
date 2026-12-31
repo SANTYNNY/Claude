@@ -109,3 +109,10 @@ Título: "O QUE ACONTECEU COM OS COMPANHEIROS DO NEYMAR NO SANTOS?". Código: `7
 - `capa_C3` "15 DESTINOS": Neymar jovem no centro com contorno branco sobre fundo vermelho, André e Zé Love em P&B dos lados (Victorando).
 - Sem o Robinho com ❌ na capa (tema sensível).
 - Resultado: ainda a registrar.
+- **Publicado (31/12/2026)** com o título "O DESTINO CRUEL DO SANTOS DE 2011" e uma capa do usuário: 5 rostos do mesmo tamanho (Robinho, Ganso, Neymar, Danilo, Arouca) e o título repetido em letra pequena embaixo.
+  - Em 1 dia e 15 h: 94 views, **CTR de 1,4%**, duração média de 3:00 (de 7:38).
+  - Diagnóstico: nenhum rosto domina, a capa repete o título e o texto some a 320 px.
+- Capas novas para o teste A/B (código `companheiros_capa_d.py`):
+  - `capa_D1` "DO TOPO / À PRISÃO": tela dividida; Neymar e Ganso em cor sobre dourado; Robinho em P&B atrás de uma grade. **Favorita**: contraste forte e o "destino cruel" explicado sem palavras.
+  - `capa_D2` "QUEM VINGOU?": 5 rostos redondos com check verde (Neymar, Danilo, Ganso) e X vermelho (André, Zé Love).
+  - `capa_D3` "15 ANOS / DEPOIS...": Neymar jovem gigante sobre estádio escuro.

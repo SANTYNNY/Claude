@@ -1,5 +1,5 @@
 {
- "total": 272,
+ "total": 275,
  "itens": [
   {
    "arquivo": "LEIA.md",
@@ -2646,6 +2646,42 @@
    "categoria": "capas",
    "nome": "capa_c3",
    "kb": 1725,
+   "projeto": "companheiros-neymar-santos",
+   "dim": [
+    1280,
+    720
+   ],
+   "transparente": false
+  },
+  {
+   "arquivo": "capas/companheiros-neymar-santos/capa_d1.png",
+   "categoria": "capas",
+   "nome": "capa_d1",
+   "kb": 1750,
+   "projeto": "companheiros-neymar-santos",
+   "dim": [
+    1280,
+    720
+   ],
+   "transparente": false
+  },
+  {
+   "arquivo": "capas/companheiros-neymar-santos/capa_d2.png",
+   "categoria": "capas",
+   "nome": "capa_d2",
+   "kb": 1613,
+   "projeto": "companheiros-neymar-santos",
+   "dim": [
+    1280,
+    720
+   ],
+   "transparente": false
+  },
+  {
+   "arquivo": "capas/companheiros-neymar-santos/capa_d3.png",
+   "categoria": "capas",
+   "nome": "capa_d3",
+   "kb": 1705,
    "projeto": "companheiros-neymar-santos",
    "dim": [
     1280,
