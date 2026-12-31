@@ -116,3 +116,8 @@ Título: "O QUE ACONTECEU COM OS COMPANHEIROS DO NEYMAR NO SANTOS?". Código: `7
   - `capa_D1` "DO TOPO / À PRISÃO": tela dividida; Neymar e Ganso em cor sobre dourado; Robinho em P&B atrás de uma grade. **Favorita**: contraste forte e o "destino cruel" explicado sem palavras.
   - `capa_D2` "QUEM VINGOU?": 5 rostos redondos com check verde (Neymar, Danilo, Ganso) e X vermelho (André, Zé Love).
   - `capa_D3` "15 ANOS / DEPOIS...": Neymar jovem gigante sobre estádio escuro.
+- **Reprovado pelo usuário ("horrível"):** D1, D2, D3. O que incomodou foi o texto e a ideia, não a montagem.
+- Ideia nova (`companheiros_capa_e.py`), no formato "por onde andam": painéis lado a lado, cada rosto com o destino numa etiqueta (SELEÇÃO / REALITY / VOLTOU / PAROU / PRESO). O enquadramento é feito pelo rosto (`enquadra`).
+  - `capa_E1`: só os rostos. Recomendada com o título "O QUE ACONTECEU COM OS PARCEIROS DO NEYMAR NO SANTOS?".
+  - `capa_E2`: time campeão de 2011 em cima e "HOJE" embaixo.
+  - Resultado: ainda a registrar.
